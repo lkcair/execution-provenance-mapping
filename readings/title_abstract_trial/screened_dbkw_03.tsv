@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C01004	ex	EC4	tumour spheroid modelling
+C01005	ex	EC4	RL belief reward, no run record
+C01006	ex	EC1	military action ontology title only, no run record
+C01007	ex	EC1	military actor ontology title only
+C01008	ex	EC1	military metric ontology title only
+C01009	ex	EC1	military object ontology title only
+C01010	ex	EC4	HIV viral outgrowth assay
+C01012	ex	EC4	polymer nanocomposite films
+C01013	ex	EC4	diabetes drug mechanism
+C01014	ex	EC4	albumin dye binding chemistry
+C01015	ex	EC4	medical education theater
+C01016	ex	EC4	organoid drug screening
+C01017	ex	EC4	mantle geochemistry review
+C01018	ex	EC4	cognitive mental state inference title
+C01019	ex	EC4	COVID epidemic network model
+C01020	ex	EC4	mesquite gum review
+C01021	ex	EC4	nitrosamine metabolism rodents
+C01022	ex	EC4	metallic iron remediation
+C01023	ex	EC4	metallothionein polymorphisms
+C01024	ex	EC4	mantle xenolith petrology
+C01025	ex	EC4	heart single cell isolation
+C01026	ex	EC4	Zeek network intrusion detection
+C01027	ex	EC4	textile encapsulation chemistry
+C01028	ex	EC4	moss microarthropod fitness
+C01029	ex	EC4	graphene hydrogel adsorption
+C01030	ex	EC4	graphene immunosensing plates
+C01031	ex	EC4	MOF amorphization EPR
+C01032	ex	EC4	human robot teaming control
+C01033	ex	EC4	microfluidic mixing chemistry
+C01034	ex	EC1	formal verification of avionics, no run record
+C01035	ex	EC4	hierarchical RL primitives title
+C01036	ex	EC4	agent-based governance simulation
+C01037	ex	EC1	ontology of agent actions as knowledge, no run record
+C01038	ex	EC4	COVID agent-based epidemic model
+C01039	ex	EC4	epidemic ABM reporting protocol
+C01040	ex	EC4	infection transmission model
+C01041	ex	EC4	circadian immune modelling
+C01042	ex	EC4	COVID contact tracing model
+C01043	ex	EC4	COVID contact tracing model
+C01044	ex	EC1	agents as observable sources, no record focus
+C01045	ex	EC4	stock market MARL title only
+C01046	ex	EC4	smallpox epidemic model
+C01047	ex	EC4	COVID agent-based policy model
+C01048	ex	EC4	gold nanosphere SERS
+C01049	ex	EC1	supply chain simulation, French
+C01050	ex	EC4	molecular epidemiology review
+C01051	ex	EC4	schizophrenia signalling
+C01052	ex	EC4	polystyrene molecular simulation
+C01053	ex	EC4	ionic liquid antibacterial
+C01054	ex	EC4	nanoparticle mass spectrometry in mouse
+C01055	ex	EC4	synovium on chip
+C01056	ex	EC4	moral cognition psychology
+C01057	ex	EC4	morphogenesis Bayesian inference
+C01058	ex	EC4	CaCO3 particle synthesis
+C01059	ex	EC4	multi-agent path finding learning
+C01060	ex	EC4	MRI in pregnancy guide
+C01061	ex	EC4	MARL communication learning
+C01062	ex	EC4	decentralized POMDP planning
+C01063	ex	EC4	multi-agent active perception
+C01064	ex	EC4	MARL actor critic
+C01065	ex	EC4	MARL wireless channel access
+C01066	ex	EC4	MARL demand response
+C01067	ex	EC4	MARL cloud pricing
+C01068	ex	EC4	MARL wireless resources
+C01069	ex	EC4	MARL HVAC control
+C01070	ex	EC4	MARL traffic lights
+C01071	ex	EC4	energy simulation title only
+C01072	ex	EC4	multi-agent consensus control
+C01073	ex	EC4	glider path planning
+C01076	ex	EC1	book title multi-agent systems
+C01077	ex	EC1	proceedings title multi-agent systems
+C01079	ex	EC1	multi-agent nanotechnology title
+C01080	ex	EC4	plagiarism indexing agents
+C01082	ex	EC4	flocking dynamics math
+C01083	ex	EC4	positioning system optimization
+C01084	ex	EC4	nanocarrier therapy
+C01085	ex	EC4	UAV path planning RL
+C01087	ex	EC4	multiagent rollout POMDP
+C01088	ex	EC4	multiagent TRPO
+C01089	ex	EC4	energy trading agents
+C01090	ex	EC4	tuberculosis MIC testing
+C01091	ex	EC4	glucose electrocatalyst
+C01092	ex	EC4	curcumin nanocarrier
+C01093	ex	EC4	corneal imaging therapy
+C01094	ex	EC4	genetic programming social models
+C01095	ex	EC4	embodied navigation benchmark
+C01096	ex	EC4	insect cold tolerance
+C01098	ex	EC4	metal extraction chemistry
+C01099	ex	EC4	mushrooms immunity
+C01100	ex	EC4	MXene gold recovery
+C01101	ex	EC4	marsh microbial signalling
+C01102	ex	EC4	nanobodies review
+C01103	ex	EC4	perovskite solar cells
+C01104	ex	EC4	planning goal recognition
+C01105	ex	EC4	Lassa fever primates
+C01106	ex	EC4	children mobility sociology
+C01107	ex	EC4	liposome arthritis therapy
+C01108	ex	EC4	ABM influenza model testing
+C01109	ex	EC1	healthcare ontology need title
+C01110	ex	EC4	mantle geochemistry
+C01111	ex	EC4	NBA network economics
+C01112	ex	EC4	HIV network simulation
+C01114	ex	EC1	neural control policies title, no run record
+C01115	ex	EC4	recommendation knowledge graph title
+C01116	ex	EC4	Lyapunov control learning
+C01117	ex	EC4	multi-agent control optimal
+C01118	ex	EC4	formation control
+C01119	ex	EC4	sortition sampling
+C01120	ex	EC4	argumentation visualization
+C01121	ex	EC4	leukemia drugs
+C01122	ex	EC4	plague genomes
+C01123	ex	EC4	cytotoxic compounds synthesis
+C01124	ex	EC4	sludge fatty acids
+C01125	ex	EC4	lymphoma mouse models
+C01126	ex	EC4	SARS-CoV-2 sequencing
+C01127	ex	EC4	biosensor material
+C01128	ex	EC4	pesticide sensor
+C01129	ex	EC4	carbon dots detection
+C01131	ex	EC4	glucose nanobiosensor
+C01132	ex	EC4	septic shock drug
+C01133	ex	EC4	free will psychology
+C01134	ex	EC4	organizational note passing
+C01135	ex	EC4	gold nanoparticles catalysis
+C01136	ex	EC4	ginsenoside cancer
+C01137	ex	EC4	antimicrobial compounds
+C01138	ex	EC4	selenium radiation protection
+C01139	ex	EC4	object reachability economics
+C01141	ex	EC4	control observability review
+C01142	ex	EC4	plan recognition from observations
+C01143	ex	EC4	gold nanoclusters antimicrobial
+C01144	ex	EC4	mechanism design valuations
+C01145	ex	EC1	knowledge management agent system
+C01146	ex	EC4	chromium extraction chemistry
+C01147	ex	EC4	multispecies humanities
+C01148	ex	EC1	ABM code sharing, not run records
+C01149	ex	EC1	workflow domain ontology, no run record
+C01150	ex	EC4	bandit state variables
+C01151	ex	EC4	COVID testing commentary
+C01152	ex	EC1	agents and digital twins healthcare
+C01153	ex	EC4	tree longevity
+C01154	ex	EC4	WLAN channel bonding MARL
+C01155	ex	EC4	flexible transit demand
+C01156	ex	EC4	plant hormone extraction
+C01157	ex	EC4	graphene oxide adsorbent
+C01158	ex	EC4	plan recognition online
+C01159	ex	EC4	UAV information gathering planning
+C01160	ex	EC4	robot grasping learning
+C01161	ex	EC1	agent interaction ontology, no run record
+C01162	ex	EC1	disaster knowledge ontology
+C01163	ex	EC1	ontology of information transformation in agents
+C01164	ex	EC1	medical ontology applications title
+C01168	ex	EC5	survey of ontology QA
+C01170	ex	EC4	e-mental health case retrieval
+C01171	ex	EC4	e-health query retrieval
+C01172	ex	EC4	nerve agent biosensor
+C01174	ex	EC4	optical network automation
+C01175	ex	EC4	economic audit policy theory
+C01176	ex	EC4	principal-agent contract theory
+C01178	ex	EC4	robot coverage control
+C01179	ex	EC4	Dec-POMDP solving
+C01180	ex	EC4	cell viability assays
+C01181	ex	EC4	socio-ecological networks
+C01182	ex	EC4	bacteria electrotransformation
+C01183	ex	EC4	COVID surveillance testing model
+C01184	ex	EC4	traffic RL framework
+C01185	ex	EC3	predictive process monitoring, logs only as model input
+C01187	ex	EC4	osteoclast biology
+C01189	ex	EC4	platinum prodrugs
+C01190	ex	EC4	ozone pesticide review
+C01191	ex	EC4	cyanobacterium exopolymers
+C01192	ex	EC4	parallel Monte Carlo tree search
+C01193	ex	EC4	peridotite melting
+C01194	ex	EC4	qualitative inquiry humanities
+C01195	ex	EC4	Golog agent programming
+C01196	ex	EC4	mean field RL
+C01198	ex	EC4	stochastic games cyber deception
+C01199	ex	EC4	pulmonary drug delivery patents
+C01200	ex	EC4	E. coli diarrhea isolates
+C01202	ex	EC4	pedestrian simulation
+C01203	ex	EC4	evacuation simulation
+C01204	ex	EC4	pediatric ultrasound
+C01205	ex	EC4	peer evaluation sociology
+C01206	ex	EC4	environmental education
+C01207	ex	EC4	soil bioremediation
+C01208	ex	EC4	higher education accountability policy
+C01209	ex	EC4	COVID antibody test
+C01210	ex	EC4	losartan adsorption
+C01211	ex	EC4	alcohol withdrawal surgery
+C01212	ex	EC1	privacy semantics in agents, title only no record focus
+C01213	ex	EC4	personalised rating title only
+C01215	ex	EC4	immigrant reception ethnography
+C01216	ex	EC4	basalt petrogenesis
+C01217	ex	EC3	MARL environment library, no record
+C01218	ex	EC4	pharmacogenomics oncology
+C01219	ex	EC4	drug pharmacokinetics
+C01220	ex	EC4	ocular prodrug rabbits
+C01221	ex	EC4	HIV reservoir phenotype
+C01224	ex	EC4	food dye photostability
+C01225	ex	EC4	salmon virus
+C01226	ex	EC4	vineyard yeasts plant growth
+C01227	ex	EC4	plant roots antimicrobials
+C01229	ex	EC4	SERS substrate cellulose
+C01230	unsure		provenance graphs of gameplay sessions, unclear if system run
+C01231	ex	EC4	game bots RL VizDoom
+C01232	ex	EC4	menstrual policy
+C01233	ex	EC4	PARP inhibitor kidney
+C01235	ex	EC4	interferon nanoencapsulation
+C01236	ex	EC4	visual search motion planning
+C01237	ex	EC4	leprosy genomics
+C01238	ex	EC4	herbal COVID drug title
+C01239	ex	EC4	fruit peel antimicrobials
+C01240	ex	EC4	campus COVID scenarios model
+C01242	ex	EC4	path planning motion control learning
+C01243	ex	EC4	photothermal therapy
+C01244	ex	EC4	DNA nanostructure drug delivery
+C01245	ex	EC4	card game agents clustering
+C01246	ex	EC4	engine reaction mechanism
+C01247	ex	EC4	literature fact prediction
+C01248	ex	EC4	pregnenolone bone
+C01249	ex	EC4	prostate surgery predictors
+C01251	ex	EC4	quantum dots synthesis
+C01252	ex	EC4	child false belief
+C01253	ex	EC4	preschool game gaze
+C01254	ex	EC4	cobalt microextraction
+C01255	ex	EC4	electricity market model
+C01256	ex	EC4	multi-agent path finding RL
+C01257	ex	EC4	RL level replay
+C01258	ex	EC4	agent organization junction tree
+C01259	ex	EC4	EU accountability governance
+C01261	ex	EC4	COVID interventions model
+C01262	ex	EC4	phosphogypsum binder
+C01263	ex	EC1	educational guidance ecosystem
+C01264	ex	EC4	FGF10 rat brain injury
+C01265	ex	EC4	plant glycation
+C01266	ex	EC4	carbon dot blood-brain barrier
+C01267	ex	EC4	proton range verification
+C01270	ex	EC4	Markov games learning theory
+C01271	ex	EC4	sand provenance geology
+C01280	ex	EC1	blockchain energy storage sharing
+C01281	ex	EC1	explainable credit scoring model
+C01282	ex	EC4	biofilm infection
+C01283	ex	EC4	rabbit carcass bacteria
+C01285	ex	EC4	public audit institutions
+C01286	ex	EC4	customer behaviour simulation agent
+C01287	ex	EC4	water purification
+C01288	ex	EC4	principal-agent economics
+C01289	ex	EC4	MARL Q-value decomposition
+C01290	ex	EC4	porous media MRI
+C01291	ex	EC4	PD-L1 imaging
+C01292	ex	EC4	social distancing COVID model
+C01293	ex	EC4	RL traffic non-stationarity
+C01294	ex	EC4	cell shape analysis PCA VAE
+C01295	ex	EC4	aptamer neurotransmitter detection
+C01296	ex	EC4	quantum reference frames
+C01297	ex	EC4	MnO2 gas sensors
+C01299	ex	EC4	MADDPG communication
+C01300	ex	EC4	COVID reproduction number
+C01301	ex	EC4	cell cycle radiation model
+C01302	ex	EC5	numerical linear algebra survey
+C01303	ex	EC4	RFID robot positioning
+C01304	ex	EC4	electrocatalyst sensors
+C01305	ex	EC4	SARS-CoV-2 assay
+C01306	ex	EC4	carbon quantum dots imaging
+C01307	ex	EC4	photocatalytic ZnO
+C01308	ex	EC4	ginsenoside liver injury
+C01310	ex	EC4	Chinese consumption abroad
+C01311	ex	EC1	triple-entry accounting ledger, no run record
+C01312	ex	EC4	ROS signalling
+C01313	ex	EC4	food policy comparison
+C01314	ex	EC4	chatbot dialogue quality
+C01315	ex	EC4	MOF sample preparation
+C01316	ex	EC4	phage proteins MRSA
+C01317	ex	EC4	civil military relations
+C01318	ex	EC4	lipoprotein nanoparticles
+C01319	ex	EC4	Raman mercury detection
+C01320	ex	EC4	PA12 powder recycling
+C01321	ex	EC4	global risk governance
+C01322	ex	EC4	neutrophil traps copper
+C01323	ex	EC4	perovskite trap density
+C01324	ex	EC4	Aspergillus virulence
+C01325	ex	EC4	lung perfusion imaging
+C01326	ex	EC4	epidemic control RL
+C01327	ex	EC4	reinforcement learning overview
+C01328	ex	EC4	pneumatic actuator RL control
+C01329	ex	EC4	RL fault tolerance control
+C01330	ex	EC4	field development RL
+C01331	ex	EC4	RL feature acquisition
+C01332	ex	EC4	seminal redox infertility
+C01333	ex	EC4	trace elements health
+C01334	ex	EC4	colloidal lithography
+C01335	ex	EC4	RL over noisy channel
+C01336	ex	EC4	settler landscapes
+C01337	ex	EC4	reovirus neurons
+C01338	ex	EC4	robot RL representation
+C01339	ex	EC4	ponatinib nanoparticles
+C01341	ex	EC4	bone mass drugs
+C01342	ex	EC4	reputation economics
+C01345	ex	EC4	Industry 4.0 perspectives
+C01346	ex	EC4	vaccine purchase analysis
+C01347	ex	EC4	biochar soil
+C01348	ex	EC4	statistical physics response
+C01349	ex	EC4	RL restraining bolts
+C01351	ex	EC4	drug policy recovery
+C01352	ex	EC4	sex work stigma
+C01353	ex	EC4	SERS warfare agent
+C01355	ex	EC4	SnO2 quantum dots
+C01356	ex	EC4	soil erosion sediment sources
+C01357	ex	EC4	galangal extract
+C01358	ex	EC4	upconversion ceramics
+C01360	ex	EC4	bank risk-taking
+C01361	ex	EC4	argumentation frameworks
+C01362	ex	EC4	nitrite sensor
+C01363	ex	EC4	international relations
+C01364	ex	EC4	plant transformation method
+C01365	ex	EC4	consensus control
+C01366	ex	EC4	POMDP policy synthesis
+C01367	ex	EC4	RL robot navigation
+C01368	ex	EC4	thermography breast cancer
+C01369	ex	EC1	healthcare ontology title
+C01370	ex	EC4	zinc review
+C01371	ex	EC4	vision language navigation dataset
+C01372	ex	EC4	child imitation title
+C01373	ex	EC4	normative MAS sanctions
+C01374	ex	EC4	plaque targeting nanoparticles
+C01375	ex	EC4	safe RL language constraints
+C01376	ex	EC4	cosmetics safety assessment
+C01377	ex	EC4	coccidiostat pharmacology
+C01378	ex	EC4	saliva Alzheimer
+C01379	ex	EC4	POMDP learning theory
+C01381	ex	EC4	SARS-CoV-2 genomic variants
+C01382	ex	EC4	satellite deer habitat
+C01383	ex	EC4	MARL target tracking
+C01384	ex	EC4	zinc recovery membranes
+C01385	ex	EC4	school principals
+C01386	ex	EC4	school COVID countermeasures
+C01387	ex	EC4	trampling microscopy
+C01388	ex	EC4	mean field games PDE
+C01389	ex	EC4	Trichinella outbreak
+C01390	ex	EC4	control synthesis LTL
+C01391	ex	EC4	secure state estimation
+C01392	ex	EC4	public sector audit impact
+C01393	ex	EC4	state reconstruction attacks
+C01394	ex	EC4	SDN controller security dependency
+C01395	ex	EC4	quantum key distribution
+C01396	ex	EC4	neurotrophins
+C01397	ex	EC4	medicinal crop germplasm
+C01398	ex	EC4	reference genes plant
+C01399	ex	EC4	thorium extraction
+C01400	ex	EC4	glioblastoma senescent cells
+C01401	ex	EC4	selenium mercury cells
+C01402	ex	EC4	selenium miRNA
+C01403	ex	EC4	small molecule inhibitor assembly
+C01404	ex	EC4	network service RL
+C01405	ex	EC4	economic model inequality
+C01406	ex	EC4	traffic leader election
+C01407	ex	EC1	semantic web for agents, no run record
+C01408	ex	EC1	organizational memory agents
+C01409	ex	EC1	semantic web service discovery
+C01411	ex	EC4	MARL StarCraft
+C01412	ex	EC4	senolytic drugs
+C01413	ex	EC4	vapor detection chemistry
+C01414	ex	EC4	plant volatiles aphid
+C01415	ex	EC4	nerve agent chemistry
+C01416	ex	EC4	COVID serology
+C01417	ex	EC4	rat neurotoxicity
+C01418	ex	EC4	viral genomic diversity
+C01419	unsure		machine-actionable provenance metadata, abstract tba
+C01420	ex	EC4	citizen science learning
+C01421	ex	EC4	sea anemone venom
+C01422	ex	EC4	silver nanoparticles review
+C01424	ex	EC4	LC-MS drug assay
+C01425	ex	EC4	contract theory
+C01426	ex	EC4	cat swarm optimization
+C01427	ex	EC4	campus COVID simulation
+C01428	ex	EC4	mobility platform simulation
+C01429	ex	EC4	hearing aid simulation
+C01431	ex	EC4	trace metal geochemistry assay
+C01432	ex	EC4	fluorescent tumor probe
+C01433	ex	EC4	MARL communication
+C01434	ex	EC4	simvastatin cells
+C01435	ex	EC4	carbonate rock stimulation
+C01436	ex	EC4	breath analysis reproducibility
+C01437	ex	EC4	cancer metabolism
+C01438	ex	EC4	gas sensor nanorods
+C01439	ex	EC4	bioreactor cell culture
+C01440	ex	EC1	BIM smart contracts decentralization
+C01442	ex	EC4	invasome drug delivery review
+C01443	ex	EC4	penetration testing RL
+C01444	ex	EC4	colorimetric enzyme assay
+C01445	ex	EC4	pedestrian simulation supermarket
+C01446	ex	EC1	society of agents design title
+C01447	ex	EC5	simulation modeling review
+C01449	ex	EC4	solar gasification
+C01450	ex	EC4	lipid nanoparticles review
+C01451	ex	EC4	anticounterfeiting inks
+C01452	ex	EC4	stochastic games solving
+C01453	ex	EC4	affective inference title
+C01454	ex	EC4	MARL sparse communication
+C01455	ex	EC1	property testing of agent simulations
+C01456	ex	EC4	peroxide spectrophotometry

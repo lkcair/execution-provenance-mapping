@@ -1,0 +1,25 @@
+R0151	ex	EC5	Scoping review of agentic AI in healthcare; secondary study.
+R0152	ex	EC5	Survey of LLM security; secondary study, no execution record contribution.
+R0153	ex	IC1	Blockchain access control for health records; no workflow or agent execution record.
+R0154	ex	IC1	Verifiable ledger database for data history; not a workflow, pipeline, or agent record.
+R0155	ex	IC1	Cybersecurity digital twin position paper; no workflow or agent execution record.
+R0156	ex	EC5	Scoping review of LLM agents in nursing; secondary study.
+R0157	ex	IC2	LLM security assurance scoring framework; no execution record contribution.
+R0158	ex	IC2	Position on contestability for multi-agent care systems; no record modeling, capture, or query.
+R0159	ex	IC1	Chameleon signature protocol accountability; messages, not workflow or agent execution records.
+R0160	unsure		Supplementary data for offline-verifiable accountability of agent messaging with evidence bundles; may concern agent records.
+R0161	ex	IC1	Blockchain access control for data sharing; no workflow or agent execution.
+R0162	ex	IC1	Ring signature access control scheme; no execution record.
+R0163	ex	IC1	Anonymous credential scheme; no execution record.
+R0164	ex	IC1	Attribute-based access control in IoT; no execution record.
+R0165	ex	IC1	Configurable transparency logs for certificates and messaging; not computation execution records.
+R0166	ex	IC1	Decentralized authorization for medical data sharing; no execution record.
+R0167	ex	IC1	Medical file key encapsulation protocol; no execution record.
+R0168	ex	IC1	Auditable authorizations for industrial IoT; authorization audit, not workflow or agent execution record.
+R0169	ex	IC2	Workflow delegation satisfiability with Petri nets; analyzes schedules, not execution records.
+R0170	ex	IC3	Conference proceedings volume, not a primary study.
+R0171	ex	IC1	Certificate transparency protocol; not computation execution records.
+R0172	ex	IC2	Agent security defense taxonomy and attack success comparison; no execution record contribution.
+R0173	ex	IC2	Security threat analysis of A2A protocol; no record capture or audit contribution.
+R0174	ex	EC3	Security benchmark for agent-to-agent systems; benchmark score, no record contribution.
+R0175	ex	IC1	NIST review of digital forensics techniques; not workflow or agent execution records.

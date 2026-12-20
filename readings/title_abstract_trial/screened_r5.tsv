@@ -1,0 +1,768 @@
+id	decision	criterion	reason
+W36570	ex	EC1	title and abstract outside the topic
+W36571	ex	EC1	title and abstract outside the topic
+W36572	ex	EC6	data package without paper
+W36579	ex	EC6	trace dataset without paper
+W36589	ex	EC1	title and abstract outside the topic
+W36591	ex	EC1	title and abstract outside the topic
+W36597	ex	EC9	workflow registry
+W36598	ex	EC4	title and abstract outside the topic
+W36599	ex	EC1	business process data query
+W36605	ex	EC4	title and abstract outside the topic
+W36608	ex	EC1	title and abstract outside the topic
+W36610	ex	EC1	title and abstract outside the topic
+W36613	ex	EC8	GPU profiling visualization
+W36615	ex	EC4	self-adaptive systems thesis
+W36619	ex	EC1	title and abstract outside the topic
+W36623	ex	EC4	title and abstract outside the topic
+W36627	ex	EC1	title and abstract outside the topic
+W36633	ex	EC9	title and abstract outside the topic
+W36642	ex	EC1	title and abstract outside the topic
+W36645	ex	EC1	title and abstract outside the topic
+W36651	ex	EC1	title and abstract outside the topic
+W36659	ex	EC9	title and abstract outside the topic
+W36666	ex	EC1	title and abstract outside the topic
+W36669	ex	EC4	title and abstract outside the topic
+W36670	ex	EC1	title and abstract outside the topic
+W36675	ex	EC1	title and abstract outside the topic
+W36679	ex	EC1	title and abstract outside the topic
+W36680	ex	EC1	title and abstract outside the topic
+W36683	ex	EC1	title and abstract outside the topic
+W36687	unsure		workflow execution tool that creates and consumes run provenance (RO-Crate)
+W36690	ex	EC1	title and abstract outside the topic
+W36693	ex	EC1	title and abstract outside the topic
+W36695	ex	EC9	title and abstract outside the topic
+W36698	ex	EC1	title and abstract outside the topic
+W36704	ex	EC9	title and abstract outside the topic
+W36705	unsure		dynamic slicing of multi-agent system executions for debugging
+W36707	ex	EC9	title and abstract outside the topic
+W36709	ex	EC1	title and abstract outside the topic
+W36714	ex	EC1	title and abstract outside the topic
+W36715	ex	EC8	anomaly detection dataset for workflows
+W36716	ex	EC6	dataset of CI runs
+W36717	ex	EC9	title and abstract outside the topic
+W36719	ex	EC1	title and abstract outside the topic
+W36721	ex	EC4	title and abstract outside the topic
+W36723	ex	EC9	title and abstract outside the topic
+W36725	ex	EC1	title and abstract outside the topic
+W36740	ex	EC1	title and abstract outside the topic
+W36756	ex	EC1	title and abstract outside the topic
+W36759	ex	EC9	title and abstract outside the topic
+W36762	ex	EC4	title and abstract outside the topic
+W36772	ex	EC9	title and abstract outside the topic
+W36775	ex	EC1	title and abstract outside the topic
+W36780	ex	EC1	title and abstract outside the topic
+W36783	ex	EC1	title and abstract outside the topic
+W36785	ex	EC1	title and abstract outside the topic
+W36793	ex	EC9	title and abstract outside the topic
+W36797	ex	EC4	title and abstract outside the topic
+W36804	ex	EC1	title and abstract outside the topic
+W36812	ex	EC9	title and abstract outside the topic
+W36813	ex	EC9	title and abstract outside the topic
+W36817	ex	EC1	title and abstract outside the topic
+W36818	ex	EC9	title and abstract outside the topic
+W36821	ex	EC9	title and abstract outside the topic
+W36822	ex	EC9	title and abstract outside the topic
+W36823	ex	EC1	title and abstract outside the topic
+W36825	ex	EC6	dataset
+W36826	ex	EC6	dataset
+W36836	ex	EC1	title and abstract outside the topic
+W36838	ex	EC1	title and abstract outside the topic
+W36844	ex	EC9	title and abstract outside the topic
+W36845	ex	EC9	title and abstract outside the topic
+W36846	ex	EC9	title and abstract outside the topic
+W36847	ex	EC9	title and abstract outside the topic
+W36848	ex	EC9	title and abstract outside the topic
+W36853	ex	EC1	title and abstract outside the topic
+W36854	ex	EC4	title and abstract outside the topic
+W36855	ex	EC9	state tracking is one feature of a planning framework
+W36856	ex	EC1	title and abstract outside the topic
+W36858	ex	EC9	title and abstract outside the topic
+W36866	ex	EC1	title and abstract outside the topic
+W36869	ex	EC1	title and abstract outside the topic
+W36874	ex	EC9	title and abstract outside the topic
+W36879	ex	EC9	title and abstract outside the topic
+W36882	ex	EC4	title and abstract outside the topic
+W36883	ex	EC4	title and abstract outside the topic
+W36890	ex	EC1	title and abstract outside the topic
+W36892	ex	EC4	title and abstract outside the topic
+W36894	unsure		explanations of deliberative agents through published events
+W36896	ex	EC1	title and abstract outside the topic
+W36897	ex	EC9	title and abstract outside the topic
+W36898	ex	EC9	title and abstract outside the topic
+W36903	ex	EC9	title and abstract outside the topic
+W36907	ex	EC9	title and abstract outside the topic
+W36920	ex	EC9	title and abstract outside the topic
+W36921	ex	EC1	title and abstract outside the topic
+W36926	ex	EC9	title and abstract outside the topic
+W36927	ex	EC9	title and abstract outside the topic
+W36928	ex	EC9	title and abstract outside the topic
+W36930	ex	EC9	title and abstract outside the topic
+W36935	ex	EC9	title and abstract outside the topic
+W36936	ex	EC9	title and abstract outside the topic
+W36937	ex	EC9	title and abstract outside the topic
+W36940	ex	EC8	synthetic ML traces for performance
+W36944	ex	EC9	title and abstract outside the topic
+W36947	ex	EC9	title and abstract outside the topic
+W36948	ex	EC1	title and abstract outside the topic
+W36949	ex	EC12	observability of quantum workflows, one domain
+W36956	ex	EC9	title and abstract outside the topic
+W36960	ex	EC9	title and abstract outside the topic
+W36965	ex	EC1	title and abstract outside the topic
+W36966	ex	EC1	title and abstract outside the topic
+W36968	ex	EC1	title and abstract outside the topic
+W36969	ex	EC9	title and abstract outside the topic
+W36970	ex	EC9	title and abstract outside the topic
+W36973	ex	EC9	title and abstract outside the topic
+W36979	ex	EC1	title and abstract outside the topic
+W36980	ex	EC1	title and abstract outside the topic
+W36982	ex	EC1	title and abstract outside the topic
+W36987	ex	EC6	supplementary material
+W36988	ex	EC6	supplementary material
+W36992	ex	EC9	title and abstract outside the topic
+W36994	ex	EC8	performance anti-pattern dataset
+W36995	ex	EC1	title and abstract outside the topic
+W36997	ex	EC1	title and abstract outside the topic
+W36999	ex	EC1	title and abstract outside the topic
+W37003	ex	EC12	visualization of GitHub Actions runs, one tool
+W37004	ex	EC9	title and abstract outside the topic
+W37006	ex	EC1	title and abstract outside the topic
+W37015	ex	EC9	title and abstract outside the topic
+W37018	ex	EC9	title and abstract outside the topic
+W37024	ex	EC6	dataset
+W37026	ex	EC6	dataset
+W37033	ex	EC1	title and abstract outside the topic
+W37035	ex	EC4	title and abstract outside the topic
+W37036	ex	EC9	title and abstract outside the topic
+W37038	ex	EC4	title and abstract outside the topic
+W37039	ex	EC1	title and abstract outside the topic
+W37040	ex	EC9	title and abstract outside the topic
+W37042	ex	EC9	title and abstract outside the topic
+W37045	ex	EC1	title and abstract outside the topic
+W37049	ex	EC9	title and abstract outside the topic
+W37051	ex	EC1	title and abstract outside the topic
+W37053	ex	EC9	title and abstract outside the topic
+W37054	unsure		semantic model for execution records of variational quantum workflows
+W37055	ex	EC9	title and abstract outside the topic
+W37058	ex	EC9	title and abstract outside the topic
+W37060	ex	EC5	survey
+W37061	ex	EC5	survey
+W37062	ex	EC9	title and abstract outside the topic
+W37068	ex	EC1	title and abstract outside the topic
+W37070	ex	EC9	title and abstract outside the topic
+W37073	ex	EC9	title and abstract outside the topic
+W37080	ex	EC1	title and abstract outside the topic
+W37085	ex	EC1	title and abstract outside the topic
+W37086	ex	EC4	title and abstract outside the topic
+W37092	ex	EC9	title and abstract outside the topic
+W37093	ex	EC1	title and abstract outside the topic
+W37097	ex	EC4	title and abstract outside the topic
+W37101	ex	EC9	title and abstract outside the topic
+W37102	ex	EC1	title and abstract outside the topic
+W37103	ex	EC9	title and abstract outside the topic
+W37104	ex	EC11	Zenodo deposit
+W37106	ex	EC11	Zenodo deposit
+W37107	ex	EC1	title and abstract outside the topic
+W37108	ex	EC11	Zenodo deposit, agent trace benchmark
+W37111	ex	EC8	security monitoring of workstation processes
+W37112	ex	EC11	Zenodo deposit, conformance vectors for agent execution evidence
+W37114	ex	EC9	title and abstract outside the topic
+W37115	ex	EC9	title and abstract outside the topic
+W37118	ex	EC9	title and abstract outside the topic
+W37119	ex	EC9	title and abstract outside the topic
+W37120	ex	EC9	title and abstract outside the topic
+W37123	ex	EC9	title and abstract outside the topic
+W37125	ex	EC9	title and abstract outside the topic
+W37126	ex	EC9	title and abstract outside the topic
+W37128	ex	EC9	title and abstract outside the topic
+W37129	ex	EC9	title and abstract outside the topic
+W37131	ex	EC9	title and abstract outside the topic
+W37132	ex	EC9	title and abstract outside the topic
+W37138	ex	EC9	title and abstract outside the topic
+W37141	ex	EC9	title and abstract outside the topic
+W37142	ex	EC9	transactions for agent systems, logs as one feature
+W37144	ex	EC9	title and abstract outside the topic
+W37146	unsure		dataset and study of coding-agent execution logs behind pull requests
+W37147	ex	EC9	title and abstract outside the topic
+W37151	ex	EC9	title and abstract outside the topic
+W37162	ex	EC1	title and abstract outside the topic
+W37163	ex	EC9	title and abstract outside the topic
+W37171	ex	EC4	title and abstract outside the topic
+W37172	ex	EC9	title and abstract outside the topic
+W37173	ex	EC9	title and abstract outside the topic
+W37176	ex	EC6	dataset without paper
+W37178	ex	EC1	title and abstract outside the topic
+W37183	ex	EC9	title and abstract outside the topic
+W37185	ex	EC1	title and abstract outside the topic
+W37186	ex	EC1	title and abstract outside the topic
+W37187	ex	EC9	title and abstract outside the topic
+W37188	ex	EC1	title and abstract outside the topic
+W37192	ex	EC9	title and abstract outside the topic
+W37193	ex	EC1	title and abstract outside the topic
+W37197	ex	EC1	title and abstract outside the topic
+W37199	ex	EC9	title and abstract outside the topic
+W37200	ex	EC4	title and abstract outside the topic
+W37201	ex	EC9	title and abstract outside the topic
+W37204	ex	EC6	dataset
+W37209	ex	EC4	configuration artifacts of coding agents
+W37210	ex	EC9	title and abstract outside the topic
+W37212	ex	EC4	title and abstract outside the topic
+W37217	ex	EC4	title and abstract outside the topic
+W37218	ex	EC1	title and abstract outside the topic
+W37221	ex	EC8	anomaly detection thesis for ETL runs
+W37223	ex	EC9	title and abstract outside the topic
+W37227	ex	EC1	title and abstract outside the topic
+W37228	ex	EC4	title and abstract outside the topic
+W37233	ex	EC1	title and abstract outside the topic
+W37234	ex	EC9	title and abstract outside the topic
+W37235	ex	EC9	title and abstract outside the topic
+W37238	ex	EC9	title and abstract outside the topic
+W37241	ex	EC9	title and abstract outside the topic
+W37244	ex	EC9	title and abstract outside the topic
+W37246	ex	EC9	title and abstract outside the topic
+W37249	ex	EC9	title and abstract outside the topic
+W37250	ex	EC1	title and abstract outside the topic
+W37257	ex	EC11	Zenodo deposit
+W37258	ex	EC1	title and abstract outside the topic
+W37266	ex	EC9	title and abstract outside the topic
+W37267	ex	EC1	title and abstract outside the topic
+W37268	ex	EC1	title and abstract outside the topic
+W37272	ex	EC9	title and abstract outside the topic
+W37273	ex	EC9	title and abstract outside the topic
+W37275	ex	EC9	title and abstract outside the topic
+W37276	ex	EC1	title and abstract outside the topic
+W37278	ex	EC1	title and abstract outside the topic
+W37282	ex	EC9	title and abstract outside the topic
+W37287	ex	EC9	title and abstract outside the topic
+W37290	ex	EC1	title and abstract outside the topic
+W37291	ex	EC1	title and abstract outside the topic
+W37295	ex	EC9	title and abstract outside the topic
+W37298	ex	EC9	title and abstract outside the topic
+W37300	ex	EC9	title and abstract outside the topic
+W37303	ex	EC9	title and abstract outside the topic
+W37306	ex	EC9	title and abstract outside the topic
+W37308	ex	EC8	trajectory evaluation diagnostics
+W37310	ex	EC9	title and abstract outside the topic
+W37313	ex	EC1	title and abstract outside the topic
+W37314	ex	EC9	title and abstract outside the topic
+W37316	ex	EC9	title and abstract outside the topic
+W37319	ex	EC4	title and abstract outside the topic
+W37320	ex	EC1	title and abstract outside the topic
+W37325	ex	EC9	title and abstract outside the topic
+W37327	ex	EC1	title and abstract outside the topic
+W37330	ex	EC4	title and abstract outside the topic
+W37334	ex	EC9	title and abstract outside the topic
+W37337	ex	EC1	title and abstract outside the topic
+W37338	ex	EC1	title and abstract outside the topic
+W37344	ex	EC9	title and abstract outside the topic
+W37346	ex	EC9	title and abstract outside the topic
+W37347	ex	EC9	deep research query engine
+W37349	ex	EC9	title and abstract outside the topic
+W37351	ex	EC9	title and abstract outside the topic
+W37354	ex	EC9	title and abstract outside the topic
+W37355	ex	EC9	title and abstract outside the topic
+W37361	ex	EC1	title and abstract outside the topic
+W37363	ex	EC9	title and abstract outside the topic
+W37365	ex	EC9	title and abstract outside the topic
+W37366	unsure		checkpointed agent runs with on-chain accountability
+W37371	ex	EC1	title and abstract outside the topic
+W37373	ex	EC9	title and abstract outside the topic
+W37377	ex	EC9	title and abstract outside the topic
+W37379	ex	EC4	title and abstract outside the topic
+W37380	ex	EC9	title and abstract outside the topic
+W37381	ex	EC9	title and abstract outside the topic
+W37382	ex	EC1	title and abstract outside the topic
+W37383	ex	EC1	title and abstract outside the topic
+W37386	ex	EC9	title and abstract outside the topic
+W37390	ex	EC1	title and abstract outside the topic
+W37392	ex	EC9	title and abstract outside the topic
+W37394	ex	EC9	title and abstract outside the topic
+W37396	ex	EC1	title and abstract outside the topic
+W37398	ex	EC9	title and abstract outside the topic
+W37400	ex	EC8	evaluation frameworks comparison
+W37402	ex	EC1	title and abstract outside the topic
+W37403	ex	EC9	title and abstract outside the topic
+W37405	ex	EC1	title and abstract outside the topic
+W37406	ex	EC11	Zenodo deposit
+W37411	ex	EC1	title and abstract outside the topic
+W37415	ex	EC9	title and abstract outside the topic
+W37418	ex	EC1	title and abstract outside the topic
+W37419	ex	EC9	title and abstract outside the topic
+W37421	ex	EC1	title and abstract outside the topic
+W37422	ex	EC9	title and abstract outside the topic
+W37424	ex	EC4	title and abstract outside the topic
+W37428	ex	EC9	title and abstract outside the topic
+W37430	ex	EC1	title and abstract outside the topic
+W37431	ex	EC9	title and abstract outside the topic
+W37437	ex	EC1	title and abstract outside the topic
+W37440	ex	EC9	title and abstract outside the topic
+W37447	ex	EC9	title and abstract outside the topic
+W37448	ex	EC1	title and abstract outside the topic
+W37449	ex	EC1	title and abstract outside the topic
+W37451	ex	EC1	title and abstract outside the topic
+W37457	ex	EC1	title and abstract outside the topic
+W37460	ex	EC9	title and abstract outside the topic
+W37503	ex	EC1	title and abstract outside the topic
+W37504	ex	EC9	title and abstract outside the topic
+W37505	ex	EC9	title and abstract outside the topic
+W37508	ex	EC9	title and abstract outside the topic
+W37509	ex	EC9	title and abstract outside the topic
+W37510	ex	EC9	title and abstract outside the topic
+W37513	ex	EC9	title and abstract outside the topic
+W37515	ex	EC4	title and abstract outside the topic
+W37518	ex	EC9	title and abstract outside the topic
+W37519	ex	EC9	title and abstract outside the topic
+W37520	ex	EC4	title and abstract outside the topic
+W37525	ex	EC9	title and abstract outside the topic
+W37526	ex	EC9	title and abstract outside the topic
+W37527	ex	EC1	title and abstract outside the topic
+W37529	ex	EC1	title and abstract outside the topic
+W37530	ex	EC9	title and abstract outside the topic
+W37533	ex	EC9	title and abstract outside the topic
+W37534	ex	EC9	title and abstract outside the topic
+W37535	ex	EC9	title and abstract outside the topic
+W37536	unsure		execution provenance findings for autonomous DFT agents (benchmark)
+W37540	ex	EC9	title and abstract outside the topic
+W37542	ex	EC9	title and abstract outside the topic
+W37543	ex	EC9	title and abstract outside the topic
+W37546	ex	EC11	Zenodo deposit
+W37549	ex	EC9	title and abstract outside the topic
+W37550	ex	EC9	title and abstract outside the topic
+W37551	ex	EC11	Zenodo deposit
+W37553	ex	EC9	title and abstract outside the topic
+W37556	ex	EC4	title and abstract outside the topic
+W37557	ex	EC1	title and abstract outside the topic
+W37561	ex	EC1	title and abstract outside the topic
+W37562	ex	EC9	title and abstract outside the topic
+W37563	ex	EC9	title and abstract outside the topic
+W37564	ex	EC1	title and abstract outside the topic
+W37567	ex	EC9	title and abstract outside the topic
+W37568	ex	EC8	code assessment benchmark
+W37569	ex	EC11	thesis, failure prediction from agent traces
+W37570	ex	EC4	title and abstract outside the topic
+W37571	ex	EC11	Zenodo reproducibility package
+W37573	ex	EC9	title and abstract outside the topic
+W37574	ex	EC9	title and abstract outside the topic
+W37576	ex	EC9	title and abstract outside the topic
+W37579	ex	EC9	title and abstract outside the topic
+W37580	ex	EC9	title and abstract outside the topic
+W37585	ex	EC8	agent evaluation
+W37587	ex	EC1	title and abstract outside the topic
+W37591	ex	EC9	title and abstract outside the topic
+W37594	ex	EC9	title and abstract outside the topic
+W37600	ex	EC9	title and abstract outside the topic
+W37603	ex	EC8	evaluation taxonomy
+W37606	ex	EC1	title and abstract outside the topic
+W37611	ex	EC9	title and abstract outside the topic
+W37612	unsure		risk and auditability of workflow agents
+W37613	ex	EC1	title and abstract outside the topic
+W37616	ex	EC4	title and abstract outside the topic
+W37617	ex	EC11	Zenodo deposit
+W37618	ex	EC11	Zenodo deposit
+W37620	ex	EC9	title and abstract outside the topic
+W37621	ex	EC4	title and abstract outside the topic
+W37622	ex	EC4	title and abstract outside the topic
+W37623	ex	EC4	title and abstract outside the topic
+W37624	ex	EC11	Zenodo deposit
+W37632	ex	EC9	title and abstract outside the topic
+W37636	ex	EC9	title and abstract outside the topic
+W37638	ex	EC1	title and abstract outside the topic
+W37640	ex	EC9	title and abstract outside the topic
+W37642	ex	EC11	thesis, agent observability in product analytics
+W37643	ex	EC11	Zenodo deposit
+W37644	ex	EC1	title and abstract outside the topic
+W37647	ex	EC4	laboratory knowledge elicitation
+W37648	ex	EC9	title and abstract outside the topic
+W37650	ex	EC9	title and abstract outside the topic
+W37653	ex	EC1	title and abstract outside the topic
+W37654	ex	EC9	title and abstract outside the topic
+W37655	ex	EC8	fuzzing multi-agent systems
+W37657	ex	EC8	rogue agent detection
+W37658	ex	EC9	title and abstract outside the topic
+W37659	ex	EC9	title and abstract outside the topic
+W37661	ex	EC9	title and abstract outside the topic
+W37663	ex	EC1	title and abstract outside the topic
+W37665	ex	EC11	Zenodo deposit, workflow-run publisher
+W37666	ex	EC1	title and abstract outside the topic
+W37668	ex	EC1	title and abstract outside the topic
+W37669	ex	EC9	title and abstract outside the topic
+W37670	ex	EC9	title and abstract outside the topic
+W37673	ex	EC9	title and abstract outside the topic
+W37676	ex	EC9	title and abstract outside the topic
+W37678	ex	EC1	title and abstract outside the topic
+W37683	ex	EC9	title and abstract outside the topic
+W37685	ex	EC9	title and abstract outside the topic
+W37686	unsure		operational transparency records for agentic energy systems
+W37687	ex	EC1	title and abstract outside the topic
+W37690	ex	EC9	title and abstract outside the topic
+W37691	ex	EC9	title and abstract outside the topic
+W37692	ex	EC9	title and abstract outside the topic
+W37696	ex	EC9	title and abstract outside the topic
+W37700	ex	EC4	title and abstract outside the topic
+W37701	in		interactive visualization of coding-agent execution traces
+W37708	ex	EC1	title and abstract outside the topic
+W37710	ex	EC9	title and abstract outside the topic
+W37711	ex	EC9	title and abstract outside the topic
+W37717	ex	EC4	title and abstract outside the topic
+W37719	unsure		dataset of agentic workflow execution logs
+W37720	ex	EC11	Zenodo deposit
+W37721	ex	EC9	title and abstract outside the topic
+W37723	ex	EC9	title and abstract outside the topic
+W37726	ex	EC1	title and abstract outside the topic
+W37728	ex	EC9	title and abstract outside the topic
+W37729	ex	EC9	title and abstract outside the topic
+W37730	ex	EC11	Zenodo deposit
+W37733	ex	EC4	title and abstract outside the topic
+W37736	ex	EC1	title and abstract outside the topic
+W37737	ex	EC9	title and abstract outside the topic
+W37740	ex	EC8	red teaming
+W37741	ex	EC9	title and abstract outside the topic
+W37744	ex	EC4	title and abstract outside the topic
+W37749	ex	EC1	title and abstract outside the topic
+W37753	ex	EC9	title and abstract outside the topic
+W37756	ex	EC9	title and abstract outside the topic
+W37758	ex	EC9	title and abstract outside the topic
+W37759	ex	EC1	title and abstract outside the topic
+W37762	ex	EC1	title and abstract outside the topic
+W37763	ex	EC9	title and abstract outside the topic
+W37764	ex	EC9	title and abstract outside the topic
+W37767	ex	EC1	title and abstract outside the topic
+W37769	ex	EC9	title and abstract outside the topic
+W37770	ex	EC11	Zenodo deposit
+W37772	ex	EC4	title and abstract outside the topic
+W37776	ex	EC8	agent evaluation
+W37780	ex	EC1	title and abstract outside the topic
+W37783	ex	EC9	title and abstract outside the topic
+W37784	unsure		trace-first agentic operating system for reproducible runs
+W37790	ex	EC9	title and abstract outside the topic
+W37803	ex	EC1	title and abstract outside the topic
+W37804	ex	EC9	title and abstract outside the topic
+W37813	ex	EC1	title and abstract outside the topic
+W37815	ex	EC9	title and abstract outside the topic
+W37818	ex	EC1	title and abstract outside the topic
+W37819	ex	EC1	title and abstract outside the topic
+W37823	ex	EC9	title and abstract outside the topic
+W37824	ex	EC11	Zenodo deposit
+W37825	ex	EC11	Zenodo deposit, event-sourced agent runtime
+W37827	ex	EC9	title and abstract outside the topic
+W37829	ex	EC9	title and abstract outside the topic
+W37830	in		knowledge-graph validation of workflow executions with PROV graphs
+W37834	ex	EC11	Zenodo deposit
+W37835	ex	EC9	title and abstract outside the topic
+W37837	ex	EC9	title and abstract outside the topic
+W37840	ex	EC1	title and abstract outside the topic
+W37842	ex	EC9	title and abstract outside the topic
+W37843	ex	EC9	title and abstract outside the topic
+W37844	ex	EC1	title and abstract outside the topic
+W37845	ex	EC9	title and abstract outside the topic
+W37846	ex	EC1	title and abstract outside the topic
+W37847	ex	EC9	title and abstract outside the topic
+W37849	ex	EC9	title and abstract outside the topic
+W37852	ex	EC9	title and abstract outside the topic
+W37857	unsure		trajectory graphs for error diagnosis in agent systems
+W37860	ex	EC9	title and abstract outside the topic
+W37861	ex	EC9	title and abstract outside the topic
+W37862	ex	EC9	title and abstract outside the topic
+W37863	ex	EC9	title and abstract outside the topic
+W37868	ex	EC9	title and abstract outside the topic
+W37871	ex	EC9	information flow in workflows
+W37872	ex	EC1	title and abstract outside the topic
+W37873	ex	EC9	title and abstract outside the topic
+W37878	ex	EC1	title and abstract outside the topic
+W37879	ex	EC1	title and abstract outside the topic
+W37883	ex	EC9	title and abstract outside the topic
+W37884	ex	EC9	title and abstract outside the topic
+W37885	ex	EC9	title and abstract outside the topic
+W37889	ex	EC1	title and abstract outside the topic
+W37891	ex	EC1	title and abstract outside the topic
+W37893	ex	EC9	title and abstract outside the topic
+W37896	ex	EC1	title and abstract outside the topic
+W37897	ex	EC9	title and abstract outside the topic
+W37898	ex	EC9	title and abstract outside the topic
+W37905	ex	EC1	title and abstract outside the topic
+W37906	ex	EC1	title and abstract outside the topic
+W37907	ex	EC9	title and abstract outside the topic
+W37909	ex	EC1	title and abstract outside the topic
+W37910	ex	EC11	Zenodo deposit
+W37914	ex	EC9	memory attribution
+W37915	ex	EC1	title and abstract outside the topic
+W37916	ex	EC9	title and abstract outside the topic
+W37917	ex	EC9	title and abstract outside the topic
+W37918	ex	EC9	title and abstract outside the topic
+W37919	ex	EC1	title and abstract outside the topic
+W37925	ex	EC9	title and abstract outside the topic
+W37927	ex	EC9	title and abstract outside the topic
+W37930	ex	EC9	title and abstract outside the topic
+W37936	ex	EC9	title and abstract outside the topic
+W37938	ex	EC9	title and abstract outside the topic
+W37940	ex	EC9	title and abstract outside the topic
+W37941	ex	EC11	Zenodo deposit
+W37945	ex	EC9	title and abstract outside the topic
+W37946	ex	EC9	title and abstract outside the topic
+W37948	ex	EC4	title and abstract outside the topic
+W37949	ex	EC1	title and abstract outside the topic
+W37951	ex	EC9	agent design framework
+W37953	ex	EC9	title and abstract outside the topic
+W37954	ex	EC9	title and abstract outside the topic
+W37955	ex	EC11	Zenodo deposit
+W37957	ex	EC1	title and abstract outside the topic
+W37958	ex	EC9	title and abstract outside the topic
+W37959	ex	EC9	title and abstract outside the topic
+W37960	ex	EC9	title and abstract outside the topic
+W37961	ex	EC9	title and abstract outside the topic
+W37962	ex	EC9	title and abstract outside the topic
+W37966	ex	EC9	title and abstract outside the topic
+W37968	ex	EC1	title and abstract outside the topic
+W37974	ex	EC9	title and abstract outside the topic
+W37979	ex	EC9	title and abstract outside the topic
+W37982	ex	EC9	title and abstract outside the topic
+W37984	ex	EC9	title and abstract outside the topic
+W37986	ex	EC1	title and abstract outside the topic
+W37989	ex	EC1	title and abstract outside the topic
+W37990	ex	EC9	title and abstract outside the topic
+W37992	ex	EC1	title and abstract outside the topic
+W37997	unsure		step-level record of which procedure an agent ran
+W37998	ex	EC1	title and abstract outside the topic
+W38002	ex	EC11	Zenodo deposit
+W38003	ex	EC1	title and abstract outside the topic
+W38006	ex	EC11	Zenodo deposit
+W38009	ex	EC1	title and abstract outside the topic
+W38011	ex	EC9	title and abstract outside the topic
+W38014	in		process mining over agent execution traces
+W38017	ex	EC9	title and abstract outside the topic
+W38022	ex	EC1	title and abstract outside the topic
+W38023	ex	EC9	title and abstract outside the topic
+W38024	ex	EC9	title and abstract outside the topic
+W38031	ex	EC8	benchmark
+W38038	ex	EC9	title and abstract outside the topic
+W38039	ex	EC9	title and abstract outside the topic
+W38045	ex	EC1	title and abstract outside the topic
+W38049	ex	EC4	title and abstract outside the topic
+W38050	ex	EC9	title and abstract outside the topic
+W38051	ex	EC1	title and abstract outside the topic
+W38052	ex	EC1	title and abstract outside the topic
+W38053	ex	EC9	title and abstract outside the topic
+W38055	ex	EC9	title and abstract outside the topic
+W38056	ex	EC1	title and abstract outside the topic
+W38057	ex	EC4	title and abstract outside the topic
+W38058	ex	EC4	industrial documents
+W38059	ex	EC9	title and abstract outside the topic
+W38060	ex	EC11	Zenodo deposit, auditable MCP runtime
+W38062	ex	EC1	title and abstract outside the topic
+W38063	ex	EC9	title and abstract outside the topic
+W38066	ex	EC1	title and abstract outside the topic
+W38070	ex	EC9	title and abstract outside the topic
+W38072	ex	EC9	title and abstract outside the topic
+W38073	ex	EC9	title and abstract outside the topic
+W38074	ex	EC9	title and abstract outside the topic
+W38077	ex	EC4	title and abstract outside the topic
+W38078	ex	EC1	title and abstract outside the topic
+W38079	ex	EC9	title and abstract outside the topic
+W38080	ex	EC1	title and abstract outside the topic
+W38082	ex	EC9	title and abstract outside the topic
+W38083	ex	EC1	title and abstract outside the topic
+W38086	ex	EC4	title and abstract outside the topic
+W38088	ex	EC1	title and abstract outside the topic
+W38093	ex	EC1	title and abstract outside the topic
+W38095	ex	EC9	title and abstract outside the topic
+W38097	ex	EC4	title and abstract outside the topic
+W38098	ex	EC1	title and abstract outside the topic
+W38100	ex	EC9	title and abstract outside the topic
+W38111	ex	EC9	title and abstract outside the topic
+W38114	ex	EC4	title and abstract outside the topic
+W38115	ex	EC9	title and abstract outside the topic
+W38117	ex	EC11	Zenodo deposit
+W38122	ex	EC9	title and abstract outside the topic
+W38123	ex	EC9	title and abstract outside the topic
+W38125	ex	EC9	title and abstract outside the topic
+W38127	ex	EC11	Zenodo deposit, stability from traces
+W38128	ex	EC9	title and abstract outside the topic
+W38129	ex	EC4	title and abstract outside the topic
+W38130	ex	EC8	trust verification benchmark
+W38132	ex	EC1	title and abstract outside the topic
+W38134	ex	EC8	security evaluation
+W38137	ex	EC9	title and abstract outside the topic
+W38140	ex	EC9	title and abstract outside the topic
+W38141	ex	EC1	title and abstract outside the topic
+W38142	ex	EC8	reliability measurement of coding agents
+W38143	ex	EC9	title and abstract outside the topic
+W38144	ex	EC9	title and abstract outside the topic
+W38146	ex	EC1	title and abstract outside the topic
+W38147	ex	EC1	title and abstract outside the topic
+W38150	ex	EC11	Zenodo replication package
+W38152	ex	EC11	Zenodo replication package
+W38153	ex	EC4	title and abstract outside the topic
+W38155	ex	EC1	title and abstract outside the topic
+W38157	ex	EC1	title and abstract outside the topic
+W38158	ex	EC9	title and abstract outside the topic
+W38159	ex	EC9	title and abstract outside the topic
+W38160	ex	EC9	title and abstract outside the topic
+W38161	ex	EC1	title and abstract outside the topic
+W38162	ex	EC1	title and abstract outside the topic
+W38164	ex	EC4	title and abstract outside the topic
+W38165	ex	EC4	title and abstract outside the topic
+W38167	ex	EC9	title and abstract outside the topic
+W38170	ex	EC9	title and abstract outside the topic
+W38172	ex	EC1	title and abstract outside the topic
+W38173	ex	EC1	title and abstract outside the topic
+W38174	ex	EC1	title and abstract outside the topic
+W38175	ex	EC9	title and abstract outside the topic
+W38176	ex	EC1	title and abstract outside the topic
+W38177	ex	EC4	title and abstract outside the topic
+W38179	ex	EC1	title and abstract outside the topic
+W38180	ex	EC1	title and abstract outside the topic
+W38181	ex	EC4	title and abstract outside the topic
+W38185	ex	EC9	title and abstract outside the topic
+W38186	ex	EC9	title and abstract outside the topic
+W38188	ex	EC9	title and abstract outside the topic
+W38189	ex	EC9	title and abstract outside the topic
+W38194	ex	EC9	streaming execution theory
+W38197	ex	EC4	title and abstract outside the topic
+W38199	ex	EC1	title and abstract outside the topic
+W38200	ex	EC9	title and abstract outside the topic
+W38201	ex	EC1	title and abstract outside the topic
+W38203	ex	EC9	title and abstract outside the topic
+W38204	ex	EC1	title and abstract outside the topic
+W38205	ex	EC9	title and abstract outside the topic
+W38209	ex	EC9	title and abstract outside the topic
+W38214	ex	EC1	title and abstract outside the topic
+W38216	ex	EC9	title and abstract outside the topic
+W38217	ex	EC9	title and abstract outside the topic
+W38218	ex	EC9	title and abstract outside the topic
+W38220	ex	EC9	title and abstract outside the topic
+W38221	ex	EC9	title and abstract outside the topic
+W38222	ex	EC1	title and abstract outside the topic
+W38223	ex	EC1	title and abstract outside the topic
+W38226	ex	EC9	title and abstract outside the topic
+W38227	ex	EC1	title and abstract outside the topic
+W38229	ex	EC1	title and abstract outside the topic
+W38230	ex	EC9	title and abstract outside the topic
+W38236	ex	EC1	title and abstract outside the topic
+W38240	ex	EC9	title and abstract outside the topic
+W38243	ex	EC9	title and abstract outside the topic
+W38247	ex	EC1	title and abstract outside the topic
+W38250	ex	EC4	title and abstract outside the topic
+W38251	ex	EC4	title and abstract outside the topic
+W38253	in		diagnostics of agents from their traces
+W38256	ex	EC6	dataset without paper
+W38257	ex	EC9	title and abstract outside the topic
+W38260	ex	EC9	title and abstract outside the topic
+W38262	ex	EC9	title and abstract outside the topic
+W38264	ex	EC9	title and abstract outside the topic
+W38265	ex	EC9	title and abstract outside the topic
+W38268	ex	EC9	title and abstract outside the topic
+W38270	ex	EC11	Zenodo deposit
+W38271	ex	EC1	title and abstract outside the topic
+W38276	ex	EC1	title and abstract outside the topic
+W38277	ex	EC9	title and abstract outside the topic
+W38278	ex	EC9	title and abstract outside the topic
+W38280	ex	EC9	title and abstract outside the topic
+W38286	ex	EC9	title and abstract outside the topic
+W38287	ex	EC9	title and abstract outside the topic
+W38288	ex	EC9	title and abstract outside the topic
+W38290	in		finite-state architecture making LLM agent execution traceable
+W38293	ex	EC11	Zenodo deposit
+W38295	ex	EC1	title and abstract outside the topic
+W38297	ex	EC9	title and abstract outside the topic
+W38299	ex	EC1	title and abstract outside the topic
+W38300	unsure		pre-failure signal in coding agent trajectories
+W38305	unsure		execution semantics portable across agent runtimes
+W38308	ex	EC4	title and abstract outside the topic
+W38309	ex	EC4	title and abstract outside the topic
+W38310	ex	EC1	title and abstract outside the topic
+W38311	ex	EC1	title and abstract outside the topic
+W38312	ex	EC1	title and abstract outside the topic
+W38314	ex	EC1	title and abstract outside the topic
+W38317	ex	EC9	title and abstract outside the topic
+W38321	ex	EC9	title and abstract outside the topic
+W38322	ex	EC1	title and abstract outside the topic
+W38325	ex	EC4	title and abstract outside the topic
+W38326	ex	EC9	title and abstract outside the topic
+W38327	ex	EC9	title and abstract outside the topic
+W38329	ex	EC9	title and abstract outside the topic
+W38332	ex	EC9	title and abstract outside the topic
+W38333	ex	EC1	title and abstract outside the topic
+W38334	ex	EC9	title and abstract outside the topic
+W38335	unsure		verifiable and recoverable record of GUI agent task state
+W38336	ex	EC9	title and abstract outside the topic
+W38341	ex	EC1	title and abstract outside the topic
+W38342	ex	EC8	runtime verification of conversations
+W38347	ex	EC9	title and abstract outside the topic
+W38349	ex	EC9	title and abstract outside the topic
+W38351	ex	EC9	title and abstract outside the topic
+W38353	ex	EC9	title and abstract outside the topic
+W38354	ex	EC9	title and abstract outside the topic
+W38366	ex	EC9	title and abstract outside the topic
+W38376	ex	EC9	title and abstract outside the topic
+W38378	ex	EC9	title and abstract outside the topic
+W38381	ex	EC11	thesis on autonomous auditing
+W38382	ex	EC9	title and abstract outside the topic
+W38386	ex	EC4	title and abstract outside the topic
+W38396	ex	EC9	title and abstract outside the topic
+W38402	ex	EC9	title and abstract outside the topic
+W38404	ex	EC9	title and abstract outside the topic
+W38405	ex	EC9	title and abstract outside the topic
+W38406	ex	EC9	title and abstract outside the topic
+W38413	ex	EC9	title and abstract outside the topic
+W38418	ex	EC9	title and abstract outside the topic
+W38421	ex	EC1	title and abstract outside the topic
+W38422	ex	EC9	title and abstract outside the topic
+W38425	ex	EC11	Zenodo deposit
+W38426	ex	EC9	title and abstract outside the topic
+W38428	ex	EC9	title and abstract outside the topic
+W38432	ex	EC1	title and abstract outside the topic
+W38434	ex	EC9	title and abstract outside the topic
+W38435	ex	EC9	title and abstract outside the topic
+W38436	ex	EC1	title and abstract outside the topic
+W38439	ex	EC1	Java debugger traces
+W38442	ex	EC1	title and abstract outside the topic
+W38444	ex	EC11	Zenodo deposit, record of agent chain execution
+W38445	ex	EC11	Zenodo deposit
+W38446	in		inspecting forks across GUI-agent execution trajectories
+W38450	ex	EC11	Zenodo deposit
+W38451	ex	EC9	title and abstract outside the topic
+W38455	ex	EC1	title and abstract outside the topic
+W38461	ex	EC9	title and abstract outside the topic
+W38463	ex	EC11	Zenodo deposit
+W38464	ex	EC1	title and abstract outside the topic
+W38472	ex	EC4	title and abstract outside the topic
+W38473	ex	EC9	title and abstract outside the topic
+W38480	ex	EC9	title and abstract outside the topic
+W38481	ex	EC11	Zenodo deposit
+W38483	ex	EC4	title and abstract outside the topic
+W38484	ex	EC9	title and abstract outside the topic
+W38487	ex	EC1	title and abstract outside the topic
+W38488	ex	EC11	Zenodo deposit
+W38491	ex	EC9	title and abstract outside the topic
+W38496	ex	EC1	title and abstract outside the topic
+W38498	ex	EC9	title and abstract outside the topic
+W38499	ex	EC9	title and abstract outside the topic
+W38500	ex	EC9	title and abstract outside the topic
+W38501	ex	EC9	title and abstract outside the topic
+W38503	ex	EC9	title and abstract outside the topic
+W38504	ex	EC9	title and abstract outside the topic
+W38505	ex	EC12	traceability of a multivideo summarization workflow, one domain
+W38506	ex	EC1	title and abstract outside the topic
+W38507	ex	EC9	title and abstract outside the topic
+W38515	ex	EC9	title and abstract outside the topic
+W38517	ex	EC9	title and abstract outside the topic
+W38518	ex	EC1	title and abstract outside the topic
+W38519	ex	EC8	security
+W38520	ex	EC8	security
+W38524	ex	EC9	title and abstract outside the topic
+W38525	ex	EC9	title and abstract outside the topic
+W38527	ex	EC1	title and abstract outside the topic
+W38530	ex	EC9	title and abstract outside the topic
+W38531	ex	EC9	title and abstract outside the topic
+W38532	in		privacy and diagnosability of exported agent traces
+W38538	ex	EC9	title and abstract outside the topic
+W38541	ex	EC9	title and abstract outside the topic
+W38544	ex	EC9	title and abstract outside the topic
+W38547	ex	EC9	title and abstract outside the topic
+W38548	ex	EC9	title and abstract outside the topic
+W38549	ex	EC9	title and abstract outside the topic
+W38550	ex	EC11	Zenodo deposit, ML pipeline forensic tracking
+W38554	ex	EC9	title and abstract outside the topic
+W38560	ex	EC9	title and abstract outside the topic
+W38563	unsure		verifiable agent execution through inference proofs
+W38565	ex	EC9	title and abstract outside the topic

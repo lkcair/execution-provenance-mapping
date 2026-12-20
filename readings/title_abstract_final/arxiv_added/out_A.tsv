@@ -1,0 +1,70 @@
+H0001	ex	IC2	Customer sentiment ML pipeline framework; contributes no execution record modeling, capture, or query.
+H0002	ex	IC1	Theory of computability of stable neural networks; no workflow, pipeline, or agent execution records.
+H0003	ex	EC3	Synthesises norms from agent behaviour traces; traces serve only as input to another task.
+H0004	unsure		FAIR principles for scientific workflows and their execution infrastructure; may touch workflow records and reuse; unclear.
+H0005	ex	EC3	Taxonomy and LLM classification of mobile UI action impacts; traces only feed an evaluation task.
+H0006	ex	IC1	Quantum linear solver block encoding; no execution records of workflows or agents.
+H0007	ex	IC2	Agentic clinical inference framework evaluated on accuracy; no execution record contribution.
+H0008	unsure		Audits causal faithfulness of LLM agent reasoning traces via interventions; auditing agent runs, record sense unclear.
+H0009	ex	IC1	Biomedical knowledge graph database; provenance separation concerns data sources, not execution of workflows or agents.
+H0010	unsure		Robot agent framework with structured audit and provenance logging of agent actions; record contribution unclear.
+H0011	ex	EC3	Synthesises web agent trajectories to fine-tune a student model; traces are training data only.
+H0012	ex	IC2	Evolves agent workflow architectures for optimization; no contribution on modeling or capturing execution records.
+H0013	unsure		Spreadsheet agent interface that preserves, branches, and explains execution steps and traces; record handling plausible.
+H0014	unsure		Control plane with contracts and auditability for agent calls to physical neural networks; record role unclear.
+H0015	ex	EC3	Benchmark environment logging trajectories only to score interactive narrative models.
+H0016	ex	EC3	Compresses agent trajectories for safety risk detection; traces are classifier input.
+H0017	ex	EC3	Camera control agent and benchmark; execution traces only support judged evaluation of latency and accuracy.
+H0018	unsure		Agent identity and accountability layer; identity-bearing traces of agent actions for attribution, record link unclear.
+H0019	unsure		Measures whether agent memory systems enforce revocation and validity metadata of stored facts; relation to execution records unclear.
+H0020	ex	EC3	AI-for-AI training framework for a planner agent; trajectories and failure traces feed training.
+H0021	ex	IC2	Long-horizon testbed of multi-agent firm decisions and scoring; no contribution on modeling or capturing execution records.
+H0022	ex	IC2	Agentic learning infrastructure evaluated on learner gains; provenance of practice assets is incidental.
+H0023	ex	IC2	Rewrites reasoning history into compact states to cut token cost; no execution record contribution.
+H0024	unsure		Execution-bound evidence certification with provenance isolation for agentic infrastructure control; record role plausible but unclear.
+H0025	ex	EC3	Self-improvement of model and harness; trajectories and failure attribution only feed training updates.
+H0026	ex	IC1	Astronomy method tracing protostellar outflow edges; the word tracing is used in another sense.
+H0027	ex	EC3	Benchmark of urban agent tasks scored by success; no contribution to the execution record.
+H0028	unsure		Memory placement for multi-agent LLMs with provenance-annotated evidence structures; whether it concerns execution records is unclear.
+H0029	in		Agent-native database recording runtime activities as causally linked events with provenance, versions, evidence queries, and log reconstruction.
+H0030	ex	EC3	Evaluates computer-use agents on accessibility tasks; execution traces used only for scoring outcomes.
+H0031	ex	IC2	Policy-scoped labels on learned agent memory artifacts to limit disclosure drift; not about execution record handling.
+H0032	in		Standardized execution traces with RAG-specific diagnosis of low-code agent runs, tracking evidence across retrieval steps.
+H0033	ex	EC3	Benchmark of SOC triage agents; investigation trajectories only support scoring and failure analysis of models.
+H0034	ex	IC2	Lifecycle management of agent skills and memories; the Judge reads traces only to improve assets.
+H0035	ex	IC2	Backdoor attack on co-evolving agents via environment interface; no record contribution.
+H0036	in		Root-cause attribution of agent failures from run traces, comparing judge gating policies in an open-source debugger.
+H0037	unsure		Log-and-replay method over logged agent attempts to measure verifier errors; record contribution plausible but unclear.
+H0038	unsure		Process-product-provenance analysis of AI agent chatlogs as assessment evidence; execution record sense unclear.
+H0039	ex	EC3	Prompt injection guard for tool calls; provenance questions serve attack detection rather than a record.
+H0040	in		Failure attribution in multi-agent LLM systems from execution context and traces, learning attribution guidance from evidence review.
+H0041	ex	IC2	Audits directional exposure of retrieved memory packs before generation; no execution record modeling or capture.
+H0042	unsure		Abstract is cut off; agent memory keeping causal lineage of assumptions, record sense unclear.
+H0043	ex	IC2	Traces and repairs poisoned agent memory entries; a defense, not an execution record contribution.
+H0044	unsure		Incident study of an unauthorized LLM agent in HPC with a fault provenance method and evidence system.
+H0045	unsure		Selects a second verification from the primary agent's execution trace and lineage; trace used for routing, record role unclear.
+H0046	ex	IC2	Inference-time gating of cached values by resource provenance to stop leakage; access control, not a record.
+H0047	ex	IC2	Analyses what recursive training of agent groups learns; no execution record contribution.
+H0048	ex	IC2	Infrastructure for sharing agent capabilities; execution traces only supplementary, record not the contribution.
+H0049	ex	IC2	Self-evolving agents for wireless simulation; no contribution on execution records.
+H0050	ex	EC3	Provenance-aware argument minting is a prompt injection defense; traces serve attack prevention.
+H0051	unsure		SoK proposing execution-path assurance for tracing AI use; may be secondary but also offers a framework, unclear.
+H0052	ex	IC2	Autonomous recommender research agent; its lineage graph is search memory, not an execution record contribution.
+H0053	ex	IC1	GPU ray-tracing simulator calibrated by LLM agents; no workflow or agent execution records studied.
+H0054	unsure		Zero-trust agent communication plane carrying provenance labels across messages; security focus, record role unclear.
+H0055	ex	IC1	Gaussian ray tracing for refractive containers in computer vision; unrelated sense of tracing.
+H0056	unsure		Forecasting agent benchmark that archives decisions and supports tracing and replay of agent decision points.
+H0057	in		Online auditing of multi-agent execution trajectories with alarm triggering and error localization.
+H0058	ex	IC1	Chemical structure recognition system; no execution records of workflows or agents.
+H0059	ex	IC2	Verification cascade against harness overfitting in self-improving agents; no execution record contribution.
+H0060	ex	IC2	Multi-agent planning pipeline evaluation; no contribution on modeling or capturing execution records.
+H0061	ex	IC2	Adversarial botnet orchestration framework; logs analysed only to characterise attack capability, not record contribution.
+H0062	ex	IC2	Benchmark construction protocol for coding agents on OpenHarmony apps; source tracing of specs is not an execution record.
+H0063	ex	IC2	Learns shared coordination context from drift in multi-agent runs; no contribution on execution records.
+H0064	unsure		Governed agent memory with ledger-grounded repair and provenance stress tests; auditable records plausible but unclear.
+H0065	ex	IC2	Controlled study of what agents disclose when scheduling; no execution record contribution.
+H0066	ex	IC2	FinOps agent using GraphQL over cost data; provenance of runs not addressed.
+H0067	unsure		Agentic gripper design with causal tracing of failures in simulated execution; may be robot sense, unclear.
+H0068	ex	IC2	Expert agents for GPU kernel optimization; lineages guide search, no execution record contribution.
+H0069	ex	EC3	Coding agent for video reasoning; execution traces only help refine skills.
+H0070	ex	IC2	Memory-enhanced agents for Verilog generation; waveform traces are hardware debugging, not execution records.

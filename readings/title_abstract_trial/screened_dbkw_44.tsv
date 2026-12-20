@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+W07817	ex	EC1	digital twin perception, no run record
+W07818	ex	EC1	ligand database with data-source provenance
+W07820	ex	EC1	music and AI essay, no run record
+W07823	ex	EC1	traffic dataset, no execution record
+W07824	ex	EC2	bird sound dataset with static metadata
+W07825	ex	EC1	myopia AI review, no run record
+W07826	ex	EC2	medicinal knowledge resource, static evidence
+W07827	ex	EC2	audio transcription dataset annotations
+W07835	ex	EC1	geopolitical index whitepaper, no run record
+W07838	ex	EC2	natural-product database governance, static records
+W07839	ex	EC1	GeoAI decision engine, no run record
+W07843	ex	EC1	polymer screening, no run record
+W07846	ex	EC1	membership inference audit of training data
+W07849	ex	EC4	agent-based economic model
+W07854	ex	EC1	nephrotoxicity prediction model
+W07855	ex	EC2	interatomic potential dataset
+W07858	ex	EC1	dimensionality reduction thesis
+W07862	ex	EC1	software verification monograph, no run record
+W07864	ex	EC1	workflow scheduling, title has no record focus
+W07866	ex	EC1	quantum sensing monograph
+W07867	ex	EC1	pottery analysis with ML
+W07871	ex	EC1	hybrid symbolic neural architectures, no run record
+W07877	unsure		governed execution layer with metering and reconciliation
+W07883	ex	EC3	LLM interface to workflows, no record contribution
+W07887	ex	EC1	readability analysis of chatbot responses
+W07888	ex	EC1	photonic computing architecture
+W07892	ex	EC1	structural frame member modeling
+W07893	ex	EC1	rubidium vapor physics
+W07894	ex	EC1	instrumental variable statistics
+W07895	ex	EC1	Arabic poetry knowledge extraction pipeline
+W07896	ex	EC1	philosophy of institutional AI sponsorship
+W07898	ex	EC1	multi-objective optimization method
+W07900	ex	EC1	log-determinant numerical method
+W07902	ex	EC1	case study of audio overview fabrication
+W07907	ex	EC1	cryptographic seal of source files
+W07911	ex	EC1	O-RAN scripts, title shows no record
+W07913	ex	EC6	sensor driver release notes
+W07915	ex	EC6	software release notes
+W07916	ex	EC1	YOLO shape detection, no abstract
+W07917	ex	EC4	network telemetry intrusion detection
+W07921	ex	EC2	forecasting study data deposit
+W07925	ex	EC3	VLM injection evaluation, no record contribution
+W07926	ex	EC2	ontology data portal deposit with KNIME files
+W07928	ex	EC4	journalistic records in archival sense
+W07933	ex	EC1	ocean forecast evaluation
+W07937	ex	EC3	benchmark reproduction package, no record model
+W07938	unsure		auditable multi-agent omics workflows
+W07939	unsure		benchmark reproducibility record of audit workflow
+W07945	ex	EC4	state-space theory, lineage in math sense
+W07946	unsure		reproducible hydrological workflow framework
+W07947	ex	EC1	generative model identifiability theory
+W07948	ex	EC1	hyper-heuristic runtime theory
+W07949	ex	EC1	MLOps architecture title, no record focus
+W07952	ex	EC3	ML lifecycle web tool, no record contribution
+W07953	ex	EC2	connectivity analysis data archive
+W07959	ex	EC1	built-environment data fusion ontology
+W07963	ex	EC2	microscopy metadata and benchmark standards
+W07964	ex	EC4	web attack access log dataset for intrusion detection
+W07970	ex	EC2	antigen construct database
+W07971	ex	EC2	antigen construct database
+W07973	ex	EC1	exome workflow title, no record focus
+W07976	ex	EC2	free energy benchmark results deposit
+W07977	ex	EC2	free energy benchmark results deposit
+W07978	ex	EC2	free energy benchmark results deposit
+W07979	ex	EC2	free energy benchmark results deposit
+W07980	ex	EC2	free energy benchmark results deposit
+W07981	ex	EC2	free energy benchmark results deposit
+W07986	ex	EC1	open ecological data opinion
+W07998	ex	EC1	green hydrogen network screening
+W08001	ex	EC2	semantic artefact catalogue infrastructure
+W08005	ex	EC1	AI operator geometry theory
+W08006	ex	EC1	vorticity dynamics mathematics
+W08008	ex	EC1	causal effects statistics
+W08009	ex	EC1	kriging interpolation method
+W08010	ex	EC1	warehouse blockchain title, no record focus
+W08020	ex	EC2	formation enthalpy benchmark dataset
+W08022	ex	EC1	enterprise semantics, no run record
+W08023	ex	EC4	cosmology theory
+W08024	ex	EC4	cosmology theory
+W08026	ex	EC1	organoid AI monograph
+W08030	ex	EC2	climate indices dataset
+W08031	ex	EC1	OSINT procedure document
+W08034	ex	EC3	training data selection study
+W08035	ex	EC2	screening benchmark data
+W08038	ex	EC1	Aegean scripts, title shows no record
+W08039	ex	EC4	seismic provenance geology sense
+W08042	ex	EC2	federated data infrastructure
+W08055	ex	EC1	exoplanet prioritisation, no abstract
+W08067	ex	EC2	genomic benchmark resource
+W08071	ex	EC1	RandNLA library
+W08073	ex	EC2	crop forecasting code deposit
+W08074	ex	EC2	latency measurement package
+W08079	ex	EC1	formal verification of EVM semantics
+W08085	ex	EC5	narrative review of consent in agentic health AI
+W08091	ex	EC1	structure deposition title, no record focus
+W08107	ex	EC1	chemical network mathematics
+W08109	unsure		dataset of scheduled AI activations with preserved state
+W08113	ex	EC1	viewpoint on health LLMs and authority
+W08120	ex	EC2	soil analytical data deposit
+W08121	ex	EC2	pangenome indexing validation package
+W08122	ex	EC2	health data FHIR dataset
+W08126	ex	EC1	podcast on model types
+W08128	ex	EC1	cybersecurity governance thesis
+W08130	ex	EC4	three-body physics
+W08131	ex	EC1	tea origin image classifier
+W08133	ex	EC2	phenology gridded dataset
+W08135	ex	EC2	genome archive from pipeline, no record contribution
+W08136	ex	EC1	image data management platform, no run record
+W08142	ex	EC4	network intrusion detection robustness
+W08143	ex	EC4	physical steel pipe evidence
+W08145	ex	EC1	physics prior surrogate models
+W08146	ex	EC2	reproducibility package of prognostics study
+W08148	ex	EC1	PDE fine-tuning method
+W08150	ex	EC5	systematic review
+W08151	ex	EC2	reproducible pipeline deposit for materials study
+W08152	ex	EC1	PINN physics study
+W08155	ex	EC1	documentary history, no abstract
+W08157	ex	EC1	ML pipeline benchmark title, no record focus
+W08161	ex	EC4	train operations delay dataset
+W08162	ex	EC3	LLM georeferencing evaluation, no record contribution
+W08171	ex	EC2	computational artifact for calibration study
+W08172	ex	EC1	Lean to LaTeX conversion tool
+W08176	unsure		title suggests auditable compliance automation signals
+W08179	ex	EC2	code and derived data deposit
+W08188	ex	EC1	conceptual possibility-space framework
+W08189	ex	EC1	cardiovascular risk ML, no abstract
+W08192	ex	EC1	post-quantum cryptography chapter
+W08194	ex	EC2	synthetic image dataset for bias
+W08195	ex	EC2	quantum program generation benchmark
+W08197	ex	EC1	terminology reference for learning framework
+W08198	ex	EC1	variant effect predictor validation
+W08203	ex	EC1	time series pretraining, no abstract
+W08210	ex	EC1	eye-tracking consumer prediction
+W08211	ex	EC3	workflow dataset popularity prediction for caching
+W08212	ex	EC1	grain growth deep learning
+W08213	ex	EC1	foam property prediction
+W08219	ex	EC1	diffusion coefficient prediction
+W08220	ex	EC1	PROTAC scoring pipeline
+W08221	ex	EC5	review of predictive waste analytics
+W08225	ex	EC1	methodology specification, no run record
+W08226	ex	EC1	middleware scaling title, no record focus
+W08227	ex	EC2	phylogenetic workflow code and data deposit
+W08230	ex	EC1	fish hyperspectral classification
+W08231	ex	EC1	conceptual framework of information circulation
+W08232	ex	EC1	information science education, no abstract
+W08234	ex	EC2	visual materials for dataset descriptions
+W08236	ex	EC1	preregistration of GNN adapter study
+W08238	ex	EC1	review of replication prediction markets paper
+W08239	ex	EC1	review of fraud detection paper
+W08242	ex	EC1	repository certification presentations
+W08247	ex	EC1	AI capacity accounting registry, no run record
+W08249	ex	EC3	proteomics reanalysis course, no record model
+W08252	unsure		RO-Crate profile for ML reproducibility metadata
+W08255	ex	EC1	repository cleanup release notes
+W08256	ex	EC2	physics results deposit
+W08258	ex	EC1	clinical reasoning, no abstract
+W08259	ex	EC1	product lifecycle management, no abstract
+W08260	ex	EC1	systematic review data deposit
+W08264	ex	EC1	industrial privacy monograph
+W08265	ex	EC1	federated advertising pipeline title, no record focus
+W08272	ex	EC2	astronomy processed data files
+W08281	ex	EC1	product lifecycle software, no abstract
+W08285	ex	EC1	photonic evaluator design
+W08288	ex	EC1	photonic coatings patent disclosure
+W08293	ex	EC1	proof of concept, no abstract
+W08294	ex	EC1	Dafny prover log analysis, not workflow or agent run
+W08295	ex	EC1	model ownership proofs
+W08305	ex	EC1	agentic LLM integration title, no record focus
+W08308	ex	EC1	protein pathway prediction code
+W08319	ex	EC4	dataset provenance artifact in intrusion benchmark
+W08336	ex	EC1	conceptual provenance-validity model, no run record
+W08339	ex	EC1	cryptographic disclosure in clinical AI, no abstract
+W08340	ex	EC1	database query semiring provenance
+W08344	ex	EC1	tea fingerprint classification, no abstract
+W08349	ex	EC2	regulatory device registry audit
+W08350	ex	EC2	reproducibility package of clinical simulation study
+W08352	ex	EC2	software release notes for analysis outputs
+W08353	ex	EC2	court caseload dataset and extraction code
+W08355	ex	EC1	electroanatomical database, no abstract
+W08357	ex	EC2	sensor measurement dataset
+W08360	ex	EC1	groundwater deep learning
+W08366	ex	EC1	radiotherapy NTCP modelling pipeline, no provenance
+W08368	ex	EC1	geospatial ML toolkit
+W08372	ex	EC1	zircon dating tool, no abstract
+W08381	ex	EC6	restricted archive deposit notice
+W08382	ex	EC1	wildfire segmentation model
+W08383	ex	EC1	quantum design platform
+W08386	ex	EC2	secondary analysis artifact
+W08391	ex	EC1	Q-methodology platform, no abstract
+W08392	ex	EC5	quality assessment of systematic review
+W08393	unsure		archive QC pipelines with derived artifacts linked to originals
+W08394	ex	EC1	quality and ethics, no abstract
+W08396	ex	EC1	explanation drift under quantization
+W08399	ex	EC5	bibliometric content analysis
+W08402	ex	EC1	quantum algorithm theory
+W08405	ex	EC2	essay corpus dataset
+W08406	ex	EC1	quantum ML adversarial robustness
+W08408	ex	EC1	blockchain post-quantum migration
+W08409	ex	EC1	quantum topology monograph
+W08414	ex	EC1	carbon credit analytics monograph
+W08418	unsure		blockchain provenance of ML decision explanations
+W08423	ex	EC1	edge sensing monograph
+W08424	ex	EC1	digital rights monograph
+W08426	ex	EC1	water management monograph
+W08428	ex	EC1	legal intelligence monograph
+W08433	ex	EC1	quantum generative circuits
+W08436	ex	EC1	retrieval weighting, no abstract
+W08437	ex	EC1	mathematical solver package
+W08439	ex	EC1	coding context gateway cost proof pack
+W08440	ex	EC1	R web development book
+W08444	unsure		auditable multi-agent omics workflow platform
+W08449	ex	EC2	Raman spectra dataset
+W08451	ex	EC1	cohomology mathematics
+W08452	ex	EC2	CDK2 computational study deposit
+W08453	ex	EC2	DDoS detection reproducibility data
+W08454	ex	EC1	ivory spectroscopy, no abstract
+W08455	ex	EC1	defensive patent publication
+W08456	ex	EC1	defensive patent publication
+W08457	ex	EC1	defensive patent publication
+W08458	ex	EC1	born-digital archive ontology
+W08459	ex	EC1	query performance prediction
+W08461	ex	EC2	enzyme benchmark reanalysis data
+W08465	ex	EC2	hydrograph experiment data deposit
+W08467	ex	EC2	back-test notebook companion
+W08475	ex	EC1	classification method, traces incidental
+W08477	ex	EC1	risk processor monograph
+W08481	ex	EC2	reproducibility package, upstream mining
+W08484	ex	EC5	systematic review of ICD coding
+W08486	ex	EC1	AI media economy, no abstract
+W08491	ex	EC2	petrology model archive
+W08496	ex	EC2	cow face benchmark dataset
+W08497	ex	EC1	epistemic fragility, no abstract
+W08503	ex	EC2	code repository for symbolic regression
+W08505	ex	EC1	PCB defect detection
+W08506	ex	EC1	interatomic potential benchmark
+W08508	ex	EC1	pipeline testing title, no record focus
+W08509	ex	EC1	reference workflows title, no record focus
+W08510	ex	EC5	systematic review of segmentation labels
+W08511	ex	EC2	protein structure dataset
+W08513	ex	EC1	publication release controls, no run record
+W08519	ex	EC4	library register digitisation
+W08524	ex	EC2	cultural pattern code and data archive
+W08525	ex	EC1	knowledge graph reasoning, no abstract
+W08529	ex	EC5	systematic review
+W08531	ex	EC1	data pipeline title, no record focus
+W08533	ex	EC2	economics dataset
+W08541	ex	EC2	authorship verification replication code
+W08544	ex	EC2	energy model replication data
+W08554	ex	EC2	replication data for alloy discovery pipeline
+W08555	ex	EC2	replication data for alloy paper
+W08556	ex	EC2	replication data for fusion control paper
+W08557	ex	EC2	replication data for plasma causal model
+W08562	ex	EC2	schema conversion replication data
+W08564	ex	EC2	replication data for quantum algorithms paper
+W08565	ex	EC2	replication data for quantum fusion paper
+W08575	ex	EC2	economics replication materials
+W08576	ex	EC2	economics replication materials
+W08580	ex	EC2	policy study replication package
+W08586	ex	EC2	economics replication package
+W08587	ex	EC2	CI batch testing replication package
+W08590	ex	EC2	fisheries replication package
+W08594	ex	EC2	benchmark audit replication package
+W08606	ex	EC2	test generation replication package
+W08608	ex	EC2	climate audit replication package
+W08612	ex	EC2	replication script for eco-efficiency study
+W08613	ex	EC2	replication package for drone survey
+W08614	ex	EC2	replication package for portfolio study
+W08626	ex	EC1	quantum decoder simulation study
+W08627	ex	EC1	census of published RNA-seq reprocessability
+W08631	ex	EC2	math verification archive
+W08638	ex	EC2	reproducibility bundle for math walker note
+W08639	ex	EC2	figure code deposit for review
+W08641	ex	EC2	reproducibility code for epidemiology
+W08649	ex	EC2	building retrofit reproducibility package
+W08650	ex	EC2	statistical software reproducibility dataset
+W08652	ex	EC2	climate dataset deposit
+W08654	ex	EC2	retrieval benchmark reproducibility materials
+W08676	ex	EC2	mesh conversion reproducibility package
+W08677	ex	EC2	malware detection reproducibility package
+W08682	unsure		audit benchmark of decision logs and traces of autonomous allocation
+W08690	ex	EC2	accounting anomaly reproducibility package
+W08691	ex	EC2	numerical methods reproducibility package
+W08692	ex	EC2	Wi-Fi measurement reproducibility package
+W08701	ex	EC2	optimization reproducibility package
+W08712	ex	EC2	speaker identification reproducibility package
+W08715	ex	EC2	battery arbitrage reproducibility package
+W08718	ex	EC2	EV charging reproducibility package
+W08722	ex	EC2	detector reproducibility package
+W08732	ex	EC2	pulse-shape discrimination reproducibility package
+W08733	ex	EC2	manuscript analysis code deposit
+W08742	ex	EC2	evaporation analysis package
+W08744	ex	EC2	single-cell analysis package
+W08747	ex	EC2	infrastructure risk reproducibility package
+W08748	ex	EC2	PM2.5 study reproducibility package
+W08749	ex	EC1	survey of reproducibility practices, no record model
+W08754	ex	EC2	ecology workflow code deposit
+W08772	unsure		MLOps churn pipeline with experiment tracking and versioning
+W08775	ex	EC2	RNA-seq reanalysis archive
+W08776	ex	EC2	workflow deposit for coral study
+W08787	ex	EC2	reproduction package for spectra study
+W08788	ex	EC2	reproduction package for imputation study
+W08789	ex	EC2	reproduction package for fraud detection
+W08794	ex	EC1	repository reproducibility scoring, not run record
+W08798	ex	EC6	research data management video
+W08810	ex	EC1	trusted research data, no abstract
+W08813	ex	EC1	AI-assisted research software vision
+W08814	ex	EC1	PhD lifecycle framework
+W08819	ex	EC1	heritage digital twin
+W08823	ex	EC5	critical narrative review of tax AI
+W08828	ex	EC1	publishing policy content analysis
+W08830	ex	EC1	forensic psychology book
+W08832	ex	EC2	benchmark data deposit
+W08835	ex	EC3	robot training data pipeline storage, not run record
+W08839	ex	EC1	retrieval governance perspective
+W08846	ex	EC5	statistical methods review, no abstract
+W08850	ex	EC6	peer review text, no abstract
+W08851	ex	EC6	peer review text, no abstract
+W08852	ex	EC6	peer review text, no abstract
+W08853	ex	EC6	peer review text, no abstract
+W08854	ex	EC2	analysis code and provenance of chemistry records
+W08856	ex	EC1	certified defense for vision transformers
+W08857	ex	EC1	data quality assessment, no abstract
+W08859	ex	EC1	legacy geophysical dataset processing history
+W08861	ex	EC1	data quality assessment, no abstract
+W08864	ex	EC2	RNA model archive
+W08869	ex	EC1	neural synchrony platform release
+W08870	ex	EC1	philosophical definition of navigation
+W08874	ex	EC3	ML risk scoring inside CI/CD, no record contribution
+W08877	ex	EC1	hydrate proxy model
+W08878	ex	EC2	toxicology data and code
+W08882	ex	EC2	RNA-seq reproduction data
+W08885	ex	EC4	reCAPTCHA solving attack
+W08888	ex	EC5	review of phishing detection
+W08889	ex	EC2	rockfall reproducibility package
+W08892	ex	EC1	routing with ML, no abstract
+W08897	ex	EC1	GRU learning study
+W08899	ex	EC2	economics panel dataset
+W08902	unsure		run schema for claim audit and reproducibility metadata
+W08906	ex	EC1	stakeholder agent framework, no record contribution
+W08908	ex	EC1	sparse autoencoder interpretation
+W08913	ex	EC1	model weight identity verification
+W08920	ex	EC3	workflow contract generation, no record contribution
+W08923	ex	EC2	precipitation patch dataset
+W08924	ex	EC1	agentic platform title, no record focus
+W08925	ex	EC2	SAR optical dataset
+W08928	ex	EC1	decision tree SAT encoding
+W08930	ex	EC1	bathymetry remote sensing, no abstract
+W08933	ex	EC1	simulation foundation models
+W08934	ex	EC3	adaptive ML pipeline model selection, no record contribution
+W08936	ex	EC1	federated feature engineering, no abstract
+W08939	ex	EC1	debris-flow modelling, no abstract
+W08942	ex	EC1	LLM workflow software title, no record focus
+W08944	ex	EC1	human oversight essay title, no record focus
+W08945	ex	EC1	translation governance white paper
+W08948	unsure		auditable Nextflow workflow with run metadata and manifests
+W08949	ex	EC1	semantic governance specification
+W08952	ex	EC1	digital twin monograph
+W08953	ex	EC1	scientific image synthesis
+W08962	ex	EC2	bibliographic dataset
+W08965	ex	EC1	target tracking algorithm, no abstract
+W08968	ex	EC2	environmental gridded dataset
+W08971	ex	EC1	repository legal notice
+W08972	ex	EC1	secure MLOps title, no record focus
+W08975	ex	EC5	bibliometric review
+W08983	ex	EC1	digital forensic encryption, no abstract
+W08986	ex	EC1	health data transfer model
+W08995	ex	EC1	quantum network encryption
+W09006	ex	EC1	image misconduct essay
+W09008	ex	EC4	archival aerial photographs
+W09015	ex	EC1	energy project research agenda
+W09017	ex	EC1	terminology canon for governance doctrine
+W09018	ex	EC2	experiment data management metadata pipeline
+W09021	unsure		ontology-driven auditable automation backbone, no abstract
+W09027	ex	EC1	flood image synthesis
+W09028	ex	EC1	3D editing technique
+W09029	ex	EC1	knowledge graph extraction with source anchoring
+W09030	ex	EC1	semi-structured data, no abstract
+W09034	ex	EC5	systematic review of sensor fusion
+W09039	ex	EC1	IP attribution forensics essay
+W09041	ex	EC2	web architecture benchmark archive
+W09045	ex	EC2	frozen evaluation arrays
+W09049	ex	EC1	music state representation program
+W09051	in		runtime tracing of ML pipeline dependencies into SBOM
+W09052	ex	EC2	toxicity analysis reproducibility package
+W09061	ex	EC1	parallel result mapping protocol
+W09064	ex	EC6	software release notes
+W09067	ex	EC3	AI text source attribution
+W09068	ex	EC1	data portal for fermentation
+W09069	ex	EC5	scoping study of archive AI
+W09070	ex	EC2	neuroscience reproducibility package
+W09071	ex	EC1	signed passports for linear systems math
+W09072	ex	EC1	watermark detection method
+W09073	ex	EC1	fault tree quantum formulation
+W09087	ex	EC1	scripts and culture, no abstract
+W09088	ex	EC1	pharmacokinetic platform
+W09089	ex	EC1	MIMO beamforming
+W09094	ex	EC1	LLM data mining, no abstract
+W09097	ex	EC1	HPO job management title, no record focus
+W08549	ex	EC2	wind model replication data
+W08552	ex	EC2	load forecasting replication data

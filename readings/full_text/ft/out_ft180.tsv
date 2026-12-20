@@ -1,0 +1,25 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W03557	ex	EC6	no full text; EGU conference abstract only																															
+W03659	ex	EC6	no full text; Springer paywalled, no open copy (fetch failed: https://link.springer.com/content/pdf/10.1007/s13042-025-02709-7.pdf returned HTML)																															
+W03687	ex	EC6	no full text; paywalled SPE paper, Semantic Scholar status CLOSED; also EC1 physical pipeline digital twin																															
+W03693	ex	EC6	language: Russian full text (read), not English or Portuguese; MLOps experiment platform paper																															
+W03731	ex	EC6	no full text; EMS conference abstract only																															
+W03788	ex	EC6	no full text; thesis record without open copy																															
+W03792	ex	EC6	no full text; poster abstract under 2 pages																															
+W03935	ex	EC6	no full text; Elsevier bronze link is landing page only (fetch failed: https://doi.org/10.1016/j.future.2025.108043)																															
+W04038	ex	EC6	no full text; Zenodo governance index record, not a paper																															
+W04050	in		meets IC1-IC4: raw-metadata capture practices and Archivist tool for simulation workflow runs, two HPC use cases	2025	Scientific Data	journal	other	solution	workflow	capture|tool|guideline	calls|lineage	versions	declared|logs_post_hoc	own_schema	Archivist|ecFlow|NEST GPU|mHM	several	files	none	none	none	reproducibility|observability	post_hoc	none	no	case_study	2 HPC use cases (NEST GPU benchmarking on several hardware platforms; mHM calibration under ecFlow)	yes	1	0.5	0.5	1	1	Results: practices and Fig 1 (sub-workflows, raw metadata sources, push vs pull collection); Archivist classes Explorer/Parser/Formatter/Exporter with JSON Schema templates (Fig 2); use cases NEST GPU and mHM; Discussion for limitations; Code availability Zenodo 10.5281/zenodo.13442425	Publisher PDF read (Sci Data 2025, 12:942). Borderline: metadata practices rather than a provenance model; no PROV, no integrity. Limits stated: manual parser writing, no query layer, future work on combined implementation
+W04087	ex	EC6	fetch failed: http://bulletin.khadi.kharkov.ua/article/download/349054/336204 (connection failed); also EC1 UAV mine detection, not provenance																															
+W04101	ex	EC3	NeuroChainOps: blockchain ledger holds FNAS updates but no record model or capture described; evaluation is accuracy and communication overhead on benchmarks, none on audit records (Sec 3.2.3, 5, 6.1)																															
+W04286	ex	EC3	self-healing pipelines use logs and metrics as input to anomaly detection and recovery; no record model, capture or audit contribution (Sec on framework and results)																															
+W04326	ex	EC3	Databricks MLOps implementation note; MLflow tracking and Unity Catalog lineage described as product features, no record contribution or evaluation of the record																															
+W04328	ex	EC3	AEON workflow platform; provenance tracking only listed as future work (conclusion), no record contribution																															
+W04334	ex	EC6	no full text; Zenodo software workbench record, not a paper																															
+W04352	ex	EC3	lakehouse/Iceberg architecture overview; provenance and audit logging mentioned as privacy governance, no run-record model or evaluation																															
+W04369	ex	EC6	no full text; SSRN landing blocked (fetch failed: https://doi.org/10.2139/ssrn.5821563 403)																															
+W04397	ex	EC6	no full text; Procedia/ScienceDirect PDF blocked (fetch failed: https://www.sciencedirect.com/science/article/pii/S1877050925003096/pdfft 403)																															
+W04449	ex	EC3	Urbanite: LLM-assisted dataflow framework; provenance is one design goal (versioned snapshots of the dataflow spec, Sec 5.3/6) but evaluation (usage scenarios, 6 expert interviews) does not assess the record; borderline																															
+W04491	ex	EC6	fetch failed: https://www.mdpi.com/2624-800X/6/2/43/pdf?version=1772442363 (HTTP 403)																															
+W04531	ex	EC6	no full text; Zenodo reading map and document index record, not a paper																															
+W04543	ex	EC6	no full text; EGU conference abstract only																															
+W04544	ex	EC3	3Dtrees.earth LiDAR platform paper (arXiv 2610.37803v1, read); Galaxy processing provenance is a minor implemented feature (Sec 2.2), no record model or evaluation of it																															

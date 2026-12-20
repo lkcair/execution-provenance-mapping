@@ -1,0 +1,186 @@
+id	decision	criterion	reason
+SB01010	ex	EC1	taxonomy and issue mining, no run record
+SB01015	ex	EC5	review of AI ethics tools
+SB01020	ex	EC5	review of blockchain AI security
+SB01021	ex	EC5	SoK of blockchain provenance
+SB01022	ex	EC1	forensic evidence provenance on blockchains
+SB01028	ex	EC2	NFT ownership of AI models, static
+SB01031	ex	EC1	data series constraint checking, no run record
+SB01034	ex	EC5	survey of ML asset management tools
+SB01037	ex	EC1	static analysis of notebooks, no run record
+SB01038	ex	EC5	survey of trustworthy ML technologies
+SB01046	unsure		workflow engines decision rationale capture
+SB01064	ex	EC1	researcher survey on reproducibility practices
+SB01068	unsure		no abstract, reproducible ML pipeline title
+SB01071	ex	EC1	unsupervised learning best-practice workflow
+SB01072	ex	EC1	reproducibility literature assessment, no run record
+SB01073	ex	EC5	systematic review of journal reproducibility policies
+SB01074	ex	EC2	reporting guidelines calibrated to FAIR
+SB01075	ex	EC1	literature reproducibility assessment, no run record
+SB01076	ex	EC1	scores papers and repos, no recorded execution
+SB01077	ex	EC1	conceptual pipeline for human factors
+SB01079	ex	EC2	registry of reported ML study metadata
+SB01085	ex	EC5	survey of ML reproducibility
+SB01086	ex	EC1	financial prediction pipeline, no run record
+SB01087	unsure		declarative ML pipeline framework, record unclear
+SB01088	ex	EC5	literature review of datasets
+SB01100	ex	EC1	trojan network detection, no run record
+SB01114	ex	EC5	survey of edge learning security
+SB01116	ex	EC1	backdoor defence, no run record
+SB01128	ex	EC2	DataBOM static dataset dependency metadata
+SB01134	ex	EC1	collaboration reproducibility policy statement
+SB01153	ex	EC1	quantum workflow loop analysis and rewrite
+SB01162	ex	EC1	quantum finance evidence framework, hypothetical
+SB01175	ex	EC5	systematic literature review
+SB01177	ex	EC1	performance optimization methodology, no run record
+SB01180	unsure		E2Clab experiment cycle with data gathering
+SB01182	ex	EC5	survey of interaction provenance in visualization
+SB01190	unsure		E2Clab experience, workflow lifecycle and artifacts
+SB01193	ex	EC1	experiment orchestration library, no record contribution
+SB01194	ex	EC1	federated causal inference framework
+SB01199	ex	EC2	metadata reporting models, static
+SB01215	unsure		GA4GH WES workflow run data model
+SB01218	ex	EC5	critical review of omics integration
+SB01225	ex	EC5	review proposing crop design paradigm
+SB01226	ex	EC1	streaming visualization workflow performance
+SB01231	unsure		verifiable execution proofs for microservice workflows
+SB01234	unsure		RO-Crate library for lab workflow metadata
+SB01235	ex	EC5	review of autonomous protein engineering
+SB01237	ex	EC1	dataset discovery methodology
+SB01240	ex	EC5	perspective review of open AI in life sciences
+SB01241	ex	EC2	FAIR workflow registry services, static metadata
+SB01247	ex	EC2	workflow registry, static descriptions
+SB01248	ex	EC2	FAIR recommendations for workflows
+SB01249	ex	EC1	RNA-seq workflow tool, no run record
+SB01254	ex	EC1	notebook code generation dataset mining
+SB01260	ex	EC1	observability for generic software services
+SB01266	ex	EC1	data readiness framework for AI training
+SB01269	ex	EC1	microservice log verbosity cost, out of scope system
+SB01272	ex	EC5	systematic review of XAI in management
+SB01310	ex	EC5	literature synthesis on AI paper review
+SB01316	ex	EC5	cross-discipline review of LLMs in research
+SB01328	ex	EC5	bibliometric review of LLMs in diagnosis
+SB01329	ex	EC1	ChatGPT prototyping case study, no run record
+SB01345	ex	EC5	survey of LLM roles in science
+SB01364	ex	EC1	GenAI aid reproducing mpox studies, no record
+SB01373	ex	EC1	storage failure observability benchmark, out of scope system
+SB01380	ex	EC1	commentary on data and reproducibility, no system record
+SB02000	unsure		explainable agentic AI accountability, formal verification
+SB02009	ex	EC1	neural network potential model, no run record
+SB02032	ex	EC1	Nextflow genomics pipeline, no record contribution
+SB02047	ex	EC2	on-chain skill registry, static artifacts
+SB02054	ex	EC5	review of blockchain security and privacy
+SB02064	ex	EC5	survey of ML leakage in science
+SB02073	ex	EC3	telemetry only input to anomaly detector
+SB02075	ex	EC1	notebook extension generating simulation experiments
+SB02081	ex	EC2	annotated model formats, static metadata
+SB02085	ex	EC1	model-driven simulation experiment specification
+SB02089	ex	EC1	reproducing published models, no record contribution
+SB02090	ex	EC1	best practices for biochemical model artifacts
+SB02101	ex	EC1	HIPAA security rule, title only
+SB02104	ex	EC1	dementia care agent framework perspective
+SB02122	ex	EC5	mini survey of ML reproducibility
+SB02123	ex	EC1	repeatability of DL training, no record model
+SB02129	ex	EC3	reasoning trajectories used as agent context
+SB02150	ex	EC1	molecular simulation reproducibility framework
+SB02156	ex	EC1	adaptive MD sampling perspective
+SB02162	ex	EC1	MCP threat modeling, no run record
+SB02167	ex	EC3	agent duplicate side effects benchmark
+SB02168	ex	EC3	differential testing of MCP frameworks
+SB02193	ex	EC1	LM evaluation lessons, no run record
+SB02208	ex	EC1	LLM inference energy benchmarking
+SB02218	ex	EC3	rollouts only training data for RL
+SB02223	ex	EC1	broad AI governance mechanisms, no record model
+SB02226	unsure		agent governance evaluation with auditability and replay
+SB02287	ex	EC5	multivocal review of tracing tools
+SB02336	unsure		agentic science system with auditable execution plan
+SB02356	unsure		title only, dataset of exploit trajectories
+SB02384	ex	EC1	loyalty model for agentic commerce
+SB02389	ex	EC1	visual grounding benchmark
+SB02397	ex	EC1	multi-turn tool use benchmark
+SB02400	ex	EC3	trajectories used to train adapters
+SB02404	ex	EC3	trajectories used to build rewards
+SB03001	ex	EC3	task synthesis for agent training
+SB03003	ex	EC3	task synthesis for agent training
+SB03005	ex	EC3	run records used to evolve harness
+SB03006	ex	EC3	environment synthesis for agent training
+SB03009	ex	EC3	trajectories used for GUI agent training
+SB03010	ex	EC3	trajectories used for model post-training
+SB03011	ex	EC3	browser agent training and benchmark
+SB03014	ex	EC1	deep search capability evaluation
+SB03018	ex	EC3	trajectories used for coding agent training
+SB03021	ex	EC3	sessions converted to benchmark tasks
+SB03023	ex	EC3	failure evidence drives self-rewriting
+SB03024	ex	EC1	command-line agent benchmark generator
+SB03037	ex	EC1	medical hallucination benchmark
+SB03065	ex	EC3	commit authorization control, no run record
+SB03066	ex	EC3	authorization revocation protocol for agents
+SB03074	ex	EC3	runtime action gating policy
+SB03078	ex	EC1	reference monitor for generated code
+SB03094	ex	EC1	scientific operations maturity roadmap
+SB03095	ex	EC1	motion capture analysis pipeline
+SB03126	ex	EC1	queue control for agent networks
+SB03151	ex	EC1	causal discovery from event sequences
+SB03187	ex	EC1	edge IoT security monitoring
+SB03218	ex	EC1	AI risk management framework, no run record
+SB03227	ex	EC1	blockchain network orchestration lifecycle
+SB03233	ex	EC3	evidence reliability evaluation for LLM pipeline
+SB03247	ex	EC1	word sense disambiguation benchmark
+SB03261	ex	EC1	agent authentication protocol taxonomy
+SB03298	ex	EC1	graph anomaly detection benchmark
+SB03309	ex	EC1	anomaly detection benchmark
+SB03333	ex	EC4	soil microbiome metagenomics
+SB03350	ex	EC1	cloud incident RCA, services out of scope
+SB03351	ex	EC4	reinforcement learning theory
+SB03362	ex	EC1	video generation dataset
+SB03370	unsure		UAV agent with evidence semantics and accountability
+SB03376	ex	EC5	review of LLM human evaluation
+SB03383	ex	EC5	survey of LLM evaluation
+SB03397	ex	EC1	query why-not provenance summaries
+SB03404	unsure		no abstract, workflow system for reproducible experiments
+SB04028	ex	EC2	reporting guideline checklist
+SB04035	ex	EC5	review of healthcare LLMs
+SB04036	ex	EC5	overview of LLMs in medicine
+SB04061	ex	EC3	trajectories used to train analytic agents
+SB04069	ex	EC1	RL training algorithm and system
+SB04071	ex	EC3	tool-integrated reasoning model training
+SB04074	ex	EC5	survey of RAG trustworthiness
+SB04093	ex	EC5	systematic surveys of ZKP for ML
+SB04138	ex	EC1	Android GUI testing benchmark
+SB04140	ex	EC4	operating system audit log attacks
+SB04142	ex	EC1	data readiness patterns for AI training
+SB04145	ex	EC2	dataset card documentation analysis, static
+SB04180	ex	EC5	review of containerization for reproducibility
+SB04187	ex	EC1	workflow mini-apps for performance testing
+SB04193	ex	EC1	conceptual scoping of ML reproducibility
+SB04194	ex	EC1	position on code sharing policy
+SB04195	ex	EC1	position on code sharing policy
+SB04196	ex	EC1	reproduction repository for teaching
+SB04207	ex	EC4	epilepsy neuroscience
+SB04209	ex	EC4	quantum dynamics physics
+SB04211	ex	EC4	gene network evolution
+SB04213	ex	EC5	mini review of Julia for physiology
+SB04222	ex	EC4	collagen fibril modeling
+SB04229	ex	EC4	Mars shoreline geology
+SB04231	ex	EC1	Julia packages for microanalysis
+SB04239	ex	EC2	FAIR principles for research software
+SB04240	ex	EC1	software citation guidance
+SB04246	ex	EC2	data citation metadata for FAIR reuse
+SB04254	ex	EC1	argument for FAIR microservices
+SB04255	ex	EC1	pipeline benchmarking framework, no record model
+SB04259	ex	EC4	operating system kernel provenance
+SB04264	ex	EC1	open science best practices
+SB04267	ex	EC5	review of ML irreproducibility sources
+SB04270	ex	EC1	cross-ledger blockchain protocol
+SB04273	ex	EC1	containerized genomics reproducibility setup
+SB04275	ex	EC1	flow origin in transaction networks
+SB04279	unsure		no abstract, data bindings for claim reproducibility
+SB04284	ex	EC5	survey of AI accountability
+SB04307	ex	EC5	review of AI scaffold design
+SB04310	ex	EC4	molecular dynamics electrostatics
+SB04342	ex	EC5	survey of journal data policies
+SB04346	ex	EC1	physics code benchmarking
+SB04347	ex	EC1	community summit perspective, no record model
+SB04361	ex	EC5	review of AI in ZnO synthesis
+SB04367	ex	EC2	electrocatalysis data repository
+SB04388	ex	EC5	review of AI in materials science

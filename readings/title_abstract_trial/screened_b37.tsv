@@ -1,0 +1,331 @@
+id	decision	criterion	reason
+W15373	ex	EC4	reproducibility protocol for OS provenance-graph intrusion detection
+W15375	ex	EC1	systematic review of SME management accounting, no executed system
+W15379	ex	EC1	hydroclimate research compendium; provenance of data files only
+W15380	ex	EC1	cosmology manuscript package, no execution record contribution
+W15381	ex	EC4	museum provenance of archaeological relics
+W15382	ex	EC1	crosswalk of governance standards, no recorded execution of a system
+W15383	ex	EC4	surface provenance of Europa ice grains
+W15386	ex	EC1	protein design benchmark dataset deposit; run hashes incidental
+W15388	ex	EC1	LLM-extracted health dataset with source provenance only
+W15391	ex	EC1	physics measurement dataset with checksum manifests
+W15394	ex	EC6	run relaunch record deposit of a physics pipeline, not a study
+W15395	ex	EC6	pre-result analysis freeze deposit, not a study
+W15397	ex	EC1	no abstract; image provenance and integrity verification (media)
+W15400	ex	EC1	morphogenetic neural architecture, provenance marker in hyperparameters only
+W15401	ex	EC1	standards program for canonical artifacts, no execution record in scope
+W15403	ex	EC1	reference implementation of a biology score, output hashes only
+W15405	ex	EC1	dissertation chapter on management theory
+W15408	ex	EC1	earthquake reproduction package, input provenance only
+W15409	ex	EC1	resource measurement standard for data centers
+W15411	unsure		perspective proposing discovery episodes that record actions and provenance of AI scientist runs for audit; unclear concrete record model
+W15413	ex	EC1	game genre codebooks and coding outputs, no execution record contribution
+W15415	ex	EC1	governance event-history protocol, no computational system
+W15417	ex	EC1	quantum hardware experiment with job provenance, domain study
+W15419	ex	EC1	dissertation summary on robustness and agent safety evaluation, no record contribution
+W15420	unsure		report on local LLM tool-use program with re-runnable records and provenance making failures attributable; grey, record role unclear
+W15421	ex	EC1	no abstract; watermark provenance of frozen LLMs, output attribution
+W15422	ex	EC1	media disinformation and content provenance chapter
+W15423	ex	EC1	LLM-extracted health dataset with source provenance only
+W15424	ex	EC1	LLM-extracted health dataset with source provenance only
+W15425	ex	EC1	medical-image reproducibility package, provenance records incidental
+W15428	ex	EC1	AI governance architecture essay, no execution record
+W15429	ex	EC1	memorandum on IP provenance of software, no execution record in scope
+W15430	ex	EC1	conceptual preprint on AI memory and identity
+W15431	ex	EC3	memory governance benchmark; recorded predicates only feed the benchmark score
+W15433	ex	EC1	neuroscience analysis package, execution metadata incidental
+W15434	unsure		research software for executable protocols with semantic provenance and reproducible execution; too short to judge record contribution
+W15435	ex	EC4	state provenance of simulated worlds as a theoretical agent epistemics question
+W15436	ex	EC4	state-provenance auditing of edited causal worlds, other sense
+W15437	ex	EC1	CI/CD security methodology, supply-chain provenance
+W15439	ex	EC6	unvalidated research proposal for nano-experiment interoperability
+W15440	ex	EC4	sedimentary provenance in geology
+W15441	ex	EC1	browser security testing report
+W15442	ex	EC1	GPU driver validation report
+W15443	ex	EC1	particle physics simulator with auditable output
+W15447	ex	EC1	rights disclaimer for an execution architecture, no study
+W15448	unsure		data release for execution-aware auditing of an LLM agent with execution-audit and provenance records; artifact deposit, study text unclear
+W15449	ex	EC1	exoplanet retrieval code and data, data provenance only
+W15450	unsure		reproducible audit of a multi-agent LLM simulation stack with run registry; unclear whether the audit is over run records or outputs
+W15452	ex	EC1	UAV planning simulation data deposit
+W15453	ex	EC1	biomedical registration amendment, data lineage manifest incidental
+W15454	ex	EC1	radar code and data, figure provenance only
+W15455	ex	EC1	reliability screening package, pipeline provenance incidental
+W15456	ex	EC1	numerical bug case study of a library function
+W15458	ex	EC4	mobile robot task-plan-execution traces, robotics control
+W15459	ex	EC1	musicology dataset navigator, source attribution
+W15460	ex	EC1	conceptual note on human labor mode, no recorded execution
+W15461	ex	EC1	biology model reproducibility release, seed ledgers incidental
+W15464	ex	EC1	satellite detection reproducibility materials, audit records incidental
+W15465	ex	EC1	wastewater simulation archive
+W15466	ex	EC1	micropollutant river modelling thesis (French)
+W15467	ex	EC1	Wikidata data modelling of historical transport, data provenance only
+W15468	ex	EC1	heritage climate simulation dataset
+W15470	ex	EC1	speculative control framework with evidence registry, no execution record in scope
+W15471	ex	EC1	societal blueprint provenance record
+W15472	ex	EC1	Go network distillation, data provenance only
+W15474	ex	EC1	metaphysics essay on semantic persistence
+W15475	ex	EC1	speculative computation claim, no execution record
+W15476	unsure		attestation architecture with signed training and inference health records for foundation model governance; position, record model unclear
+W15477	unsure		browser bioinformatics SDK emitting schema-validated reports with analysis parameters and provenance; record is a side contribution
+W15482	ex	EC1	coal combustion benchmark dataset, provenance metadata only
+W15483	ex	EC1	drug screening preprint citation correction
+W15484	ex	EC1	deterministic multilingual inference specification, no execution record
+W15485	ex	EC1	AUV path planning software release
+W15489	ex	EC4	prosthetic motor-intent simulation replay, robotics control
+W15490	ex	EC1	airfoil recomputation dataset
+W15491	unsure		white paper on AI governance infrastructure with signed request records of model inputs for review; grey, evaluation unclear
+W15492	ex	EC1	speculative manufacturing economics monograph
+W15493	ex	EC1	mathematical cognition specification, no recorded execution
+W15494	unsure		NL to auditable state graph compiler with execution traces and provenance of human completions; record role unclear
+W15495	ex	EC1	economics index replication package, log hash checks incidental
+W15496	ex	EC1	dental epidemiology scripts archive
+W15497	ex	EC1	poetry deposit metadata
+W15499	ex	EC4	physical AI robot supervision design document
+W15500	ex	EC1	network packet authentication thesis
+W15501	ex	EC1	network cooperation simulation data
+W15502	ex	EC1	report on openness criteria for AI models, no recorded execution
+W15503	ex	EC1	deterministic cognitive architecture for devices, no execution record contribution
+W15504	ex	EC1	audit of quantum hardware shot records, system not in scope
+W15505	ex	EC1	adaptive VR software artifact; decision traces incidental
+W15506	ex	EC1	biomedical benchmark reproducibility release, execution receipts incidental
+W15508	ex	EC1	neuroinformatics framework with evidence provenance of literature
+W15512	ex	EC1	CPS security technologies chapter, no execution record
+W15513	ex	EC1	protein annotation code and results, per-run manifests incidental
+W15514	ex	EC1	HTTP/3 cryptography benchmark dataset
+W15516	ex	EC1	health information platform documentation
+W15518	ex	EC1	building heat simulation reproduction package
+W15519	unsure		agentic cloud remediation with cost provenance and post-hoc verification of autonomous actions; record role unclear
+W15520	ex	EC1	GPR land-use benchmark reproduction package
+W15522	ex	EC1	unrelated search report
+W15527	ex	EC1	physics computational specification with run manifests, domain study
+W15528	ex	EC1	disease knowledge graph software, source provenance
+W15533	ex	EC4	atmospheric moisture provenance tracking
+W15535	ex	EC1	catalogue of research outputs, version provenance only
+W15538	ex	EC1	cryptographic IP seal of a speculative architecture
+W15539	ex	EC1	medical imaging numerical verification artifact, domain study
+W15540	ex	EC1	LLM-extracted health dataset with source provenance only
+W15541	ex	EC1	nutrition knowledge graph with triple provenance
+W15542	ex	EC1	LLM reasoning verifier with evidence-modality provenance of claims, no execution record
+W15546	ex	EC1	temporal data provenance in EHR databases
+W15548	ex	EC1	ocean simulation snapshot fixture
+W15549	ex	EC6	pre-registered benchmark protocol without results
+W15550	ex	EC6	archive correction record of a protocol, not a study
+W15551	ex	EC1	astrophysics correlation dataset
+W15553	ex	EC1	oncology decision support with source citation
+W15556	ex	EC1	cloud software supply chain security thesis
+W15557	ex	EC1	conceptual essay on predictive systems
+W15558	ex	EC1	on-chain MCDM reproducibility bundle
+W15561	unsure		shared-context architecture for cooperating agents with event history and provenance over versioned state; record may be a side contribution
+W15562	ex	EC1	audio watermark provenance for voice cloning
+W15563	unsure		position on runtime witness evidence for AI agent accountability; unclear whether a concrete record model is proposed
+W15565	ex	EC1	materials science reproducibility archive
+W15567	ex	EC1	energy market pre-registered probe
+W15568	ex	EC1	no abstract; post-quantum crypto library provenance on microcontroller
+W15569	ex	EC1	talk on interatomic model repository with object provenance
+W15570	ex	EC1	network experiment reproducibility dataset
+W15572	unsure		LLM clinical reasoning as DAG of typed operations preserving evidence provenance of intermediate results; record may be a side contribution
+W15573	ex	EC1	physics theorem reframing, data provenance only
+W15574	ex	EC1	governance formalism for scientific claims
+W15578	ex	EC1	benchmark protocol for AI evidence synthesis, no execution record contribution
+W15579	ex	EC1	Lean formalization of an optimization catalog
+W15580	ex	EC4	no abstract; order-flow provenance in finance
+W15585	ex	EC1	speculative synthetic organism lifecycle protocol
+W15589	ex	EC4	agent-based social simulation model
+W15592	ex	EC1	probabilistic provenance loss in risk decisions, no executed system record
+W15594	unsure		kernel traces of AI coding agent runs under resource limits; dataset of agent execution records, purpose may be performance only
+W15595	ex	EC6	release notes of a governance software project, not a study
+W15596	unsure		runtime for coding agents with hash-chain telemetry ledger and tamper detection; unclear what runs are recorded
+W15597	unsure		reference architecture for executable governance of agentic AI with provenance and audit requirements; position, record model unclear
+W15598	unsure		extended version of W15597 (OTANIS across multiple boundaries); check duplicate at full text
+W15599	ex	EC1	corporate ownership graph package; run provenance manifest incidental
+W15600	ex	EC1	complexity theory manuscript
+W15601	ex	EC1	single-cell resource pipeline release, re-execution hashes incidental
+W15602	ex	EC6	pre-registration technical amendment, not a study
+W15603	ex	EC6	non-operational reproducibility protocol without results
+W15605	ex	EC1	no abstract; pediatric ventilation model with input provenance
+W15606	ex	EC1	conceptual runtime for AI context memory; provenance of context, not of runs
+W15608	ex	EC1	fault-injection trial records for numeric guards in LLM inference, no execution record contribution
+W15611	ex	EC1	biology platform poster
+W15612	ex	EC1	physics solver audit, source-history veto
+W15614	unsure		evidence-bound reconstruction of whether human authorization preceded consequential runtime execution; unclear system and record
+W15616	ex	EC1	optimisation certificates companion
+W15618	ex	EC1	photoacoustic reconstruction code archive
+W15620	ex	EC1	drug repurposing reproducibility package
+W15621	ex	EC1	progeria modeling software release
+W15622	ex	EC1	conceptual note on AI component composition pattern
+W15623	ex	EC1	climate pipeline code snapshot
+W15624	ex	EC1	molecular dynamics code and evidence archive
+W15625	ex	EC1	polymer screening reproducibility archive
+W15626	ex	EC1	technical note on AI release governance, no execution record
+W15627	ex	EC1	aerosol retrieval data and protocol
+W15629	ex	EC1	cardiac simulation per-sample data
+W15630	ex	EC1	kernel test coverage dataset for test prioritization
+W15631	ex	EC1	dialysis epidemiology reproducibility code
+W15632	ex	EC1	ecology occupancy simulation materials
+W15633	unsure		reference architecture for long-horizon agent systems with evidence, responsibility and provenance as first-class objects; record role unclear
+W15634	ex	EC1	N-of-1 self-observation framework study
+W15635	ex	EC1	conversational AI simulation materials, evaluator provenance only
+W15636	ex	EC1	dissertation on conversation summarization, evidence provenance to transcripts
+W15637	ex	EC1	enzyme activity resource with source provenance
+W15638	ex	EC1	exact checking of model verdicts on algebra challenges, no execution record contribution
+W15639	ex	EC1	medical image classifier with data provenance gating
+W15640	ex	EC4	no abstract; OS provenance-graph intrusion detection
+W15641	unsure		execution-governance specification with typed provenance, trace schemas and record digests for gated actions; spec deposit, system unclear
+W15642	ex	EC1	speech deepfake detection software release
+W15643	ex	EC3	provenance-governed agent memory of user events, no record of agent runs
+W15644	ex	EC1	toy physics simulation report
+W15645	ex	EC1	phage ecology reproducibility package
+W15647	ex	EC1	incoherent proprietary framework text
+W15648	ex	EC6	single simulation dataset deposit with RO-Crate run metadata, not a study
+W15649	ex	EC1	edge task placement simulation testbed
+W15650	ex	EC1	GWAS analysis code and derived data
+W15651	ex	EC6	unfinished working draft of a transformer memory platform
+W15652	ex	EC6	pre-registration of a Wikipedia evidence harvest run
+W15653	ex	EC1	Wikipedia evidence harvest results with row provenance stamps
+W15655	ex	EC1	phishing triage release, dataset provenance only
+W15657	ex	EC4	physical AI reference specification, robotics systems
+W15658	ex	EC1	mathematical foundation essay
+W15659	ex	EC1	implosion surrogate supporting data
+W15660	ex	EC1	speculative physics theory deposit
+W15661	ex	EC1	PINN downscaling methodology, data provenance protocol only
+W15663	ex	EC1	soft gripper design dataset
+W15664	unsure		PID-based infrastructure attaching machine-actionable provenance of model configuration to climate simulation outputs at production; conceptual, run record role unclear
+W15665	ex	EC1	environmental classifier audit simulation materials
+W15666	ex	EC1	sediment wash-off reproducibility package
+W15668	ex	EC1	speculative deterministic governance protocol
+W15671	ex	EC1	positronium physics extension, material database provenance
+W15672	ex	EC6	technical addendum to a study protocol, no runs
+W15673	ex	EC6	pre-registration of a chat memory study
+W15674	ex	EC6	pre-registration of a chat memory study
+W15675	ex	EC1	policy decision support architecture, no execution record
+W15676	ex	EC1	conceptual quantum job contract framework, no recorded execution
+W15678	ex	EC1	recommender benchmark reproducibility package
+W15679	ex	EC1	formal programming calculus specification
+W15680	ex	EC1	option pricing research software
+W15682	ex	EC1	biotech simulation benchmark package
+W15683	ex	EC1	biotech simulation benchmark appendix
+W15684	ex	EC1	point process results archive
+W15685	unsure		reproducible ML analysis pipeline with per-stage provenance logging; record may be a side contribution
+W15686	ex	EC1	theoretical stability closure framework
+W15687	ex	EC1	corrosion climate pre-analysis archive
+W15688	ex	EC1	LLM benchmark constructibility artefact, no model runs recorded
+W15691	ex	EC6	pre-registration freeze before any run
+W15693	ex	EC6	pre-registration records of wildfire tests
+W15700	ex	EC1	cosmology reproducibility archive
+W15701	ex	EC1	governance rules for a cosmology archive
+W15702	ex	EC1	insurance evidence module, document provenance
+W15703	ex	EC1	exoplanet synthesis reproducibility archive
+W15707	ex	EC6	German-language business twin architecture
+W15709	ex	EC6	pre-registration of a reaction-diffusion simulation
+W15711	unsure		audit archive preserving candidate and prediction provenance with run bindings of an ML pipeline; companion of a manuscript, record focus plausible
+W15712	unsure		technical report with formal runtime model retaining candidate sets and action provenance in AI systems; unclear whether runs are recorded
+W15713	ex	EC1	docking and MD data package
+W15714	ex	EC1	plant phenotyping reanalysis archive
+W15715	ex	EC1	systematic review of empowerment policy, no executed system
+W15716	ex	EC1	no abstract; environmental-claim supervision simulation with data provenance exchange
+W15718	ex	EC1	numerical coincidence scoring method
+W15719	ex	EC1	numerical coincidence scoring method
+W15720	ex	EC1	IP provenance record of research engines
+W15721	unsure		technical report on scientific AI infrastructure with AiiDA workflow orchestration, provenance and signed evidence packets; record may be a side contribution
+W15724	ex	EC1	priority statement for a conceptual AI identity theory
+W15726	ex	EC1	differential privacy research software
+W15727	ex	EC4	digital product passports for container logistics, provenance of goods
+W15728	ex	EC1	statistical simulation reanalysis code
+W15729	ex	EC1	statistical simulation results archive
+W15730	ex	EC1	hydrogen process simulation archive, HPC logs incidental
+W15731	ex	EC1	wind-speed fields dataset
+W15732	ex	EC1	reactor simulation processed data
+W15733	ex	EC1	UGV planning simulation and IMU data
+W15734	ex	EC1	reactor heat placement simulation data
+W15735	ex	EC1	wind turbine fault evidence reproducibility data
+W15736	ex	EC1	AI network cost configuration data and source evidence
+W15738	ex	EC1	decipherment program validation record, provenance of readings
+W15742	ex	EC4	Falco runtime security rules over OS events
+W15743	ex	EC1	GNN publication code and checkpoints
+W15745	ex	EC1	prompt-native semantic runtime with claim provenance tiers, no execution record
+W15746	unsure		governed runtime episodes of LLM agents binding context provenance, tool use and verifier outcomes, compiled into capabilities; record may be only input
+W15747	unsure		proof-carrying certificates linking AI-generated research claims to execution artifacts and provenance; position, concrete model unclear
+W15752	ex	EC6	prospective replication protocol without results
+W15753	ex	EC6	pre-registration correction supplement
+W15754	ex	EC1	priority timestamping and encryption tools for repositories
+W15756	ex	EC1	software source snapshot
+W15757	ex	EC1	software source snapshot
+W15759	ex	EC6	pre-registered protocol without empirical results
+W15760	ex	EC1	LLM contamination evaluation; call archive incidental
+W15761	unsure		conceptual model of protocol-governed execution producing immutable trace evidence with reference implementation; system scope unclear
+W15764	ex	EC1	artistic sonification of AI interaction logs; artifact provenance only
+W15765	in		provenance algebra with layered hash records for executions of AI-generated pipelines; replay equivalence and divergence localization
+W15766	ex	EC1	source attribution conditioning in LM training
+W15767	ex	EC4	no abstract; sedimentary provenance in geology
+W15768	ex	EC1	no abstract; music contributor identity provenance
+W15769	ex	EC1	synthetic media copyright and content provenance
+W15770	ex	EC3	prompt-injection defence binding payment tool calls to consent records; does not record or model the run
+W15771	ex	EC1	software supply-chain provenance assessment of OSS projects
+W15772	ex	EC1	facial emotion recognition reproducibility package, data provenance
+W15773	ex	EC1	underwater acoustic dataset with source provenance
+W15774	unsure		provenance-bound authorization and execution budgets for calls; unclear whether agent runs are recorded
+W15775	unsure		draft open standard for verifiable agent execution provenance records on tamper-evident event logs; check if a study
+W15776	ex	EC1	lossy audio provenance detector
+W15777	ex	EC1	engineering lifecycle knowledge graph with assertion provenance
+W15778	ex	EC4	no abstract; Windows provenance trace dataset for APT detection
+W15779	ex	EC1	prompt-ware text audit protocol
+W15780	ex	EC1	business decision intelligence framework
+W15781	ex	EC1	dermoscopy radiomics code and aggregate data
+W15782	unsure		auditable submission-trace privacy for LLM trading agents; unclear whether the trace record is the contribution
+W15783	unsure		Python framework for capturing execution provenance and environment of script runs; software release, check for a study
+W15784	ex	EC1	thesis comparing deepfake detection and content provenance
+W15785	unsure		multi-agent research workbench with immutable artifact versions and provenance; software release, record role unclear
+W15786	ex	EC1	PV fault dataset, data provenance only
+W15787	unsure		PV parameter extraction app exporting per-run packages with configuration, logs and hashes for traceable reruns; record a side contribution
+W15789	ex	EC1	geophysics inversion format with model provenance
+W15791	ex	EC1	physics cross-section tables
+W15792	ex	EC1	elliptic-curve computational record
+W15793	ex	EC1	dark matter simulation code fork
+W15794	ex	EC1	QKD scheduling reproducibility artifact
+W15795	ex	EC1	retrieval validation source archive
+W15796	ex	EC1	physics prediction registry
+W15798	ex	EC1	quantum surrogate for catalyst energies
+W15799	ex	EC1	incoherent physics claim
+W15800	ex	EC1	quantum RL navigation reproducibility archive
+W15803	unsure		quantum chemistry platform emitting re-executable cryptographic provenance bundles per computation; record may be a side contribution
+W15804	ex	EC1	materials-to-Hamiltonian library with entry provenance
+W15805	ex	EC1	quantum noise image benchmark dataset
+W15806	ex	EC1	quantum measurement pattern dataset
+W15807	ex	EC1	quantum mutation testing replication package
+W15808	ex	EC4	crypto attack graph defense with OS provenance datasets
+W15809	ex	EC4	detrital zircon sediment provenance thesis
+W15811	ex	EC1	PET simulation dataset
+W15812	ex	EC1	quantum hardware experiment with job provenance, domain study
+W15816	ex	EC1	speculative quantum model-distillation forensics monograph
+W15817	ex	EC1	quantum optimisation claim with job identifiers
+W15818	ex	EC1	task intention simulation app with state archive
+W15822	ex	EC1	portable research document format with document provenance
+W15823	ex	EC1	theory of question identity
+W15824	ex	EC1	quantum circuit simulator artifact
+W15825	ex	EC1	psychometric analysis code
+W15827	ex	EC1	genomics framework numerical data
+W15828	unsure		execution kernel for LLM-driven applications separating proposals, bounded execution and evidence, with provenance material; record role unclear
+W15834	ex	EC1	adversarial audit rare-event simulation study
+W15837	ex	EC1	device security assessment artifact, evidence traceability of claims
+W15839	unsure		agentic discovery architecture representing each step as a typed provenance-carrying state transition; record may be a side contribution
+W15840	ex	EC1	trading infrastructure benchmark outputs
+W15841	ex	EC6	raw experiment ledger deposit, not a study
+W15842	ex	EC3	raw LLM multi-agent simulator run logs deposited as data for a prompt-sensitivity study; no contribution about the record
+W15843	ex	EC1	human drawing trajectory dataset
+W15844	ex	EC1	speculative epistemic custody framework, no recorded execution
+W15845	ex	EC1	speculative reality provenance infrastructure
+W15846	ex	EC1	speculative universal traceability framework
+W15847	ex	EC1	virtual-test evidence qualification for product quality
+W15848	ex	EC1	table QA with per-answer evidence attribution to source tables
+W15849	ex	EC1	career readiness evidence framework
+W15850	ex	EC1	conceptual reality access science
+W15851	ex	EC1	mathematical essay on infinity
+W15856	ex	EC2	AI reporting checklist chapter, static reporting
+W15857	ex	EC4	eolian sediment provenance in paleoclimate
+W15858	ex	EC1	synthetic speech detector provenance study
+W15859	unsure		RECORD tool capturing inputs, outputs and code versions of social simulation runs with ontological representation; short, form unclear
+W15861	ex	EC1	speculative execution interlock prior-art disclosure
+W15862	ex	EC1	speculative medical data protection architecture
+W15863	ex	EC1	speculative closure layer framework
+W15864	ex	EC1	speculative formal specification of recoverability systems

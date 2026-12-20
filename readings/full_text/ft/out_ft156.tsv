@@ -1,0 +1,25 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+C05784	in		meets IC1-IC4; event-to-behavior structure, user study	2024	IEEE TVCG	journal	HCI	solution	agent	model|tool	calls|memory|lineage|loop_retry	none	declared	own_schema	Generative Agents (Reverie)|AgentVerse	single	files	none	none	none	observability|debugging	post_hoc	none	no	case_study	2 usage scenarios, user study with 14 participants on Reverie logs	no	1	1	1	1	0	Sec 3.3 and Fig 3 (users add logging code, raw events); Sec 4 (event to behavior hierarchy, summarization, cause tracing); Sec 6-7 (cases, user study); Sec 8.3 (limitations)	Borderline: visual analytics of event logs; raw events come from user-added logging code; no code link found. Version read: arXiv v1 (2402.08995).
+C05848	ex	EC3	prompt programming language; tracing/replay is a side feature, not evaluated																															
+C05876	ex	EC6	no full text (doi landing page only, no open PDF)																															
+C05933	in		blockchain provenance of ML pipeline runs, simulated	2024	Scientific Journal of AI and Blockchain Technologies	journal	other	solution	ml_pipeline	model|audit_attribution	lineage|accountability|calls	content_hash	declared	own_schema	Hyperledger Fabric|Ethereum	single	distributed	none	hash_chain|content_addressing	record	audit|compliance|accountability	post_hoc	none	no	experiment	simulation with a CNN and an XGBoost model on test networks	no	1	0.5	0.5	0.5	0	Methodology (three layers: data hashes, model versions/hyperparameters/training logs, audit layer); Results (simulation); Conclusion (limitations)	Borderline: thin method, evaluation is simulated and no setup details; no code. Version read: journal PDF.
+C05959	ex	EC1	audit trail of developer practice (ethnography), not execution of a system																															
+C06072	ex	EC2	dataset versioning (static data artifacts); text lacks the case studies of the abstract, claims rest on cited works																															
+C06081	ex	EC3	governance framework; blockchain audit trail is one component, no evaluation																															
+C06122	ex	EC6	no full text (no open copy; no abstract)																															
+C06151	ex	EC6	no full text (no open copy found)																															
+C06250	ex	EC6	no full text (no open copy; no abstract)																															
+C06300	ex	EC3	enterprise agentic AI blueprint; audit trails mentioned only as a requirement																															
+C06319	ex	EC6	fetch failed: https://www.turcomat.org/index.php/turkbilmat/article/download/15512/10964 (HTTP 403)																															
+C06379	ex	EC3	text data inspection tool; provenance of data transformations, no run record																															
+C06415	in		mlinspect: instrumentation and record-level provenance of ML pipeline runs	2024	arXiv (PhD workshop summary)	workshop	DB	solution	ml_pipeline	capture|tool	calls|lineage	none	capture_library	own_schema	mlinspect|mlwhatif|pandas|scikit-learn|keras	single	none	none	none	none	debugging|observability	both	none	no	none	summarizes earlier papers; no new evaluation	yes	1	0.5	0.5	0.5	1	Sec 1 contributions; Sec 2.1 logical query plans (DAG extracted from pipeline code); Sec 2.2 instrumentation and record-level provenance; refs 3, 4 are GitHub repos	Borderline: doctoral summary of mlinspect/mlwhatif, results are those of cited papers. Version read: arXiv v1 (2407.07560).
+C06510	ex	EC1	provenance of training data supply chain on blockchain; no recorded run																															
+C06689	ex	EC6	conference slide deck, not a paper (and OpenTelemetry metrics talk)																															
+C06710	ex	EC6	no full text (interview column, no open copy)																															
+C06798	ex	EC6	no full text (paywalled, no open copy found)																															
+C06854	ex	EC1	domain ontology/knowledge graph for Basel III reporting; no recorded execution																															
+C06999	ex	EC6	no full text (no open copy found)																															
+C07010	ex	EC6	fetch failed: https://irjie.org/index.php/irjie/article/download/133/130 (timeout)																															
+C07039	ex	EC3	agent evaluation scores computed from traces; the record itself is not the contribution																															
+C07089	ex	EC6	no full text (book chapter, no open copy)																															
+C07113	ex	EC6	record has no title; paper read: blockchain federated learning for drug discovery, provenance a side feature (would be EC3)																															

@@ -1,0 +1,4 @@
+id	facet	value	verdict	quote	where	note
+P0066	behaviors	routing	WRONG	(no routing passage in the text)	whole text	logs perceptions and actions, no routing decision
+P0068	behaviors	routing	BORDERLINE	every coordinating decision is itself an event	line 308	behaviors react to graph changes; no choice among candidate agents recorded
+P0068	behaviors	parallel	WRONG	cheap forking that branches a run at any event	abstract	forks are counterfactual branches of a whole run, not parallel branches within one run

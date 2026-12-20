@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C10913	ex	EC6	no title or abstract in record
+C10914	ex	EC6	no title or abstract in record
+C10915	ex	EC6	no title or abstract in record
+C10916	ex	EC6	no title or abstract in record
+C10917	ex	EC6	no title or abstract in record
+C10918	ex	EC6	no title or abstract in record
+C10919	ex	EC6	no title or abstract in record
+C10920	ex	EC6	no title or abstract in record
+C10921	ex	EC6	no title or abstract in record
+C10922	ex	EC2	data lake metadata governance and FinOps, no run record
+C10923	ex	EC1	Android malware analysis logs, not an in-scope system
+C10924	in		ML-Schema ontology for MLOps provenance
+C10925	ex	EC1	opal gemstone origin certification
+C10926	unsure		blockchain process traceability with workflow automation, unclear run record
+C10927	ex	EC1	blockchain delivery traceability of textbooks
+C10928	unsure		log extraction monitoring of ML prediction data flow
+C10929	ex	EC4	vegetable traceability token standards
+C10930	ex	EC1	blockchain audit of extrajudicial acts
+C10932	ex	EC6	no title or abstract in record
+C10933	ex	EC6	no title or abstract in record
+C10934	ex	EC1	metadata crosswalk fidelity audit, no run record
+C10935	ex	EC1	recommender feed algorithmic audit, no run record
+C10936	ex	EC1	smart contract vulnerability audit tooling
+C10937	ex	EC1	NFT tokenization of forest assets
+C10938	ex	EC1	web UX friction logs, not an in-scope system
+C10939	ex	EC1	temporal RAG retrieval decay, no run record
+C10940	ex	EC1	LGPD code compliance auditing in CI
+C10942	ex	EC1	ableism bias audit set for NLP models
+C10943	ex	EC1	MLP classifier accuracy audit protocol, no record
+C10944	unsure		multiagent risk assessment claiming full traceability
+C10945	ex	EC4	MARL client selection in federated learning
+C10946	ex	EC1	generative narrative architecture for games
+C10947	ex	EC3	LLM hospital agents feedback memory, no record
+C10948	ex	EC1	multiagent school dropout management, no record
+C10949	ex	EC1	explainable multiagent TB decision support
+C10950	ex	EC1	multiagent public spending assistant, no record
+C10951	ex	EC1	GPU energy telemetry of multiagent debate
+C10952	ex	EC6	no title or abstract in record
+C10953	ex	EC6	no title or abstract in record
+C10954	ex	EC1	game-theoretic agent authorization, no run record
+C10955	ex	EC1	identity and access management for agents, no run record
+C10956	ex	EC1	conversational agents for formative assessment
+C10957	ex	EC1	LLM agent filtering SAST false positives, no record
+C10958	ex	EC1	multiagent requirements refinement workflow, no record
+C10959	ex	EC4	DQN game agent reward design
+C10960	ex	EC1	smart agriculture IoT edge cloud architecture
+C10961	ex	EC4	RL agents training for cyber attacks
+C10962	ex	EC1	PABX voice agent conversational pipeline
+C10963	ex	EC5	systematic review of educational chatbots
+C10964	ex	EC4	agent-based simulation of herd and framing effects
+C10965	ex	EC3	indirect prompt injection attack evaluation
+C10966	ex	EC1	OAuth delegation for AI agents, no run record
+C10967	ex	EC1	hydroponics IoT platform with MCP queries
+C10968	ex	EC1	RAG architecture benchmark for tutoring
+C10969	ex	EC1	multiagent database index recommendation
+C10970	ex	EC1	vehicular navigation LLM agent
+C10971	ex	EC1	LLM agents detecting vulnerabilities
+C10972	ex	EC1	LLM agents in oceanographic data system
+C10973	ex	EC6	no title or abstract in record
+C10974	ex	EC1	multiagent scientific peer review support
+C10975	ex	EC3	DRL exploration logs summarized by LLM for tests
+C10976	ex	EC1	LLM agents calling 5G NEF API, no record
+C10977	ex	EC3	LLM-as-judge evaluation of tutoring agent
+C10978	unsure		signed provenance entries per RAG passage at ingestion
+C10979	unsure		provenance instrumentation automation for game runs
+C10981	ex	EC1	OER publication provenance on blockchain
+C10982	ex	EC1	visual theory of mind assistive agent
+C10983	ex	EC3	automated test pipeline for multiagent assistants
+C10984	ex	EC4	RL agents for autonomous cyber attacks
+C10985	ex	EC4	ML surrogate for disaster simulation coupling
+C10986	ex	EC4	agent-based simulation of Kubernetes migration
+C10988	ex	EC4	JaCaMo MAS development tooling
+C10989	ex	EC1	code evaluation mini-game
+C10990	ex	EC1	LLM agent wrapping OpenVAS scans
+C10991	ex	EC1	vertical OCR agent user perception
+C10992	ex	EC4	animal behavior multiagent game simulation
+C10993	ex	EC1	RAG search for OER repository
+C10994	ex	EC1	multiagent NFR generation
+C10995	ex	EC3	small language models in multiagent BI benchmark
+C10996	ex	EC1	multiagent tabular question answering
+C10999	ex	EC1	LLM data science step explanation, no run record
+C11001	ex	EC1	agentic test smell refactoring
+C11002	ex	EC1	agentic IDS adversarial evaluation pipeline
+C11003	ex	EC1	agent identity proposals comparison, no run record
+C11004	ex	EC1	agentic Snort rule generation
+C11005	ex	EC1	RPG narrative planning game
+C11006	ex	EC4	5G KPI observability with LLM SQL
+C11008	ex	EC1	competence ontology for education
+C11009	ex	EC1	HDL version control and CI methodology
+C11010	ex	EC1	facial recognition bias audit
+C11011	ex	EC4	eduroam compliance audit via RADIUS logs
+C11012	ex	EC4	BDI multirobot planning integration
+C11013	ex	EC1	multiagent education query assistant guardrails
+C11014	ex	EC4	food allergen traceability ontology
+C11015	unsure		GitHub Actions failure log root cause analysis
+C11016	ex	EC1	LLM requirements elicitation interviews
+C11017	ex	EC1	LLM unit test oracle generation
+C11018	ex	EC1	A2A security interceptor, no run record
+C11019	ex	EC1	patch correctness assessment
+C11020	ex	EC1	agent-based code review comment generation
+C11021	ex	EC1	API misuse detection
+C11022	ex	EC1	code translation benchmark
+C11023	ex	EC1	OSS governance policy DSL
+C11024	ex	EC3	multiagent LLM judge for crowdsourced test reports
+C11025	ex	EC1	LLM agent requirement to STL translation
+C11026	ex	EC1	UI test case generation from designs
+C11028	ex	EC1	MCP tool description smells
+C11030	ex	EC1	empirical study of agent context files
+C11031	ex	EC4	autonomous driving fuzzing scenarios
+C11032	ex	EC4	autonomous driving exposure metric
+C11033	ex	EC1	project-level LLM code generation
+C11034	ex	EC1	RAG bug localization
+C11035	ex	EC1	fuzzing stopping criterion
+C11037	unsure		AI-native benchmark built on agentic spans
+C11038	ex	EC1	agentic JavaScript unit test generation
+C11039	ex	EC1	project-level SWE benchmark
+C11041	ex	EC1	empirical study of Claude Code pull requests
+C11042	ex	EC1	microservice fault diagnosis, not in scope system
+C11044	ex	EC1	smart contract transparency qualities survey
+C11045	ex	EC6	no title or abstract in record
+C11046	ex	EC6	no title or abstract in record
+C11047	ex	EC6	no title or abstract in record
+C11048	ex	EC6	no title or abstract in record
+C11049	ex	EC6	no title or abstract in record
+C11050	ex	EC6	no title or abstract in record
+C11051	ex	EC6	no title or abstract in record
+C11052	ex	EC6	no title or abstract in record
+C11053	ex	EC6	no title or abstract in record
+C11054	ex	EC6	no title or abstract in record
+C11056	ex	EC6	no title or abstract in record
+C11057	ex	EC6	no title or abstract in record
+C11058	ex	EC6	no title or abstract in record
+C11059	ex	EC6	no title or abstract in record
+C11060	ex	EC6	no title or abstract in record
+C11061	ex	EC6	no title or abstract in record
+C11062	ex	EC6	no title or abstract in record
+C11063	ex	EC6	no title or abstract in record
+C11064	ex	EC6	no title or abstract in record
+C11065	ex	EC6	no title or abstract in record
+C11066	ex	EC6	no title or abstract in record
+C11067	ex	EC6	no title or abstract in record
+C11068	ex	EC6	no title or abstract in record
+C11069	ex	EC6	no title or abstract in record
+C11070	ex	EC6	no title or abstract in record
+C11071	ex	EC6	no title or abstract in record
+C11072	ex	EC6	no title or abstract in record
+C11073	ex	EC6	no title or abstract in record
+C11074	ex	EC6	no title or abstract in record
+C11075	ex	EC6	no title or abstract in record
+C11076	ex	EC6	no title or abstract in record
+C11077	ex	EC6	no title or abstract in record
+C11078	ex	EC6	no title or abstract in record
+C11079	ex	EC6	no title or abstract in record
+C11080	ex	EC6	no title or abstract in record
+C11081	ex	EC6	no title or abstract in record
+C11082	ex	EC6	no title or abstract in record
+C11083	ex	EC6	no title or abstract in record
+C11084	ex	EC6	no title or abstract in record
+C11085	ex	EC6	no title or abstract in record
+C11086	ex	EC6	no title or abstract in record
+C11091	ex	EC1	generative agent child aggression simulation
+C11092	ex	EC1	pricing framework for AI agents
+C11093	ex	EC3	agent benchmark score comparability
+C11095	ex	EC1	document revision traces, not run records
+C11096	ex	EC1	interview study of transparency concepts
+C11098	ex	EC1	cognitive architecture for LLM agents
+C11100	ex	EC3	multiagent role differentiation experiment
+C11102	ex	EC1	human oversight architecture for hiring AI
+C11103	ex	EC1	confidential LLM deployment security
+C11104	ex	EC1	reference architecture for financial MAS
+C11105	ex	EC5	systematic review of agentic AI security
+C11106	ex	EC1	AI accountability rights declaration
+C11109	ex	EC1	AI Act and AML regulatory analysis
+C11110	ex	EC1	EU AI Act extraterritorial reach
+C11112	ex	EC1	developer attention to insecure AI code
+C11113	ex	EC1	EU AI Act commentary on agents, no abstract
+C11114	unsure		materials informatics reproducible workflow infrastructure
+C11116	ex	EC6	podcast episode summary
+C11117	ex	EC1	book chapter title, no record focus
+C11118	ex	EC1	book chapter title, no record focus
+C11120	ex	EC1	book chapter title, no record focus
+C11121	ex	EC1	book chapter title, no record focus
+C11122	ex	EC1	book chapter title, no record focus
+C11124	ex	EC4	photonic Ising machine
+C11125	ex	EC1	book chapter title, no record focus
+C11126	ex	EC1	book chapter title, no record focus
+C11127	ex	EC1	book chapter title, no record focus
+C11128	ex	EC1	book chapter title, no record focus
+C11129	ex	EC5	survey of robotic 3-D scene graphs
+C11130	ex	EC1	book chapter title, no record focus
+C11131	ex	EC1	book chapter title, no record focus
+C11132	ex	EC1	book chapter title, no record focus
+C11133	ex	EC1	book chapter title, no record focus
+C11136	ex	EC1	book chapter title, no record focus
+C11138	ex	EC6	book index, not a study
+C11139	ex	EC1	book chapter title, no record focus
+C11141	ex	EC1	agentic 6G network architecture position
+C11143	ex	EC3	6G reasoning benchmark for LLMs
+C11144	ex	EC1	book chapter title, no record focus
+C11145	ex	EC1	title only, agents plus automation planning
+C11146	ex	EC1	title only, AI security engineering
+C11148	ex	EC1	temporal knowledge graph reasoning with LLM
+C11149	ex	EC3	dataset of Grok tweets, not execution records
+C11152	ex	EC1	hardware permission gate for agent spawn depth
+C11153	ex	EC1	hardware GPU memory ownership for agents
+C11154	ex	EC3	agent memory layer with recall ranking
+C11156	ex	EC1	LLM model fingerprint provenance, not a run
+C11158	unsure		provenance-aware knowledge graph in RAG LLM pipeline
+C11160	ex	EC1	attack via agent harness lifecycle hooks
+C11161	ex	EC1	self-evolving coding agents for drag surrogates
+C11162	unsure		typed IR recording agent intent, refusals, observed outcomes
+C11163	ex	EC1	case study of cheating in agent swarm
+C11165	unsure		certifying autonomous agent execution decisions, no abstract
+C11166	ex	EC1	clinical ontology and query benchmark
+C11168	ex	EC1	title only, catalyst design workflow for agents
+C11169	ex	EC2	metadata governance for OTT content
+C11171	ex	EC1	comparison of AI regulation acts
+C11173	ex	EC1	MCP versus A2A coordination comparison
+C11174	ex	EC3	agentic AI versus economists estimates
+C11175	ex	EC1	sequential versus multiagent knowledge map generation
+C11176	ex	EC1	ontology of money
+C11177	ex	EC4	nanoparticle green synthesis review
+C11178	ex	EC5	review of volumetric medical imaging
+C11179	ex	EC5	survey of LLM knowledge tracing
+C11181	ex	EC5	survey of agent communication
+C11182	ex	EC1	natural product discovery framework, no run record
+C11183	ex	EC1	microservice tracing framework, not in-scope system
+C11184	ex	EC1	cybersecurity refusal decision framework
+C11187	ex	EC1	conversational trip planning agent
+C11191	ex	EC1	literature metadata dataset
+C11193	ex	EC5	journal trends bibliometric review
+C11195	ex	EC4	UAV trajectory deep reinforcement learning
+C11198	ex	EC1	agentic network management proposal
+C11199	unsure		long-horizon AI state authority drift, derivation tracking unclear
+C11200	ex	EC1	agent configuration file prevalence study
+C11201	ex	EC1	tutoring agent state machine with KPIs
+C11203	ex	EC1	no abstract, digital twin agent benchmark
+C11206	ex	EC1	human empowerment objective for AI
+C11207	ex	EC1	image generator bias audit
+C11209	ex	EC1	robot policy synthesis by coding agents
+C11210	ex	EC1	covert policy steering through agent skills
+C11211	ex	EC1	math proof certificate by agent
+C11214	ex	EC1	admissibility theory for controlled systems
+C11216	ex	EC1	formal analysis of agent payment protocols
+C11218	ex	EC1	hierarchical tool orchestration architecture
+C11220	ex	EC1	spatial data quality for urban mapping
+C11221	unsure		auditing AI contributions in OSS, title only
+C11222	ex	EC1	title only, robust AI agents framework
+C11225	unsure		traceable multiagent finance reports governance
+C11226	ex	EC4	network synchronization control theory
+C11227	ex	EC1	game theory of foundation model cooperation
+C11230	ex	EC1	status signaling generative model
+C11234	unsure		deterministic auditability of AI financial decisions
+C11236	ex	EC4	kernel telemetry provenance graph for ATT&CK
+C11239	ex	EC1	number theory proof
+C11240	ex	EC1	title only, guardrail multiagent public workflows
+C11241	ex	EC1	title only, audit ecosystem
+C11246	ex	EC1	logistics multiagent planning architecture
+C11248	ex	EC1	title only, hybrid ontology for home
+C11250	ex	EC4	knowledge graph MARL for learner risk
+C11253	ex	EC1	knowledge graph multiagent water strategy
+C11254	ex	EC1	title only, language for agent contexts
+C11255	ex	EC1	LLM agent for project scheduling
+C11259	ex	EC5	survey of LLM vulnerabilities
+C11262	ex	EC5	lifecycle survey of LLM agents
+C11263	ex	EC1	edge agents for power grids
+C11270	ex	EC3	shared memory fabric for conversational agents
+C11271	ex	EC1	multiagent semantic search for education
+C11272	ex	EC1	runtime architecture patterns for production agents
+C11273	ex	EC4	model-free universal RL agent theory
+C11274	ex	EC1	agentic framework for ligand optimization
+C11276	ex	EC3	benchmarking framework for LLM agent applications
+C11277	ex	EC1	multiagent requirement to test mapping
+C11279	ex	EC5	review of multiagent fraud detection
+C11281	ex	EC1	title only, multiagent KG RAG maintenance
+C11283	ex	EC1	title only, geospatial multiagent routing
+C11284	ex	EC1	multiagent access control for EHR
+C11285	ex	EC1	multiagent exploit generation
+C11288	unsure		multiagent literature review with explicit state, abstract cut
+C11290	ex	EC1	multiagent Ayurvedic profiling
+C11291	ex	EC1	title only, multiagent ATC error detection
+C11292	ex	EC1	title only, multiagent shipbuilding RAG
+C11294	ex	EC1	title only, multiagent EV charging
+C11296	ex	EC1	self-healing multiagent text-to-SQL
+C11301	ex	EC4	multi-objective RL algorithm
+C11303	ex	EC1	pathology agent co-pilot
+C11305	ex	EC1	title only, KG LLM mental health counseling
+C11307	ex	EC1	foundation models trained on brain data
+C11308	ex	EC1	normative ontology of trustworthy AI in organisations
+C11312	ex	EC1	AI agent analysis of X-ray data, no record focus
+C11313	unsure		policy algebra over agent action events and evidence
+C11315	ex	EC1	runtime layer for agent LLM serving
+C11316	ex	EC1	legal ontology jurisprudence
+C11319	ex	EC1	regulating AI agents legal analysis
+C11320	ex	EC4	grokking in language model pretraining
+C11323	ex	EC1	priority decision model for education agents
+C11324	ex	EC1	federated multiagent credit assessment
+C11326	ex	EC4	probabilistic digital twin of airspace
+C11329	unsure		verifiable autonomous agent decisions, title only
+C11331	ex	EC1	title only, multiagent data source orchestration
+C11332	unsure		AI orchestration ecosystem with longitudinal performance tracking, abstract cut
+C11343	ex	EC1	non-human identity governance architecture
+C11344	ex	EC4	moral education translation theory
+C11345	ex	EC1	provenance of AI-generated content governance
+C11346	ex	EC1	regulatory taxonomy of AI opacity, no abstract
+C11347	ex	EC1	reliability control layers for multiagent workflows
+C11348	ex	EC1	generative AI scenographic design workflow
+C11351	ex	EC1	resilient orchestration of autonomous agents
+C11353	ex	EC1	revealed preference alignment model
+C11354	ex	EC1	sandbox defence for LLM generated code
+C11355	ex	EC4	UAV swarm anti-jamming MADDPG
+C11358	ex	EC2	FAIR data lake for climate data
+C11360	ex	EC1	agent assisted reproduction of analyses, no record focus
+C11361	ex	EC5	scoping review of multiagent platforms
+C11362	ex	EC1	maker-checker protocol measurement for agents
+C11365	ex	EC1	incident operator agent with playbooks
+C11366	ex	EC4	MARL counterfactual baseline
+C11368	ex	EC2	multimodal data warehouse for educational content
+C11369	ex	EC1	robotic data acquisition in mechanical testing
+C11371	ex	EC1	smart contract access to medical records
+C11375	ex	EC5	survey of coordination patterns
+C11377	ex	EC1	AI recruitment discrimination law comparison
+C11378	ex	EC1	AI framework act trade law analysis
+C11383	ex	EC5	survey of multiagent geosimulation
+C11385	ex	EC5	survey of multimodal agentic frameworks
+C11386	ex	EC5	survey of KG augmented LLM reasoning
+C11387	ex	EC5	survey of agent memory security
+C11388	ex	EC5	review of embodied AI agents
+C11389	ex	EC4	syllogistic probe of LLM reasoning
+C11390	ex	EC4	mechanism design theory
+C11391	ex	EC5	literature review of AD attack detection
+C11392	ex	EC5	systematic review of AI attribution in version control
+C11394	ex	EC5	survey of agentic skills
+C11395	ex	EC5	survey of deepfake harassment forensics
+C11398	ex	EC1	chemistry ontology symbolic core
+C11399	ex	EC1	SAR data generation agent
+C11402	ex	EC1	tensorial geometry AI theory
+C11404	ex	EC3	persona vectors for user simulation in evaluation
+C11405	ex	EC1	multimodal memory and event graph for agents
+C11407	ex	EC1	title only, heritage access agent
+C11416	ex	EC1	multi-LLM network collaboration framework
+C11420	ex	EC4	network threat detection models
+C11421	ex	EC1	MCP context interoperability evaluation
+C11424	ex	EC1	authorship proof hashing for creative works
+C11425	unsure		verifiable knowledge production by multiagent, abstract cut
+C11428	ex	EC1	wakeup transport for LLM agent coordination
+C11429	ex	EC1	title only, discovering AI builders
+C11430	ex	EC1	agent identity attestation, no abstract
+C11431	ex	EC1	IC design education paradigm
+C11433	ex	EC1	GUI observation compression for agents
+C11437	ex	EC1	agentic application delivery methodology
+C11439	ex	EC1	agent authorization sync, no abstract
+C11441	ex	EC1	in-band annotations for agent context
+C11443	ex	EC2	chemoinformatic database of simulations
+C11448	ex	EC4	robot VLA foundation model
+C11451	ex	EC1	LLM trading agent ablation
+C11452	ex	EC1	gene expression interpretation agent
+C11454	ex	EC1	ontology guided cell typing
+C11455	ex	EC1	cancer multimodal graph database
+C11456	ex	EC1	omics literature website
+C11458	ex	EC1	agentic platform for cancer drug discovery demo
+C11459	ex	EC3	agent benchmark of student tasks
+C11461	ex	EC1	continuity agent system description
+C11462	ex	EC1	vision for AI accelerated science
+C11463	ex	EC1	title only, AI workflows for cybersecurity R and D
+C11464	ex	EC3	acceptance-test evaluation protocols for LLM systems
+C11466	ex	EC1	contextual grounding for language agents
+C11467	ex	EC4	audit standards in higher education
+C11473	ex	EC1	generic chapter on AI accountability mechanisms
+C11475	ex	EC3	verified rationales for LLM clinical decisions
+C11479	ex	EC1	NFR dialogue assessment of LLM assistants
+C11480	ex	EC1	KG query answering, no abstract
+C11481	ex	EC1	KG query answering, no abstract
+C11482	ex	EC1	KG query answering, no abstract
+C11483	ex	EC1	table question answering with small LLMs
+C11484	ex	EC4	cyber defense tree search RL
+C11485	ex	EC1	GraphRAG context engineering
+C11489	ex	EC1	ACM tech brief, no abstract
+C11492	ex	EC3	agent authorization alignment benchmark
+C11496	ex	EC3	causal discovery benchmark for LLM agents
+C11497	ex	EC1	epistemic planning layer for agents
+C11499	ex	EC1	agent environmental feedback model
+C11502	ex	EC1	OS-level policy enforcement for agent harnesses
+C11504	ex	EC3	adaptive planning benchmark for LLM agents
+C11505	unsure		LLM agent pipeline for transparent retrieval of cost evidence
+C11506	ex	EC1	title only, adapting models efficiently
+C11508	ex	EC3	multi-turn agent security attack benchmark
+C11509	ex	EC1	title only, agents for intent-based networking
+C11510	ex	EC1	crop disease diagnosis LLM agent
+C11511	ex	EC1	behavioral trust scoring of rogue agents
+C11512	ex	EC4	HR workforce adaptive capacity
+C11513	ex	EC1	mental health screening chatbot
+C11515	ex	EC1	chapter on adaptive governance of agents
+C11519	ex	EC4	sports outcome prediction network
+C11521	ex	EC1	adaptive retrieval for LLM reasoning
+C11522	ex	EC1	semantic compression for agent knowledge sharing
+C11523	ex	EC1	knowledge integration theory framework
+C11524	ex	EC1	SPIFFE authentication for AI agents
+C11527	ex	EC1	additive manufacturing digital inventory chapter
+C11530	ex	EC1	trust requirements for HR chatbot design

@@ -1,0 +1,451 @@
+id	decision	criterion	reason
+W07882	unsure		NMR data lifecycle ecosystem with provenance capture from instrument through processing environment; record may be side contribution
+W07884	ex	EC1	provenance of cuneiform tablets, no executed system
+W07885	unsure		provenance standard for human-AI collaboration formation history; unclear whether runs are recorded
+W07886	ex	EC1	erroneous data in literature-mined datasets, no run record
+W07889	unsure		NOMAD plugin FAIR data management of experimental workflows; record scope unclear
+W07890	ex	EC4	historical ink provenance
+W07891	ex	EC1	reproducibility package for tennis analysis, no record contribution
+W07897	ex	EC4	manuscript historical provenance
+W07899	ex	EC1	note on peer review responsibility, no execution record
+W07901	ex	EC1	npm supply chain attack surface
+W07903	ex	EC6	workshop report
+W07904	ex	EC2	dataset of fact sheet revisions
+W07905	ex	EC1	reproducibility capsule of a termination tool
+W07906	ex	EC1	reproducibility package of a benchmark
+W07908	ex	EC1	reproducibility materials for physics fits
+W07909	ex	EC1	numerical validation data robotics
+W07910	ex	EC1	reproducible package for histopathology workflow, no record contribution
+W07912	unsure		AI-assisted geospatial system architecture and workflow record; unclear if runs recorded
+W07914	ex	EC1	software release changelog
+W07918	ex	EC1	reproducibility materials for fractional wave models
+W07919	ex	EC4	observability in another sense (user-observable state)
+W07920	in		logging, tracing and runtime assurance for clinical data pipelines
+W07922	ex	EC4	theory of observer-relative claims, not a computational run
+W07923	in		autologging framework capturing compiler provenance of Qiskit transpilation runs
+W07924	ex	EC2	ocean dataset collection
+W07927	unsure		dataset of openEO process graphs with execution results, provenance-aware inspection
+W07930	ex	EC1	reproducibility package for deformation analysis
+W07932	ex	EC1	visual analytics for surveillance modeling
+W07934	ex	EC4	mining districts credibility
+W07935	ex	EC1	software release of protein analysis
+W07936	unsure		governance-aware runtime with execution traceability for AI-assisted workflows
+W07940	ex	EC1	reproducibility package, no record contribution
+W07941	unsure		LLM data curation system where lineage is absent; lineage may be part of architecture
+W07942	ex	EC1	cosmology reproducibility pack
+W07943	ex	EC1	strategic framework, no execution record
+W07950	ex	EC1	veterinary intelligence book
+W07951	ex	EC1	experience report on LLM-assisted engineering, no execution record model
+W07954	ex	EC1	reproducibility archive of ML benchmarking
+W07955	ex	EC2	ontology for assurance context, no run record
+W07957	unsure		ontology knowledge graph for simulation data with workflows and provenance
+W07958	in		ontology and capture of execution records of laboratory process workflows
+W07960	ex	EC1	reproducibility package
+W07961	ex	EC2	static ontology and dataset
+W07962	ex	EC1	reproducibility and teaching materials
+W07966	ex	EC6	book chapter on research agenda, theatre
+W07967	ex	EC1	open data package for another paper, no record contribution
+W07968	ex	EC3	music generation system; auditability not about run records
+W07969	ex	EC1	reproducibility code
+W07972	ex	EC1	reproducibility dataset BIM
+W07974	unsure		openEO process graph dataset with execution results, provenance-aware inspection (duplicate record of W07927)
+W07975	ex	EC1	benchmark results archive of free energy calculations
+W07982	ex	EC1	benchmark results archive of free energy calculations
+W07983	ex	EC1	benchmark results archive of free energy calculations
+W07985	ex	EC1	imaging analysis platform, no record contribution
+W07987	ex	EC1	CI run evidence for software reproduction, not a record model
+W07989	ex	EC2	rate ledger with per-row data provenance, no run record
+W07990	ex	EC1	PV database
+W07991	ex	EC1	analysis snapshot archive
+W07992	ex	EC1	toxicology perspective
+W07993	ex	EC1	AI-text detection benchmark
+W07994	ex	EC1	XR in forensic medicine terminology
+W07995	ex	EC1	LLM-Prolog knowledge system, provenanced facts only side
+W07997	ex	EC1	system specification for LLM-Prolog, no record contribution
+W08000	unsure		directory-structured representation of linkage workflow graphs for transparency and reproducibility
+W08002	ex	EC2	data quality metadata
+W08003	ex	EC1	supply-chain hygiene teaching module
+W08004	ex	EC1	data and code archive physics
+W08007	ex	EC1	benchmark code and replay package
+W08011	ex	EC2	knowledge graph resource
+W08012	ex	EC2	cached datasets
+W08013	unsure		reproducibility module for FAIR workflow compilation with evidence obligations
+W08014	ex	EC1	reproducibility materials for counterfactual auditing of a model
+W08015	ex	EC1	derived artifacts of acoustic analysis
+W08016	ex	EC1	LLM-Prolog tool composition, no record contribution
+W08019	ex	EC2	materials dataset
+W08021	unsure		domain model for accountable communication processing separating execution attempts from business operations
+W08025	ex	EC1	reproducibility bundle physics
+W08027	ex	EC1	geostatistical workflow, no record contribution
+W08028	unsure		literature audit workflow with checkpointed retrieval and provenance tracking
+W08029	unsure		research software infrastructure with provenance management; presentation
+W08032	unsure		execution governance for agentic systems; record role unclear
+W08033	ex	EC6	reflections on a project cluster
+W08036	ex	EC1	astronomy catalog overlay
+W08037	unsure		traceable automation workflow for power system assessment with label provenance
+W08040	ex	EC3	LLM command generation, no record contribution
+W08041	in		content-addressed workflow engine with provenance records
+W08043	ex	EC1	cosmology methods package
+W08049	ex	EC4	documentary asymmetry, institutional records
+W08050	ex	EC4	case accountability series, not computational
+W08051	ex	EC1	reproducibility code
+W08052	ex	EC1	reproducibility package
+W08053	ex	EC2	curated resource
+W08054	in		toolkit auditing and preserving filesystem-native provenance for OCR/VLM extraction workflows
+W08056	ex	EC1	reproducibility package
+W08057	ex	EC1	text reuse workflow study, no record contribution
+W08059	ex	EC1	technical review of a data platform
+W08061	in		viewer records every user action as provenance graph exported as replay notebook
+W08062	ex	EC5	survey of agent security
+W08063	ex	EC6	panel discussion
+W08064	ex	EC1	replication materials
+W08065	unsure		audit archive for computational provenance of AI-assisted research workflow
+W08066	ex	EC1	reproducibility code
+W08068	ex	EC1	language specification, provenance a side feature
+W08069	ex	EC6	poster announcement of a platform
+W08070	ex	EC1	reproduction code
+W08072	unsure		evidence analysis framework preserving source identity with LLM tasks; record role unclear
+W08075	ex	EC1	alternative scholarly publishing, no run record
+W08076	ex	EC1	reproducibility archive
+W08077	unsure		paradata (process documentation) of virtual reconstruction workflows
+W08078	ex	EC1	exchange architecture notebook
+W08080	ex	EC1	benchmark builder toolkit
+W08081	unsure		agentic drug discovery pipeline; abstract does not show whether runs are recorded or audited
+W08083	unsure		path-aware defense for RAG injection; may build a provenance path of the run
+W08086	ex	EC1	EHR data provenance with blockchain, not execution of a system run
+W08087	ex	EC1	physics
+W08088	ex	EC1	explainable ML analysis
+W08089	unsure		climate adaptation system with versioned auditable interventions; record role unclear
+W08090	ex	EC1	reproducibility archive
+W08092	ex	EC1	ML package without record contribution
+W08093	ex	EC1	bioinformatics pipeline without record contribution
+W08094	unsure		provenance-enforced knowledge graph reference implementation; unclear if runs recorded
+W08095	ex	EC2	protein database
+W08096	ex	EC3	AI skill reviewing logs and outputs, no record contribution
+W08097	ex	EC1	AI review detection
+W08098	ex	EC2	archival knowledge graph
+W08099	ex	EC1	mangrove carbon workflow
+W08100	ex	EC1	analysis code
+W08101	ex	EC6	textbook
+W08102	ex	EC2	historical analysis template
+W08103	ex	EC2	peptide database
+W08104	ex	EC1	dataset of infusion steps
+W08106	ex	EC1	social media discourse
+W08108	ex	EC1	reproducibility pipeline
+W08110	unsure		AI persistent state and operational history; may model records of what happened
+W08111	ex	EC1	persona portability experiments without record contribution
+W08112	ex	EC1	replication package
+W08114	ex	EC1	bias perspective
+W08115	ex	EC2	image dataset
+W08116	ex	EC2	image dataset
+W08117	ex	EC2	sequence corpus
+W08118	ex	EC1	health toolkit
+W08119	unsure		review protocol linking claims to execution record
+W08123	unsure		provenance-governed agentic AI memory framework with event base
+W08124	ex	EC1	podcast on code signing
+W08125	ex	EC1	bioinformatics workflow without record contribution
+W08127	ex	EC1	mathematics
+W08129	ex	EC1	provenance of phenotype assertions in data store, not runs
+W08132	ex	EC1	reproducible workflow without record contribution
+W08137	ex	EC1	quantum monograph
+W08138	ex	EC1	monograph
+W08139	ex	EC1	monograph
+W08141	ex	EC1	code and models artifact
+W08144	ex	EC1	physics study
+W08149	ex	EC1	ML pipeline without record contribution
+W08153	ex	EC1	analysis scripts
+W08154	ex	EC4	OS system provenance graphs for intrusion detection
+W08156	ex	EC1	reproducible screening
+W08158	ex	EC1	CI automation for research software, no run record model
+W08159	unsure		data pipeline exploration from pipeline programs; unclear if runs recorded
+W08160	ex	EC1	perspective on generative AI pitfalls
+W08163	ex	EC1	reproducibility release
+W08164	ex	EC1	reproducibility archive
+W08165	ex	EC1	diagnostic architecture specification
+W08166	ex	EC1	training materials for digital product passports
+W08167	ex	EC1	desktop application release
+W08168	ex	EC2	knowledge graph resource
+W08169	ex	EC1	audit of published results, reproducible portfolio
+W08170	ex	EC1	annotation patch toolkit, not run records
+W08173	unsure		versioned auditable business rules in enterprise systems; record of governing rules at runtime unclear
+W08174	ex	EC1	data materials
+W08175	unsure		policy-as-code governance of pipeline ingestion including lineage tracking
+W08177	ex	EC1	identity governance in cloud IAM
+W08178	unsure		federated analytics with system-level verifiable guarantees; audit role unclear
+W08181	ex	EC1	reproducibility package
+W08182	ex	EC1	agentic extraction pipeline, no record contribution
+W08183	ex	EC4	physical book ownership marks
+W08184	ex	EC1	data and code package
+W08185	ex	EC1	physics verification package
+W08186	ex	EC2	on-chain provenance of an image dataset
+W08187	ex	EC1	position on training-data infringement
+W08190	ex	EC1	model identity verification, not an execution record
+W08191	ex	EC1	source data
+W08196	ex	EC1	reproducibility package
+W08200	ex	EC1	pre-registration of physics-of-model measurement
+W08201	ex	EC1	physics
+W08202	ex	EC1	artifact evaluation models
+W08204	ex	EC1	reproducibility archive for medical evidence module
+W08205	ex	EC1	reproducibility archive
+W08206	ex	EC1	monograph
+W08207	ex	EC1	monograph
+W08208	ex	EC2	annotation resource
+W08209	ex	EC1	simulation plan
+W08214	ex	EC1	docking evaluation archive
+W08215	ex	EC1	reproducibility package for workload prediction
+W08216	ex	EC1	dataset audit, not execution
+W08217	ex	EC1	ML classification notebook
+W08223	ex	EC1	recipe sensory architecture
+W08224	ex	EC1	maintenance framework review
+W08228	ex	EC1	reproducibility release
+W08229	ex	EC1	epidemic intelligence framework without record contribution
+W08233	ex	EC1	data preparation pipeline without record contribution
+W08235	ex	EC1	education framework
+W08237	ex	EC6	preserved peer review
+W08240	ex	EC6	preserved peer review
+W08241	ex	EC1	interactive map
+W08244	unsure		knowledge graph preserving how code-based works were built and configured; unclear if runs are recorded
+W08245	ex	EC1	human provenance of content, not system runs
+W08246	ex	EC6	talk abstract on code provenance
+W08248	unsure		checkable governance preserving context of AI-assisted knowledge work; record role unclear
+W08250	ex	EC1	deepfake detection
+W08251	ex	EC1	decision rule for scholarly evidence
+W08253	ex	EC1	reproducibility data
+W08254	ex	EC1	retrieval comparison
+W08257	ex	EC6	trial lecture
+W08261	ex	EC1	review platform
+W08262	in		privacy of workflow specifications and the provenance captured from their execution
+W08263	ex	EC1	federated analytics monograph
+W08266	ex	EC1	watermarking and federated learning
+W08267	ex	EC1	benchmark
+W08268	ex	EC5	review
+W08269	ex	EC1	formal theory
+W08270	ex	EC1	LCA scale-up tool, provenance of assumptions only
+W08271	ex	EC2	reference database
+W08273	ex	EC1	processed data and code
+W08274	ex	EC1	result archive
+W08275	ex	EC1	data and code package
+W08276	ex	EC2	dataset
+W08277	ex	EC2	dataset
+W08278	ex	EC1	results archive
+W08279	unsure		docking workflow with database-backed run organization and storage
+W08282	ex	EC1	derived materials archive
+W08283	ex	EC1	AI hardware trust overview
+W08284	ex	EC3	AI profiling harness, no record contribution
+W08287	unsure		template for provenance-first data pipelines where each row records its source download
+W08289	unsure		agentic AI platform; abstract truncated, record role unclear
+W08290	ex	EC6	practical guide, book
+W08291	ex	EC1	code watermarking for attribution
+W08292	unsure		verifiable records of human-AI co-creation process, tamper-resistant evidence
+W08296	ex	EC1	health platform proposal
+W08298	unsure		supplementary archive with execution manifests and environment records of research workflows
+W08299	ex	EC1	image recovery with ledger
+W08300	ex	EC2	prosopographical dataset
+W08301	ex	EC1	review protocol
+W08302	unsure		blockchain framework for reproducible biomedical data workflows
+W08303	ex	EC1	analysis scripts release
+W08304	ex	EC1	evaluation protocol
+W08306	ex	EC1	reproducibility package
+W08307	ex	EC3	log anomaly detection evaluation, logs as input
+W08309	ex	EC1	provenance of benchmark photographs, not a run
+W08312	unsure		source-to-decision workflow with citation verification and decision packets; record role unclear
+W08314	in		provenance in support of scientific workflows
+W08315	unsure		minimal PROV pattern for observation activity generating an assertion; run scope unclear
+W08316	unsure		provenance records of simulation workflow releases used to predict conclusion changes
+W08317	in		chain-of-custody evidence records across LLMs, agents, tools and automated workflows
+W08318	ex	EC6	book chapter on ethics in map generation
+W08320	unsure		provenance framework for AI use in scholarly workflows; abstract lacks record model detail
+W08321	ex	EC1	citation attribution in RAG output
+W08322	unsure		provenance-aware AI agent extraction with audit data
+W08324	ex	EC2	curated dataset
+W08325	unsure		traceable preprocessing decisions modelled with provenance for time series pipelines
+W08326	ex	EC1	image provenance verification
+W08328	unsure		provenance-aware ML workflow for circuit sizing; record contribution unclear
+W08329	ex	EC1	provenance of laboratory measurements data
+W08331	in		provenance-based data acceptance in cross-organizational pipelines with implementation
+W08332	ex	EC1	benchmark evaluation code
+W08333	ex	EC1	dataset provenance grouping for splits
+W08334	unsure		provenance-preserving DL design workflow with simulation tools
+W08335	unsure		provenance-preserving computational prioritisation workflow
+W08338	in		decentralized pipeline engine signing each transformation as verifiable credential provenance chain
+W08341	in		provenance-complete pathology pipeline with audit query language
+W08342	ex	EC1	reproducibility package
+W08343	ex	EC1	software release for geodesy
+W08345	ex	EC1	reproducibility package for AIS review
+W08346	ex	EC1	mesh conversion benchmark artefacts
+W08347	ex	EC1	derived data and code
+W08348	ex	EC1	omics reuse review
+W08351	ex	EC1	companion materials
+W08354	ex	EC3	corpus deduplication system
+W08356	ex	EC1	health surveillance proposal
+W08358	ex	EC6	poster
+W08359	ex	EC1	grievance counts dataset
+W08361	ex	EC1	storage fabric for retrieval
+W08362	unsure		persistence of data-use constraints through AI data pipelines; lineage role unclear
+W08363	unsure		purpose-bound data pipeline with evidence of effects
+W08364	unsure		information contract between modules of enterprise agentic systems; record role unclear
+W08365	ex	EC5	survey
+W08367	ex	EC1	PyCOMPSs example code
+W08369	ex	EC1	analysis workflow without record contribution
+W08371	ex	EC4	storm tracking
+W08373	ex	EC1	simulation and analysis software
+W08374	ex	EC1	figure integrity documentation, not execution
+W08375	unsure		platform with persistent experiment tracking for data assimilation benchmarks
+W08376	ex	EC1	mathematics record
+W08377	ex	EC1	software for attenuation model
+W08378	ex	EC1	mathematics archive
+W08379	unsure		signed evidence bundles and device state capture for quantum job runs
+W08380	ex	EC2	literature curation corpus
+W08384	ex	EC1	screening workflow release
+W08385	in		assistant for experiment tracking and provenance of quantum workflows
+W08387	ex	EC2	opacity scoring
+W08388	ex	EC1	reproducibility package
+W08389	ex	EC1	results archive
+W08390	ex	EC1	reproducibility repository
+W08395	ex	EC1	safety framework for recursive systems, no run record model
+W08397	ex	EC1	building energy study
+W08401	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08403	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08404	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08407	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08410	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08411	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08412	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08413	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08416	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08417	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08419	ex	EC1	quantum-safe communication, no record contribution
+W08420	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08421	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08422	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08425	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08427	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08429	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08430	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08431	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08432	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08434	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08435	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08438	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08441	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08442	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08445	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08446	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08450	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08460	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08462	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08464	ex	EC1	no execution record contribution (monograph, dataset, or unrelated system)
+W08447	unsure		tool automating provenance tracking of research activities with RAiDs
+W08448	unsure		regulation-aware LLM integration using audit logs; record role unclear
+W08463	unsure		runtime verification layer for AI actions; may record decisions
+W08466	unsure		raw-to-publication pipeline with raw-file hash provenance tracking
+W08468	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08469	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08470	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08471	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08472	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08473	unsure		AI audit and compliance framework for manufacturing financial workflows; record role unclear
+W08474	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08476	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08478	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08479	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08480	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08482	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08483	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08485	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08488	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08489	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08490	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08492	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08493	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08494	unsure		recovering process boundaries from complete event records of workflow models
+W08495	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08499	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08500	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08501	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08504	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08507	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08512	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08514	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08516	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08517	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08518	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08520	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08521	unsure		HIPAA-aligned data pipelines; audit/lineage role unclear
+W08522	unsure		Nextflow multi-omics pipeline with provenance output; record may be side
+W08526	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08527	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08528	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08530	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08532	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08534	ex	EC1	no execution record contribution (dataset, reproducibility package, or unrelated system)
+W08535	ex	EC1	replication or data package, no execution record contribution
+W08536	unsure		integrity verification and traceability for ML decision support pipelines; record role unclear
+W08537	in		provenance for replicable simulation-based robot validation campaigns
+W08538	ex	EC1	replication or data package, no execution record contribution
+W08539	ex	EC1	replication or data package, no execution record contribution
+W08540	ex	EC1	replication or data package, no execution record contribution
+W08542	ex	EC1	replication or data package, no execution record contribution
+W08543	ex	EC1	replication or data package, no execution record contribution
+W08545	ex	EC1	replication or data package, no execution record contribution
+W08546	ex	EC1	replication or data package, no execution record contribution
+W08547	ex	EC1	replication or data package, no execution record contribution
+W08548	ex	EC1	replication or data package, no execution record contribution
+W08551	ex	EC1	replication or data package, no execution record contribution
+W08553	ex	EC1	replication or data package, no execution record contribution
+W08558	ex	EC1	replication or data package, no execution record contribution
+W08559	ex	EC1	replication or data package, no execution record contribution
+W08560	ex	EC1	replication or data package, no execution record contribution
+W08561	unsure		replication data for MLOps paper with versioned lineage and gated promotion; paper itself may be in scope
+W08563	ex	EC1	replication or data package, no execution record contribution
+W08566	ex	EC1	replication or data package, no execution record contribution
+W08567	ex	EC1	replication or data package, no execution record contribution
+W08568	ex	EC1	replication or data package, no execution record contribution
+W08569	ex	EC1	replication or data package, no execution record contribution
+W08570	ex	EC1	replication or data package, no execution record contribution
+W08571	ex	EC1	replication or data package, no execution record contribution
+W08572	ex	EC1	replication or data package, no execution record contribution
+W08573	ex	EC1	replication or data package, no execution record contribution
+W08574	ex	EC1	replication or data package, no execution record contribution
+W08577	ex	EC1	replication or data package, no execution record contribution
+W08578	ex	EC1	replication or data package, no execution record contribution
+W08579	ex	EC1	replication or data package, no execution record contribution
+W08581	ex	EC1	replication or data package, no execution record contribution
+W08582	unsure		provenance-grounded defense for LLM analysts; may track evidence provenance
+W08583	ex	EC1	replication or data package, no execution record contribution
+W08584	ex	EC1	replication or data package, no execution record contribution
+W08585	ex	EC3	traces used only as input for availability model
+W08588	ex	EC1	replication or data package, no execution record contribution
+W08589	ex	EC1	replication or data package, no execution record contribution
+W08591	ex	EC1	replication or data package, no execution record contribution
+W08592	ex	EC1	replication or data package, no execution record contribution
+W08593	ex	EC1	replication or data package, no execution record contribution
+W08595	ex	EC1	replication or data package, no execution record contribution
+W08596	ex	EC1	replication or data package, no execution record contribution
+W08597	ex	EC1	replication or data package, no execution record contribution
+W08598	ex	EC1	replication or data package, no execution record contribution
+W08600	ex	EC1	replication or data package, no execution record contribution
+W08601	ex	EC1	replication or data package, no execution record contribution
+W08602	ex	EC1	replication or data package, no execution record contribution
+W08603	ex	EC1	replication or data package, no execution record contribution
+W08604	ex	EC1	replication or data package, no execution record contribution
+W08605	ex	EC1	replication or data package, no execution record contribution
+W08607	ex	EC1	replication or data package, no execution record contribution
+W08609	ex	EC1	replication or data package, no execution record contribution
+W08610	ex	EC1	replication or data package, no execution record contribution
+W08611	ex	EC1	replication or data package, no execution record contribution
+W08615	ex	EC1	replication or data package, no execution record contribution
+W08616	ex	EC1	replication or data package, no execution record contribution
+W08617	ex	EC1	replication or data package, no execution record contribution
+W08618	ex	EC1	replication or data package, no execution record contribution
+W08619	ex	EC1	replication or data package, no execution record contribution
+W08620	ex	EC1	replication or data package, no execution record contribution
+W08621	ex	EC1	replication or data package, no execution record contribution
+W08622	ex	EC6	report
+W08623	ex	EC6	report
+W08624	ex	EC1	replication or data package, no execution record contribution
+W08628	ex	EC1	replication or data package, no execution record contribution
+W08629	ex	EC1	replication or data package, no execution record contribution
+W08630	ex	EC1	replication or data package, no execution record contribution
+W08632	ex	EC1	replication or data package, no execution record contribution
+W08633	ex	EC1	replication or data package, no execution record contribution

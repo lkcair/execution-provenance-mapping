@@ -1,0 +1,331 @@
+id	decision	criterion	reason
+W10048	ex	EC4	provenance of physical goods (medication supply chain)
+W10049	ex	EC1	digital twin creation, no recorded execution
+W10050	ex	EC1	sensor network data provenance forgery, no workflow/agent run
+W10055	ex	EC1	image provenance forgery detection
+W10074	ex	EC1	nanopublication model for publishing, no execution
+W10081	in		provenance-instrumented decision pipeline for explanations and regulation
+W10082	ex	EC4	isotope geographic origin
+W10085	ex	EC4	MANET intrusion detection
+W10090	ex	EC1	WSN resource provenance security protocol, network data
+W10092	ex	EC1	IoT packet provenance compression, not a computational run
+W10093	unsure		blockchain data provenance recording operations in a data lake
+W10102	ex	EC4	power system controller
+W10103	ex	EC4	Android memory forensics
+W10107	ex	EC4	honey geographic origin
+W10109	ex	EC1	answer set programming logic
+W10110	ex	EC4	dendro-provenancing
+W10129	ex	EC4	archaeological artifacts
+W10141	ex	EC4	coffee bean classification
+W10146	ex	EC3	job runtime estimation, no record contribution
+W10148	ex	EC1	database provenance for hypothetical reasoning
+W10152	ex	EC4	pottery provenance
+W10155	ex	EC4	olive oil origin
+W10159	ex	EC1	blockchain confidentiality, no execution record
+W10180	unsure		provenance-aware CEP execution plans and provenance queries
+W10181	ex	EC1	position on data and software practice, no record model
+W10192	unsure		secure access to provenance data, unclear what run is recorded
+W10194	ex	EC4	palm oil origin
+W10196	ex	EC4	diamond provenance
+W10199	unsure		ESMValTool with end-to-end provenance tracking, likely side contribution
+W10201	in		provenance alignment in reproduced executions
+W10209	unsure		Trace-XML traceability/lineage queries over clinical data lifecycle
+W10212	ex	EC4	forestry nutrients
+W10221	unsure		provenance needs in software reverse engineering, no abstract
+W10230	in		Spot compares provenance graphs of pipeline runs via ReproZip
+W10235	ex	EC4	sediment provenance
+W10255	ex	EC1	RDF data model for cloud
+W10258	ex	EC1	SQL query evaluation tracing
+W10260	ex	EC4	street art law
+W10271	ex	EC4	planetary cores
+W10283	ex	EC1	software mention knowledge graph
+W10284	unsure		IoT data provenance framework within BPM process execution
+W10300	ex	EC4	lunar geology
+W10309	ex	EC4	cell lineage tracking
+W10314	ex	EC4	OS-level attack forensics
+W10318	unsure		provenance graphs of software processes in Git, no abstract
+W10319	ex	EC4	sediment provenance
+W10325	ex	EC1	multimedia access control, data provenance in fog
+W10341	ex	EC4	OS audit-log attack provenance graphs
+W10343	ex	EC4	archaeology
+W10348	ex	EC3	big data frameworks for service composition, no record contribution
+W10355	ex	EC4	seed provenance forestry
+W10362	ex	EC4	isotope provenance
+W10363	ex	EC4	geology well logs
+W10365	ex	EC4	plant provenances
+W10369	ex	EC4	volcanology
+W10371	ex	EC1	IoT log preservation for forensics, no in-scope system
+W10375	unsure		process provenance of workload completion for fog trust
+W10377	ex	EC1	IoT authentication
+W10379	ex	EC1	social media data provenance
+W10380	ex	EC1	image provenance by device fingerprint
+W10385	ex	EC1	blockchain economics
+W10386	ex	EC4	geology
+W10389	ex	EC1	blockchain IoT wireless
+W10390	ex	EC1	blockchain data history, ledger state
+W10400	in		SciChain trustworthy provenance for HPC scientific applications
+W10406	unsure		dataflow inspection framework enabling provenance and debugging in Spark and Flink
+W10410	unsure		provenance support for reverse engineers, no abstract
+W10437	ex	EC1	RDF linked data security
+W10444	ex	EC4	geological basin modeling
+W10462	in		Maneage data lineage and provenance extraction for analysis pipelines
+W10465	unsure		provenance of smart contract executions and queries
+W10469	ex	EC1	binary program trace viewer, no in-scope system
+W10473	ex	EC1	blockchain data sharing security
+W10513	ex	EC4	APT detection on OS provenance graphs
+W10514	ex	EC1	IoT data provenance protocol
+W10516	ex	EC2	meta-ontology of model parameters, no run recorded
+W10519	ex	EC4	dendrochronology
+W10520	ex	EC4	palm oil origin
+W10525	unsure		usability of data provenance visualizations, abstract missing
+W10529	ex	EC1	selection bias in EHR statistics
+W10530	ex	EC1	media authenticity metadata
+W10531	ex	EC4	attack forensics over OS audit logs
+W10532	ex	EC1	health data provenance via blockchain, no run record
+W10534	unsure		provenance dashboard for software development processes, no abstract
+W10540	unsure		provenance knowledge graphs of software engineering processes, no abstract
+W10545	ex	EC4	archives history
+W10560	unsure		benchmark automation framework collecting provenance data of runs
+W10565	ex	EC1	social media data provenance
+W10567	ex	EC4	binary toolchain identification
+W10605	in		ProvIt provenance capture in Jupyter analytics
+W10607	ex	EC4	OS provenance graph threat hunting
+W10608	ex	EC4	sediment physics
+W10609	ex	EC4	archaeometry
+W10610	ex	EC1	data ownership provenance on blockchain
+W10616	ex	EC4	OS provenance graph threat hunting
+W10617	ex	EC4	marine sediments
+W10621	in		detailed provenance metadata from statistical analysis software runs
+W10626	ex	EC1	data fingerprints for power grid data
+W10627	ex	EC4	network security data provenance
+W10628	ex	EC5	review of simulation modeling
+W10631	ex	EC4	geology
+W10636	ex	EC4	seed provenance
+W10644	ex	EC4	RL training
+W10647	unsure		provenance tracking of smart contract executions with Datalog queries
+W10669	ex	EC4	forestry genetics
+W10691	ex	EC4	soil provenance
+W10718	ex	EC6	French, non-Brazilian venue
+W10744	ex	EC4	information flow tracking for program security
+W10748	ex	EC4	XRF archaeology
+W10773	ex	EC3	checkpoint storage runtime, no record contribution
+W10781	in		OPUS job control capturing IVOA provenance of job runs
+W10782	ex	EC1	DLT process automation, no provenance of runs
+W10790	ex	EC1	network packet provenance recovery
+W10791	ex	EC1	network packet provenance recovery
+W10803	ex	EC4	network attack provenance
+W10811	in		benchmarking provenance expressiveness on non-deterministic executions
+W10812	ex	EC4	pottery provenance
+W10813	ex	EC1	data profiling with database provenance
+W10814	in		provenance-integrated parameter selection in simulations
+W10817	ex	EC1	query result explanations via database provenance
+W10823	ex	EC4	marketing
+W10840	ex	EC1	Kubernetes Helm integrity protection
+W10843	in		SciChain blockchain provenance for HPC reproducibility (possible duplicate of W10400)
+W10845	ex	EC5	systematic review
+W10846	unsure		dataflow inspection framework for provenance and debugging (possible duplicate of W10406)
+W10850	ex	EC4	fission tracks
+W10858	ex	EC4	toxicology
+W10861	ex	EC2	DNN watermarking provenance verification
+W10870	ex	EC4	geology
+W10874	unsure		relating simulation studies by provenance, supporting information only
+W10885	ex	EC1	cosmic ray data services, no record contribution
+W10889	ex	EC4	geology
+W10894	ex	EC4	host OS provenance graph threat detection
+W10901	ex	EC4	supply chain goods traceability
+W10913	unsure		validity checking of provenance from software development processes, no abstract
+W10914	ex	EC4	binary code provenance
+W10915	ex	EC1	video provenance
+W10916	ex	EC1	video provenance
+W10929	in		BlockFlow provenance and traceability for scientific experiment execution
+W10932	ex	EC4	OS audit log attack investigation
+W10933	unsure		provenance-based process discovery over product development
+W10948	ex	EC4	vehicular interaction trust
+W10966	ex	EC3	federated learning with blockchain, no record contribution
+W10978	ex	EC1	blockchain consensus
+W10993	ex	EC4	dendrochronology
+W10996	unsure		evidence management and auditing of test execution evidence
+W11003	unsure		big data governance with lineage tracking and audit tasks
+W11005	ex	EC1	WSN packet provenance
+W11027	unsure		automated provenance collection for runtime models
+W11032	ex	EC1	blockchain healthcare data provenance
+W11035	ex	EC4	geology decision letter
+W11036	ex	EC1	smart contract language
+W11043	ex	EC4	OS provenance graph APT detection
+W11045	ex	EC4	chemistry
+W11046	ex	EC4	SGX enclave memory provenance
+W11048	ex	EC4	forestry
+W11049	ex	EC4	geology
+W11050	ex	EC4	planetary science
+W11051	ex	EC4	image forensics of attacks on AI
+W11061	ex	EC4	OS audit attack investigation
+W11074	ex	EC4	enterprise network behavior modeling
+W11096	ex	EC4	ice core geology
+W11101	ex	EC4	library catalog provenance
+W11106	ex	EC4	geology
+W11119	ex	EC5	blockchain IoT review
+W11123	ex	EC1	hardware compilation infrastructure, no record contribution
+W11125	ex	EC6	conference preface
+W11134	ex	EC4	supply chain goods
+W11135	ex	EC1	database lineage in columnar DBMS
+W11144	ex	EC1	relational database provenance
+W11148	ex	EC1	smart contract off-chain data trust
+W11154	ex	EC4	nuclear sample provenance
+W11156	ex	EC4	groundwater
+W11160	ex	EC1	blockchain consensus
+W11162	ex	EC4	OS provenance graph intrusion detection
+W11165	ex	EC4	OS attack provenance
+W11167	ex	EC1	web security
+W11184	in		ProvBench provenance capture for benchmark runs
+W11185	ex	EC4	archaeology
+W11186	ex	EC4	OS provenance intrusion detection
+W11189	ex	EC5	systematic review, risk assessment
+W11193	ex	EC4	archaeology
+W11194	unsure		replication report on reuse and execution of simulation experiments via provenance, no abstract
+W11196	ex	EC1	reproducible HPC software deployment, no execution record
+W11198	ex	EC4	OS audit-log provenance graphs
+W11201	ex	EC4	cloud VM attack provenance
+W11204	ex	EC4	geology review
+W11215	ex	EC3	secure FaaS model, no record contribution
+W11218	ex	EC4	OS audit-record threat analysis
+W11219	ex	EC4	fission tracks
+W11223	in		SmartProvenance event flow graphs of SmartApp executions
+W11224	ex	EC1	social media data provenance
+W11225	ex	EC1	video forensics
+W11239	ex	EC4	epidemiology
+W11240	ex	EC1	WSN packet provenance
+W11246	ex	EC1	farm data blockchain
+W11256	ex	EC2	nanopublications and digital objects, static metadata
+W11262	ex	EC4	art provenance
+W11263	ex	EC4	Industry 4.0
+W11264	ex	EC4	tree provenance
+W11265	ex	EC1	trade data sharing blockchain
+W11267	ex	EC1	IoT positioning provenance
+W11269	ex	EC1	RDF change history queries
+W11273	ex	EC1	IoT testbeds
+W11295	ex	EC1	IoV data blockchain
+W11297	ex	EC1	video provenance
+W11305	ex	EC1	Boolean database provenance
+W11306	ex	EC4	museum collections
+W11307	ex	EC4	museum collections
+W11319	ex	EC4	energy hardware
+W11321	in		provenance construction for research data produced on HPC
+W11324	ex	EC1	IoT data integrity DAG protocol
+W11334	ex	EC1	materials research strategy
+W11348	ex	EC3	AI-driven data governance, no run record
+W11349	ex	EC4	goods supply chain
+W11354	unsure		big data lineage collection for full-link anomaly detection
+W11355	ex	EC4	GLAM collections tracking
+W11368	ex	EC4	OS provenance graph attack detection
+W11378	ex	EC4	OS attack investigation
+W11385	ex	EC4	DNA barcode lineage tracking
+W11387	ex	EC4	art history
+W11392	unsure		blockchain and AI architecture for data provenance and accountability, model pipeline unclear
+W11393	ex	EC4	pharmaceutical goods supply chain
+W11394	ex	EC1	multi-cloud storage data provenance
+W11404	ex	EC4	OS provenance APT survey
+W11419	ex	EC4	OS provenance graph learning
+W11428	ex	EC1	network automation on DBMS
+W11429	ex	EC4	geology decision letter
+W11431	ex	EC4	geochemistry
+W11432	ex	EC1	database watermarking provenance
+W11433	ex	EC4	OS provenance graph APT detection
+W11436	ex	EC4	planetary seismology
+W11438	ex	EC4	coastal geology
+W11441	ex	EC3	knowledge distillation, no record
+W11447	ex	EC4	OS provenance graph intrusion detection
+W11453	unsure		cover crop simulation tool that captures provenance of simulation configurations and results
+W11465	ex	EC4	forestry
+W11471	ex	EC4	food supply chain
+W11475	in		science platform automatically capturing IVOA provenance of analysis jobs
+W11478	ex	EC3	federated learning biomedical analytics, no record
+W11487	ex	EC4	fruit recognition
+W11494	ex	EC4	geoforensics
+W11498	ex	EC4	OS audit threat hunting
+W11503	ex	EC4	ice temperature database
+W11509	ex	EC1	hardware fingerprinting data provenance
+W11528	ex	EC4	nuclear material provenance
+W11557	ex	EC1	IoV blockchain
+W11565	ex	EC4	OS provenance graph APT detection
+W11566	in		record of HPC computational experiments and software provenance for reproducibility
+W11597	ex	EC4	archaeology
+W11598	ex	EC4	taint-based program analysis of Node.js packages
+W11601	ex	EC1	geographic metadata for omics
+W11625	ex	EC4	dynamic taint analysis performance
+W11637	ex	EC4	manufacturing devices provenance blockchain
+W11638	in		provenance for chained geographic information services
+W11639	ex	EC1	smart parking fog system, provenance not about a run
+W11640	ex	EC4	OS provenance graph search
+W11641	in		provenance-oriented system for weather simulation ensembles
+W11666	ex	EC4	retraction notice
+W11667	ex	EC4	retraction notice
+W11668	ex	EC4	retraction notice
+W11669	ex	EC4	retraction notice
+W11670	ex	EC4	retraction notice
+W11671	ex	EC4	geology review
+W11672	ex	EC4	geology review
+W11675	ex	EC1	software supply chain runtime verification
+W11678	unsure		CI/CD pipeline telemetry anomaly detection with provenance
+W11688	ex	EC1	IoT DDoS packet traceback
+W11689	ex	EC1	SQL query lineage
+W11690	ex	EC5	SoK on OS audit provenance
+W11700	ex	EC4	population genetics
+W11707	ex	EC1	stateful infrastructure essay
+W11722	ex	EC4	clinical study design
+W11723	ex	EC4	OS provenance graph APT detection
+W11730	ex	EC4	OS provenance graph storage
+W11739	ex	EC3	NLP pipeline for clinical notes, no record contribution
+W11741	ex	EC1	network data traceability
+W11747	unsure		provenance collection and visualization for HPC monitoring, no abstract
+W11750	ex	EC4	ransomware OS logs and provenance graphs
+W11753	ex	EC1	code watermarking for provenance of generated code
+W11761	ex	EC1	virtual observatory data access, no record contribution
+W11763	ex	EC3	fact validation of ChatGPT answers, no record
+W11765	ex	EC4	power electronics
+W11769	unsure		role of provenance in reproducibility judgments of visualization analyses
+W11770	ex	EC4	beach debris
+W11781	ex	EC4	energy guarantees of origin
+W11792	ex	EC1	SPARQL query caching
+W11793	ex	EC4	OS audit provenance graph
+W11794	ex	EC4	OS provenance graph APT detection
+W11806	ex	EC4	OS persistence threat detection
+W11830	unsure		anomaly detection over provenance data, source of provenance unclear
+W11831	ex	EC4	geology
+W11834	ex	EC4	underwater sensor authentication
+W11843	ex	EC4	sediment microtextures
+W11849	ex	EC1	IoT data blockchain provenance
+W11850	ex	EC1	deepfake media provenance
+W11856	ex	EC1	blockchain big data privacy
+W11864	ex	EC4	IoT malware forensics
+W11869	ex	EC4	lunar samples
+W11871	ex	EC4	container attack provenance at OS level
+W11891	ex	EC4	OS provenance graph storage
+W11894	ex	EC1	data privacy blockchain provenance
+W11900	ex	EC4	OS log APT detection
+W11901	ex	EC2	container vulnerability platform with PBOM, static metadata
+W11902	ex	EC4	OS system provenance differential analysis
+W11910	ex	EC4	clonal lineage biology
+W11917	ex	EC4	geophysical mesh generation
+W11925	ex	EC4	protein networks
+W11932	ex	EC1	financial transaction data traceability
+W11943	unsure		time-travel debugging of stream processing executions
+W11953	ex	EC4	OS provenance graph APT detection
+W11954	ex	EC4	museum medals
+W11958	ex	EC4	archaeology
+W11966	ex	EC4	OS provenance graph alerts
+W11970	ex	EC4	binary compilation provenance
+W11978	ex	EC4	Active Directory attack provenance
+W11991	unsure		data lineage for regulatory compliance in banking
+W12005	ex	EC4	OS audit-log anomaly detection
+W12019	ex	EC1	image watermarking provenance
+W12020	ex	EC4	biology protocol
+W12029	ex	EC4	atmospheric science
+W12033	unsure		provenance-driven debloating of data in containers, captures runtime data access
+W12034	ex	EC1	access control key provenance in big data
+W12057	ex	EC4	OS provenance graph attack detection
+W12059	ex	EC4	OS provenance graph APT hunting
+W12071	unsure		neuroimaging article re-execution and reproduction assessment system
+W12073	ex	EC4	physics-informed forecasting
+W12083	ex	EC1	wireless network spatial provenance
+W12094	ex	EC4	OS provenance graph streaming detection
+W12097	ex	EC4	SDN APT provenance graph detection

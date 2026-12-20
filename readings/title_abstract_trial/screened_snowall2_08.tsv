@@ -1,0 +1,408 @@
+id	decision	criterion	reason
+SB08000	ex	EC5	literature review of change logging
+SB08001	ex	EC3	change tree analysis of process logs, logs as input
+SB08002	ex	EC3	change mining framework over event logs as input
+SB08003	ex	EC3	change mining from event logs, no record contribution
+SB08004	ex	EC2	FAIR Data Point static metadata publication
+SB08005	ex	EC1	radiomics trust commentary
+SB08006	unsure		traceability principle for accountability, records of system operation
+SB08007	ex	EC1	trust theory in healthcare AI
+SB08008	ex	EC1	data spaces title only
+SB08009	ex	EC1	laboratory page title only
+SB08010	ex	EC1	data portal title only
+SB08011	ex	EC2	LOINC code system
+SB08012	ex	EC1	WHO ethics guidance
+SB08013	ex	EC1	personal data categories vocabulary
+SB08014	ex	EC1	digital twins in pharma manufacturing
+SB08015	ex	EC1	ML spectroscopy application
+SB08016	ex	EC1	brain-computer interface data privacy
+SB08017	unsure		reproducible federated learning framework, no abstract
+SB08018	ex	EC1	regional health data space
+SB08019	ex	EC1	content attribution to creators, not run record
+SB08020	ex	EC2	radiotherapy AI model card
+SB08021	ex	EC1	agentic AI dairy mini-review
+SB08022	unsure		decision traceability and pipeline governance for AI platforms
+SB08023	ex	EC1	AI in sterile compounding overview
+SB08024	ex	EC1	model-driven healthcare ML pipelines, no record
+SB08025	ex	EC1	Kubernetes availability title only
+SB08026	unsure		artifact traceability in DevOps pipelines, no abstract
+SB08027	ex	EC3	agent supervision of ML workflows, no record contribution
+SB08028	ex	EC1	SolarWinds attack case
+SB08029	ex	EC1	GitHub Actions usage study
+SB08030	ex	EC1	controllers title only
+SB08031	ex	EC1	k3d repository
+SB08032	ex	EC1	SLSA supply chain framework
+SB08033	ex	EC1	Jenkins X product
+SB08034	ex	EC1	Tekton repository
+SB08035	ex	EC1	vendor page
+SB08036	ex	EC1	Kyverno policy tool
+SB08037	ex	EC1	Kubernetes data pipeline operations, no record
+SB08038	ex	EC1	SCORED title only
+SB08039	ex	EC1	release automation Kubernetes
+SB08040	ex	EC1	Kubebuilder operator title only
+SB08041	ex	EC1	data science workflow optimization title only
+SB08042	ex	EC1	Kubernetes API extension title only
+SB08043	ex	EC1	REANA on Kubernetes, no record in title
+SB08044	ex	EC1	VLSI supply chain attacks
+SB08045	ex	EC1	zero trust network security
+SB08046	ex	EC1	LLM optimization overview title only
+SB08047	ex	EC1	shift-left security CI/CD synthesis
+SB08048	ex	EC1	IoT workflow resource allocation
+SB08049	ex	EC1	inverse RL alignment artifacts
+SB08050	ex	EC1	HCS image data management workflows
+SB08051	ex	EC1	bioimage analysis framework OMERO
+SB08052	ex	EC2	imaging metadata model
+SB08053	ex	EC2	metadata annotation tool images
+SB08054	ex	EC2	static metadata guidelines images
+SB08055	ex	EC1	uploader toolkit for images
+SB08056	unsure		traceable health data preparation pipeline specification
+SB08057	ex	EC1	AI biotechnology editorial
+SB08058	ex	EC2	FAIR principles for AI models
+SB08059	ex	EC2	FAIR principles for AI models
+SB08060	ex	EC1	explainability ethics in medical AI
+SB08061	ex	EC1	heart failure AI project title
+SB08062	ex	EC1	digital signature service
+SB08063	ex	EC1	title only study
+SB08064	ex	EC1	atmosphere model configuration
+SB08065	ex	EC1	canonical climate workflow modules, no record
+SB08066	ex	EC1	dust module of climate model
+SB08067	ex	EC1	climate digital twin development
+SB08068	ex	EC1	weather model documentation
+SB08069	ex	EC2	FDO attributes and registries
+SB08070	ex	EC2	FDO PID profiles
+SB08071	ex	EC2	FDO machine actionability
+SB08072	ex	EC1	dataframe systems scalability
+SB08073	ex	EC5	systematic review of statistics in AI auditing
+SB08074	ex	EC1	glaucoma deep learning study
+SB08075	ex	EC1	AI in research commentary
+SB08076	ex	EC1	eScience teamflows vision
+SB08077	ex	EC1	retinal foundation model
+SB08078	ex	EC1	data-centric AI overview
+SB08079	ex	EC1	data-centric AI principles
+SB08080	ex	EC2	FAIR data assets packaging
+SB08081	unsure		ML experiment management, no abstract
+SB08082	ex	EC1	challenge competition platform
+SB08083	unsure		experiment tracking platform, no abstract
+SB08084	unsure		ML management system with artifact traceability and reproducibility
+SB08085	ex	EC1	Galaxy platform update
+SB08086	ex	EC2	FAIR research data hub
+SB08087	ex	EC2	workflow registry project
+SB08088	ex	EC2	research context specification metadata
+SB08089	unsure		OPMW-PROV workflow provenance ontology, no abstract
+SB08090	ex	EC6	symposium proceedings editorial
+SB08091	ex	EC1	biofilm materials discovery
+SB08092	ex	EC2	FAIR for research software
+SB08093	ex	EC1	feature importance fusion
+SB08094	ex	EC1	Bayesian ML title only
+SB08095	ex	EC1	explainability library
+SB08096	ex	EC1	feature importance fusion
+SB08097	ex	EC1	ML knowledge discovery platform
+SB08098	ex	EC1	ridge regularization essay
+SB08099	ex	EC1	fairness algorithms toolbox, no run record
+SB08100	ex	EC1	deep learning workshop
+SB08101	ex	EC1	perceptron theory
+SB08102	ex	EC1	shear strength ML prediction
+SB08103	ex	EC1	bioacoustic segmentation software
+SB08104	ex	EC1	overfitting in QSAR
+SB08105	ex	EC1	database engine
+SB08106	ex	EC1	stream recovery snapshots, fault tolerance
+SB08107	ex	EC5	survey of stream adaptation
+SB08108	unsure		live forward provenance for streaming queries
+SB08109	ex	EC1	checkpointing title only
+SB08110	ex	EC1	stream runtime fault tolerance
+SB08111	ex	EC1	healthcare compliance RAG chatbot
+SB08112	ex	EC1	geomechanical simulation
+SB08113	ex	EC1	reproducible package builds, not workflow runs
+SB08114	ex	EC1	rock salt modelling
+SB08115	ex	EC1	source archiving for deployment
+SB08116	ex	EC1	simulation platform description
+SB08117	ex	EC1	ocean modelling practices
+SB08118	ex	EC1	THM numerical study
+SB08119	ex	EC5	HPC containerization survey
+SB08120	ex	EC5	HPC containers survey
+SB08121	ex	EC1	software environment reproducibility with Guix
+SB08122	ex	EC1	radionuclide migration simulation framework
+SB08123	ex	EC1	simulation Python interface
+SB08124	ex	EC1	supercomputer architecture
+SB08125	ex	EC1	borehole heat exchanger simulation
+SB08126	ex	EC1	coupled simulation codes
+SB08127	unsure		reproducibility taxonomy with Sciunit execution capture
+SB08128	ex	EC1	history matching uncertainty study
+SB08129	unsure		AiiDA workflow engine with data provenance emphasis
+SB08130	ex	EC1	Dockerfile writing rules
+SB08131	ex	EC5	systematic review reproducibility debt
+SB08132	ex	EC1	reproducible builds title only
+SB08133	ex	EC1	issue tracker entry
+SB08134	ex	EC1	file comparison tool
+SB08135	ex	EC1	pull request entry
+SB08136	ex	EC1	issue tracker entry
+SB08137	ex	EC1	Guix channel repository
+SB08138	ex	EC1	bootstrap build
+SB08139	ex	EC1	transport simulation on GPUs
+SB08140	ex	EC1	container images title only
+SB08141	ex	EC1	clay rock characterization
+SB08142	ex	EC1	simulation Python package
+SB08143	ex	EC1	earth system model reproducibility, no record shown
+SB08144	ex	EC1	task framework for supercomputers, no provenance
+SB08145	ex	EC1	geoscience digitalisation editorial
+SB08146	ex	EC1	Guix container environments for workflows
+SB08147	ex	EC1	trust in automated reasoning reviewability
+SB08148	ex	EC4	music culture content analysis
+SB08149	ex	EC1	snack branding interviews
+SB08150	ex	EC1	blockchain formative assessment
+SB08151	ex	EC1	tokamak labeled dataset
+SB08152	ex	EC1	quantum development toolchain
+SB08153	ex	EC2	quantum experiment reporting guidelines
+SB08154	ex	EC1	quantum cloud vision
+SB08155	ex	EC1	quantum iteration vision
+SB08156	ex	EC5	quantum error mitigation review
+SB08157	ex	EC5	quantum platforms review
+SB08158	ex	EC5	quantum architecture SLR
+SB08159	ex	EC5	quantum compiling review
+SB08160	unsure		experiment tracking in quantum software runs
+SB08161	ex	EC1	EU data regulation
+SB08162	ex	EC1	EU data regulation evolution
+SB08163	ex	EC1	federated EO processing, no record
+SB08164	ex	EC1	streamflow forecasting workflow, no record
+SB08165	ex	EC1	openEO federated platform
+SB08166	ex	EC1	remote sensing reproducibility discussion
+SB08167	ex	EC1	flood mapping algorithm
+SB08168	ex	EC1	open source GIS editorial
+SB08169	ex	EC1	openEO API harmonisation
+SB08170	ex	EC2	EO dataset metadata essay
+SB08171	ex	EC5	forest remote sensing review
+SB08172	ex	EC1	blockchain supply chain economics
+SB08173	ex	EC1	engine fault diagnosis
+SB08174	ex	EC1	synthetic defect dataset
+SB08175	ex	EC1	blockchain aircraft maintenance
+SB08176	ex	EC1	blockchain quality inspection retail
+SB08177	ex	EC1	NFT aviation component lifecycle
+SB08178	ex	EC1	aircraft health monitoring blockchain
+SB08179	ex	EC1	aircraft maintenance records
+SB08180	ex	EC1	blockchain aircraft maintenance transactions
+SB08181	ex	EC1	UAV parts traceability blockchain
+SB08182	ex	EC5	blockchain supply chain review of reviews
+SB08183	ex	EC1	MRO safety oversight
+SB08184	ex	EC5	AI blockchain aerospace review
+SB08185	ex	EC1	fatigue reliability analysis
+SB08186	ex	EC1	aircraft maintenance record blockchain
+SB08187	ex	EC1	blockchain MRO interviews
+SB08188	ex	EC5	Industry 4.0 supply chain mapping
+SB08189	ex	EC1	aircraft parts traceability blockchain
+SB08190	ex	EC1	blockchain in aviation overview
+SB08191	ex	EC1	Hyperledger performance study
+SB08192	ex	EC5	blockchain aerospace survey
+SB08193	ex	EC1	maintenance scheduling optimization
+SB08194	ex	EC1	cold chain emissions tracking
+SB08195	ex	EC5	AI blockchain aerospace survey
+SB08196	ex	EC5	blade defect detection review
+SB08197	ex	EC1	maintenance accident analysis
+SB08198	ex	EC1	life-limited parts traceability
+SB08199	ex	EC1	collaboration title only
+SB08200	ex	EC5	protein language model review
+SB08201	ex	EC1	peptide ML benchmark
+SB08202	ex	EC1	protein variant benchmark
+SB08203	ex	EC2	enzyme engineering database
+SB08204	ex	EC1	binding affinity data leakage
+SB08205	ex	EC1	AutoML protein library
+SB08206	ex	EC1	protein ML best practices
+SB08207	ex	EC1	protein model pooling method
+SB08208	ex	EC5	geometric deep learning perspective
+SB08209	ex	EC1	protein design framework
+SB08210	ex	EC1	ML classifier reproducibility in biology
+SB08211	ex	EC1	data splitting package
+SB08212	ex	EC5	protein LLM survey
+SB08213	ex	EC1	protein language model perspective
+SB08214	ex	EC1	protein model size comparison
+SB08215	ex	EC2	protein knowledgebase
+SB08216	ex	EC2	benchmark data repositories
+SB08217	ex	EC1	protein function annotation
+SB08218	ex	EC1	structure prediction protocol
+SB08219	ex	EC1	protein variant prediction
+SB08220	ex	EC1	data leakage guidelines in biological ML
+SB08221	ex	EC1	pretraining data leakage in protein models
+SB08222	ex	EC2	peptide sequence database
+SB08223	ex	EC1	peptide predictor AutoML study
+SB08224	ex	EC1	ML reproducibility perspective, no run record
+SB08225	ex	EC1	FAIR notebooks for simulations
+SB08226	ex	EC1	antimicrobial peptide models
+SB08227	ex	EC1	AlphaFold 3 model
+SB08228	ex	EC1	protein interaction data leakage
+SB08229	ex	EC1	explainable protein property models
+SB08230	ex	EC1	sequence data splitting method
+SB08231	ex	EC1	protein model transfer learning analysis
+SB08232	ex	EC5	reproducibility survey for HPC
+SB08233	ex	EC1	MSA construction pipeline
+SB08234	ex	EC1	protein ML data platform
+SB08235	ex	EC1	LLMs for protein design perspective
+SB08236	ex	EC5	ML protein engineering perspective
+SB08237	ex	EC1	tokenization for biological sequences
+SB08238	ex	EC1	AlphaFold prediction evaluation
+SB08239	ex	EC1	biomedical LLM benchmark
+SB08240	ex	EC1	sequence clustering benchmark
+SB08241	ex	EC2	enzymatic data exchange format
+SB08242	ex	EC5	explainable AI bioinformatics overview
+SB08243	ex	EC1	annotation bias removal tool
+SB08244	ex	EC1	molecule generation model
+SB08245	ex	EC1	peptide benchmark bias
+SB08246	ex	EC1	feature engineering platform
+SB08247	ex	EC1	sequence clustering method
+SB08248	ex	EC1	protein fitness benchmark
+SB08249	ex	EC1	metabarcoding clustering thresholds
+SB08250	ex	EC1	benchmark split algorithms
+SB08251	ex	EC1	secondary structure evaluation
+SB08252	ex	EC1	protein generative models
+SB08253	ex	EC1	uncertainty in ML discovery
+SB08254	ex	EC1	low-N protein engineering
+SB08255	ex	EC2	portable ML package metadata and benchmarking
+SB08256	ex	EC1	truncated title, ML accuracy factors
+SB08257	ex	EC1	protein dataset benchmarks
+SB08258	ex	EC1	protein fitness benchmarks
+SB08259	unsure		ML platforms reproducibility evaluation, no abstract
+SB08260	ex	EC1	protein model layer representation
+SB08261	ex	EC1	AI risk scoring from incident database
+SB08262	ex	EC1	fiscal cash management report
+SB08263	ex	EC1	literature AI tool comparison
+SB08264	ex	EC1	CNN image classification
+SB08265	ex	EC2	AI risk repository taxonomy
+SB08266	ex	EC1	NLP of traceability in papers
+SB08267	ex	EC1	pharmacy AI ethics survey
+SB08268	ex	EC1	algorithm auditing overview, no run record
+SB08269	ex	EC1	GDPR right to explanation
+SB08270	ex	EC5	explainable AI emergency medicine overview
+SB08271	ex	EC1	OCT segmentation ground truth
+SB08272	ex	EC1	SME ethical AI toolkits
+SB08273	ex	EC1	AI governance research agenda
+SB08274	ex	EC5	healthcare IoT survey
+SB08275	ex	EC5	XAI taxonomies review
+SB08276	ex	EC1	algorithmic audit ecosystem scan
+SB08277	ex	EC1	ESG AI auditing interviews
+SB08278	ex	EC1	AI ethics practitioner interviews
+SB08279	ex	EC5	explainable AI review
+SB08280	ex	EC1	user-driven algorithm auditing, no run record
+SB08281	ex	EC5	algorithm audit literature review
+SB08282	ex	EC1	ethical AI governance essay
+SB08283	ex	EC1	institute title only
+SB08284	ex	EC1	government department title only
+SB08285	ex	EC1	trustworthy AI innovation perspective
+SB08286	unsure		audit-as-code policy gate, no abstract
+SB08287	ex	EC1	OECD policy announcement
+SB08288	ex	EC2	model reference report
+SB08289	ex	EC2	model card
+SB08290	ex	EC1	adversarial threat landscape report
+SB08291	ex	EC1	policy declaration
+SB08292	ex	EC1	policy reporting framework
+SB08293	ex	EC1	government memorandum
+SB08294	ex	EC1	explainability trust metric, title only
+SB08295	ex	EC1	team title only
+SB08296	ex	EC1	UNESCO recommendation
+SB08297	ex	EC1	FDA principles
+SB08298	ex	EC1	policy engine report
+SB08299	ex	EC1	explanation guidance
+SB08300	ex	EC1	XAI evaluation measures
+SB08301	in		signed evidence records and replay of DVC pipelines
+SB08302	ex	EC1	AI accountability ecosystem framework, no run record
+SB08303	ex	EC3	label-free drift monitoring, no run record model
+SB08304	ex	EC3	proxy monitoring of delayed labels
+SB08305	ex	EC1	verification benchmark protocols
+SB08306	ex	EC1	SLSA specification
+SB08307	ex	EC1	JSON canonicalization spec
+SB08308	ex	EC3	agentic microscopy architecture, no record contribution
+SB08309	ex	EC1	quantum DevOps framework
+SB08310	ex	EC5	quantum compilation survey
+SB08311	ex	EC1	quantum code smells study
+SB08312	ex	EC1	quantum benchmark circuits
+SB08313	ex	EC1	quantum reliability testing
+SB08314	ex	EC1	quantum compilation divergence study
+SB08315	ex	EC5	quantum compiler testing survey
+SB08316	ex	EC1	variant calling pipeline performance
+SB08317	ex	EC1	genomic data sharing API
+SB08318	ex	EC1	mtDNA variant pipeline
+SB08319	ex	EC2	workflow sharing platform catalogue
+SB08320	ex	EC1	sequencing tool package
+SB08321	ex	EC1	variant calling pipeline accuracy comparison
+SB08322	ex	EC1	pipeline release demo
+SB08323	ex	EC1	mtDNA diagnostic yield
+SB08324	ex	EC1	RLAIF training
+SB08325	ex	EC1	instruction data generation
+SB08326	ex	EC1	dialogue faithfulness
+SB08327	ex	EC1	NLP library
+SB08328	ex	EC1	multilingual embeddings
+SB08329	unsure		compliance evidence collection from CI/CD pipeline runs
+SB08330	ex	EC5	AI data governance finance review
+SB08331	ex	EC1	cybersecurity governance survey
+SB08332	unsure		column-level data lineage for payment data pipelines
+SB08333	ex	EC1	financial data architecture case title only
+SB08334	ex	EC1	financial regulation data access
+SB08335	ex	EC1	enrichment analysis mistakes
+SB08336	ex	EC2	omics results container class
+SB08337	ex	EC1	enrichment tool title only
+SB08338	ex	EC1	pathway enrichment primer
+SB08339	ex	EC1	enrichment analysis tips
+SB08340	ex	EC1	enrichment analysis standards
+SB08341	ex	EC1	enrichment R package
+SB08342	ex	EC1	human-centered AI framework
+SB08343	ex	EC1	foundation model risks
+SB08344	ex	EC1	Python C++ bindings
+SB08345	ex	EC1	YAML analysis toolset for physics
+SB08346	ex	EC4	electron thermalization physics
+SB08347	ex	EC4	electron collision physics
+SB08348	ex	EC4	optical apparatus physics
+SB08349	ex	EC4	electron phonon physics
+SB08350	ex	EC4	spin dynamics physics
+SB08351	ex	EC4	magnetization dynamics physics
+SB08352	ex	EC4	XFEL scattering physics
+SB08353	ex	EC4	phonon coupling physics
+SB08354	ex	EC4	electron dynamics model physics
+SB08355	ex	EC4	laser melting simulation
+SB08356	ex	EC2	materials research data platform
+SB08357	ex	EC4	electron phonon coupling physics
+SB08358	ex	EC4	spin transfer physics
+SB08359	ex	EC4	antiferromagnetic order physics
+SB08360	ex	EC4	spin dynamics physics
+SB08361	ex	EC4	gold band occupation physics
+SB08362	ex	EC4	magnetic transport physics
+SB08363	ex	EC4	two-temperature model physics
+SB08364	ex	EC1	HDF5 viewer software
+SB08365	ex	EC1	HDF5 C++ interface
+SB08366	ex	EC4	electron transport physics
+SB08367	ex	EC1	cultural heritage knowledge graphs
+SB08368	ex	EC1	document annotation platform
+SB08369	ex	EC5	document binarization review
+SB08370	unsure		PROV-O provenance tracking across data processing projects
+SB08371	ex	EC1	table recognition benchmark
+SB08372	ex	EC5	knowledge graph uncertainty survey
+SB08373	ex	EC1	hybrid intelligence humanities
+SB08374	ex	EC5	handwriting recognition survey
+SB08375	ex	EC1	document segmentation software
+SB08376	ex	EC1	LLM knowledge extraction
+SB08377	ex	EC1	image segmentation model
+SB08378	ex	EC1	table structure recognition
+SB08379	ex	EC5	historical NER survey
+SB08380	ex	EC1	war history knowledge graph
+SB08381	ex	EC2	humanities ontologies
+SB08382	ex	EC1	trustworthy knowledge graphs title only
+SB08383	ex	EC1	cultural heritage linked data
+SB08384	ex	EC1	document recognition framework
+SB08385	unsure		accountable knowledge graph construction pipelines, AI Act
+SB08386	ex	EC1	hybrid intelligence agenda
+SB08387	ex	EC1	Kubeflow MLOps architecture, no record
+SB08388	ex	EC1	data analytics integration demo
+SB08389	ex	EC5	preprocessing survey
+SB08390	ex	EC5	imputation experimental survey
+SB08391	ex	EC1	AI factory title only
+SB08392	unsure		federated ML system with monitoring infrastructure side contribution
+SB08393	ex	EC1	spatio-temporal ensemble selection
+SB08394	ex	EC1	model serving CI platform
+SB08395	ex	EC1	concurrent tree algorithm
+SB08396	ex	EC6	user simulation tutorial
+SB08397	ex	EC1	user search simulation
+SB08398	ex	EC1	user simulation essay
+SB08399	ex	EC6	workshop overview
+SB08400	ex	EC1	user simulation framework
+SB08401	ex	EC1	user simulation for agents evaluation
+SB08402	ex	EC1	user simulation toolkit
+SB08403	ex	EC1	user simulation framework
+SB08404	ex	EC1	IR reproducibility measures
+SB08405	ex	EC5	user simulation review
+SB08406	ex	EC1	follow-up question simulation title only

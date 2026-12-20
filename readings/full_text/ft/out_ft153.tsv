@@ -1,0 +1,25 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+C02101	ex	EC6	no full text; fetch failed: https://doi.org/10.1016/j.websem.2021.100676																															
+C02217	in		Borderline: lab workflow orchestrator records actions with parameters echoed into per-session HDF5	2021	Advanced Materials Interfaces	journal	other	solution	workflow	capture|tool	calls|parallel|effect	names_only	capture_library	own_schema	HELAO|FastAPI|OPC-UA|KaDI4Mat	several	files	none	none	none	reproducibility	post_hoc	none	no	case_study	one parallel active-learning electrochemistry session across 2 instruments, one HDF5 record	yes	0.5	0.5	0.5	0.5	1	Intro (provenance tracking among five functions); Framework section (actions echo parameters and metadata, orchestrator adds metadata, HDF5 per session uploaded to KaDI4Mat); Demonstration (parallel active learning); data on figshare, code on GitHub helao-dev	Provenance is one component of an orchestration framework; record model not formalized. Version read: Wiley open copy (Caltech repository, 2022 issue). Borderline
+C02244	in		EVI ontology: PROV extension for computation evidence graphs	2021	bioRxiv	preprint	SW	solution	workflow	model|store_query	calls|lineage|accountability	versions	capture_library	prov_o	FAIRSCAPE|PROV|Stardog|ARK	single	triple_store	rules_on_demand|recursive_query	none	none	reproducibility|audit	post_hoc	none	no	case_study	one deployment: 15 months of NICU time-series analysis, 80 algorithms, 5,957 subjects, evidence graph of 17,996 nodes	yes	1	1	0.5	0.5	1	Abstract; Methods (EVI classes extend PROV, defeasible support and challenge relations); Results (FAIRSCAPE microservices generate graphs as side effects, Stardog quad store, PATH query and transitive supportedBy inference, ARK identifiers); Information sharing (OWL on GitHub/Zenodo, graph in Dataverse)	bioRxiv preprint v. 28 May 2021; a published version may exist (possible EC7). Authors name extension to instruments and reagents as future work.
+C02252	ex	EC3	Dialogue over BDI execution traces; trace is formal input to explanation protocol, no record model, capture or storage	2021	Autonomous Agents and Multi-Agent Systems	journal																												
+C02436	ex	EC6	no full text; fetch failed: https://www.sciencedirect.com/science/article/pii/S1877050921007274/pdf																															
+C02450	ex	EC6	no full text; fetch failed: https://doi.org/10.59350/fv9nt-06h22																															
+C02536	ex	EC6	no full text; fetch failed: https://doi.org/10.1109/ai4i51902.2021.00031																															
+C02628	ex	EC6	no full text; fetch failed: https://doi.org/10.1109/tii.2020.3009985																															
+C02721	ex	EC6	no full text; fetch failed: https://doi.org/10.1007/978-3-030-80960-7_18																															
+C02722	ex	EC1	Synthetic document dataset generator; provenance links documents to triples, not a system run	2021	International Workshop on the Semantic Web	workshop																												
+C02777	ex	EC6	no full text; fetch failed: https://doi.org/10.1109/iaeac50856.2021.9390682																															
+C02791	ex	EC3	MLOps life-cycle practices for RL in O-RAN; no run record model or capture	2021	IEEE Access	journal																												
+C02855	ex	EC1	Blockchain integrity of sensor data from pharma production lines; no computational system run recorded	2021	Big Data Research	journal																												
+C02977	ex	EC6	no full text; fetch failed: https://doi.org/10.1007/978-3-030-80960-7_4																															
+C03010	ex	EC3	Authorization and policy framework bounding MAS behaviour; no run record, capture or storage	2021	Journal of Ambient Intelligence and Smart Environments	journal																												
+C03088	ex	EC6	no full text; fetch failed: https://doi.org/10.1007/s43681-021-00100-0																															
+C03101	ex	EC6	no title in record; no full text	2022																														
+C03105	ex	EC6	no title in record; no full text	2022																														
+C03107	ex	EC6	no title in record; no full text	2022																														
+C03122	ex	EC6	no title in record; no full text	2022																														
+C03171	ex	EC6	no full text; fetch failed: https://doi.org/10.1109/ccsb58128.2022.00015																															
+C03177	ex	EC6	no full text; fetch failed: https://www.semanticscholar.org/paper/f95de8161fc375d2371d4a63f55f34e0354ef13d																															
+C03183	ex	EC6	no full text; fetch failed: https://kclpure.kcl.ac.uk/portal/files/166020608/BarakatEtAl_1_.pdf																															
+C03203	ex	EC3	Formal actual-causality and responsibility notions for Dec-POMDPs; no record model, capture or storage	2022	AAAI/ACM Conference on AI, Ethics, and Society	conference																												

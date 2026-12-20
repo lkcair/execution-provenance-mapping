@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+W09098	ex	EC1	web service for melting calculations, no run record contribution
+W09102	unsure		title suggests traceable AI pipeline, no abstract
+W09105	ex	EC1	smartphone strabismus measurement tool
+W09106	ex	EC5	systematic review of digital twins in logistics
+W09107	ex	EC1	dynamic cutoff for interatomic potentials
+W09111	ex	EC1	no abstract, data warehouse engineering title
+W09128	ex	EC5	review of social media analytics in cancer
+W09129	ex	EC1	no abstract, governance coordination title not a run record
+W09131	ex	EC1	no abstract, generic SDLC title
+W09132	ex	EC1	code release to reproduce paper figures
+W09137	ex	EC1	soil dataset deposit, no execution record study
+W09142	ex	EC1	numerical solutions dataset for arterial flow
+W09143	ex	EC1	no abstract, dataflow operators title not a record
+W09159	ex	EC1	monograph on quantum machine learning
+W09160	ex	EC1	reproducibility materials for geospatial AI study
+W09163	ex	EC1	PM2.5 prediction with data source chain
+W09166	ex	EC1	no abstract, dendrochronology classification title
+W09167	ex	EC4	adhesive species identification by spectroscopy
+W09172	ex	EC1	neural network expressivity bounds
+W09175	ex	EC1	spectrochemical analysis of mummy residues
+W09176	ex	EC1	no abstract, BIM voice progress capture
+W09177	ex	EC1	no abstract, photonic inference hardware
+W09183	ex	EC1	no abstract, SQL tuning book
+W09187	ex	EC1	semantic trust architecture, no recorded run
+W09191	ex	EC1	theoretical system stability framework
+W09192	ex	EC1	conceptual essay on human evolution
+W09195	ex	EC1	no abstract, tunnel settlement surrogate
+W09198	ex	EC1	water quality code and data repository
+W09199	ex	EC1	synthetic process safety prediction dataset
+W09200	unsure		research object principles for re-executable audited pipelines
+W09205	ex	EC1	no abstract, post-deployment validity title not a record
+W09208	ex	EC1	static governance graph of effect paths
+W09209	ex	EC1	book on AI biosecurity governance
+W09211	ex	EC1	no abstract, quantum features for activity prediction
+W09217	ex	EC1	no abstract, database cardinality statistics
+W09224	ex	EC1	esoteric programming paradigm essay
+W09225	ex	EC1	esoteric programming paradigm essay
+W09226	ex	EC1	no abstract, AI authorship detection governance
+W09227	ex	EC1	AI adoption in media industry
+W09231	ex	EC1	cyber intelligence education analysis
+W09232	ex	EC1	string theory phase model mathematics
+W09233	ex	EC1	synthetic stroke dataset documentation
+W09236	ex	EC1	cosmology decision kernel update
+W09239	ex	EC1	Aho-Corasick missing data recovery
+W09241	ex	EC1	synthetic dataset for variable modeling
+W09245	ex	EC1	review of a journal data set
+W09248	unsure		LLM pipeline with provenance-aware evidence objects
+W09250	ex	EC1	surgical scene graph question answering
+W09252	ex	EC1	knowledge canon for news intelligence
+W09253	ex	EC1	no abstract, creep damage ML submission letter
+W09258	ex	EC1	language model benchmark on edge devices
+W09261	ex	EC1	supplementary notebooks for inverse problems
+W09262	ex	EC1	supplementary notebooks for inverse problems
+W09270	ex	EC1	supplementary data on AIGC animation
+W09271	ex	EC1	docking data for drug repurposing
+W09280	ex	EC1	precipitation analysis scripts
+W09281	ex	EC1	precipitation analysis scripts
+W09284	ex	EC1	replication code for copula generator
+W09288	ex	EC1	survey on AI pull request review
+W09291	ex	EC1	aortic flow supporting data
+W09293	ex	EC1	reservoir decision regret supporting data
+W09312	ex	EC5	survey of deepfake forensics
+W09314	ex	EC1	chat-native software development study
+W09318	ex	EC1	glacial lake water level dataset
+W09322	ex	EC1	phylogenetic network mathematics
+W09328	ex	EC1	synthetic benchmark for splice junction tool
+W09336	ex	EC1	applicability boundary coverage method
+W09342	ex	EC1	pharmacology computational dataset
+W09345	ex	EC1	no abstract, synthetic weather generator
+W09350	ex	EC1	no abstract, astronomy retrieval ranking
+W09351	ex	EC1	metadata to RDF workflow blueprint
+W09361	ex	EC1	tap water coffee acidity atlas
+W09363	ex	EC1	LIBS coffee origin classification
+W09367	ex	EC1	parliamentary activity dataset
+W09372	ex	EC1	transcriptome response prediction
+W09376	ex	EC1	benchmark of transposable element software
+W09383	ex	EC4	source rock geochemistry
+W09390	ex	EC1	agent-based simulation visualization toolkit archive
+W09393	ex	EC1	quantum circuit repair prototype
+W09397	ex	EC1	star analysis reproducibility package
+W09398	ex	EC5	review of wireless test automation
+W09399	ex	EC1	no abstract, visual question answering comparison
+W09402	ex	EC1	metadata extraction from papers with RAG
+W09403	ex	EC4	no abstract, APT technique sequence modeling
+W09405	ex	EC3	memory poisoning security white paper
+W09406	unsure		experiment workflow engine with metadata logging
+W09409	ex	EC1	language and body measurement
+W09410	ex	EC1	podcast on AI attribution of authorship
+W09412	ex	EC1	replication package on developer productivity
+W09414	ex	EC1	physics simulation software release
+W09416	ex	EC1	intellectual property dispute essay
+W09418	ex	EC1	dossier on copyright office correspondence
+W09419	ex	EC1	bibliometric study of AI misconduct governance
+W09422	ex	EC1	risk taxonomy for mental health design
+W09432	ex	EC1	predicting trials from paper content
+W09434	ex	EC1	conceptual paper on RAG for libraries
+W09436	ex	EC1	marine ODE engine software release
+W09437	ex	EC1	essay on provenance stripping by Alexa
+W09438	ex	EC1	philosophical proof essay
+W09439	ex	EC6	workshop report on GeoAI risks
+W09441	ex	EC1	book on deepfake forensics
+W09442	ex	EC1	neural identity layers of models
+W09444	ex	EC1	appraisal of generative AI in medical education
+W09446	ex	EC1	logprob access for model identity verification
+W09447	ex	EC1	web archive of an academic site
+W09449	ex	EC1	essay on AI writing in teaching
+W09450	ex	EC1	no abstract, economics of synthetic output
+W09453	ex	EC1	Earth science data space node
+W09456	ex	EC1	no abstract, ethics of AI code migration
+W09465	ex	EC1	generative AI trust erosion position paper
+W09467	ex	EC1	3D models of coin hoard
+W09469	ex	EC1	theoretical learning ecosystem formula
+W09475	ex	EC1	audit of Hugging Face artifact availability
+W09477	ex	EC1	LLM extraction of mineral records
+W09482	ex	EC1	clinical surveillance review
+W09484	ex	EC1	essay on AI strategy
+W09485	ex	EC1	essay on typing and AI
+W09486	ex	EC1	soil monitoring database infrastructure
+W09491	ex	EC1	sky survey data products
+W09494	unsure		title mentions open-log evidence of autonomous activity, no abstract
+W09497	ex	EC1	mathematics research archive
+W09498	ex	EC1	parchment DNA analysis
+W09501	ex	EC1	no abstract, healthcare AI governance
+W09503	ex	EC1	reproducibility files for CMA-ES
+W09508	ex	EC1	essay on AI manuscript drafting failures
+W09510	ex	EC1	measurement of off-arXiv preprints
+W09516	ex	EC1	assessment theory for AI delegation
+W09518	ex	EC1	no abstract, consulting playbook
+W09520	ex	EC1	intellectual property notice repository
+W09524	unsure		framework to link papers, code and workflows for reproducibility
+W09530	unsure		self-healing MLOps pipeline monitoring, record role unclear
+W09532	ex	EC5	bibliometric review of AI in Indian knowledge
+W09537	ex	EC1	control plane position essay, no run record
+W09540	ex	EC1	generative heritage ethics essay
+W09541	ex	EC1	intellectual property protection notice
+W09545	ex	EC1	editorial on research misconduct
+W09548	ex	EC1	mathematical model of correlated AI errors
+W09550	ex	EC5	narrative review of synthetic data
+W09553	unsure		analysis transcript records and transition types in workflows
+W09555	ex	EC1	opinion on LLM use in metabolomics
+W09557	ex	EC1	capability containment theorem for governance
+W09560	ex	EC5	review of quantum machine learning
+W09561	ex	EC1	flaky test prediction from vocabulary
+W09565	ex	EC1	subsurface modeling workflow, no run record
+W09566	ex	EC1	reinforcement learning curriculum theory
+W09569	ex	EC1	formal mathematics release checkpoint
+W09572	ex	EC1	policy presentation on AI risk
+W09579	ex	EC1	compression-based classification method
+W09581	ex	EC1	LLM abstract screening comparison
+W09582	ex	EC1	monograph on quantum genomics
+W09595	ex	EC1	monograph on topological deep learning
+W09600	ex	EC1	monograph on policy analytics
+W09601	ex	EC1	monograph on topological quantum AI
+W09604	ex	EC1	hidden state topology in language models
+W09609	ex	EC1	ladder dynamics physics-style study
+W09613	ex	EC1	humanities archive synthesis
+W09615	ex	EC1	oracle bone collation thesis
+W09618	ex	EC1	surgical AI validation scoring letter
+W09619	unsure		no abstract, title on execution evidence of AI and software systems
+W09634	ex	EC1	quantum key distribution analysis
+W09639	unsure		blockchain provenance frameworks for shared data, run scope unclear
+W09650	ex	EC1	no abstract, tunnel engineering method
+W09653	ex	EC5	evidence-mapping review of agricultural video
+W09654	ex	EC4	no abstract, attack investigation provenance of OS
+W09657	ex	EC4	bladder cancer evolution commentary
+W09661	ex	EC4	multi-agent reinforcement learning algorithm
+W09662	ex	EC1	polymer degradation spectral deep learning
+W09665	ex	EC1	trained model checkpoints for mooring tension
+W09666	ex	EC1	learning rate theory for training
+W09668	ex	EC1	AI-status narratives and training effects
+W09670	ex	EC4	no abstract, UAV trajectory planning
+W09671	ex	EC1	cancer genomics analysis repository
+W09682	unsure		audit trail and provenance for AI defense models, conceptual
+W09688	ex	EC1	no abstract, cardiovascular deep learning blockchain
+W09691	ex	EC1	numerical zeta zero screening
+W09693	ex	EC1	book on automated decision authority
+W09695	ex	EC1	privacy-aware data collaboration overview
+W09700	unsure		clinical decision support with audit metadata generation as side part
+W09703	unsure		no abstract, blockchain trusted AI workflow orchestration
+W09711	ex	EC1	no abstract, IoT data validation methodology
+W09721	ex	EC1	retrieval augmented forecasting model
+W09723	ex	EC1	network traffic forecasting model
+W09726	ex	EC1	reproducibility package for policy data audit
+W09730	ex	EC1	no abstract, drug repurposing data
+W09733	ex	EC1	disaster response simulation registration
+W09736	ex	EC1	phishing classifier benchmark
+W09739	ex	EC1	sensor firmware prototype
+W09741	ex	EC1	firmware verification notebook
+W09746	ex	EC1	theorem proof synthesis search
+W09748	ex	EC1	behavior cloning theory
+W09749	ex	EC1	blood-brain barrier prediction
+W09750	ex	EC1	deep learning entropy theory
+W09752	ex	EC1	workflow efficiency framework for AR repair
+W09753	ex	EC1	no abstract, underwater object detection
+W09754	ex	EC1	replication package for environment finance study
+W09755	ex	EC1	adversarial attack on driving models
+W09758	ex	EC1	abstract theory of digital authenticity
+W09760	ex	EC1	linting results for Gherkin files
+W09761	ex	EC1	sampling spectral norm balls
+W09763	ex	EC1	input corpus of on-chain pool events
+W09764	ex	EC1	traditional medicine web platform
+W09766	ex	EC1	no abstract, readiness systems model
+W09767	ex	EC1	quantum generative model theory
+W09768	ex	EC1	protein question answering RAG
+W09769	ex	EC1	geological archive retrieval pipeline
+W09778	ex	EC1	vegetation analysis code archive
+W09782	ex	EC1	chemistry client package release notes
+W09784	ex	EC1	LLM extraction for disease models
+W09786	ex	EC1	seismicity prediction features
+W09787	ex	EC1	no abstract, simulation uncertainty
+W09788	ex	EC1	no abstract, database query plans
+W09790	ex	EC1	UAV sensor digital twin
+W09792	ex	EC1	HR talent management tool
+W09796	ex	EC1	financial clearinghouse kernel
+W09798	ex	EC1	cosmology release notes
+W09800	ex	EC1	cosmology release notes
+W09801	ex	EC1	cosmology release notes
+W09802	ex	EC1	imaging screen dataset
+W09804	ex	EC1	synthetic spine registry data
+W09808	ex	EC1	XML ingest validation, no run record contribution
+W09811	ex	EC1	library session on AI priming
+W09814	ex	EC1	meta-learning inference method
+W09819	ex	EC1	HMM marker sets
+W09820	ex	EC1	vegetation analysis code release
+W09824	ex	EC1	vehicular misbehavior graph dataset
+W09825	unsure		records of agent operations and receiver assessments, software release
+W09827	ex	EC1	no abstract, blockchain AI verification analysis
+W09829	ex	EC1	quantum channel verification artifact
+W09830	ex	EC1	no abstract, research integrity model
+W09833	unsure		claim-level record system for LLM-assisted research
+W09834	ex	EC1	public health communication governance framework
+W09836	ex	EC1	guardrail source list with IP notice
+W09839	ex	EC1	synthetic urban dataset
+W09840	ex	EC1	urban cooling planning scenario
+W09842	ex	EC1	bibliometric data preparation tool
+W09852	ex	EC2	persistent identifiers for instruments white paper
+W09854	ex	EC1	crater detection model
+W09863	ex	EC1	image origin feature vulnerability study
+W09868	ex	EC2	plant functional group database
+W09869	ex	EC1	no abstract, water forecasting platform
+W09872	ex	EC1	policy contract compiler release
+W09874	ex	EC1	speech language model
+W09886	ex	EC1	no abstract, well lifecycle management
+W09887	ex	EC1	weather track catalogue
+W09888	ex	EC1	no abstract, bio-digital governance
+W09892	ex	EC1	purpose enforcement essay on model misuse
+W09893	ex	EC1	AI security threat essay
+W09894	ex	EC1	model identity evidence framework
+W09898	ex	EC1	no abstract, tool interfaces for calibration
+W09909	ex	EC1	viewpoint on AI and mathematics
+W09913	ex	EC1	thermodynamic state function theory
+W09914	ex	EC1	toxicity prediction reproducibility package
+W09915	ex	EC1	affective stimulus framework
+W09917	ex	EC1	biodiversity occurrence bias
+W09920	ex	EC1	essay on corpus framing in AI research
+W09921	ex	EC5	systematic map of autonomous research systems
+W09926	ex	EC1	neural network identity formation
+W09929	ex	EC1	model identity for zero-knowledge ML
+W09930	ex	EC1	no abstract, LLM financial analysis stickiness
+W09931	ex	EC1	no abstract, geospatial software architecture
+W09932	ex	EC1	repository governance document analysis
+W09935	unsure		coding-agent verification verdicts checked against session records
+W09938	ex	EC1	medical digital twin position paper
+W09944	ex	EC5	conceptual review of research dissemination
+W09946	ex	EC1	time series pretraining
+W09950	ex	EC1	no abstract, wood sculpture conservation
+W09952	unsure		NWP data workflow with explicit provenance mention
+W09958	ex	EC1	no abstract, dictionary entry on workflow
+W09959	ex	EC1	material model workflow software
+W09964	ex	EC1	theological narrative essay
+W09967	ex	EC1	theological essay
+W09969	ex	EC1	theological essay
+W09970	ex	EC1	theological essay
+W09972	ex	EC1	theological essay
+W09974	ex	EC1	reasoning and formation essay
+W09979	ex	EC1	gravity metaphysics essay
+W09981	ex	EC1	essay on evidence standards for AI
+W09989	ex	EC1	no abstract, explainable AI for health records
+W09990	ex	EC2	bandgap dataset
+W09995	unsure		no abstract, yProv4DV title suggests provenance tool
+W10001	unsure		federated intrusion detection with audit ledger of model updates
+W10005	unsure		pre-registered ledger of quantum job manifests
+W10014	ex	EC1	defensive patent publication
+W10015	ex	EC1	Yoruba text corpus
+W10022	ex	EC1	epistemic state protocol, not a computational run
+W10023	ex	EC1	probabilistic language verification in Coq
+W10025	ex	EC1	book on civilization handcrafting
+W10028	ex	EC1	volume on nanotechnology and AI governance
+W10029	ex	EC1	volume on neural measurement calibration
+W10030	ex	EC4	no abstract, judicial executions history
+W10031	ex	EC4	no abstract, judicial executions history
+W10032	ex	EC1	no abstract, book conclusions chapter
+W10033	ex	EC1	no abstract, book chapter on notebooks
+W10034	ex	EC1	no abstract, book chapter on notebooks
+W10035	ex	EC1	no abstract, book chapter on notebooks
+W10036	ex	EC1	no abstract, chapter on code versioning
+W10037	ex	EC4	no abstract, judicial executions history
+W10038	ex	EC6	workshop front matter, no abstract
+W10039	ex	EC6	no abstract, workshop front matter
+W10040	ex	EC4	no abstract, judicial executions history
+W10041	ex	EC4	no abstract, judicial executions history
+W10042	ex	EC1	no abstract, survival analysis package
+W10043	ex	EC6	no title or abstract content, copyright notice
+W10044	ex	EC6	no title or abstract content, copyright notice
+W10045	ex	EC6	front cover, no content
+W10046	ex	EC6	title page, no content
+W10047	ex	EC1	no abstract, data envelopment toolbox
+W10051	ex	EC1	no abstract, NUMA hardware characterization
+W10052	ex	EC1	no abstract, computer vision notebooks
+W10053	ex	EC1	polyp classification comparison
+W10054	ex	EC1	no abstract, chemistry teaching textbook
+W10056	ex	EC1	thermal radiation neural model
+W10057	ex	EC1	beta-VAE disentanglement thesis
+W10058	ex	EC1	statistics web application
+W10059	ex	EC1	formal safety concept for driving
+W10060	ex	EC1	game AI competition description
+W10061	ex	EC1	bilingual dictionary induction
+W10062	ex	EC1	wave equation numerical method
+W10063	ex	EC1	hybrid objective for parameter estimation
+W10064	ex	EC1	parallel flow simulation framework
+W10065	ex	EC1	seed image segmentation plugin
+W10066	ex	EC1	no abstract, hyperparameter identification method
+W10067	ex	EC1	facility placement heuristic
+W10068	ex	EC6	book review, no abstract
+W10069	ex	EC1	texture synthesis loss
+W10070	ex	EC1	trace checking for distributed system interaction models
+W10071	ex	EC1	no abstract, MPI reduction error analysis
+W10072	ex	EC1	manifold learning for physics data
+W10073	ex	EC1	image anomaly detection
+W10075	ex	EC6	no abstract, abbreviations list
+W10076	ex	EC1	epidemiology data platform abstract
+W10077	ex	EC1	polarization force field model
+W10078	ex	EC6	no abstract, acknowledgments page
+W10079	ex	EC6	no abstract, acknowledgments page
+W10080	ex	EC1	label smoothing for calibration
+W10084	ex	EC1	algebraic neural network stability
+W10086	ex	EC1	CNN hyperparameter tuning, no run record
+W10087	ex	EC3	business process event logs only as input to next activity prediction
+W10088	ex	EC1	adversarial robustness of recommenders
+W10089	ex	EC1	title on hyperparameters, no run record, no abstract
+W10091	ex	EC1	neuromorphic vision filters
+W10094	ex	EC1	data provenance of genetic resource legal status, no run record
+W10095	ex	EC4	radar object tracking
+W10096	ex	EC1	set covering optimization theory
+W10097	ex	EC1	physics model analysis
+W10098	ex	EC1	R package for archaeological phases, no abstract
+W10099	ex	EC1	adversarial perturbation analysis
+W10100	ex	EC1	statistical software review, no abstract
+W10101	ex	EC1	teaching with Jupyter notebooks, no run record
+W10104	ex	EC4	capital punishment appendix, other sense of execution
+W10105	ex	EC4	capital punishment appendix, other sense of execution
+W10106	ex	EC4	lynchings and legal executions inventory
+W10111	ex	EC1	nuclear physics calculation method
+W10112	ex	EC1	wide CNN scaling theory
+W10113	ex	EC1	asynchronous iterative solver convergence
+W10114	ex	EC1	tomography algorithm
+W10115	ex	EC6	author index
+W10116	ex	EC6	author index
+W10117	ex	EC1	auto-grading notebooks, title shows no run record
+W10118	unsure		debugging of big data analytics, possible lineage use, no abstract
+W10119	ex	EC1	hyperparameter tuning for segmentation
+W10120	ex	EC1	genetic algorithm CNN hyperparameter tuning
+W10121	ex	EC4	reinforcement learning for glucose control
+W10122	ex	EC1	R package for meta-analysis, no abstract
+W10123	ex	EC1	Julia communication benchmark
+W10124	ex	EC1	coded computing for stragglers
+W10125	ex	EC1	title on code sharing, no sign of run record
+W10126	ex	EC6	bibliography
+W10127	ex	EC4	blockchain agri-food product traceability
+W10128	ex	EC1	neural process model
+W10130	ex	EC1	parabolic equation mathematics
+W10131	ex	EC1	clinical AI workshop and survey
+W10132	ex	EC1	domain adaptation bound
+W10133	ex	EC1	complex-valued classifier estimator
+W10134	ex	EC1	glioma segmentation network
+W10135	ex	EC6	workshop listing without abstract
+W10136	ex	EC1	CNN hardware accelerator
+W10137	ex	EC4	microscopy cell tracking
+W10138	ex	EC4	reinforcement learning for insulin dosing
+W10139	ex	EC4	book chapter on executions
+W10140	ex	EC4	book chapter on capital punishment
+W10142	ex	EC1	teaching with Jupyter notebooks
+W10143	ex	EC4	radio astronomy closure traces
+W10144	ex	EC1	book chapter on Spring Cloud Data Flow, no abstract
+W10145	ex	EC1	clustering in R tutorial chapter
+W10147	ex	EC1	R package for material data, no abstract
+W10149	ex	EC1	code duplication in notebooks, no run record
+W10150	ex	EC1	notebook collection for robotics courses
+W10151	ex	EC1	ECG classification network
+W10153	ex	EC1	neural decoder for convolutional codes
+W10154	ex	EC4	history of public executions
+W10156	ex	EC1	compositional generalization model
+W10157	ex	EC4	book conclusion on executions
+W10158	ex	EC4	book conclusion, no abstract
+W10160	ex	EC1	smart contract fuzzer
+W10161	ex	EC4	history of executions
+W10162	ex	EC1	container seccomp profiling, no run record
+W10163	ex	EC1	HPC containers for simulations
+W10164	ex	EC4	epidemic simulation
+W10165	ex	EC6	table of contents

@@ -1,0 +1,1104 @@
+C00244	ex	EC1	human accountability pressure study, no recorded run
+C00612	ex	EC1	ethics/ontology of a digital persona, no run record
+C00848	ex	EC4	organization theory, agentic in another sense
+C00897	ex	EC1	situational awareness over knowledge graphs, no execution record
+C01241	ex	EC4	multi-agent learning game dataset of language use
+C01284	ex	EC1	public acceptance of accountable AI agents, survey
+C01575	ex	EC4	research methodology essay
+C01699	ex	EC4	coaching and mentoring, agentic in another sense
+C02190	ex	EC1	human-AI interaction study
+C02570	ex	EC4	MARL microgrid control
+C02627	ex	EC1	ontology for game team verification, no run record
+C02669	ex	EC1	planning for proactive assistance
+C02914	ex	EC4	causal discovery in RL
+C03519	ex	EC4	teacher agency
+C03630	ex	EC4	human-AI coordination RL
+C03885	ex	EC4	power-seeking theory of RL agents
+C04171	ex	EC1	transparency design tool, no run record
+C04172	ex	EC1	chatbot artwork
+C04410	ex	EC3	risk reasoning over behavioural records of agents, records only input
+C04483	ex	EC1	agents perform root cause analysis of supply chains, not of their own runs
+C04821	ex	EC1	harms of agentic algorithmic systems, no record
+C04880	ex	EC1	interoperability of MAS knowledge, no execution record
+C04976	ex	EC4	scene graph memory for embodied agents
+C05048	unsure		observability of systems including AI agents; record of agent runs unclear
+C05141	ex	EC4	belief inference in human teams
+C05362	ex	EC1	logic of evaluations of noisy agents
+C05488	ex	EC1	attitudes toward AI roles
+C05490	unsure		work notes record agent state during task execution; may be an execution record
+C05697	ex	EC1	agents used for digital forensics of other systems
+C06048	ex	EC1	reproducibility benchmark for agents reproducing papers, not of agent runs
+C06172	ex	EC1	storage for agent communication, no execution record
+C06306	ex	EC3	telemetry as input to productivity agents
+C06339	ex	EC4	event grounding in multimodal data
+C06405	ex	EC1	human-agent coevolution theory
+C06410	ex	EC4	instruction following in embodied tasks
+C06421	ex	EC4	RL for agriculture
+C06457	ex	EC1	biomedical QA agent
+C06459	ex	EC1	knowledge graph construction widget
+C06704	ex	EC1	co-creative interaction study
+C06734	unsure		paradata preserved for accountability of AI agents; archival record of agent operation
+C07077	ex	EC6	product overview of an agent builder
+C07471	unsure		blockchain monitoring of agentic pipelines for integrity of actions
+C07554	ex	EC1	education multi-agent system, no record
+C07628	ex	EC6	tutorial
+C07676	ex	EC1	agentic RAG for security analysis of other systems
+C07680	ex	EC3	cross-framework experience reused as agent memory, no record contribution
+C07701	unsure		runtime verification of agent behaviour; may record and check runs
+C07705	ex	EC6	slide deck
+C07707	ex	EC1	agentic AI in the audit profession, no run record
+C07708	ex	EC1	organizational theory
+C07715	ex	EC1	risk memory in heritage digital twins
+C07716	unsure		agentic financial crime compliance system; audit trail of decisions possible
+C07717	ex	EC1	knowledge graph construction
+C07719	ex	EC1	oilfield optimization deployment
+C07722	unsure		governance-constrained agentic service systems; audit of agent decisions possible
+C07726	ex	EC1	agents monitor financial infrastructure, not their own runs
+C07734	ex	EC1	predictive maintenance
+C07741	ex	EC5	review
+C07743	ex	EC1	e-commerce agent framework
+C07751	ex	EC1	bug reproduction by agents
+C07752	ex	EC1	agents diagnose HVAC faults
+C07754	ex	EC1	search optimization
+C07767	ex	EC1	agentic RAG reasoning
+C07769	ex	EC1	empirical study of agent refactorings in code, not of runs
+C07788	ex	EC4	knowledge graph construction by MARL
+C07790	ex	EC1	text-to-SPARQL
+C07813	ex	EC1	knowledge graph completion
+C07824	unsure		cross-domain AI agent ontology; may model agent execution
+C07827	ex	EC1	agents for data governance of insurance data
+C07830	unsure		deployment and monitoring of agentic microservices
+C07851	ex	EC1	agents review documents
+C07894	ex	EC1	observability of financial APIs, no agent runs
+C07896	ex	EC1	agents perform SRE on cloud telemetry
+C07899	ex	EC1	agents audit citations
+C07915	unsure		transparent multi-agent runtime with governance; may record evidence and runs
+C07925	ex	EC1	clinical interview analysis
+C07926	ex	EC1	narrative generation
+C07973	ex	EC4	program traces of code, not agent runs
+C07985	unsure		enterprise agent infrastructure; may include monitoring of agent execution
+C07991	ex	EC1	physics agent
+C08028	ex	EC1	agent benchmark of research tasks, not of records
+C08034	unsure		automated auditing of agents' privacy compliance at runtime
+C08037	ex	EC1	image generation audit loop
+C08065	ex	EC1	climate data science agent
+C08108	ex	EC1	decision intelligence platform
+C08128	ex	EC4	belief update for drones
+C08170	unsure		agent identity binding for traceable accountability of agent actions
+C08187	ex	EC4	carbon footprint traceability
+C08210	ex	EC1	speculative agent ontology essay
+C08219	ex	EC1	health digital twins
+C08221	ex	EC1	agent-web interaction framework
+C08249	ex	EC1	carbon accounting by agents
+C08253	ex	EC1	health causal analysis
+C08296	ex	EC1	image forgery detection
+C08309	unsure		architecture claiming auditability of agentic AI; record of runs possible
+C08348	ex	EC1	medical diagnosis agents
+C08357	ex	EC1	teaching agent
+C08371	in		continuous runtime verification and forensic accountability of autonomous AI behaviour
+C08399	in		auditability axioms and recording of agent behaviour in multi-agent systems
+C08407	ex	EC1	legal analysis of AI Act reach
+C08412	ex	EC1	aging knowledge platform
+C08435	ex	EC1	digital twin assistant
+C08483	ex	EC1	reproducible evaluation sandbox for deep research quality
+C08490	ex	EC1	legal accountability essay
+C08492	ex	EC1	agents monitor ML infrastructure
+C08506	unsure		runtime policy enforcement for agentic systems; audit logs possible
+C08507	ex	EC1	human-AI delegation theory
+C08513	ex	EC1	agents audit welfare algorithms
+C08528	in		root-cause dataset, taxonomy, and benchmark of failures in agentic workflows
+C08568	ex	EC3	dialogue traces as input to human models
+C08595	ex	EC1	education assessment
+C08624	ex	EC1	KG RAG training
+C08650	ex	EC1	education platform
+C08651	ex	EC1	theoretical hazard disclosure
+C08660	ex	EC1	education governance
+C08662	ex	EC1	semantic layer for agent decisions, no run record
+C08663	unsure		after-action review tool to revisit and analyze agent behaviour in an episode
+C08667	ex	EC1	RAG training for diagnosis
+C08672	ex	EC1	theoretical disclosure
+C08701	in		observability and evaluation framework for enterprise AI agents
+C08702	unsure		accountability of AI agents via a DSL; may record actions
+C08738	ex	EC3	monitoring as control protocol evaluation, no record contribution
+C08786	ex	EC1	supply chain risk analysis
+C08794	ex	EC1	eye gaze signal
+C08807	ex	EC1	bias recognition game theory
+C08834	ex	EC1	FinOps agent
+C08835	ex	EC1	financial KG construction
+C08853	ex	EC1	design dialogues
+C08859	ex	EC1	design framework
+C08869	unsure		accountable AI agents via data contracts; record format possible
+C08880	ex	EC1	failure stack framework without run records
+C08884	ex	EC1	diabetes agent
+C08898	ex	EC1	agentic analytics
+C08901	ex	EC1	opinion on privacy engineering, no record model
+C08905	ex	EC1	escalation channels
+C08917	ex	EC1	security trends essay
+C08929	ex	EC1	agent analyzes CI/CD pipelines, not its own runs
+C08962	ex	EC5	systematic review
+C08963	ex	EC1	governance essay
+C08964	unsure		policy-as-code agentic procure-to-pay with audit readiness; audit trail possible
+C08968	ex	EC1	governance and law essay
+C08969	unsure		policy-as-code architecture for agents with compliance; audit logs possible
+C09015	ex	EC1	clinical text structuring
+C09032	ex	EC1	housing price prediction
+C09041	ex	EC1	OEE knowledge graph
+C09049	ex	EC1	human rights risk catalog
+C09055	ex	EC1	clinical collaboration theory
+C09070	ex	EC6	tutorial
+C09109	ex	EC4	regional studies
+C09146	ex	EC1	prior authorization automation
+C09154	ex	EC1	curriculum matching
+C09222	ex	EC1	software supply chain mapping
+C09258	ex	EC3	privacy leakage in reasoning traces, no record contribution
+C09369	unsure		decentralized protocol for agent identity and accountability; may record actions
+C09385	ex	EC1	agents verify code at runtime
+C09477	ex	EC1	knowledge graph interaction platform
+C09495	ex	EC1	crowdsourced misbehaviour cases, no record model
+C09505	ex	EC1	GUI agent benchmark
+C09562	ex	EC1	chemistry agents
+C09596	ex	EC4	neural OS simulation
+C09609	unsure		identity and governance of non-human actors including AI agents; audit trails possible
+C09632	ex	EC1	ontology access control
+C09654	ex	EC1	value conflict mapping
+C09655	ex	EC1	healthcare agent collaboration
+C09661	ex	EC1	building digital twins
+C09679	ex	EC1	instrument operation agents
+C09686	unsure		agentic code generation with observability; may instrument agent runs
+C09694	ex	EC1	AI agents for observability of other systems
+C09698	ex	EC1	research vision for manager agents
+C09701	ex	EC1	trading agents
+C09703	ex	EC1	classification with HITL
+C09711	ex	EC1	public sector oversight governance
+C09769	ex	EC1	tool retrieval
+C09774	ex	EC1	exploit generation
+C09779	ex	EC1	policy drift theory
+C09781	unsure		policy converted into runtime guardrails for agents; audit trail possible
+C09785	ex	EC1	position paper on collaboration
+C09787	ex	EC4	honeypot structured logging of attackers
+C09828	ex	EC1	catalysis
+C09863	ex	EC1	asset administration knowledge graph
+C09929	ex	EC1	agents assess reproducibility of papers
+C09937	ex	EC1	heritage conservation
+C09974	ex	EC1	test strategy generation
+C09981	unsure		runtime verification of agent financial operations; audit record possible
+C09983	ex	EC4	O-RAN control
+C09988	ex	EC4	embodied memory
+C09996	unsure		observable agentic systems engineering framework; may record agent cognition at run time
+C10009	unsure		proof-carrying agents on a lakehouse with data branching; run records possible
+C10044	ex	EC1	KGQA
+C10050	ex	EC1	agents audit cloud compliance
+C10080	ex	EC1	network security agents
+C10162	ex	EC1	spike sorting
+C10171	ex	EC1	RNA-seq analysis
+C10175	unsure		stateful monitoring and responsible deployment of agents
+C10197	ex	EC5	systematic review
+C10222	ex	EC1	knowledge graph data warehousing
+C10250	ex	EC1	teaching reform
+C10270	ex	EC2	catalog of agents, static annotations
+C10275	unsure		security framework for multi-agent systems; may include audit logging
+C10293	ex	EC1	telco AI OS
+C10336	ex	EC4	interruption detection
+C10346	ex	EC4	urban political ecology
+C10375	ex	EC1	synthetic data essay
+C10380	ex	EC4	visual synchrony
+C10400	ex	EC1	agents perform RCA of telecom alarms
+C10428	ex	EC1	self-healing financial platforms
+C10494	ex	EC4	embodied training
+C10500	ex	EC1	agents for audit work
+C10530	ex	EC4	IoT mechanism design
+C10571	ex	EC1	smart contracts in clinical trials
+C10600	ex	EC1	agent economies
+C10611	ex	EC1	position on accountability mechanisms, no record
+C10616	ex	EC1	web agent benchmark
+C10628	ex	EC1	agent shopping behaviour
+C10634	ex	EC1	citizen blame attribution
+C10637	ex	EC4	IS ontology theory
+C10651	ex	EC1	accountability essay
+C10672	ex	EC4	social ontology
+C10675	ex	EC4	audit of recommendation algorithms
+C10987	unsure		agentic system with auditability requirements under compliance mandates
+C10998	ex	EC1	contract-driven data engineering agents
+C11115	unsure		auditable access control for physical AI agents (poster)
+C11135	ex	EC1	video understanding
+C11137	ex	EC1	knowledge graph
+C11151	ex	EC1	attestation of sensor data inputs, not of runs
+C11157	ex	EC1	ontologies as agent context
+C11159	in		blockchain-anchored evidence of agent communication, oversight, and tool calls for audits
+C11167	unsure		runtime governance that gates and audits agent actions
+C11170	ex	EC1	KG development agent
+C11180	ex	EC5	survey
+C11188	ex	EC1	energy digital twin interface
+C11189	unsure		auditing protocol for dynamic tool synthesis in agents (title only)
+C11194	unsure		decoupled human-in-the-loop system for agentic workflows; approval records possible
+C11204	ex	EC1	IoMT intrusion detection
+C11208	unsure		federated observability architecture for agentic AI (title only)
+C11213	unsure		runtime governance reference architecture for production agents
+C11215	unsure		forensic artifacts left by AI agent browsers (title only)
+C11217	unsure		formal architecture for governed enterprise agents with accountability
+C11224	ex	EC1	health agents framework
+C11232	ex	EC1	banking governance model
+C11256	ex	EC1	worker preference survey
+C11265	ex	EC1	IoT intrusion detection
+C11310	ex	EC1	bioprocess optimization agents
+C11327	unsure		end-to-end visibility across AI agents and RPA; process records possible
+C11367	ex	EC1	ERP architecture
+C11372	ex	EC1	misalignment study without record contribution
+C11379	in		supervisory-evidence ontology for agentic AI under EU law
+C11382	ex	EC5	survey
+C11400	unsure		taxonomy of failure modes in agentic systems (title only)
+C11408	ex	EC1	physics agent
+C11410	unsure		trace-based assurance for agent orchestration (title only)
+C11412	unsure		trajectory-based safety audit of an agent; trajectories may be only input
+C11423	unsure		governance kernel for enterprise agents; audit records possible
+C11436	ex	EC1	graph RAG
+C11438	unsure		real-time monitoring and auditing system for AI agents (title only)
+C11444	ex	EC4	blockchain fund tracing
+C11445	ex	EC1	agents audit ML fairness
+C11447	in		traceable agent-based simulation workflows with declared inputs and archive checks
+C11457	ex	EC1	cancer KG
+C11468	unsure		accountability infrastructure capturing agent actions in tamper-evident chains
+C11469	unsure		accountability of agents in scientific computing infrastructure
+C11470	unsure		formal accountability chains for agent delegation
+C11471	unsure		evidence-based accountability for agents
+C11472	unsure		federated governance testbed for multi-principal agents
+C11474	ex	EC1	conceptual HR framework
+C11478	unsure		national agent identity layer for accountability
+C11520	ex	EC1	pre-deployment performance audit
+C11537	in		detection and response with observability of MCP agent activity
+C11551	unsure		agent execution governance survey and reference architecture (title only)
+C11554	unsure		evidence-driven runtime governance of agent actions
+C11556	in		pre-execution firewall and audit layer recording agent tool calls
+C11558	ex	EC1	agents repair data pipelines, not their own records
+C11571	ex	EC1	skill registry security scanning
+C11580	ex	EC1	governance controls note
+C11588	unsure		behavioural contracts with runtime enforcement; violation records possible
+C11590	unsure		auditable financial control layer for agent spending
+C11595	unsure		runtime verification layer for agent outputs with inspectable records
+C11603	ex	EC2	catalog dataset of agents
+C11611	ex	EC1	self-improvement evaluation
+C11625	ex	EC1	practitioner design guide
+C11637	ex	EC1	fabrication defence hooks
+C11638	unsure		benchmark of governance continuity under runtime failures; may score execution records
+C11650	ex	EC1	agent payments infrastructure
+C11664	ex	EC1	constitutional governance of agent economies
+C11672	ex	EC3	guardrail over trajectories, no record contribution
+C11688	unsure		interface for observing long-running agents; may capture runs
+C11690	in		runtime evidence standard for auditable agent governance
+C11691	ex	EC1	ethics framework
+C11693	ex	EC1	parallel rollouts aggregation
+C11694	ex	EC5	survey
+C11701	ex	EC1	organizational accountability essay
+C11702	ex	EC1	legal essay
+C11705	ex	EC1	philosophy chapter
+C11706	ex	EC1	management theory
+C11709	ex	EC1	interview dataset
+C11715	ex	EC1	perspective
+C11718	ex	EC1	chapter on governance in education
+C11720	ex	EC1	meta-science essay
+C11726	ex	EC5	survey
+C11731	ex	EC1	compliance enforcement for organizations' data
+C11732	ex	EC1	clinical KG
+C11733	ex	EC1	agents perform cloud RCA
+C11741	ex	EC1	battery monitoring
+C11743	ex	EC1	financial system resilience agents
+C11751	ex	EC1	air pollution
+C11752	ex	EC1	recruiting workflows
+C11753	ex	EC1	patient monitoring
+C11760	ex	EC1	procurement
+C11763	ex	EC1	clinical decision support
+C11764	unsure		agent lifecycle governance in healthcare; registry and audit records possible
+C11767	ex	EC1	analysis of business-process implementations
+C11772	ex	EC1	marketing
+C11774	ex	EC1	private equity workflows
+C11780	unsure		agentic AI ontology; may model execution
+C11800	ex	EC5	approaches and challenges review
+C11805	ex	EC1	cyber defense agents
+C11808	ex	EC1	agents manage forensic evidence of other systems
+C11809	unsure		auditable agentic digital twin management; agent action records possible
+C11810	unsure		explainable and auditable agentic O-RAN; agent action records possible
+C11811	ex	EC1	BIM clash review
+C11816	unsure		reproducible human-in-the-loop agent for environmental health analyses; run records possible
+C11823	ex	EC1	urban DSM reconstruction
+C11824	ex	EC1	fuzzy cognitive maps
+C11828	unsure		characterization of coding-agent traces at production scale (title only)
+C11830	ex	EC1	fraud detection benchmark
+C11831	unsure		auditable and verifiable environment for agent commerce
+C11832	unsure		reference configuration model for governed agentic systems; configuration identity of runs
+C11833	ex	EC1	context management
+C11834	ex	EC1	data product optimization
+C11838	ex	EC6	workshop
+C11841	ex	EC1	agents operate data pipelines
+C11857	ex	EC1	registry analysis RAG
+C11858	ex	EC1	hardware design agents
+C11859	unsure		observability-driven evolution of coding-agent harnesses; trajectories may be only input
+C11861	ex	EC1	medical reasoning
+C11869	ex	EC1	literacy essay
+C11875	ex	EC1	ads ranking
+C11879	unsure		auditing agent network traffic as a record of agent actions
+C11880	ex	EC1	agents triage alerts of e-commerce systems
+C11881	unsure		agentic ontology of work with execution and assurance layers
+C11884	ex	EC1	image generation
+C11885	unsure		deterministic and auditable agentic radio control (title only)
+C11887	ex	EC1	explanations with KGs
+C11888	unsure		process evidence of AI agents in the software lifecycle
+C11894	ex	EC1	agents perform industrial RCA
+C11897	ex	EC1	ransomware detection
+C11908	ex	EC1	thesis on KG access
+C11915	ex	EC1	accessibility auditing by agents
+C11917	unsure		TEE-enabled auditing by agentic witnesses (title only)
+C11918	ex	EC1	risk taxonomy for governance
+C11924	ex	EC6	software release notes only
+C11925	ex	EC1	microscopy agent
+C11937	ex	EC1	rehabilitation dataset
+C11940	ex	EC1	knowledge bundle specification
+C11943	ex	EC3	agent memory as a graph, no run record
+C11948	in		causal ledger architecture for auditable agent actions (title)
+C11952	ex	EC1	security agent evaluation
+C11956	ex	EC1	memory benchmark
+C11963	ex	EC1	economic valuation of agents
+C11972	unsure		semantic profiler of long-horizon agent runs; failure and cost attribution over traces
+C11992	ex	EC1	reputation framework
+C12000	ex	EC6	workshop framework
+C12002	ex	EC4	base station deployment
+C12006	in		read-only audit protocol measuring what delegated agents did, on LibreChat records
+C12026	unsure		maturity model grading agent observability evidence
+C12050	unsure		audit artifact generation per task cycle in AI-augmented engineering
+C12070	ex	EC1	consciousness architecture
+C12072	ex	EC6	consultancy guide
+C12080	unsure		agent lifecycle governance with audit records possible
+C12093	ex	EC1	SOX structural analysis, no record
+C12096	ex	EC1	case study of agents in astronomy
+C12099	ex	EC6	educational module
+C12110	ex	EC5	evidence map
+C12111	ex	EC5	review
+C12120	ex	EC1	agents in forensic analysis of other systems
+C12125	ex	EC1	telecom operations report
+C12132	ex	EC1	newsroom workflows
+C12144	ex	EC6	column
+C12155	ex	EC5	standards and gaps review of agent identity
+C12193	unsure		governed auditable self-improving agents specification (short)
+C12220	ex	EC1	teaching
+C12242	unsure		AI agent ontology; may model execution
+C12252	ex	EC1	agents respond to cloud incidents
+C12254	ex	EC1	identity protocol
+C12256	ex	EC1	incident management suite
+C12264	ex	EC1	hemostasis guidance
+C12277	ex	EC6	talk
+C12297	unsure		local auditable architecture for specialized agents; run records possible
+C12298	ex	EC1	reproducibility helper for papers
+C12303	ex	EC1	tax filing
+C12309	ex	EC1	ontology generation
+C12312	ex	EC1	incident triage agents
+C12313	ex	EC1	KG generation
+C12317	ex	EC1	data governance of personal data
+C12320	ex	EC1	policy data agent
+C12322	ex	EC1	campus platform
+C12324	ex	EC1	firm strategy index
+C12336	in		auditable agent loop recording specification search in empirical economics
+C12344	ex	EC1	prompt engineering attacks
+C12345	ex	EC1	NTN control
+C12380	ex	EC1	ontology construction
+C12385	ex	EC1	health data portal for benchmarking
+C12398	ex	EC1	review essay
+C12402	ex	EC1	benchmark generation
+C12419	unsure		proof of adherence between calling agents; protocol-level record possible
+C12426	ex	EC3	failure mining for self-evolution, records only input
+C12446	unsure		accountable release loop for agentic application engineering (title only)
+C12454	ex	EC1	agents assess reproducibility of papers
+C12457	ex	EC1	agentic Kubernetes remediation
+C12466	ex	EC1	qualitative governance study
+C12487	ex	EC1	DevOps release agents
+C12493	ex	EC4	agentic RL training
+C12525	ex	EC1	trust ontology and simulation
+C12537	ex	EC4	robotics skills
+C12554	ex	EC1	classification framework of agent platforms
+C12571	ex	EC1	control evaluation attack selection
+C12591	unsure		audit of agent scaffolds in self-improvement (title only)
+C12604	unsure		auditable agentic diagnosis and reporting (title only)
+C12608	in		governance and traceability of agent decisions in financial services
+C12610	in		which records settle claims about agents under AI Act Article 12
+C12612	unsure		auditable closed-loop agents separating observations, decisions, and interventions
+C12629	unsure		auditing agents used by internal audit, evidence and accountability (title only)
+C12631	unsure		audit of an agent drug-discovery workflow; run record possible
+C12632	in		auditing and controlling agent actions in spreadsheets during execution
+C12640	ex	EC1	discovery claim criterion
+C12650	ex	EC1	risk evaluators in tutoring
+C12658	ex	EC1	leadership chapter
+C12661	ex	EC1	deep synthesis labeling
+C12667	ex	EC1	agents audit paper reproducibility
+C12689	ex	EC1	DevOps agents
+C12692	ex	EC1	routing of decisions to humans, no record
+C12726	ex	EC1	membership inference
+C12733	unsure		criminal liability and digital evidence of agent actions; evidence record discussed
+C12736	ex	EC1	fraud mitigation agents
+C12737	ex	EC1	SRE agents
+C12767	ex	EC1	policy enforcement agents
+C12768	ex	EC1	privacy compliance monitoring of websites
+C12782	ex	EC1	text-to-SPARQL
+C12808	in		audit-ready agent governance with tamper-evident hash-chain ledger
+C12838	ex	EC1	empirical study of an A2A network's content
+C12866	ex	EC1	skill supply-chain risk
+C12875	unsure		traceable agentic diagnosis system (title only)
+C12887	ex	EC1	organizational theory
+C12892	ex	EC4	bug-inducing commits
+C12894	unsure		validation of agentic systems over trajectories; trace records possible
+C12900	ex	EC1	EO crisis response
+C12902	ex	EC1	data warehouse with MCP
+C12920	ex	EC1	agents for observability of other systems
+C12932	ex	EC1	agent-native science language
+C12939	ex	EC1	agentic search
+C12944	unsure		incident reporting for AI agents; incident records of agent runs
+C12946	ex	EC1	teacher authoring tool
+C12956	unsure		evaluation of runtime action management specification conformance; action logging possible
+C12963	ex	EC1	benchmark design essay
+C12980	unsure		interpretability of agent tool use for diagnosis; may record tool-use traces
+C12987	ex	EC6	podcast episode
+C12993	ex	EC1	retrieval design
+C12996	ex	EC1	organizational knowledge essay
+C12999	ex	EC1	miscitation detection
+C13004	ex	EC1	biometric delegation binding
+C13032	ex	EC5	survey and taxonomy
+C13055	ex	EC1	semantic data fabric
+C13061	ex	EC1	conceptual design framework
+C13064	unsure		behavioural specification and runtime enforcement for agents; enforcement records possible
+C13073	ex	EC1	brain research agent
+C13106	unsure		platform bringing analytic rigour to agent analyses; analysis records possible
+C13113	ex	EC1	speculative series paper
+C13114	ex	EC1	speculative series paper
+C13115	ex	EC1	speculative series paper
+C13119	ex	EC1	sourcing scorecard
+C13138	ex	EC1	ethics framework
+C13140	in		verifiable tamper-evident global event timeline for agent commerce events
+C13142	ex	EC1	essay
+C13143	unsure		failure propagation in graph-agentic RAG with assurance; trace record possible
+C13159	unsure		calibration-aware observability for agentic pipelines
+C13174	ex	EC1	agents repair network experiments
+C13215	ex	EC1	privilege delegation
+C13227	ex	EC1	privilege allocation governance
+C13241	in		causal attribution for agentic decisions with a traceability specification
+C13249	ex	EC1	screening agents
+C13253	ex	EC3	causal attribution as injection guardrail, no record
+C13259	ex	EC1	RCA copilot for manufacturing
+C13260	ex	EC1	causal layer for SRE agents over other systems
+C13266	unsure		content-addressed authorization decisions for agent tool calls; evidence records
+C13267	in		signed evidence receipts for agent tool-call decisions
+C13269	unsure		runtime verification of agentic systems; conformance records possible
+C13286	unsure		accountability chain framework in AI pipelines with agent approvals
+C13293	ex	EC1	GDPR challenges essay
+C13296	unsure		trace-driven characterization of agentic system behaviour; traces may be only input
+C13302	ex	EC1	tort law essay
+C13309	unsure		schema-enforced reproducible agentic orchestration (title only)
+C13326	ex	EC1	lifelog retrieval
+C13336	ex	EC1	citation credit audit
+C13349	ex	EC4	VQA RL
+C13366	unsure		trace-aware agent evaluation with runtime coverage; trace record possible
+C13372	ex	EC1	attack taxonomy
+C13374	ex	EC1	risk certification theory
+C13378	ex	EC1	task generation
+C13393	in		forensic design requirements so that AI-driven security operations log reasoning, not only outcomes
+C13405	in		gateway emitting signed records binding policy, session, and tool-call evidence
+C13407	ex	EC5	survey
+C13410	ex	EC1	governance framework from organizational theory
+C13436	unsure		verifiable agent experience and outcome evidence across workflows; run evidence possible
+C13443	unsure		signed records of agent decisions with latent-state attestation
+C13447	ex	EC1	enterprise architecture
+C13484	ex	EC4	cooperation RL
+C13500	ex	EC1	knowledge representation comparison
+C13503	ex	EC1	MCP vulnerabilities
+C13510	ex	EC1	notebook memory for curation
+C13516	unsure		system-level governance of multi-agent finance workflows; monitoring records possible
+C13524	ex	EC1	authorization layer, no run record
+C13529	ex	EC1	contribution attribution theory
+C13543	ex	EC1	RCA agents for manufacturing
+C13584	unsure		incident evidence and reference architecture for bounded cyber-capable agents
+C13602	unsure		audit framework for agents over enterprise data
+C13626	unsure		continuous assurance of agentic auditors (title only)
+C13630	ex	EC1	governance and fiduciary analysis
+C13643	unsure		governance architecture for auditable and reproducible agent decision pipelines (title only)
+C13667	unsure		study of collective agent behaviour from logs of wiki edits; records may be only input
+C13679	unsure		runtime verification framework for agent tool calls with integrity dimension
+C13690	ex	EC1	cost optimization
+C13703	unsure		verifiable action with auditable traces in agentic AI (title only)
+C13709	ex	EC1	behaviour evaluation for screening models
+C13720	in		traceable multi-agent workflows exposing intermediate state for inspection and repair
+C13728	unsure		auditable agentic credit-risk assessment (title only)
+C13734	unsure		runtime enforcement with audit and evidence layer
+C13735	ex	EC1	scientific inference benchmark
+C13739	ex	EC1	legal compliance analysis
+C13741	in		cross-layer reconstruction of agent semantic flows from application and OS activity
+C13743	ex	EC1	interoperability framework evaluated on IoT datasets
+C13745	unsure		git-native cross-vendor audit loop for agentic science (title only)
+C13749	ex	EC5	survey of attestation approaches
+C13751	unsure		policy-enforced identity and accountability for agent actions; proof records possible
+C13754	ex	EC1	secure agent communication
+C13757	ex	EC1	telecom troubleshooting benchmark
+C13761	ex	EC1	user simulators
+C13765	ex	EC1	zero-trust authorization signals
+C13773	ex	EC1	security benchmark
+C13795	ex	EC4	humanoid robotics
+C13819	ex	EC1	ontology essay
+C13844	ex	EC6	reproducibility artifact record of another study
+C13857	unsure		the decision as an auditable object in agentic governance; decision records
+C13858	ex	EC1	position on physical agents
+C13859	unsure		enforcement-grounded evidence of agent behaviour under failure
+C13860	ex	EC1	behavioural evaluation methodology
+C13869	ex	EC1	decision-oriented programming
+C13886	ex	EC1	KG construction
+C13888	ex	EC1	variant prioritization
+C13898	unsure		traceable agentic peer review system (title only)
+C13912	ex	EC5	survey of agent definitions
+C13915	ex	EC1	ontology of decentralization
+C13920	ex	EC1	corporate law
+C13923	unsure		delegation tokens enabling audit of agent delegation chains
+C13948	ex	EC6	book chapter on deployment practice
+C13953	unsure		traceable decision-making agent (title only)
+C13966	ex	EC1	machine identity governance
+C13974	unsure		accountable human-AI teaming governance for agentic workflows; records possible
+C13983	unsure		observable human-centric agentic architecture (title only)
+C13989	ex	EC1	HIPAA architecture
+C13995	ex	EC1	self-healing agents
+C14013	unsure		runtime enforcement framework (title only)
+C14017	ex	EC1	pre-action authorization chapter
+C14019	unsure		deterministic runtime enforcement as reference monitor; audit records possible
+C14022	ex	EC1	organizational roadmap case study
+C14031	ex	EC6	thesis in Czech
+C14064	ex	EC1	leadership chapter
+C14089	ex	EC1	fake image detection
+C14090	unsure		agent trajectories used to dissect model and harness behaviour
+C14116	in		decision graphs and digital twins for reconstructable agent decisions
+C14122	ex	EC4	logging practices in code written by agents
+C14123	ex	EC1	benchmark auditing
+C14137	ex	EC1	agency and autonomy assessment
+C14150	ex	EC3	experience memory, no record
+C14152	ex	EC1	passive audit of messages, leakage theory
+C14160	ex	EC1	test generation
+C14188	ex	EC1	fairness of medical agents
+C14227	ex	EC3	trace memory for RL
+C14229	ex	EC1	manipulation detection
+C14233	ex	EC1	cloud cost optimization
+C14236	ex	EC1	ecommerce ontology (title only)
+C14262	ex	EC1	probabilistic policy verification without record
+C14268	unsure		agent identity and action tracking protocol across sessions
+C14272	ex	EC1	health data benchmark portal
+C14275	unsure		semantic layer for evaluation evidence including traces
+C14279	ex	EC1	legal doctrine
+C14298	unsure		transparent evaluation of web agents; run records possible
+C14301	ex	EC1	environmental agent network
+C14320	ex	EC1	legal accountability model
+C14334	ex	EC4	embodied ToM benchmark
+C14340	in		OpenTelemetry traces of agentic RAG with TruLens and LangSmith
+C14366	unsure		execution-tree architecture preserving agent decision history across runs
+C14387	unsure		closed-loop outcome assurance with reproducibility package for enterprise agents
+C14405	in		entropy-based observability of agent behaviour from instrumented runs
+C14429	ex	EC1	epistemology dataset
+C14433	ex	EC1	XRD database construction
+C14455	ex	EC1	hardware enforcement architecture
+C14459	ex	EC1	education framework
+C14460	ex	EC1	climate governance ethics
+C14462	unsure		Article 50 compliance for agentic pipelines; recording architecture possible
+C14474	unsure		traceable agentic pathology workflows; evaluation of harnesses
+C14480	ex	EC1	agents audit clinical models
+C14494	ex	EC1	agents audit paper code
+C14503	ex	EC1	evaluation lessons essay
+C14515	ex	EC6	evidence package of another paper
+C14519	ex	EC1	evidence-based AI perspective
+C14524	ex	EC1	incident analysis of power equipment
+C14528	unsure		evidence-grounded agentic accounting workflows with internal control; audit records possible
+C14532	unsure		evidence ledger for claim-evidence traceability of agent drafts
+C14548	ex	EC1	market microstructure
+C14554	ex	EC1	exploit synthesis
+C14567	ex	EC1	admission contract for requests
+C14572	ex	EC2	AIBOM-driven advisories
+C14578	unsure		execution-time authorization with evidence records
+C14581	ex	EC6	executive brief
+C14582	ex	EC6	executive brief
+C14590	ex	EC6	artifact record of another study
+C14608	ex	EC1	model routing
+C14620	ex	EC1	teaching assistance
+C14623	ex	EC1	VR regression testing
+C14643	ex	EC1	literature extraction release
+C14654	unsure		auditable runtime for agentic data analysis (title only)
+C14655	ex	EC3	failure prediction from trajectories, no record contribution
+C14661	ex	EC1	failure prediction essay
+C14672	unsure		normal forms for traceable, auditable agent operating procedures
+C14695	ex	EC1	physics agents
+C14701	ex	EC3	behavioural traces for personalization
+C14714	unsure		governance benchmark localizing affected decisions of financial agents
+C14726	ex	EC1	financial ontology
+C14730	ex	EC6	magazine article
+C14746	ex	EC1	ontology curation evaluation
+C14759	unsure		forensic readiness for autonomous agents; attribution evidence requirements
+C14779	ex	EC1	coordination protocol
+C14781	in		forensic analysis of an agent platform and the artifacts its runs leave (title)
+C14789	ex	EC1	agents for fraud audits
+C14793	ex	EC1	state snapshots for SRE agent evaluation
+C14799	ex	EC1	blockchain agent registry readiness
+C14802	unsure		authorized transitions over agent outputs in engineering lifecycles; evidence records possible
+C14809	ex	EC1	research pipeline experience
+C14814	ex	EC5	systematic mapping
+C14818	ex	EC1	SOC agents
+C14830	ex	EC1	paradigm essay
+C14837	ex	EC1	business object memory (title only)
+C14841	ex	EC1	requirements elicitation
+C14845	ex	EC1	reverse engineering business rules
+C14872	unsure		auditable agentic discovery (title only)
+C14873	ex	EC1	process knowledge graph
+C14876	ex	EC1	design philosophy essay
+C14882	unsure		governed memory with provenance of who admitted each fact; may be EC3
+C14899	ex	EC1	NFR pattern language
+C14917	ex	EC1	practice graphs
+C14936	ex	EC1	legal indicator RAG
+C14938	ex	EC1	privacy architecture claims
+C14947	unsure		reproducible protocol-by-artifacts framework for agent tool exchanges
+C14954	ex	EC1	governance policy essay
+C15003	ex	EC1	identity governance framework
+C15012	ex	EC1	research discovery index
+C15024	ex	EC1	GIScience essay
+C15048	unsure		runtime mechanism linking failures to persistent corrections; failure records possible
+C15055	ex	EC1	auditing trends
+C15083	unsure		evidence-native version control recording agent engineering intent and verification
+C15122	ex	EC1	benchmark with annotated reasoning traces
+C15134	ex	EC6	handbook
+C15144	ex	EC1	protocol disclosure
+C15149	ex	EC1	compliance assistant
+C15155	ex	EC1	firm boundaries
+C15159	unsure		governable agent architecture adversarially audited; audit records possible
+C15167	ex	EC1	pre-inference authorization (title only)
+C15168	unsure		governance maturity of agent systems incl. accountability infrastructure
+C15170	ex	EC5	scoping review
+C15173	ex	EC1	real estate ML governance
+C15181	unsure		governed auditable decisioning with agentic extension (title only)
+C15187	ex	EC1	legal framework proposal
+C15194	unsure		institutional attestation of agent actions
+C15195	ex	EC1	enterprise governance rails
+C15196	ex	EC1	bounded autonomy framework
+C15197	ex	EC1	authority design essay
+C15198	ex	EC6	executive companion
+C15199	ex	EC6	presentation
+C15202	ex	EC1	risk theory
+C15203	ex	EC1	banking governance
+C15204	ex	EC1	chapter on enterprise transformation
+C15205	ex	EC1	defense governance
+C15210	ex	EC6	consortium report
+C15212	unsure		cryptographic binding and reproducibility verification of agent tool use and claims
+C15220	ex	EC1	legal accountability analysis
+C15223	ex	EC1	speculative
+C15224	ex	EC1	speculative
+C15233	ex	EC3	alignment auditing over simulated trajectories
+C15256	in		process-centric graphs built from agent trajectories for analysis
+C15267	ex	EC1	KGQA
+C15284	ex	EC1	skill synthesis
+C15285	ex	EC1	learning testbed
+C15297	in		runtime monitoring and incident response framework for enterprise agentic systems
+C15298	ex	EC1	satellite fault response gating
+C15313	ex	EC1	commerce architecture
+C15316	unsure		audit gate using verifiable logs for protected agent actions
+C15324	unsure		auditable agentic biomedical harmonization; run records possible
+C15341	ex	EC1	harness foundry
+C15350	ex	EC1	forecasting benchmark
+C15356	ex	EC1	financial benchmark
+C15376	ex	EC1	security assessment model
+C15393	ex	EC1	code migration
+C15394	ex	EC1	essay on agent history
+C15398	in		holistic evaluation and failure localization within structured agent traces
+C15404	unsure		monitoring layer recording functional state of deployed agents
+C15430	ex	EC1	security audit of agent systems, no record
+C15433	ex	EC1	legal individuation
+C15456	in		explicit records of authorization for destructive agent operations
+C15457	unsure		auditable agent-built physical model; audit trail possible
+C15460	unsure		human-in-the-loop control for legal agents; approval records possible
+C15466	ex	EC1	healthcare architecture analysis
+C15477	ex	EC1	wind turbine RCA
+C15480	ex	EC1	teaching
+C15494	ex	EC1	hypothesis generation
+C15508	ex	EC1	identity architecture theory
+C15512	unsure		identity-aware governance with audit of agent actions
+C15620	ex	EC1	agents for forensics of intentions
+C15634	ex	EC1	identity delegation
+C15635	unsure		auditing internal reasoning processes of autonomous agents
+C15646	ex	EC6	introductory chapter
+C15655	in		evidence-based runtime monitoring of agent processes across delegation, tools, and approvals
+C15664	ex	EC1	societal trust essay
+C15673	ex	EC3	agent memory as database, not run record
+C15679	ex	EC1	asset management standard essay (title only)
+C15731	ex	EC1	KGQA
+C15733	ex	EC1	safety evaluation
+C15743	ex	EC1	smart contract auditing
+C15747	ex	EC1	knowledge skills
+C15748	ex	EC1	pre-execution knowledge gate
+C15754	ex	EC1	KG RAG
+C15761	ex	EC1	customer experience KG
+C15764	ex	EC1	agents analyze cloud database operations
+C15769	ex	EC1	teaching
+C15770	ex	EC1	financial benchmark
+C15778	ex	EC1	degree planning
+C15781	ex	EC1	accounting ontology
+C15785	ex	EC1	microservice RCA by agents
+C15842	unsure		layered verification of agent evidence and tool execution; may record runs
+C15861	ex	EC1	judge attacks
+C15900	ex	EC1	social network analysis of agent posts
+C15901	ex	EC1	autonomous research agents
+C15919	unsure		multi-agent RAG with context traceability (title only)
+C16032	unsure		institutional agent platform with MLflow observability control plane
+C16068	ex	EC1	clinical state benchmark
+C16080	ex	EC1	physics computing agent
+C16112	ex	EC1	web permanence architecture
+C16126	ex	EC1	post-quantum governance
+C16139	ex	EC1	exploitation agent
+C16142	ex	EC1	mammography agent
+C16149	ex	EC1	task specification
+C16150	ex	EC1	credit risk workflow
+C16185	ex	EC1	security co-architecture protocol
+C16199	ex	EC1	MCP security audit
+C16200	unsure		runtime enforcement for tool-using agents (title only)
+C16201	ex	EC1	interface comparison
+C16205	ex	EC1	threat intelligence
+C16206	ex	EC1	retrieval reasoning
+C16207	in		telemetry event schema and conformance tests for agent authority boundaries
+C16208	ex	EC1	simulation benchmark
+C16212	ex	EC1	leaderboard auditing
+C16219	ex	EC1	bounty markets
+C16227	ex	EC1	intent loss in synthesis
+C16228	ex	EC1	interpretability agent
+C16238	ex	EC1	clinical benchmark
+C16249	ex	EC1	skill audit framework
+C16276	unsure		cascade repair of derived memory artifacts using derivation lineage
+C16281	ex	EC3	memory middleware, no run record
+C16282	ex	EC1	memory architecture essay
+C16308	ex	EC3	traceable memory for reasoning (title only), memory not run record
+C16319	unsure		policy-as-code real-time GRC for multi-agent systems; audit records possible
+C16340	ex	EC1	microbial cultivation
+C16341	ex	EC4	RL training
+C16345	ex	EC1	tool failure robustness
+C16352	unsure		production architecture with auditability for regulated agents; decision records possible
+C16377	ex	EC1	MLOps benchmark for agents
+C16384	ex	EC1	perception benchmark
+C16385	ex	EC1	vulnerability probes
+C16394	unsure		command admission for auditable local agents; admission records
+C16397	ex	EC1	payroll agents
+C16399	ex	EC1	property records (title only)
+C16406	ex	EC6	reference document
+C16407	ex	EC1	social behaviour of agents
+C16410	ex	EC1	restart monitor value
+C16427	ex	EC3	memory substrate
+C16434	ex	EC3	shared memory buffer
+C16438	ex	EC1	clinical trial data architecture analysis
+C16490	ex	EC1	math KG
+C16546	unsure		neuroimaging agent with reproducibility; provenance of pipeline runs possible
+C16562	ex	EC1	skill defence
+C16563	ex	EC1	prenatal care system
+C16569	in		certified traces as precondition of agent execution
+C16571	unsure		counterfactual receipts recorded for versioned evaluators
+C16573	ex	EC1	accountability theory
+C16575	ex	EC1	accountability essay (title only)
+C16579	ex	EC1	identity framework
+C16587	ex	EC1	alignment theory
+C16594	in		receiver-attested receipts of agent actions against tampered self-logs
+C16595	ex	EC1	lab notes to skills
+C16597	unsure		black-box recorder for agent runs; possible duplicate of NovaFabric already included
+C16603	ex	EC1	theorem proving
+C16605	ex	EC1	FAIR data service
+C16609	unsure		observable-only workflow optimization toolkit for agent runs
+C16616	in		observability and runtime governance for agentic AI systems
+C16621	ex	EC5	systematic review
+C16629	ex	EC1	HCI study
+C16630	unsure		audit gate under partial logging with replay-time certification
+C16635	ex	EC1	self-awareness theory
+C16651	ex	EC1	agent benchmarking on omics
+C16661	ex	EC1	accessibility auditing
+C16667	ex	EC1	teaching
+C16683	in		runtime verification of agentic AI from observations at several execution boundaries
+C16695	ex	EC3	memory architecture for traceable reasoning, not run record
+C16700	ex	EC1	security compliance of WBANs
+C16701	ex	EC1	data quality framework
+C16727	ex	EC1	biomedical KGs
+C16728	ex	EC1	polymer ontology memory
+C16747	unsure		governance specification for agent tool access; audit requirements possible
+C16753	ex	EC1	search agent recipe
+C16760	ex	EC1	SAP incident response agents
+C16764	unsure		operational proof governance at runtime for agentic systems
+C16769	ex	EC1	methodological addendum on awareness
+C16790	ex	EC5	review
+C16794	ex	EC1	knowledge graph poisoning attack
+C16809	ex	EC1	enterprise RAG
+C16825	unsure		governing agent execution and coordinating outcomes; execution records possible
+C16839	ex	EC1	synthetic data for ontologies
+C16841	ex	EC4	KV cache for VLA
+C16901	in		audit-ready governance patterns with tamper-evident ledger for payer agents
+C16903	in		audit-ready governance patterns with ledger for payments agents
+C16909	unsure		proof-carrying messages between agents; verifiable claims about runs
+C16920	ex	EC1	performance benchmark
+C16926	ex	EC1	threat modeling memory
+C16927	ex	EC1	regulatory analysis of memory
+C16930	ex	EC3	persistent identity memory
+C16952	unsure		reliability monitoring framework for agentic systems (title only)
+C16961	unsure		reproducible agentic pharmacovigilance workflow (title only)
+C16977	ex	EC1	whitepaper on financial risks
+C16991	unsure		observable governed production agent with memory flywheel
+C16996	ex	EC1	prospective causal impact benchmark
+C17021	ex	EC1	runtime defence without record
+C17032	unsure		reproducible agentic population-genetics analysis; run provenance possible
+C17034	ex	EC1	KGQA
+C17054	ex	EC6	poster
+C17067	ex	EC1	runtime enforcement theory
+C17069	unsure		trustworthy agentic virtual cell experiments organizing validation evidence
+C17083	unsure		risk detection via runtime execution monitoring of agents
+C17084	ex	EC1	trading model audit
+C17093	ex	EC6	review of another paper
+C17098	ex	EC1	philosophy
+C17099	ex	EC6	slides
+C17101	ex	EC1	optical network troubleshooting
+C17121	ex	EC1	trace protection privacy (title only)
+C17142	ex	EC6	proceedings front matter
+C17144	ex	EC6	proceedings front matter
+C17154	ex	EC1	organizational state-space theory
+C17165	ex	EC4	LTL monitoring theory
+C17191	in		proof of execution: runtime verification records for governed agent actions
+C17194	ex	EC1	speculative paradigm extension
+C17201	unsure		adversarial evaluation harness over agent trajectories; trace records possible
+C17269	ex	EC1	CX agent
+C17271	unsure		definitions for tracing agent actions against a recorded purpose
+C17279	ex	EC1	quant research agents
+C17280	ex	EC6	experiment package of another paper
+C17318	unsure		protocol for human oversight of agent actions; approval records
+C17332	ex	EC1	security benchmark re-evaluation
+C17335	ex	EC1	vulnerability analysis of dependencies
+C17376	ex	EC1	workspace awareness
+C17382	ex	EC4	WebAssembly execution traces
+C17388	ex	EC1	app rebuild specs
+C17392	ex	EC1	reproduction benchmark of papers
+C17414	ex	EC1	red-teaming collusion
+C17418	ex	EC1	education
+C17419	ex	EC1	accountability theory (title only)
+C17451	ex	EC1	sandbox governance argument
+C17459	ex	EC4	game RL
+C17473	ex	EC1	rating reliability
+C17475	ex	EC6	course objectives material
+C17488	ex	EC1	code documentation
+C17492	ex	EC1	energy side channel
+C17520	ex	EC6	artifact of another paper
+C17521	ex	EC1	codebase reproducibility (title only)
+C17522	ex	EC1	reproducibility for agents reproducing papers
+C17525	ex	EC6	package of a mapping study
+C17529	unsure		reproducible and explainable evaluations of agents for SE (title only)
+C17539	ex	EC6	artifact repository
+C17546	ex	EC1	agents perform RCA of defects
+C17560	ex	EC1	responsibility design method
+C17567	ex	EC3	trajectories reused for restart economics
+C17568	ex	EC1	response practice
+C17602	ex	EC1	reverse documentation
+C17627	ex	EC3	human behavioural traces as agent input
+C17630	in		tamper-evident independently verifiable record of agent execution
+C17634	ex	EC1	architecture framework (title only)
+C17643	ex	EC1	risk study
+C17661	unsure		detection engineering analysis of agent activity from logs
+C17663	ex	EC1	corrigibility evaluation
+C17666	in		rollout cards: reproducibility standard for agent rollout records
+C17680	ex	EC1	embodied safety benchmark
+C17685	ex	EC1	synthesis of runtime controls
+C17687	ex	EC1	subgoal authorization
+C17688	unsure		runtime compliance verification of agent data handling; compliance records possible
+C17701	unsure		runtime observability metrics and invariants for long-running agents
+C17715	ex	EC1	interpretability research benchmark
+C17724	ex	EC1	runtime monitoring of black-box distributed systems generally
+C17735	unsure		action-level safety signals to verify NetOps agents
+C17738	unsure		auditable safety gate for agentic supervisory control (title only)
+C17744	ex	EC1	pathology biomarker discovery
+C17774	ex	EC1	enterprise KG reasoning
+C17781	ex	EC1	agents reanalyze replication packages
+C17804	ex	EC1	governance essay
+C17811	ex	EC1	deep research training
+C17822	unsure		reproducible data curation with coding agents; provenance of curation runs possible
+C17855	ex	EC6	whitepaper
+C17876	ex	EC1	security RFI response
+C17879	ex	EC1	empirical study of agent pull requests
+C17885	unsure		traceability challenges of OpenClaw agent
+C17889	ex	EC1	security by design essay
+C17924	ex	EC1	self-healing infrastructure
+C17935	ex	EC1	self-state attacks
+C17938	ex	EC1	personal agent harness
+C17979	unsure		mid-reasoning interception and auditing of medical agents in production
+C17980	ex	EC1	threat detection agents
+C17981	ex	EC1	MEC fault detection
+C17984	ex	EC1	autonomy governance framework
+C18014	ex	EC1	guard evaluation
+C18056	ex	EC1	simulation-to-physical transfer
+C18094	ex	EC1	skill networks
+C18110	in		structural failure attribution of agentic skills over long-horizon runs (title)
+C18111	ex	EC1	skill ontology
+C18114	ex	EC6	podcast
+C18134	ex	EC1	physics agent
+C18167	ex	EC1	accountability theory
+C18168	ex	EC1	stability essay
+C18176	ex	EC1	sovereignty essay
+C18180	ex	EC1	proteomics agent
+C18193	ex	EC1	agents audit Ethereum clients
+C18197	ex	EC6	special issue call
+C18246	ex	EC1	branchable environments
+C18250	unsure		decision memory meeting regulatory replay requirements; may record decisions
+C18269	ex	EC1	readiness essay
+C18277	ex	EC3	agent memory architecture
+C18290	ex	EC1	monograph on governability
+C18291	ex	EC3	behavioural traces as detector input
+C18297	ex	EC1	organizational theory (title only)
+C18313	ex	EC1	secret delegation protocol
+C18316	ex	EC1	germline variant reference
+C18331	unsure		materials of a thesis on observability requirements for agentic coding
+C18335	ex	EC1	audio model evaluation reproducibility
+C18357	unsure		self-hosted agent harness with auditability of cross-surface execution
+C18360	in		immutable auditable records of AI scientist agent operation
+C18365	ex	EC1	utility network semantics
+C18368	ex	EC1	synthetic consciousness
+C18411	ex	EC1	benchmark dataset of materials
+C18413	ex	EC1	teaching
+C18424	unsure		telemetry-aware agentic runtime observability (title only)
+C18443	unsure		three-level testing harness over agent tool paths; trace records possible
+C18454	ex	EC6	white paper
+C18459	ex	EC1	working paper on harness evolution
+C18461	ex	EC1	incident registry of public failures, not run records
+C18467	ex	EC1	risk governance model
+C18476	ex	EC1	process design (title only)
+C18484	ex	EC1	post-quantum maturity model
+C18489	ex	EC6	book chapter
+C18490	in		verification architecture with eBPF observation of agent actions for accountability
+C18496	ex	EC1	failure taxonomy
+C18499	ex	EC1	evaluation protocol
+C18527	ex	EC1	speculative architecture
+C18532	ex	EC1	consciousness index
+C18536	ex	EC3	memory consumption diagnosis
+C18537	ex	EC1	comprehension instrument
+C18538	ex	EC1	agent economy architecture
+C18548	ex	EC4	Hanabi cooperation
+C18553	ex	EC6	handbook
+C18557	ex	EC1	delegation governance
+C18558	ex	EC1	vocabulary essay
+C18565	ex	EC6	playbook
+C18566	ex	EC6	playbook
+C18573	ex	EC1	agents replicate economics papers
+C18576	ex	EC1	regulation enforcement essay
+C18590	ex	EC5	review
+C18631	unsure		governance-by-design with chain-of-custody integrity for agentic forensic systems
+C18650	ex	EC1	capability-constraint theory
+C18660	ex	EC1	identity ontology for modeling
+C18661	ex	EC1	interaction-state observability essay
+C18662	ex	EC1	specification infrastructure essay
+C18667	ex	EC1	dataset of agent social posts
+C18675	ex	EC1	observability ambiguity essay
+C18680	unsure		ontological compliance gateway for verifiable agentic AI (title only)
+C18682	ex	EC1	legal status (title only)
+C18686	ex	EC1	ontology of data-born entities
+C18696	unsure		conflict between AI Act agent logging and data protection; logging design discussed
+C18697	ex	EC1	stewardship essay
+C18704	ex	EC1	data architecture essay
+C18715	ex	EC5	systematic review
+C18717	ex	EC6	book
+C18721	ex	EC1	rule-of-law theory
+C18723	unsure		evidentiary limits of self-attested agent incident records
+C18739	ex	EC1	pre-deployment reliability model (title only)
+C18740	ex	EC1	execution-grounded evaluation of interpretability research
+C18750	unsure		telemetry-based observability of AI agents for enterprise security (title only)
+C18758	unsure		minimum disclosure set for accountable agents (title only)
+C18774	unsure		source-traceable shared work state for agents (title only)
+C18783	ex	EC1	governance model
+C18806	ex	EC1	temporal KG
+C18815	ex	EC1	temporal KG reasoning
+C18841	ex	EC6	practitioner article
+C18843	ex	EC1	conformal risk control
+C18869	ex	EC1	position on simulation
+C18879	ex	EC1	behavioural study of agent posts
+C18882	unsure		operational ontology of agentic action claims before execution
+C18886	ex	EC1	fraud detection (title only)
+C18891	ex	EC1	alignment theory
+C18893	ex	EC1	clinical quality observability by agents reading EHR
+C18903	unsure		federated agentic workflows for weather prediction with reproducibility; workflow provenance possible
+C18916	ex	EC1	conceptual framework
+C18925	ex	EC1	personal AI architecture
+C18938	unsure		zero-trust agent harness verifying execution outcomes in cloud workflows
+C18940	ex	EC1	urban digital twins
+C18944	ex	EC1	data governance architecture
+C18976	ex	EC4	MARL thesis
+C19002	ex	EC1	roleplay evaluation
+C19015	ex	EC1	routing (title only)
+C19016	in		trace-state validation of agentic chemistry workflows
+C19018	in		mining rules from message-action traces of multi-agent orchestration for assurance
+C19022	ex	EC1	engineering framework (title only)
+C19028	ex	EC1	archival retrieval
+C19029	ex	EC1	catalog enrichment
+C19031	unsure		reasoning schema for auditable agentic commitments (title only)
+C19033	ex	EC1	agent training
+C19038	in		runtime governance with independent telemetry and evidence for agent operations
+C19039	ex	EC1	conversational state queries
+C19043	ex	EC4	speech entrainment
+C19045	unsure		trajectory attribution for context engineering; attribution over agent runs
+C19052	ex	EC1	chemistry evidence
+C19056	unsure		traceable multi-agent forecasting system (title only)
+C19058	in		open-source framework for agentic trace management (title)
+C19059	ex	EC1	CAD generation repair
+C19070	unsure		micro-VM sandbox where every egress decision is signed; action records
+C19071	in		tamper-evident intent-reasoning-action auditing of agent runs
+C19120	ex	EC6	book chapter
+C19150	ex	EC1	KG query interface
+C19151	ex	EC1	public administration HITL agents
+C19155	unsure		transparency and auditability of agentic ETL pipelines (title only)
+C19159	unsure		transparent real-time governance of agentic systems; logging possible
+C19160	ex	EC3	agentic memory via KG (title only)
+C19164	ex	EC1	design evolution of MAS
+C19169	in		trace-driven abstraction for runtime verification of agentic AI
+C19173	ex	EC1	design theory
+C19179	ex	EC1	trust measurement game
+C19182	ex	EC1	trust framework
+C19191	ex	EC4	software artifact traceability
+C19200	unsure		human-in-the-loop oversight architecture addressing audit evasion
+C19203	ex	EC1	CRM architecture
+C19204	unsure		governance framework for auditable agentic supply chain decisions
+C19207	unsure		continuous assurance of agentic systems replacing point-in-time audits
+C19220	ex	EC1	target safety assessment
+C19226	unsure		auditable action by design for agentic decision making
+C19234	ex	EC1	survey data
+C19248	ex	EC1	incident decision-support notebook
+C19249	ex	EC6	talk
+C19250	ex	EC1	risk taxonomy
+C19270	ex	EC1	PR rejection study
+C19284	unsure		accountability infrastructure for long-running agents (release notes)
+C19290	ex	EC6	keynote
+C19305	ex	EC3	executable user memory
+C19306	ex	EC1	gene function assignment
+C19307	ex	EC1	agents audit personalization algorithms
+C19310	ex	EC1	process mining to generate agents
+C19314	in		hash-chained tamper-evident record of agent tool-call decisions and outcomes
+C19329	ex	EC1	visual status ontology
+C19342	unsure		verifiable agentic science on public infrastructure; execution records possible
+C19354	ex	EC1	semantic transition verification white paper
+C19364	ex	EC1	physical verification of videos
+C19391	unsure		runtime enforcement of skill specifications; enforcement logs possible
+C19402	ex	EC1	scenario generation platform
+C19408	ex	EC1	GUI automation framework
+C19410	ex	EC1	home OS
+C19432	ex	EC1	position on typed actions
+C19441	unsure		auditable sandbox and benchmark for cross-user agent networks
+C19445	ex	EC1	taxation theory
+C19452	ex	EC1	temporal evaluation replay
+C19478	unsure		trace-economic underwriting of agent risk from traces
+C19488	ex	EC1	decision frameworks
+C19499	ex	EC1	website threats
+C19503	ex	EC1	legal essay
+C19509	ex	EC1	bot adoption study
+C19529	ex	EC1	oversight theory
+C19534	unsure		sufficiency of agent execution evidence and log continuity
+C19536	in		causal failure attribution in agentic RAG (title)
+C19576	ex	EC1	threat modeling observability pipelines
+C19582	ex	EC1	unlearning in agent networks
+C19586	ex	EC1	semantic drift in analyst pipelines
+C19589	unsure		mapping human responsibility to workflow artifacts in agentic development (title only)
+C19605	ex	EC1	building readiness
+C19608	unsure		independence-graded audit protocol for agentic AI with evidence
+C19611	ex	EC1	redressability safety property
+C19625	in		logging, intervention, and accountability in agentic systems
+C19640	ex	EC6	public comment
+C19645	in		root cause analysis for compositional agents (title)
+C19649	ex	EC6	podcast
+C19693	ex	EC3	memory engine
+C19702	ex	EC1	context synthesis
+C19705	unsure		evidence verification profile with failure attribution for agent actions
+C19738	ex	EC1	payment protocol verification

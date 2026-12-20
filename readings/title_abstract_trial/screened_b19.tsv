@@ -1,0 +1,451 @@
+id	decision	criterion	reason
+W06406	ex	EC1	narrative-to-profile representation, source links are document provenance
+W06407	unsure		reference architecture with provenance controls and telemetry for audit; unclear record model
+W06409	ex	EC1	data repository for a policy model, no recorded run
+W06411	ex	EC1	legal-document LLM design discussion, audit trails only mentioned
+W06414	ex	EC1	model evaluation materials, no execution record contribution
+W06417	ex	EC1	corpus governance charter
+W06419	ex	EC1	ELN export dataset
+W06420	ex	EC1	booking system
+W06421	ex	EC1	analysis code deposit for elephant study
+W06424	ex	EC2	static feature dataset metadata
+W06425	ex	EC2	dataset with static provenance metadata
+W06426	ex	EC1	ELN protocols to RO-Crate, lab experiments not computational run
+W06427	ex	EC1	geographic dataset
+W06428	ex	EC1	audio data provenance, C2PA
+W06429	ex	EC1	phishing classifier comparison
+W06430	ex	EC1	teaching toolkit source release
+W06431	ex	EC1	FAIR data practices for core facilities
+W06432	ex	EC1	provenance of image datasets, not runs
+W06434	unsure		cryo-ET data tracking and workflow orchestration platform; record scope unclear
+W06436	ex	EC1	GPT drawing literacy case study
+W06438	ex	EC1	supply chain metaverse trends
+W06439	in		R package capturing provenance metadata of enrichment analysis runs
+W06440	ex	EC2	dataset release with static provenance note
+W06441	ex	EC1	review repository
+W06443	in		provenance-first capture of prospective and retrospective provenance in HPC CFD workflows
+W06445	unsure		blockchain provenance of seismic data hashes and reprocessing activities; record of processing unclear
+W06446	ex	EC1	image encryption survey
+W06450	ex	EC1	grid digital twin testbed
+W06452	unsure		urban twin ingestion pipeline with blockchain provenanced updates; scope unclear
+W06454	ex	EC1	hydropower data analysis
+W06456	ex	EC1	leakage audit of evaluation data, no execution record
+W06457	ex	EC1	agentic AI monograph, no record contribution
+W06459	ex	EC1	radio astronomy software team overview
+W06462	ex	EC4	lipidomics workflow in laboratory sense
+W06465	ex	EC1	blockchain graph health prediction
+W06468	ex	EC1	watermarking and training data attribution thesis
+W06470	ex	EC1	blockchain academic records
+W06471	ex	EC1	EHR database audit logging, not an in-scope system run
+W06475	in		data lineage framework for enterprise data pipelines and audit
+W06479	in		provenance infrastructure integrating workflow logs of spatial data products
+W06480	ex	EC1	architecture snapshot, no record contribution
+W06484	ex	EC1	reproducibility release of a study
+W06485	unsure		dataset of computational run records of a resumable workflow with provenance tracking
+W06486	unsure		data cube contract gates with provenance log of coercions, agentic EO context
+W06487	ex	EC1	research code release
+W06488	unsure		RO-Crate workflow executions in trusted research environments; provenance of runs likely
+W06489	ex	EC1	podcast episode
+W06492	unsure		spec for durable AI workflows with provenance boundary; record role unclear
+W06494	ex	EC1	reproduction data deposit
+W06496	ex	EC1	review project page
+W06497	ex	EC5	review protocol
+W06498	ex	EC3	persistence hypothesis, no record model
+W06499	ex	EC1	medical education commentary
+W06500	unsure		auditable import workflow with snapshot-verify cycle; record of runs unclear
+W06502	ex	EC1	reproducibility package
+W06503	ex	EC2	retrieval assistant with static provenance-carrying snapshot, no run record
+W06506	ex	EC1	script package for telemetry study
+W06507	ex	EC1	fault-tolerance theory of gated agentic computation
+W06508	ex	EC1	documentation release
+W06509	ex	EC1	ESG consulting book
+W06510	ex	EC1	solubility model reimplementation
+W06511	ex	EC1	research capsule, no record contribution
+W06515	ex	EC1	reproducibility package of a governance paper
+W06524	unsure		AI-assisted discovery workflow with provenance and model-failure records; proposal only
+W06525	ex	EC1	benchmark code package
+W06526	ex	EC1	RAG teaching assistant evaluation, citation grounding
+W06528	ex	EC1	biomass mapping study
+W06529	ex	EC4	cryptanalysis of MACs
+W06530	ex	EC4	geochemical provenance
+W06533	ex	EC4	archaeological chert provenance
+W06535	unsure		provenance verification workflow for AI-SAST findings; record sense unclear
+W06536	ex	EC1	evidence dataset for a review
+W06539	ex	EC1	dataset split audit, no execution record
+W06541	in		evidence-traceability architecture with provenance of AI pipeline transformations for audit
+W06543	ex	EC1	flood data repository
+W06544	ex	EC1	presentation on FAIR evidence workflows, no run record
+W06546	unsure		evidence-carrying framework recording AI-assisted analysis claims; conceptual
+W06547	ex	EC1	certification evidence maintenance, no run record
+W06548	ex	EC1	ontology engineering for a curriculum
+W06549	ex	EC1	code release
+W06551	ex	EC1	KG-RAG evidence provenance, not a run record
+W06553	ex	EC1	claim-to-source evidence manifest
+W06554	ex	EC1	benchmark generator
+W06556	ex	EC1	dataset deposit
+W06559	ex	EC1	reproducibility package
+W06560	unsure		agent architecture emphasizing auditability and provenance; record role unclear
+W06561	ex	EC1	software deposit
+W06562	in		workflow persistence library for provenance and reproducibility of scientific pipelines
+W06563	unsure		LLM architecture recording every derivation for lineage; record model possible
+W06564	ex	EC1	certificate verification code
+W06568	unsure		provenance added to Galaxy workflow RO-Crates; code examples
+W06569	ex	EC1	LCA data deposit
+W06570	ex	EC3	LLM program verifier, source provenance incidental
+W06571	ex	EC2	dataset metadata framework
+W06573	in		execution-time evidence objects binding agent authorization and decision state
+W06575	ex	EC1	astrophysics analysis pipeline release
+W06576	ex	EC1	reproducibility package
+W06577	ex	EC1	experimental dataset for software article
+W06578	ex	EC1	research compendium
+W06579	ex	EC1	reproduction package
+W06580	ex	EC1	annotation dataset
+W06581	ex	EC1	assessment explainability, not run records
+W06582	in		prompt lineage tracking and immutable audit logging for generative AI enterprise workflows
+W06584	ex	EC3	AML triage with evidence retrieval, no record contribution
+W06585	ex	EC5	critical review
+W06587	ex	EC5	systematic review
+W06589	ex	EC1	book on explainable AI in pharma
+W06591	ex	EC1	image classification
+W06592	ex	EC1	archive release of risk model
+W06593	ex	EC1	fatality risk modelling
+W06595	ex	EC1	OSINT risk scoring thesis, data provenance of sources
+W06596	ex	EC4	timber geographic provenance
+W06598	ex	EC3	explanation quality benchmark
+W06599	ex	EC1	deepfake evidence profile
+W06600	ex	EC1	trajectory representation semantics
+W06601	unsure		LLM column-level backward data lineage for ETL scripts; static extraction, thesis
+W06605	ex	EC1	reproducibility package
+W06611	ex	EC6	expression of concern
+W06612	ex	EC6	expression of concern
+W06613	ex	EC6	expression of concern
+W06614	ex	EC6	expression of concern
+W06615	ex	EC6	expression of concern
+W06616	ex	EC6	expression of concern
+W06617	ex	EC6	expression of concern
+W06618	ex	EC1	healthcare AI architecture
+W06619	ex	EC1	extended data overview of data standards
+W06620	ex	EC1	dataset
+W06621	ex	EC1	data bundles
+W06622	ex	EC1	extraction dataset
+W06623	ex	EC1	eye-tracking data package
+W06624	ex	EC1	philosophy of AI-mediated cognition
+W06625	ex	EC1	seed dataset
+W06628	ex	EC5	systematic review
+W06632	ex	EC3	workflow traces used as simulation input for failure recovery, no record contribution
+W06634	unsure		FAIR platform with provenance tracking from data collection; scope unclear
+W06635	ex	EC6	talk on FAIR software
+W06636	ex	EC1	occurrence dataset
+W06637	ex	EC1	requirements dataset
+W06640	ex	EC1	dataset release
+W06641	in		verifiable model provenance and auditable aggregation in federated learning lifecycle
+W06643	unsure		title only: provenance and metadata build pipeline for clinical research
+W06645	ex	EC1	corpus integration dataset
+W06646	unsure		agent skill for traceable and auditable visual investigation; record of agent steps possible
+W06647	ex	EC1	posture dataset
+W06648	ex	EC1	fairness audit of a model, not execution record
+W06649	ex	EC1	secondary analysis of QML literature
+W06650	ex	EC1	claim ledger for epigraphy interpretation
+W06651	ex	EC1	reproducibility package
+W06656	unsure		declarative workflow engine for HEP reproducibility; provenance capture unclear
+W06657	ex	EC5	multivocal literature review
+W06661	ex	EC1	certification workflow for physics experiments
+W06662	ex	EC1	replication package
+W06665	ex	EC1	sensing system monograph
+W06670	ex	EC1	heritage documentation guide
+W06671	ex	EC1	federated learning scheduling
+W06672	ex	EC1	watermarking for image data provenance
+W06673	ex	EC1	evidence map of literature
+W06675	ex	EC1	code archive
+W06676	unsure		provenance elements for AI-generated annotations in data resources; inventory dataset
+W06678	ex	EC4	plant provenance
+W06679	ex	EC1	Galaxy demonstration of model reuse, no record contribution
+W06680	ex	EC1	economics repository
+W06682	ex	EC1	code release
+W06683	ex	EC1	figure of data model
+W06684	ex	EC1	input data
+W06685	ex	EC1	figures and data
+W06686	unsure		DOI-driven enrichment workflow recording provenance and outcomes of each retrieval
+W06689	ex	EC1	mathematical conjecture audit record
+W06690	ex	EC1	mathematical conjecture audit record
+W06691	ex	EC1	mathematical conjecture audit record
+W06692	ex	EC1	mathematical conjecture audit record
+W06693	ex	EC1	mathematical conjecture audit record
+W06694	ex	EC1	mathematical conjecture audit record
+W06695	ex	EC1	mathematical conjecture audit record
+W06697	ex	EC4	textile provenance
+W06698	ex	EC1	RAG versus fine-tuning comparison
+W06699	ex	EC6	poster on heritage data sharing
+W06700	ex	EC4	chemical tracers
+W06701	ex	EC1	code release
+W06703	ex	EC3	memory graph for investor knowledge, provenance of observations not of runs
+W06705	ex	EC6	product handbook
+W06706	ex	EC1	mortality prediction model
+W06707	ex	EC1	data methodology for model training, no run record
+W06709	ex	EC1	data snapshot
+W06710	unsure		title only: conformance standard for judgment-grounded records in agent systems
+W06713	ex	EC1	benchmark for protein fitness
+W06715	ex	EC1	analysis workbench for radio bursts
+W06719	unsure		Nextflow pipeline that tracks provenance; record may be a side feature
+W06720	ex	EC1	teaching framework
+W06722	ex	EC1	FOI process ontology, not computational run
+W06723	ex	EC1	evidence integration workflow, provenance of source data
+W06724	ex	EC1	research data deposit
+W06725	ex	EC1	football dataset
+W06726	ex	EC1	supplementary data
+W06728	ex	EC1	deepfake forensic attribution of media
+W06731	ex	EC4	forensic geology
+W06732	ex	EC1	solver verification, not run record
+W06735	ex	EC1	trust framework for identity and blockchain provenance, no in-scope run
+W06736	ex	EC1	business process modelling of internships, no recorded run
+W06739	ex	EC4	heritage documentary provenance
+W06740	ex	EC1	structured reporting in visual analytics
+W06741	ex	EC1	knowledge hypergraph framework
+W06744	ex	EC1	structural state estimation
+W06748	ex	EC3	LLM-judge calibration ledgers, evaluation design audit not execution record
+W06749	ex	EC1	medical imaging model evaluation
+W06751	unsure		custody objects and graphs for verifiable AI training; registered protocol
+W06752	ex	EC1	reproducibility package
+W06753	ex	EC1	education data infrastructure dataset
+W06756	ex	EC1	MBSE circularity assessment
+W06758	ex	EC1	LLM review pilot outputs for an Egyptology claim
+W06760	ex	EC1	filing triage visualization
+W06762	ex	EC1	drug discovery SPR perspective
+W06763	ex	EC1	AI-generated code provenance in repositories, not run records
+W06764	unsure		quantum job contract binding provenance for AI-generated circuit execution; conceptual
+W06766	ex	EC3	prompt-injection attack taxonomy for agents
+W06768	ex	EC1	art research record
+W06769	ex	EC1	web publishing framework
+W06772	ex	EC1	authorship philosophy of generative art
+W06774	ex	EC1	organizational AI diagnostic essay
+W06776	ex	EC4	ceramic provenance
+W06778	in		provenance chain linking code versions, simulation runs, outputs and figures
+W06780	unsure		content-addressed lineage store for human-AI project workflows
+W06781	ex	EC5	critical review
+W06782	ex	EC1	canopy mapping workflow
+W06784	in		data lineage operationalized in regulatory reporting platforms for audit
+W06785	ex	EC1	synthetic data pipeline patterns, no record contribution
+W06786	ex	EC1	sustainment platform
+W06791	ex	EC1	digital health architecture
+W06792	ex	EC1	materials ML perspective
+W06793	ex	EC1	field development governance models
+W06794	unsure		semantic artifacts capturing the journey of human-AI work; proposal
+W06796	ex	EC1	ESG data infrastructure
+W06798	in		PROV metamodel and graph store for queryable Nextflow execution provenance
+W06799	ex	EC1	evaluation code archive
+W06800	ex	EC1	essay on IT regimes
+W06802	ex	EC1	reference research data workflow, no run record
+W06803	ex	EC5	integrative review
+W06804	ex	EC4	physical pipe provenance
+W06805	ex	EC1	reproducibility package
+W06807	in		provenance-aware modular pipeline from handwritten tables to knowledge graphs
+W06811	ex	EC1	citizen auditing methodology
+W06812	ex	EC1	institutional response coding protocol
+W06813	ex	EC1	claims data provenance in the sense of data origin
+W06815	ex	EC1	data archive
+W06817	ex	EC3	protocol extraction from literature
+W06819	ex	EC3	LLM-assisted qualitative assessment, auditability only one metric
+W06822	ex	EC1	reproducibility archive
+W06823	ex	EC1	test and evaluation perspective
+W06824	unsure		text-to-experiment platform with auditable execution path and result package
+W06825	ex	EC1	knowledge infrastructure for risk assessment
+W06826	unsure		typed workflow DAG recording data lineage for LLM-planned geoworkflows
+W06828	ex	EC4	art collection provenance
+W06829	ex	EC1	FAIR digital objects to RDF
+W06830	ex	EC1	literature knowledge substrate
+W06833	ex	EC1	statistical reporting format
+W06834	ex	EC5	survey
+W06835	ex	EC4	camera fingerprints for images
+W06837	ex	EC5	review
+W06838	ex	EC1	librarian commentary
+W06839	unsure		opinion on agent engineering stack for inspectable auditable agents; record model unclear
+W06840	ex	EC1	public evidence coding of math claims
+W06841	unsure		lifecycle framework for law enforcement AI under EU AI Act; traceability role unclear
+W06842	ex	EC5	scientometric review
+W06843	ex	EC1	benchmark dataset
+W06844	ex	EC1	biodiversity data artifacts
+W06845	ex	EC1	sensory prediction instrument
+W06848	ex	EC5	bibliometric study
+W06849	ex	EC1	community assessment report
+W06850	ex	EC1	atmospheric monitoring overview
+W06851	ex	EC1	plasma model generation workflow
+W06852	unsure		MLOps framework for governed reproducible model lifecycle
+W06854	ex	EC6	talk
+W06855	ex	EC1	bridge management vision
+W06862	ex	EC1	HBIM source linking
+W06865	ex	EC5	scoping review
+W06867	ex	EC5	systematic appraisal of fake news detection
+W06868	ex	EC5	narrative review
+W06869	ex	EC1	humanities linked data
+W06871	ex	EC1	scientific publishing framework
+W06872	unsure		custody graphs for human-AI research workflow lineage
+W06875	ex	EC1	intelligence framework
+W06876	ex	EC1	furniture service system
+W06877	ex	EC5	critical review
+W06878	ex	EC1	operating model discussion
+W06879	unsure		experiments-as-code orchestration with provenance capture for benchmark runs
+W06880	unsure		verifiable decision records for AI-assisted media production; talk
+W06882	ex	EC1	input data
+W06883	ex	EC1	input data
+W06884	ex	EC1	simulation dataset
+W06885	ex	EC1	filesystem snapshots, not run records
+W06886	ex	EC1	software and data archive
+W06887	ex	EC1	desktop application
+W06889	ex	EC1	code license provenance dataset
+W06890	ex	EC1	retained records of AI proof requests, not a record model
+W06894	ex	EC1	reproducibility package
+W06895	ex	EC1	corpus annotations
+W06897	ex	EC1	funding methodology
+W06899	unsure		simulation benchmark framework with experiment provenance and observability
+W06900	ex	EC5	systematic literature review
+W06901	unsure		research agenda on provenance and auditability of autonomous data pipelines
+W06903	ex	EC1	sports medicine vision chapter
+W06905	ex	EC1	topic analysis of papers
+W06907	in		runtime governance architecture for agentic retrieval with audit reconstructability
+W06909	ex	EC1	human oversight analysis, no record model
+W06917	unsure		multi-agent runtime governance testbed with structured evidence and retained traces
+W06918	ex	EC1	reproducibility package
+W06919	ex	EC1	simulation data and code
+W06921	ex	EC1	OCR pipeline documentation
+W06923	ex	EC5	review article
+W06924	unsure		copilot operating model with lineage, traceability and approval; position
+W06927	ex	EC1	reproducibility release
+W06929	in		runtime logs of HPC workflow to generate workflow provenance and overhead
+W06932	ex	EC1	beamline data framework, provenance mention only
+W06933	ex	EC1	craft workflow case study
+W06934	ex	EC5	survey
+W06936	ex	EC1	creative framework
+W06937	ex	EC1	script generation
+W06938	ex	EC1	film book
+W06940	ex	EC1	enterprise agents chapter, no record contribution
+W06942	in		provenance-based workflow linking artifacts to execution context for AI-assisted research
+W06943	ex	EC1	software release for drug discovery
+W06947	ex	EC1	theoretical census record
+W06948	ex	EC1	animation platform chapter
+W06949	ex	EC1	detector audit
+W06951	ex	EC1	GIS toolbox
+W06952	unsure		anomaly detection over CRISPR workflow editing and provenance logs; logs may be only input
+W06953	ex	EC1	drug discovery pipeline correction notice
+W06955	ex	EC4	timber genetic provenance
+W06956	ex	EC1	prompt experiment protocol
+W06957	ex	EC1	prompt experiment protocol
+W06958	in		governance runtime with tamper-evident provenance for AI-assisted research pipelines
+W06960	ex	EC1	dataset deposit
+W06962	ex	EC1	benchmark dataset
+W06963	unsure		generative AI governance lifecycle framework with auditing; record role unclear
+W06964	ex	EC1	synthetic data degradation study
+W06965	ex	EC1	book on geodesy
+W06966	ex	EC1	data and model package
+W06967	unsure		geospatial data infrastructure with traceable covariate transformations for experiments
+W06968	ex	EC4	olive oil origin
+W06969	ex	EC4	garlic origin
+W06970	unsure		replayable measurement records for segmentation workflows
+W06971	ex	EC4	geomaterials provenance
+W06973	ex	EC1	reproducibility archive
+W06975	ex	EC1	meta-analysis database
+W06976	ex	EC1	book on geopolitical intelligence
+W06977	ex	EC6	journal editorial
+W06979	ex	EC1	geospatial agent services framework, no record contribution
+W06983	ex	EC1	monograph
+W06984	ex	EC5	narrative review
+W06985	ex	EC1	reproducibility archive
+W06989	ex	EC6	hands-on tutorial
+W06990	ex	EC6	podcast episode
+W06991	ex	EC1	dataset
+W06992	ex	EC1	dataset
+W06993	ex	EC1	dataset
+W06994	ex	EC1	reproducibility bundle
+W06997	ex	EC1	code and sample data
+W07001	ex	EC1	book
+W07004	ex	EC1	software archive
+W07005	ex	EC1	robotics simulation archive
+W07006	ex	EC5	curated review knowledge graph
+W07007	ex	EC1	GNN explainers
+W07008	ex	EC1	GNN explainers
+W07011	unsure		programming language with run artifacts, provenance and custody records
+W07012	ex	EC1	reproducibility release
+W07013	ex	EC1	HIPAA compliance theory, no record model
+W07014	ex	EC1	storage and transmission guardrails
+W07015	ex	EC1	book chapter on governance of coding tools
+W07017	unsure		compliance-enforcing data sync pipeline with audit trail completeness metric
+W07018	ex	EC1	scheduling decision support
+W07019	unsure		governed generation platform preserving provenance records of outputs
+W07020	in		auditable LLM gateway workflow with hashed evidence bundles and audit artifacts
+W07021	ex	EC1	reproducibility artifact
+W07022	ex	EC5	narrative review
+W07023	ex	EC1	conceptual governance model from literature synthesis
+W07024	ex	EC1	assumption injection in assurance, no run record contribution
+W07026	unsure		decision provenance framework for automated KYC/AML decisions; conceptual
+W07028	ex	EC1	policy document study
+W07029	in		R analysis framework with decision logs and machine-readable provenance
+W07031	ex	EC1	companion datasets
+W07033	ex	EC1	LLM failure-mode dataset, no record model
+W07036	ex	EC1	reproducibility package
+W07037	ex	EC1	geochemical calibration
+W07039	ex	EC1	image dataset
+W07040	ex	EC1	entity matching system
+W07041	ex	EC1	reproducibility package
+W07042	ex	EC1	preregistration-style protocol
+W07043	unsure		graph database for genomics with provenance tracking of operations
+W07044	unsure		supporting data for graph-native genomics platform with provenance tracking
+W07045	ex	EC1	QA generation framework
+W07047	ex	EC1	reproducibility archive
+W07048	ex	EC1	physics theory release
+W07049	in		auditable architecture for reproducible workflows with provenance chaining and signed checkpoints
+W07050	ex	EC1	data and code
+W07053	ex	EC1	evidence mapping of financial data
+W07056	ex	EC5	audit of literature, not execution
+W07057	ex	EC1	data and code
+W07059	ex	EC1	scholarly knowledge graph
+W07062	ex	EC1	replication package
+W07064	ex	EC1	variant data release
+W07067	ex	EC1	time series visualization
+W07068	ex	EC1	software supply chain build integrity
+W07069	ex	EC1	image dataset
+W07071	unsure		title only: provenance and observability data for FAIR resource-aware computational workflows
+W07072	unsure		AI artifact and model lifecycle management system; provenance role unclear
+W07073	ex	EC1	economics project description
+W07074	unsure		LLM release pipeline admission verification over provenance records
+W07077	in		JSON schema recording models, prompts, tools and agent configuration of AI-assisted research
+W07078	ex	EC1	ML stability audit tool
+W07082	ex	EC1	digital twin construction
+W07083	ex	EC1	image workflow release
+W07087	ex	EC1	theory preprint
+W07090	ex	EC1	dataset
+W07095	ex	EC1	database
+W07096	ex	EC1	dataset
+W07097	ex	EC1	dataset
+W07098	ex	EC4	ancient metagenomics
+W07099	ex	EC1	image authenticity protocol
+W07101	in		hash-chained audit trails for AI-assisted software development
+W07108	ex	EC1	clinical app
+W07109	ex	EC1	simulation outputs archive
+W07111	ex	EC1	astronomy workflow release
+W07112	ex	EC1	evidence bundles for software evaluation
+W07113	ex	EC1	physics simulation protocol
+W07114	ex	EC1	reproducibility package
+W07116	ex	EC1	monograph
+W07117	ex	EC5	systematic review
+W07118	unsure		stage-gated platform with model-run records and provenance links
+W07119	ex	EC1	heritage risk assessment framework
+W07121	ex	EC1	reproduction release
+W07122	ex	EC1	blockchain health data management
+W07123	ex	EC1	analysis code
+W07125	ex	EC1	analysis scripts
+W07127	ex	EC1	reproducibility package
+W07131	ex	EC1	dataset
+W07133	ex	EC1	compression benchmark
+W07136	ex	EC1	dataset
+W07137	ex	EC1	reproducibility archive
+W07138	ex	EC1	analysis code
+W07140	ex	EC1	dataset on-chain fingerprint
+W07141	ex	EC1	dataset
+W07145	ex	EC1	financial data synthesis
+W07146	ex	EC1	physics tests
+W07148	ex	EC1	iGEM case library
+W07151	ex	EC1	physics engine freeze
+W07152	ex	EC1	physics runner freeze
+W07156	ex	EC1	research compendium
+W07159	ex	EC1	code and data
+W07160	ex	EC1	qualitative study of designers
+W07161	unsure		evidence preservation of what AI outputs decision-makers saw, for audit; position

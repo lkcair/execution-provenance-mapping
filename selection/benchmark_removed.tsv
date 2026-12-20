@@ -1,0 +1,4 @@
+id	kind	role	why	removed
+C15791	agent	benchmark	KYA: framework-agnostic adapters and hash-chained evidence (closest work)	excluded at the final selection stage (EC9)
+C01662	ml	benchmark	Vamsa: automated provenance tracking in data science scripts	excluded at full text (EC2)
+S0734	ml	benchmark	Towards Observability for Machine Learning Pipelines (CIDR)	excluded at the final selection stage (EC9)

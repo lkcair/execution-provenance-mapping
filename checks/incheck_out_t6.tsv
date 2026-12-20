@@ -1,0 +1,3 @@
+id	decision	criterion	reason	quote	where
+W09833	ex	EC1	Its record holds the status, evidence and publication permission of research claims plus an action ledger of claim transitions, not the execution of an agent, workflow or ML pipeline.	an append-intended JSONL record of	Section 3, Table of components
+W13131	ex	EC1	Its contribution is a data poisoning attack study; the proposed hashing, Merkle and signature defense commits to datasets and manifests, not to a record of pipeline runs.	cryptographically verifiable data provenance	Abstract

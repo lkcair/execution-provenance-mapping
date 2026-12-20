@@ -1,0 +1,189 @@
+id	decision	criterion	reason
+SB08234	ex	EC1	ML data platform for protein structures, no run record
+SB08242	ex	EC1	XAI methods overview, no execution record
+SB08255	unsure		portable MLOps workflows with reproducible benchmark metadata
+SB08266	ex	EC1	NLP extraction of traceability patterns from papers
+SB08269	ex	EC1	legal analysis of GDPR right to explanation
+SB08276	ex	EC1	field scan of algorithmic audit ecosystem, no run record
+SB08278	ex	EC1	interviews on AI ethics practice
+SB08282	ex	EC1	ethical AI governance discussion, no record model
+SB08302	ex	EC1	policy framework for AI accountability ecosystem
+SB08304	unsure		evidence sufficiency for ML governance under delayed labels
+SB08308	ex	EC3	agentic microscopy architecture, no record contribution
+SB08312	ex	EC1	quantum tools benchmark suite
+SB08314	ex	EC1	quantum compilation divergence measurement study
+SB08315	ex	EC5	survey of quantum compiler assurance
+SB08319	ex	EC2	workflow sharing platform, static descriptors
+SB08330	ex	EC5	systematic review of AI data governance
+SB08336	unsure		S4 class storing omics analysis results with metadata
+SB08338	ex	EC5	primer on pathway enrichment practice
+SB08341	ex	EC1	R package for enrichment queries, no record
+SB08346	ex	EC4	physics thermalization kinetic model
+SB08363	ex	EC4	physics two temperature model
+SB08387	ex	EC3	Kubeflow MLOps architecture, no record contribution
+SB08396	ex	EC6	tutorial on IR user simulation
+SB08399	ex	EC6	workshop overview on simulation
+SB08404	ex	EC1	IR reproducibility measures, no run record
+SB09003	ex	EC1	essay on AI co-authorship
+SB09018	ex	EC1	chart data extraction benchmark
+SB09042	ex	EC3	FL benchmark suite, no record contribution
+SB09051	ex	EC3	FL library and benchmark, no record contribution
+SB09059	unsure		Kubernetes quantum workflows with observability claims
+SB09105	ex	EC1	SQL update provenance in database
+SB09107	ex	EC1	database semiring provenance system
+SB09108	unsure		missing answer explanations for streaming query runs
+SB09131	ex	EC1	bibliometric study of reproducibility stamps
+SB09132	unsure		no abstract, container reproducibility title only
+SB09133	ex	EC1	reproducibility challenge program, no run record
+SB09135	ex	EC1	map plotting package, no execution record
+SB09161	unsure		no abstract, root cause of performance problems
+SB09171	ex	EC1	GPT metric for translation quality
+SB09174	ex	EC1	traceback of poisoned training samples, not run record
+SB09187	ex	EC1	formal hardware security engineering
+SB09213	ex	EC1	interpretability stakeholder framework
+SB09222	ex	EC1	LLM serving cache
+SB09233	ex	EC3	RL training method for LLM reasoning
+SB09257	ex	EC3	agent trajectories used to design scaffold
+SB09258	ex	EC3	trajectories analysed for token cost only
+SB09262	ex	EC3	code translation agents, no record contribution
+SB09295	ex	EC1	GitHub bug study of coding tools
+SB09335	ex	EC1	energy benchmarking methodology
+SB09337	ex	EC1	LLM datacenter power characterization
+SB09363	ex	EC1	conceptual review of oversight and control
+SB09384	ex	EC1	cyber deception emulation framework
+SB09397	ex	EC4	SOC network telemetry dataset
+SB09398	ex	EC3	test time compute scaling for SWE agents
+SB10008	ex	EC3	agent harness self evolution theory
+SB10009	ex	EC3	position on agent reliability benchmarks
+SB10013	ex	EC3	CUA speed benchmark, no record contribution
+SB10016	ex	EC3	agentic benchmark for graph anomaly detection
+SB10020	ex	EC3	RL training of coding agents on trajectories
+SB10024	ex	EC3	code generation configuration optimization
+SB10031	ex	EC3	agent benchmark analysis, no record contribution
+SB10032	ex	EC3	trajectory preference scoring for evaluation only
+SB10037	ex	EC3	agent evaluation toolkit, no record model
+SB10043	ex	EC1	interview study on agentic healthcare
+SB10047	ex	EC1	supply chain transparency architecture
+SB10054	ex	EC1	media provenance of images
+SB10055	ex	EC5	primer on ML robustness
+SB10056	ex	EC1	confidential VM attestation
+SB10088	ex	EC1	literature argument on open LLM transparency
+SB10091	ex	EC1	library cataloguing AI conceptual paper
+SB10092	ex	EC1	position on AI governance protocols, no record model
+SB10122	ex	EC4	materials physics simulation
+SB10140	ex	EC3	quantum chemistry toolkit, no provenance contribution
+SB10150	ex	EC3	IaC tool performance comparison
+SB10153	ex	EC3	DFT automation package, no provenance contribution
+SB10154	ex	EC3	CFD dataset generation pipeline, no record contribution
+SB10164	ex	EC1	DFT software capabilities
+SB10176	ex	EC5	review of ML for atom probe analysis
+SB10207	ex	EC1	blockchain storage of material data, no run record
+SB10222	ex	EC3	defect calculation toolkit, no provenance focus
+SB10234	ex	EC4	change point detection in simulations
+SB10280	unsure		materials simulation workflow framework, provenance unclear
+SB10292	ex	EC4	graphene physics experiment
+SB10303	ex	EC3	spectra processing GUI tool
+SB10304	ex	EC1	DFT large system methodology
+SB10325	ex	EC3	CWL extension for cloud resources, no record
+SB10338	ex	EC3	LLM reasoning graph metric
+SB10345	ex	EC3	agent training with adapters
+SB10374	unsure		workflow exchange format across AiiDA and pyiron
+SB10401	unsure		no abstract, reproducible robotics research title
+SB10402	ex	EC4	robotics scenario testing library
+SB11000	unsure		robotic mission records for FAIR datasets
+SB11003	ex	EC5	reproducibility discussion in robotic surgery
+SB11007	ex	EC4	robotics developer survey on simulation
+SB11015	ex	EC6	editorial
+SB11017	ex	EC3	workflow composition method, no record
+SB11018	ex	EC4	satellite telemetry anomaly dataset
+SB11047	ex	EC3	genomic data management tool, no run record
+SB11051	ex	EC3	reproducibility practices guide, no record model
+SB11052	ex	EC5	review of bioinformatics workflow systems
+SB11065	ex	EC3	LLM policy to rule translation
+SB11069	ex	EC1	provenance of knowledge sources, no run
+SB11084	ex	EC4	OS level provenance graph differencing
+SB11085	ex	EC3	container reproducibility position, no record model
+SB11087	ex	EC3	pipeline variability study, no record
+SB11090	ex	EC3	numerical uncertainty study of CNN inference
+SB11091	unsure		CI framework tracking neuroimaging pipeline results
+SB11093	ex	EC3	numerical perturbation simulation, no record
+SB11110	ex	EC4	climate scepticism essay
+SB11126	ex	EC3	LLM unlearning benchmark
+SB11145	ex	EC1	machine unlearning definitions
+SB11148	ex	EC1	unlearning algorithms
+SB11150	ex	EC3	model memory deletion receipt, not run record
+SB11151	ex	EC3	energy simulation workflow, no record contribution
+SB11163	ex	EC1	hardware TEE attack
+SB11166	ex	EC1	SBOM audit anchoring on ledger
+SB11167	ex	EC1	chained verifiable computation framework
+SB11171	ex	EC1	software build supply chain assurance
+SB11177	ex	EC1	credential revocation via blockchain
+SB11179	ex	EC3	DevOps security methodology, trace monitors only
+SB11193	ex	EC1	commit signing usage analysis
+SB11198	ex	EC1	model hub code poisoning study
+SB11201	ex	EC2	blockchain SBOM and AIBOM, static metadata
+SB11215	ex	EC5	systematic review of healthcare data provenance
+SB11226	ex	EC6	conference proceedings front matter
+SB11239	ex	EC1	financial data lake architecture
+SB11264	ex	EC1	confidential cloud state rollback security
+SB11269	unsure		vision of provenance for LLM generated code
+SB11296	ex	EC3	XAI architecture for distributed inference, no record
+SB11299	ex	EC3	explainable video classification architecture
+SB11309	ex	EC1	blockchain provenance of health records data
+SB11313	ex	EC2	minimum information metadata for fermentation
+SB11321	ex	EC1	quantum reproducibility literature analysis
+SB11325	ex	EC1	quantum circuit noise reproducibility
+SB11327	ex	EC4	quantum imaging exposition
+SB11329	ex	EC3	QML reproducibility under device noise, no record
+SB11345	unsure		no abstract, geoscience reproducibility strategies title only
+SB11364	ex	EC3	training data root causes of bias, not run record
+SB11366	ex	EC2	static metadata format for model zoos
+SB11368	ex	EC1	research software roadmap
+SB11369	ex	EC1	PROV for metrology processes, not computational runs
+SB11370	ex	EC3	floating point reproducibility study
+SB11372	ex	EC2	FAIRification of datasets
+SB11377	ex	EC1	blockchain platform performance
+SB11381	ex	EC1	blockchain database integrity
+SB11384	ex	EC1	on chain attestation of data transfers
+SB11386	ex	EC5	review of IoT zero trust security
+SB12009	ex	EC1	GRC risk management discussion
+SB12010	ex	EC5	reflexive review of FAccT papers
+SB12030	ex	EC3	tool misuse benchmark, no record contribution
+SB12035	ex	EC3	LLM database diagnosis, no record contribution
+SB12040	ex	EC5	systematic review of no code tools
+SB12095	ex	EC2	neurophysiology data publication guidelines
+SB12135	ex	EC1	zero knowledge proofs of ML predictions
+SB12153	ex	EC1	LLM use in peer review commentary
+SB12164	ex	EC3	reactive notebook test suite, no record
+SB12167	ex	EC1	dataset version storage optimization
+SB12168	ex	EC3	notebooks replayed to learn data prep steps
+SB12178	ex	EC3	natural language notebook system
+SB12197	ex	EC6	tutorial course on Jupyter
+SB12217	ex	EC5	review of IoT data provenance
+SB12218	ex	EC2	knowledge graph data strategies
+SB12272	ex	EC5	review of human centered XAI
+SB12276	unsure		provenance by design for compliance management system
+SB12277	ex	EC1	explainable design methodology
+SB12278	ex	EC3	regional centre infrastructure, no record contribution
+SB12285	ex	EC5	narrative review of stroke digital twins
+SB12295	ex	EC1	brain data resource
+SB12298	ex	EC2	data curation standards perspective
+SB12300	ex	EC3	MRI motion correction benchmark
+SB12303	ex	EC3	reproducing FSL analysis in Nipype, no record model
+SB12305	ex	EC1	commentary on gait data curation
+SB12307	ex	EC3	voice hydrology assistant, no record contribution
+SB12312	ex	EC6	book introduction on neuroimaging methods
+SB12324	ex	EC5	perspective on self driving labs
+SB12330	ex	EC5	review of self driving laboratories
+SB12333	ex	EC3	chemical programming language extension
+SB12340	ex	EC3	spike train review platform
+SB12343	ex	EC3	attention based runtime abort, no record model
+SB12345	ex	EC1	formal methods governance analysis
+SB12348	ex	EC5	review of open connectomics data reproducibility
+SB12353	ex	EC5	review of neuroimaging best practices
+SB12360	ex	EC4	brain development study
+SB12367	ex	EC4	infant brain mapping study
+SB12376	ex	EC1	essay on agentic governance
+SB12380	ex	EC1	analytic reproducibility audit of articles
+SB12387	ex	EC1	team practices for preclinical reproducibility
+SB12399	ex	EC3	RNA targeting pipeline, no record contribution

@@ -1,0 +1,7 @@
+id	decision	criterion	reason	quote	where
+S0730	in	IC2	DataInquirer captures incremental notebook code executions as traces with code lineage and a query interface.	DataInquirer enables querying logs for both forward and backward lineage.	System design
+S0734	in	IC2	Vision of ML pipeline observability with component logging, provenance capture and trace queries, with mltrace prototype.	we advocate for an observability solution that can interoperate with	Introduction and mltrace section
+S0735	in	IC2	Protocol commits digests of each stage of compound AI workflow runs, anchored in a predecessor chain, for reproducibility verification.	commits digests of each stage inputs, outputs, and context under a policy digest	Abstract
+S0747	in	IC2	Flor captures training run logs and checkpoints for record-replay, supporting hindsight logging and reproducibility of training runs.	instrumentation library that codifies hindsight logging for efficient and automatic record-replay of model-training	Abstract
+S0750	in	IC2	Framework logs incremental Jupyter code executions and derives data provenance and task models from the logs (short prototype of S0730 system).	proposes a framework for logging and understanding incremental code executions in Jupyter notebooks	Abstract
+S0625	in	IC2	Dagger logging manager records code-handled data per pipeline run (delta logging) and queries it with DQL for debugging.	the logging manager stores, for a given data value, its initial state and changes at runtime	Logging manager

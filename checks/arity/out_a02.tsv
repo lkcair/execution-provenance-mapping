@@ -1,0 +1,41 @@
+id	arity	evidence
+C11235	multi	"Persistent, Auditable Multi-Agent Societies"; evaluated shared governance kernel for Society adapters, Sections 1 and 5
+C11237	single	"The evaluated corpus is single-agent, so the actor requires no specialization", Section on provenance model
+C11269	multi	failure attribution on Who&When "LLM-based multi-agent system" transcripts, Sections 1 and 3
+C11278	multi	"LangGraph StateGraph composed of nine specialised" agents, Section 2.2 multi-agent research engine
+C11413	multi	"orchestrator orchestrates specialized analysis agents", SACP evaluated on 10,000 sample corpus, Sections 1 and 7
+C11415	single	"orchestrator" as the one agent component; 500 malicious scenarios, Section 5
+C11442	generic	conformance suite "accepts the clean reference trace and rejects all 11 injected" faults; schema for tool-using agents, Abstract
+C11477	multi	"Accountable Multi-Agent Orchestration System"; three enterprise case studies, Abstract
+C11516	multi	"Multi-agent LLM systems"; "[0] Literature_Expert: receives task" raw log, Abstract and Figure 1
+C11552	multi	"9,533 trajectories with annotated faulty agents and error modes" of multi-agent systems, Abstract
+C11576	single	harnesses evaluated one at a time ("DeepSeek Harness", OpenCode), Sections 5 and 6
+C11585	generic	"standard logging format for autonomous AI agent systems"; specification only, no run, Abstract
+C11587	multi	"multi-agent Order-to-Cash scenario" with four GenAI agents, "Order Agent orchestrates", Sections 3 and 5
+C11599	single	"synthetic workloads and real SWE-agent traces", Abstract and Section VI
+C11606	generic	"signed record" for agents with synthetic delegation chains depth 1 to 10, no agent runs, Section 8.3
+C11620	generic	"Lightweight Specification for State Reporting in Multi-Agent Systems"; no evaluation, only planned experiment, Section on future work
+C11622	single	"LangChain retrieval-augmented agent case study", Abstract
+C11648	single	"evaluate Agent-Sentry across seven agents, each running in its" own setup, Section 5
+C11653	single	LLM agent kernel workloads on eBPF host; no inter-agent interaction, Section V
+C11668	multi	"tracing handoffs in multi-agent runs"; evaluated on Who&When traces, Sections 1 and 4
+C11682	multi	"LLM-based multi-agent systems" with Planner trajectories, Abstract and Figure 1
+C11683	multi	"LLM-powered multi-agent systems (MAS)"; A/B test with LangGraph style agents, Abstract
+C11684	generic	nodes for agents with "tasks delegated"; demo paper with no stated run, System Description
+C11725	multi	"a coordinator dispatches specialized worker agents that relay intermediate results", Abstract and Section VI testbed
+C11882	generic	"platform-agnostic semantic model" for agents; "validated examples and queries", no run, Abstract
+C11951	single	"We run Claude Code 2.1.150" workloads, Section 4
+C11953	single	"Tool-using LLM agents" evaluated by trace compliance; multi-agent only future, Sections 1 and 5
+C11985	single	"software architecture for auditable scientific LLM workflows rather than a general-purpose agent runtime", Section 2
+C11996	multi	"diverse tasks spanning both single-agent and multi-agent"; "44 failed multi-agent trajectories", Sections 1 and 4
+C12014	multi	"Our demonstration uses a 6-agent" testbed with supervision, Section System Demonstration
+C12024	single	"evaluated AgentSpy on 77 tasks with the codex harness", Abstract
+C12025	single	"the two agents used in these tasks" debugged one at a time, Section user study
+C12029	multi	159-run corpus with delegation faults, "hierarchical multi-agent" runs, "Circular delegation", Section 5
+C12030	generic	"we outline our planned evaluation rather than reporting completed experiments", Section 5
+C12031	generic	"structured logging framework" for LLM agents; no multi-agent run reported, Abstract
+C12032	multi	"post-hoc failure diagnosis in deployed multi-agent workflows", Abstract
+C12035	single	provenance graphs from trajectories of "the agent" tool calls; no inter-agent edges, Section 2
+C12036	multi	targets include "Microsoft AF Workflow / handoff / A2A" and Agent Zero sub-agent, Table 2
+C12281	single	"We consider an LLM agent that executes user-specified tasks by calling external tools", Section 3
+C12408	multi	"On a 40-run multi-agent corpus the coordinator" delegates to workers, Abstract and Figure 1

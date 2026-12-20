@@ -1,0 +1,411 @@
+id	decision	criterion	reason
+SA09000	ex	EC1	annotator disagreement in hate speech classification
+SA09001	ex	EC1	annotation dataset for radical content
+SA09002	ex	EC1	position on human labels, no system run
+SA09003	ex	EC1	annotation analysis, no abstract, no executed system
+SA09004	ex	EC2	model card, static metadata
+SA09005	ex	EC2	model report, no run record
+SA09006	ex	EC3	probes of agent decision states, no record contribution
+SA09007	ex	EC5	survey
+SA09008	ex	EC5	survey
+SA09009	ex	EC3	memory agent uses trajectory as input
+SA09010	ex	EC3	coding agent benchmark, score only
+SA09011	ex	EC3	failed trajectories used as input to improve agent
+SA09012	ex	EC3	hidden state commitment measure, not a record method
+SA09013	ex	EC1	LLM judge robustness
+SA09014	ex	EC1	LLM judge panel correlation
+SA09015	ex	EC1	long context performance
+SA09016	ex	EC1	sycophancy
+SA09017	ex	EC1	sycophancy
+SA09018	ex	EC6	news item, no abstract, not a study of records
+SA09019	ex	EC3	agent evaluation framework, no abstract, no record contribution evident
+SA09020	in		runtime governance with immutable logging kernel and auditable proof artifacts for agents
+SA09021	ex	EC3	benchmark of score variance, not record
+SA09022	ex	EC1	citation fabrication study
+SA09023	ex	EC1	benchmark score uncertainty
+SA09024	ex	EC1	formal verification runtime assurance, no abstract
+SA09025	ex	EC1	NIST security controls report, no executed system
+SA09026	ex	EC3	search agent benchmark, score only
+SA09027	ex	EC3	agent training recipe
+SA09028	ex	EC3	agent training data
+SA09029	ex	EC3	browsing benchmark
+SA09030	unsure		records typed state changes and attribution chains of search runs, used mainly for training
+SA09031	ex	EC3	trajectories as distillation input
+SA09032	in		decision checkpoints record observations and tool actions to audit where search agents fail
+SA09033	ex	EC1	educational simulation agents
+SA09034	ex	EC2	model announcement
+SA09035	ex	EC3	research agent framework, no abstract, no record contribution evident
+SA09036	ex	EC5	survey
+SA09037	ex	EC3	trajectory summaries used for test-time scaling
+SA09038	unsure		agent workflow language with checkpointing and logging in harness, record may be side contribution
+SA09039	ex	EC3	prompt learning from traces
+SA09040	ex	EC3	RL credit assignment
+SA09041	ex	EC1	OS primitives for exploration isolation, no record
+SA09042	ex	EC3	self-evolving agent training
+SA09043	ex	EC3	advisor models
+SA09044	ex	EC1	mode collapse prompting
+SA09045	ex	EC3	agent RL tree search
+SA09046	ex	EC1	instruction following benchmark
+SA09047	ex	EC1	MCTS preference learning for reasoning
+SA09048	ex	EC1	code benchmark
+SA09049	ex	EC1	fact verification dataset
+SA09050	ex	EC3	multimodal agent model, no abstract
+SA09051	unsure		case study of supervising coding agents with monitors and audits that failed silently
+SA09052	in		effect-history model of agent-tool boundary events and anomaly catalog for workflow runs
+SA09053	ex	EC1	self-reproducing agent machine design
+SA09054	ex	EC1	learning architecture position
+SA09055	ex	EC3	memory-based agent learning
+SA09056	ex	EC5	survey
+SA09057	ex	EC3	self-developing agent harness
+SA09058	ex	EC3	proactivity benchmark
+SA09059	ex	EC3	proactivity position, no record model
+SA09060	ex	EC1	embedding models
+SA09061	ex	EC3	LLM grounding for embodied collaboration
+SA09062	ex	EC4	MARL communication protocol
+SA09063	ex	EC1	microservice RCA from metrics, not a workflow or agent run record
+SA09064	ex	EC3	agent planning, no abstract
+SA09065	ex	EC1	microservice root cause from metrics, not agent/workflow/ML run record
+SA09066	ex	EC3	memory admission gate for agents
+SA09067	ex	EC1	essay on administrative decisions
+SA09068	ex	EC1	fact-checking models
+SA09069	ex	EC1	personalization benchmark
+SA09070	ex	EC3	multi-agent application, no abstract
+SA09071	ex	EC3	agent application for structural analysis
+SA09072	ex	EC3	agent application for structural analysis
+SA09073	ex	EC3	agent application for structural analysis
+SA09074	ex	EC3	agent benchmark for AEC
+SA09075	ex	EC3	agent application for foundation design
+SA09076	ex	EC3	multi-agent application, no abstract
+SA09077	ex	EC1	diffusion design model, no abstract
+SA09078	ex	EC3	LLM compliance checking of BIM, not run record, no abstract
+SA09079	ex	EC1	multimodal drawing benchmark
+SA09080	ex	EC3	MCP tools for BIM
+SA09081	ex	EC3	agent application for frame analysis
+SA09082	ex	EC5	review, no abstract
+SA09083	ex	EC1	LLM knowledge benchmark
+SA09084	ex	EC3	agent application for concrete design, no abstract
+SA09085	ex	EC1	engineering design benchmark
+SA09086	ex	EC1	building code QA, no abstract
+SA09087	ex	EC3	agent application for structural analysis
+SA09088	ex	EC3	computer-use agent application
+SA09089	ex	EC1	LLM compliance checking of BIM, not run record
+SA09090	ex	EC5	review
+SA09091	ex	EC3	LLM framework for structural analysis
+SA09092	ex	EC1	GNN structural design, no abstract
+SA09093	ex	EC3	LLM design system, no abstract
+SA09094	ex	EC1	diffusion layout generation, no abstract
+SA09095	ex	EC1	GAN layout design, no abstract
+SA09096	ex	EC1	diffusion layout design
+SA09097	ex	EC1	GNN beam layout, no abstract
+SA09098	ex	EC1	generative design, no abstract
+SA09099	ex	EC1	BIM search assistant, no abstract
+SA09100	ex	EC1	GAN topology generation
+SA09101	ex	EC1	GPT use in construction
+SA09102	ex	EC1	GAN layout design, no abstract
+SA09103	ex	EC1	GNN layout design, no abstract
+SA09104	ex	EC1	physics GAN design
+SA09105	ex	EC1	GAN structural design, no abstract
+SA09106	ex	EC4	RL agent for beam design, policy training
+SA09107	ex	EC1	CNN floor plan design
+SA09108	ex	EC1	learned structural design
+SA09109	ex	EC3	LLM benchmark for civil engineering tasks, no abstract
+SA09110	ex	EC1	design assistant
+SA09111	ex	EC3	building design agent with physics verifier
+SA09112	ex	EC3	agent benchmark for Simulink generation
+SA09113	ex	EC1	abstention benchmark
+SA09114	ex	EC1	microservice telemetry RCA benchmark, not agent/workflow/ML run record
+SA09115	ex	EC1	abstention evaluation
+SA09116	ex	EC1	online service RCA from metrics
+SA09117	unsure		title on OpenTelemetry, no abstract, may concern capture of runs
+SA09118	ex	EC3	agent reputation and routing
+SA09119	ex	EC3	model router for tool calling
+SA09120	ex	EC1	citation granularity in generation
+SA09121	ex	EC3	function-calling benchmark
+SA09122	ex	EC1	flowchart attribution, not execution record
+SA09123	ex	EC1	output attribution to sources
+SA09124	ex	EC1	long-context summarization benchmark
+SA09125	ex	EC1	output citation to sources
+SA09126	ex	EC1	attribution evaluation of generated text
+SA09127	ex	EC1	LLM attribution to knowledge graph
+SA09128	ex	EC1	streaming LLM attention
+SA09129	ex	EC1	citation tuning
+SA09130	ex	EC1	dialogue post-training
+SA09131	ex	EC1	conversation context effect on answers
+SA09132	ex	EC3	autonomous research agent framework, tree is search state
+SA09133	ex	EC3	position on auto-research design, no record model
+SA09134	ex	EC3	agent benchmark
+SA09135	ex	EC3	agent skills harness
+SA09136	ex	EC3	position paper on AI scientists
+SA09137	ex	EC3	self-driving lab agent application
+SA09138	ex	EC3	multi-agent materials application
+SA09139	ex	EC3	agent performance study
+SA09140	ex	EC3	multi-agent lab system, no abstract
+SA09141	ex	EC3	agent benchmark for AFM
+SA09142	ex	EC3	hypothesis generation agents
+SA09143	ex	EC5	survey
+SA09144	ex	EC3	discovery method
+SA09145	ex	EC3	agentic chemistry workflow framework, no record contribution in abstract
+SA09146	ex	EC3	hypothesis search method
+SA09147	ex	EC3	materials design agent
+SA09148	ex	EC3	hypothesis generation multi-agent system
+SA09149	ex	EC3	automated falsification agents
+SA09150	ex	EC3	hypothesis discovery agents
+SA09151	ex	EC3	materials design agent
+SA09152	ex	EC3	chemistry robot assistant, logs incidental
+SA09153	ex	EC1	hypothesis discovery dataset
+SA09154	ex	EC3	agent planning
+SA09155	ex	EC3	data curation agent memory
+SA09156	ex	EC3	hypothesis evolution agents
+SA09157	ex	EC3	belief revision agent
+SA09158	ex	EC3	agent safety evaluation, attacks and defenses without run record model
+SA09159	ex	EC5	multivocal review of AIBOMs
+SA09160	ex	EC5	systematic review on vulnerability extraction
+SA09161	ex	EC1	vulnerability disclosure study
+SA09162	ex	EC3	RAG poisoning detection from activations
+SA09163	ex	EC4	OS provenance graph intrusion detection
+SA09164	ex	EC1	prompt leaking attack
+SA09165	ex	EC1	vulnerability databases
+SA09166	ex	EC1	jailbreak prompts
+SA09167	ex	EC1	jailbreak attack
+SA09168	ex	EC1	RAG prompt perturbation
+SA09169	ex	EC1	SBOM generation
+SA09170	ex	EC1	jailbreak prompts
+SA09171	ex	EC1	threat knowledge graph
+SA09172	ex	EC4	audit logs of OS behavior for intrusion detection, no abstract
+SA09173	ex	EC4	service workers privacy leakage, no abstract
+SA09174	ex	EC2	SBOM minimum elements, static metadata
+SA09175	ex	EC2	static analysis of agent programs and agent BOM, no run recorded
+SA09176	ex	EC3	multi-agent application, no abstract
+SA09177	ex	EC1	LLM calibration benchmark
+SA09178	ex	EC2	FAIR principles for model metadata
+SA09179	ex	EC1	chemical database
+SA09180	ex	EC1	MCP security threat framework, no run record
+SA09181	ex	EC1	ADMET prediction platform
+SA09182	ex	EC1	toxicology extrapolation
+SA09183	ex	EC1	AOP database
+SA09184	ex	EC1	PBK guidance, no abstract
+SA09185	ex	EC1	risk assessment, no abstract
+SA09186	ex	EC1	PBPK modeling, no abstract
+SA09187	ex	EC1	chemical data platform
+SA09188	ex	EC1	AI in fragrance safety review
+SA09189	ex	EC1	AOP data model
+SA09190	unsure		hardware telemetry of ML training workloads for compute governance, may be a record of ML runs
+SA09191	ex	EC1	comparison of AI assurance guidelines
+SA09192	ex	EC1	consent for training data
+SA09193	ex	EC1	deployment governance scores, no run record
+SA09194	ex	EC1	medicine regulatory tool
+SA09195	ex	EC1	conceptual framework for clinical recruitment
+SA09196	ex	EC1	adoption barriers
+SA09197	ex	EC1	physician AI framework
+SA09198	ex	EC1	legal profile
+SA09199	ex	EC3	conceptual agentic screening architecture, no record model
+SA09200	ex	EC1	capability framework
+SA09201	ex	EC5	narrative review
+SA09202	ex	EC1	EU AI Act practitioner study
+SA09203	unsure		title on blame when AI causes harm, no abstract, may concern accountability
+SA09204	ex	EC1	ambient scribe implementation case study
+SA09205	in		OSCAL compliance evidence generated as byproduct of ML model training runs
+SA09206	ex	EC1	machine identity governance taxonomy
+SA09207	ex	EC3	embodied LLM challenge submission
+SA09208	ex	EC1	commentary on nursing governance
+SA09209	ex	EC5	review
+SA09210	ex	EC1	normative governance framework
+SA09211	in		clinical MLOps with observability and tamper-evident audit trail architecture
+SA09212	ex	EC5	scoping review
+SA09213	unsure		governance control stack with decision-time logging and telemetry, depth of record model unclear
+SA09214	ex	EC1	shadow AI in consumer health, no abstract
+SA09215	ex	EC1	viewpoint on clinician trust
+SA09216	unsure		GPU timing and memory telemetry to observe compute activity for governance, record of ML runs unclear
+SA09217	ex	EC1	governance framework for healthcare organizations
+SA09218	ex	EC1	governance framework viewpoint
+SA09219	ex	EC5	systematic review
+SA09220	ex	EC1	reproducibility guidelines for AI research governance, no run record model
+SA09221	ex	EC1	interpretability position
+SA09222	ex	EC1	conference report, no abstract
+SA09223	ex	EC3	agent bandit evaluation
+SA09224	ex	EC1	Twitter sentiment
+SA09225	ex	EC1	explanation taxonomy
+SA09226	ex	EC1	evaluation awareness probes
+SA09227	ex	EC1	grant notice analysis
+SA09228	ex	EC1	governance control framework
+SA09229	ex	EC1	healthcare AI ethics review
+SA09230	ex	EC1	XAI metrics governance
+SA09231	ex	EC5	systematic review
+SA09232	ex	EC5	bibliometric review
+SA09233	ex	EC3	multi-agent application, no abstract
+SA09234	ex	EC1	XAI regulation analysis
+SA09235	ex	EC5	review
+SA09236	ex	EC5	review
+SA09237	ex	EC1	AI risk governance essay
+SA09238	ex	EC5	scoping review
+SA09239	ex	EC1	alignment concept
+SA09240	ex	EC5	systematic review
+SA09241	ex	EC1	governance mechanisms policy study
+SA09242	ex	EC1	AI ethics cooperation
+SA09243	ex	EC1	anthropomorphism user study
+SA09244	ex	EC1	regulatory sandboxes, no abstract
+SA09245	ex	EC1	legal ethics governance, no abstract
+SA09246	ex	EC2	NIST AI RMF translation
+SA09247	ex	EC1	financial privacy regulation, no abstract
+SA09248	ex	EC1	text-to-SQL evaluation
+SA09249	ex	EC1	QA dataset
+SA09250	ex	EC1	RAG benchmark
+SA09251	ex	EC5	survey
+SA09252	ex	EC1	jailbreak analysis
+SA09253	ex	EC1	prompt robustness benchmark
+SA09254	ex	EC5	review
+SA09255	ex	EC1	NLP behavioral testing
+SA09256	ex	EC1	image watermarking
+SA09257	ex	EC3	watermarking agent action trajectories for IP protection, not a record model
+SA09258	ex	EC1	text watermarking
+SA09259	ex	EC1	image watermarking
+SA09260	ex	EC1	image watermarking
+SA09261	ex	EC1	watermark forgery
+SA09262	ex	EC1	image watermarking
+SA09263	ex	EC1	image watermarking
+SA09264	ex	EC1	LLM watermark attack
+SA09265	ex	EC1	watermark benchmark
+SA09266	ex	EC1	text watermark
+SA09267	ex	EC1	text watermark
+SA09268	ex	EC1	text watermark
+SA09269	ex	EC1	text watermark reliability
+SA09270	ex	EC1	image watermark removal
+SA09271	ex	EC1	text watermark
+SA09272	ex	EC1	image watermark
+SA09273	ex	EC1	AI text detection evasion
+SA09274	ex	EC1	AI text detection
+SA09275	ex	EC1	deepfake fingerprinting
+SA09276	ex	EC5	survey, no abstract
+SA09277	ex	EC1	text watermark
+SA09278	ex	EC1	watermark impossibility, no abstract
+SA09279	ex	EC1	LLM watermarking, no abstract
+SA09280	ex	EC1	image watermark
+SA09281	ex	EC3	agent identity watermarking, not execution record
+SA09282	ex	EC1	authorship fingerprint forging
+SA09283	ex	EC1	watermark forensics theory
+SA09284	ex	EC3	thought correction safety model
+SA09285	ex	EC1	input guardrails
+SA09286	ex	EC1	code obfuscation
+SA09287	ex	EC5	survey of data provenance in security
+SA09288	ex	EC4	DNS network log detection
+SA09289	ex	EC1	program repair
+SA09290	ex	EC1	code quality models
+SA09291	ex	EC6	cover page
+SA09292	ex	EC6	vendor approach document, no abstract
+SA09293	ex	EC1	machine text detection, no abstract
+SA09294	ex	EC5	systematic review
+SA09295	unsure		executable context-routing contract with digest and attempt-complete evaluation ledger for coding agent runs
+SA09296	unsure		agent workflow with audit record completeness gate, record may be side contribution
+SA09297	ex	EC5	systematic review
+SA09298	ex	EC1	code generation RL
+SA09299	ex	EC1	code generation model
+SA09300	ex	EC1	no abstract, unrelated title
+SA09301	ex	EC3	agent RL credit assignment
+SA09302	ex	EC3	multimodal search agent
+SA09303	ex	EC3	agent training
+SA09304	ex	EC3	agent training
+SA09305	ex	EC3	research workflow benchmark
+SA09306	ex	EC3	agent training data
+SA09307	ex	EC3	agent benchmark
+SA09308	ex	EC3	error localization used for RL training signal
+SA09309	ex	EC3	benchmark
+SA09310	ex	EC3	multimodal research agent training
+SA09311	ex	EC1	text-to-source provenance of generated content, not execution
+SA09312	ex	EC2	model technical report
+SA09313	ex	EC3	agent training
+SA09314	ex	EC3	agentic model training
+SA09315	ex	EC3	RL training for tool reasoning
+SA09316	ex	EC5	survey
+SA09317	ex	EC2	model technical report
+SA09318	ex	EC3	search RL training
+SA09319	ex	EC3	video agent framework
+SA09320	ex	EC3	RL reward attribution for training
+SA09321	ex	EC2	model technical report
+SA09322	ex	EC1	source sentence tracing of text
+SA09323	ex	EC3	agent RL
+SA09324	ex	EC3	RL credit assignment
+SA09325	ex	EC2	model paper
+SA09326	ex	EC5	survey
+SA09327	ex	EC5	survey
+SA09328	ex	EC1	LMM instruction tuning
+SA09329	ex	EC3	agentic search model training, no abstract
+SA09330	ex	EC1	VLM modality control
+SA09331	ex	EC3	deep research evaluation metrics
+SA09332	ex	EC2	model report
+SA09333	ex	EC1	report generation framework
+SA09334	ex	EC1	medical report hallucination
+SA09335	ex	EC3	agentic visualization pipeline application
+SA09336	ex	EC3	agent performance pilot study
+SA09337	ex	EC4	robot anomaly detection
+SA09338	ex	EC4	robot policy failure prediction
+SA09339	ex	EC4	robot policy failure detection
+SA09340	ex	EC5	review
+SA09341	ex	EC5	review
+SA09342	ex	EC1	LLM inference efficiency
+SA09343	ex	EC1	LLM representations
+SA09344	ex	EC5	survey
+SA09345	ex	EC1	time series anomaly detection
+SA09346	ex	EC1	neural CDE
+SA09347	ex	EC1	neural CDE
+SA09348	ex	EC1	neural CDE
+SA09349	ex	EC1	time series modeling
+SA09350	ex	EC3	skill evolution from rollouts
+SA09351	in		auditing and error localization over operations of autonomous analysis agent runs with error control
+SA09352	ex	EC3	memory construction RL
+SA09353	ex	EC3	runtime failure score for oversight, trajectories as input to monitor
+SA09354	ex	EC3	instruction following benchmark, no abstract
+SA09355	ex	EC3	search agent RL with critic
+SA09356	ex	EC1	query optimizer
+SA09357	ex	EC1	semantic operator optimizer
+SA09358	ex	EC1	graph query system
+SA09359	ex	EC1	query engine
+SA09360	ex	EC1	LLM serving
+SA09361	ex	EC1	data lake extraction
+SA09362	ex	EC1	graph query language
+SA09363	ex	EC1	serving engine for agents, no abstract
+SA09364	ex	EC6	no abstract, foundation page
+SA09365	ex	EC6	product documentation
+SA09366	ex	EC6	product documentation, no abstract
+SA09367	ex	EC6	product documentation
+SA09368	ex	EC6	product documentation
+SA09369	ex	EC6	product documentation
+SA09370	unsure		title on observability and tracing, no abstract, likely documentation
+SA09371	ex	EC6	product documentation
+SA09372	ex	EC6	product documentation
+SA09373	ex	EC6	market commentary
+SA09374	unsure		title on agent observability, no abstract, likely documentation
+SA09375	ex	EC1	query optimizer, no abstract
+SA09376	ex	EC6	product documentation
+SA09377	ex	EC6	product documentation on telemetry transformation, no abstract
+SA09378	ex	EC6	product documentation
+SA09379	ex	EC1	semantic cache
+SA09380	ex	EC1	image watermark
+SA09381	ex	EC3	coding agent benchmark
+SA09382	ex	EC1	code watermark
+SA09383	ex	EC1	image watermark
+SA09384	ex	EC1	image watermark
+SA09385	ex	EC1	text watermark
+SA09386	ex	EC1	watermark toolkit
+SA09387	ex	EC1	code watermark
+SA09388	ex	EC1	media authentication watermark
+SA09389	ex	EC1	image watermark
+SA09390	ex	EC1	text watermark
+SA09391	ex	EC1	text watermark
+SA09392	ex	EC1	watermark benchmark
+SA09393	ex	EC1	code watermark
+SA09394	ex	EC1	text watermark
+SA09395	ex	EC1	watermark attack
+SA09396	ex	EC1	text watermark
+SA09397	unsure		secure logging system, no abstract, unclear whether logs are of agent, workflow or ML runs
+SA09398	ex	EC1	evaluation stopping rule
+SA09399	ex	EC5	survey
+SA09400	ex	EC3	open-world evaluation of agent, qualitative, no record model
+SA09401	ex	EC1	alignment research position
+SA09402	unsure		position on harness disclosure standard for reproducible agent evaluation, may touch execution configuration records
+SA09403	ex	EC1	citation errors in papers
+SA09404	ex	EC1	fabricated citations taxonomy
+SA09405	ex	EC5	review
+SA09406	ex	EC3	agent benchmark
+SA09407	ex	EC1	evaluation scales
+SA09408	ex	EC3	agent benchmark
+SA09409	ex	EC1	research ideation study

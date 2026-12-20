@@ -1,0 +1,322 @@
+id	decision	criterion	reason
+SA10000	ex	EC1	LLM as judge evaluation study, no execution record
+SA10001	ex	EC1	debugging benchmark for code LLMs, no recorded system execution
+SA10002	ex	EC1	scholarly metadata index
+SA10003	ex	EC1	title only (empty abstract), statistical AI evaluation, no record focus
+SA10004	ex	EC6	model system card, product documentation
+SA10005	ex	EC3	embodied agent skill evolution, rollouts used only to adapt
+SA10006	ex	EC3	source code anatomy of coding harnesses, no record contribution
+SA10007	ex	EC3	harness evolution evaluation, task feedback only
+SA10008	ex	EC3	past trajectories used only as input to harness optimization
+SA10009	ex	EC3	harness configuration optimization, no record contribution
+SA10010	ex	EC3	context management for web agents
+SA10011	ex	EC3	GUI agent framework, no record contribution
+SA10012	ex	EC3	agent operating system scheduling, no record contribution
+SA10013	ex	EC1	multimodal model technical report
+SA10014	ex	EC3	malicious agent detection from agent dialogues, a classifier over messages, no record model or audit
+SA10015	ex	EC1	safety dataset for guardrails
+SA10016	ex	EC1	LLM technical report
+SA10017	ex	EC5	survey of graph anomaly detection
+SA10018	ex	EC1	content moderation model
+SA10019	ex	EC1	moderation tool for LLM safety
+SA10020	ex	EC1	safety small language model
+SA10021	ex	EC1	conversational safety dataset
+SA10022	ex	EC1	contract NLI dataset
+SA10023	ex	EC3	agent reliability benchmark, no record contribution
+SA10024	ex	EC3	fault injection for tool calling agents, no record or audit contribution
+SA10025	ex	EC5	reliability engineering overview, no record model
+SA10026	ex	EC3	deep research guardrails and safety benchmark, no record
+SA10027	ex	EC1	research code benchmark
+SA10028	ex	EC5	survey of LLM multi agent driving
+SA10029	ex	EC1	jailbreak attack
+SA10030	ex	EC1	text watermark learnability, output provenance only
+SA10031	ex	EC1	dataset watermarking for code, no executed system record
+SA10032	ex	EC1	data poisoning to protect code, no execution record
+SA10033	ex	EC1	text watermarking provenance of text only
+SA10034	unsure		title fragment only, mentions failure attribution from raw execution traces (who and when); full text needed
+SA10035	ex	EC3	multimodal agent benchmark with stepwise checkpoints, score only
+SA10036	unsure		benchmark of 1000 tool using agent trajectories with step level human labels of errors; possible failure attribution over trajectories
+SA10037	ex	EC3	deep research benchmark, scoring only
+SA10038	ex	EC3	enterprise deep research benchmark, scoring only
+SA10039	ex	EC3	agent productivity benchmark, scoring only
+SA10040	ex	EC3	deep research benchmark, scoring only
+SA10041	ex	EC3	process reward model, step labels used for training and scoring
+SA10042	ex	EC3	error detection in chain of thought benchmark, reasoning traces only scored
+SA10043	ex	EC1	claim verification dataset
+SA10044	ex	EC3	video research benchmark with rubric scoring
+SA10045	in		converts agent search trajectories into structured evidence graphs and audits process failures
+SA10046	unsure		finance agent models; harness keeps auditable evidence trails over trajectories, possibly side contribution
+SA10047	ex	EC3	multi agent teamwork system, no record contribution
+SA10048	ex	EC3	trajectories only used for RL training
+SA10049	ex	EC3	synthetic environments for agent RL training
+SA10050	ex	EC3	video agent RL training
+SA10051	ex	EC3	deep research benchmark, scoring only
+SA10052	ex	EC3	web environment synthesis for training
+SA10053	ex	EC3	self evolving software agent, no record contribution
+SA10054	ex	EC3	simulated environments for training
+SA10055	ex	EC1	visual verifier model
+SA10056	ex	EC3	test time self improvement, no record
+SA10057	ex	EC3	visual reasoning multi agent system, no record contribution
+SA10058	ex	EC3	trajectory reflections used for training
+SA10059	ex	EC1	factuality benchmark
+SA10060	ex	EC5	survey of self evolving agents
+SA10061	ex	EC3	synthetic trajectories for training
+SA10062	ex	EC3	video agent, no record contribution
+SA10063	ex	EC1	chart QA benchmark
+SA10064	ex	EC3	process reward benchmark for reasoning steps
+SA10065	ex	EC3	embodied agent benchmark, scoring only
+SA10066	ex	EC3	trajectory library used for training
+SA10067	ex	EC3	data science code benchmark, scoring only
+SA10068	ex	EC3	multimodal search benchmark
+SA10069	ex	EC1	chart benchmark
+SA10070	ex	EC1	table QA benchmark
+SA10071	ex	EC1	chart benchmark
+SA10072	ex	EC1	code generation benchmark
+SA10073	ex	EC1	tabular QA benchmark
+SA10074	ex	EC3	LLM agent team organization, no record
+SA10075	ex	EC1	QA benchmark
+SA10076	ex	EC6	no abstract, product announcement title, not compatible
+SA10077	ex	EC3	trajectories used for agent optimization
+SA10078	ex	EC3	no abstract, title is a browsing agent benchmark, not compatible with record contribution
+SA10079	ex	EC1	prompt unit test generation, no execution record
+SA10080	ex	EC1	prompt injection defence for image inputs, no run record
+SA10081	ex	EC1	judge bias study
+SA10082	ex	EC6	no abstract, product title
+SA10083	ex	EC3	agent business rule testing, no record model or audit
+SA10084	ex	EC3	boundary test generation for conversational agents
+SA10085	unsure		runtime authorization checking carrying accepted workflow lineage over agent tool calls; unclear if the lineage is a recorded execution model
+SA10086	ex	EC3	monitor co training, no record contribution
+SA10087	ex	EC3	LLM judge sharding
+SA10088	ex	EC3	context compression for agents
+SA10089	ex	EC3	guardian model for text policies
+SA10090	ex	EC1	prompt compression
+SA10091	ex	EC1	jailbreak defence by prompt compression
+SA10092	ex	EC1	prompt compression
+SA10093	ex	EC1	prompt compression
+SA10094	ex	EC1	usability study of code generation tool
+SA10095	ex	EC1	human AI code translation interviews
+SA10096	ex	EC3	alpha mining with LLM, no record contribution
+SA10097	ex	EC3	alpha mining, no record contribution
+SA10098	ex	EC3	alpha mining agent, no record contribution
+SA10099	ex	EC3	trading agent, no record contribution
+SA10100	ex	EC5	survey of LLMs in finance
+SA10101	ex	EC3	interactive alpha mining system, no record contribution
+SA10102	ex	EC1	LLM forecasting
+SA10103	ex	EC1	financial LLM
+SA10104	ex	EC3	alpha mining with RL
+SA10105	ex	EC1	language model technical report
+SA10106	ex	EC3	quantitative investment ML platform; abstract shows no record or lineage contribution
+SA10107	ex	EC3	environments and trajectories used for agent training
+SA10108	ex	EC3	research agent benchmark, scoring only
+SA10109	ex	EC3	autonomous research benchmark, scoring only
+SA10110	ex	EC1	attribution of code issues to AI authored commits, no execution record of a system
+SA10111	ex	EC3	adversarial self play training
+SA10112	ex	EC1	developer self declaration of AI generated code, provenance of code artifacts only
+SA10113	ex	EC1	LLM usage in papers
+SA10114	ex	EC1	mining ChatGPT usage in repositories
+SA10115	ex	EC6	no abstract, editorial style title
+SA10116	ex	EC6	no abstract, editorial
+SA10117	ex	EC3	tool poisoning benchmark scoring trajectories
+SA10118	ex	EC3	LLM judge benchmark for tool calling
+SA10119	ex	EC1	tool memory knowledge conflict
+SA10120	ex	EC5	systematic review of benchmarks
+SA10121	ex	EC1	conceptual ethics based auditing of decision systems, no recorded execution or record model
+SA10122	ex	EC6	no abstract, ethics book title
+SA10123	ex	EC6	no abstract, protocol specification
+SA10124	ex	EC1	retrieval method
+SA10125	ex	EC1	retrieval granularity
+SA10126	ex	EC1	multi hop retrieval
+SA10127	ex	EC6	no abstract, product documentation
+SA10128	ex	EC1	no abstract, retrieval title
+SA10129	ex	EC1	no abstract, RAG title
+SA10130	ex	EC1	vision language intervention study
+SA10131	unsure		writing platform recording human typing and in platform AI assistance as process evidence in a sealed certificate; unclear if the AI system run is in scope
+SA10132	ex	EC1	attribution model for AI assisted text, provenance of documents not of a system run
+SA10133	ex	EC3	AI agents in collaborative editing, logs only used in user study
+SA10134	ex	EC6	no abstract, usage study title
+SA10135	ex	EC5	systematic review of AI writing support
+SA10136	ex	EC1	writing interface
+SA10137	ex	EC1	LLM shortcut layer demo
+SA10138	ex	EC1	LLM shortcut layer
+SA10139	unsure		editing interface with a trace of all auto generated LLM content for third party audit; trace may be a side contribution
+SA10140	ex	EC6	no abstract, tool documentation
+SA10141	ex	EC6	no abstract, press item
+SA10142	ex	EC6	no abstract, product item
+SA10143	ex	EC1	no abstract, co authorship visualization title, not compatible
+SA10144	ex	EC1	no abstract, creative version control title, not compatible
+SA10145	ex	EC1	activation probes for misuse
+SA10146	ex	EC1	encoder model
+SA10147	ex	EC1	LLM fingerprinting
+SA10148	ex	EC3	exploit agent team, no record
+SA10149	ex	EC1	social botnet case study
+SA10150	ex	EC1	AI risk overview
+SA10151	ex	EC1	dataset poisoning
+SA10152	ex	EC1	influence operations report
+SA10153	ex	EC1	red teaming
+SA10154	ex	EC4	RL reward hacking policy training
+SA10155	ex	EC6	no abstract, classifier report title
+SA10156	ex	EC6	no abstract, vendor report
+SA10157	ex	EC6	no abstract, vendor report
+SA10158	ex	EC6	no abstract, web corpus
+SA10159	ex	EC6	no abstract, report
+SA10160	ex	EC3	inference paradigm, no record contribution
+SA10161	ex	EC1	no abstract, DSL code generation title, not compatible
+SA10162	ex	EC3	agent orchestration language, no record contribution
+SA10163	ex	EC1	DSL code generation tool
+SA10164	ex	EC1	DSL code generation comparison
+SA10165	ex	EC5	review of human in the loop ML
+SA10166	ex	EC1	no abstract, DSL experience report title, not compatible
+SA10167	ex	EC1	no abstract, title "Persistence", not compatible
+SA10168	ex	EC3	task collection pipeline for SWE agent training and evaluation
+SA10169	ex	EC3	compilation agent, no record contribution
+SA10170	ex	EC5	survey of LLM agents
+SA10171	ex	EC1	long context method
+SA10172	ex	EC1	code generation attention method
+SA10173	ex	EC3	test generation benchmark, scoring only
+SA10174	ex	EC3	multi agent code generation framework, no record contribution
+SA10175	ex	EC1	code completion benchmark
+SA10176	ex	EC1	unit test generation evaluation
+SA10177	ex	EC1	LLM distractibility
+SA10178	ex	EC5	survey of program repair
+SA10179	ex	EC5	survey of log anomaly detection
+SA10180	ex	EC1	no abstract, reasoning benchmark title
+SA10181	ex	EC1	no abstract, code template maintenance title, not compatible
+SA10182	ex	EC3	spec recovery from vibe coding conversations, trajectory is only input
+SA10183	ex	EC3	source code taxonomy of agent scaffolds, no execution record
+SA10184	ex	EC3	dialog quality indicators from conversation annotation, no record model or audit
+SA10185	ex	EC3	trajectories for training
+SA10186	ex	EC4	spatio temporal trajectories of moving objects
+SA10187	ex	EC1	fault localization in programs
+SA10188	ex	EC3	multi agent injection robustness benchmark, no record
+SA10189	ex	EC3	agent based simulation, no record
+SA10190	ex	EC3	creative image editing agents, no record
+SA10191	ex	EC1	prompt attack detection by input mutation, no run record
+SA10192	ex	EC4	transfer entropy on interaction networks
+SA10193	ex	EC4	power system failure propagation
+SA10194	ex	EC4	transfer entropy estimation
+SA10195	ex	EC1	retrieval model
+SA10196	ex	EC3	data science agent benchmark, scoring only
+SA10197	ex	EC1	insight provenance of human analyst reasoning in a visual tool, not a system execution record
+SA10198	ex	EC3	data agent benchmark, scoring only
+SA10199	ex	EC3	notebook context selection for LLM prompts, dependencies are user specified, no run record
+SA10200	ex	EC3	trajectory synthesis for agent training
+SA10201	ex	EC3	data analysis benchmark, scoring only
+SA10202	ex	EC1	dataflow authoring system, no execution record contribution
+SA10203	ex	EC1	student LLM use study
+SA10204	ex	EC1	visual data story construction
+SA10205	ex	EC3	agentic data analytics system, no record contribution
+SA10206	ex	EC1	intent alignment interface
+SA10207	ex	EC1	test generation for LLM generated scripts
+SA10208	ex	EC3	UI agent reads interaction logs only as input
+SA10209	ex	EC1	visualization authoring prompts
+SA10210	ex	EC1	hypothesis exploration diagram
+SA10211	ex	EC3	report generation agent, no record contribution
+SA10212	ex	EC1	generative visual analytics interface
+SA10213	in		notebook extension tracing data state evolution after each cell execution, a lineage like tool for notebook runs
+SA10214	ex	EC1	report generation from past reports
+SA10215	ex	EC1	notebook EDA assistant, no record contribution
+SA10216	ex	EC3	LLM agent task planning for visual analytics, no record contribution
+SA10217	ex	EC3	automated EDA system
+SA10218	unsure		analytic provenance summarization of data analysis workflows; empirical study of segmenting recorded analysis activity, unclear if run records of a computational system
+SA10219	ex	EC1	code generation interface
+SA10220	ex	EC1	tactics visualization
+SA10221	ex	EC1	shape display authoring
+SA10222	ex	EC1	visualization authoring tool with iteration history, no execution record contribution
+SA10223	ex	EC1	data story generation
+SA10224	ex	EC3	analytics agent benchmark, scoring only
+SA10225	ex	EC5	alignment position paper with literature review
+SA10226	ex	EC1	code sketching interface
+SA10227	ex	EC1	insight management interface for analysts, no execution record
+SA10228	ex	EC3	data analysis agent benchmark
+SA10229	ex	EC3	data driven discovery position, no record model
+SA10230	ex	EC1	canvas interface
+SA10231	ex	EC1	text to visualization prompting
+SA10232	ex	EC1	visualization editing interface
+SA10233	ex	EC1	metacognition position
+SA10234	ex	EC1	design space exploration interface
+SA10235	ex	EC1	direct manipulation interface
+SA10236	ex	EC1	prompt cognition theory
+SA10237	ex	EC1	analyst verification user study
+SA10238	ex	EC1	visualization authoring tool
+SA10239	ex	EC1	analyst AI assistance study
+SA10240	ex	EC1	continuous data profiling in notebooks, not a run record
+SA10241	ex	EC1	creative coding interface
+SA10242	ex	EC3	user managed agent memory interface, no run record
+SA10243	ex	EC1	LLM response diagrams
+SA10244	ex	EC1	sensemaking interface
+SA10245	ex	EC3	visualization generation tool, no record contribution
+SA10246	unsure		explainable NL visual analysis with a Provenance Generator revealing the process of visual transformations; unclear if a recorded run
+SA10247	ex	EC1	story ideation tool
+SA10248	ex	EC1	utterance recommendation
+SA10249	unsure		animated explanations of the steps of a data analysis pipeline; may derive from pipeline step records
+SA10250	ex	EC1	NL2SQL correctness assessment
+SA10251	ex	EC1	fact sheet generation
+SA10252	ex	EC6	no abstract, dataset page
+SA10253	ex	EC6	no abstract, product page
+SA10254	ex	EC6	no abstract, product page
+SA10255	ex	EC6	no abstract, dataset page
+SA10256	ex	EC6	no abstract, fragment title
+SA10257	ex	EC3	automated data exploration system, no record contribution
+SA10258	ex	EC6	no abstract, product announcement
+SA10259	ex	EC3	statistician agent harness design, no record contribution
+SA10260	unsure		interactive visualization of structured reasoning traces of reasoning models; unclear if the trace is an execution record contribution
+SA10261	in		visual analytics of coding agent runs (AIDE) comparing code, process and LLM level iterations
+SA10262	ex	EC1	program repair knowledge injection
+SA10263	ex	EC1	empirical study of ChatGPT conversations in issues
+SA10264	ex	EC1	program repair of LLM code
+SA10265	in		captures validation commands in repair agent rollouts and replays them on buggy, candidate and gold states to assign evidence roles
+SA10266	ex	EC3	context management for agents
+SA10267	ex	EC3	context management for search agents
+SA10268	ex	EC3	long context agent benchmark
+SA10269	ex	EC3	prompt caching cost evaluation, no record contribution
+SA10270	ex	EC3	agent SDK, abstract shows no record or trace contribution
+SA10271	ex	EC3	context folding for training
+SA10272	ex	EC3	context summarization for web agents
+SA10273	ex	EC1	incremental view maintenance
+SA10274	ex	EC6	no abstract, vendor product documentation
+SA10275	ex	EC3	multi user information gathering benchmark
+SA10276	ex	EC3	synthetic trajectories for training
+SA10277	ex	EC3	multi agent medical reasoning, no record
+SA10278	ex	EC3	task decomposition method
+SA10279	unsure		no abstract, title is evaluators for agent trajectories; likely product documentation
+SA10280	ex	EC6	no abstract, organization name only
+SA10281	ex	EC3	efficiency study of agent execution, no record contribution
+SA10282	in		diagnosability of fault interpretation from aggregate runtime traces of an agent, with admission gates and abstention
+SA10283	ex	EC3	annotation tool for alignment data
+SA10284	in		library of agent skill attack traces (6589 traces, 151131 steps) as execution record dataset
+SA10285	ex	EC3	trajectory compression for context cost
+SA10286	ex	EC3	plan generation benchmark
+SA10287	ex	EC3	routing policy benchmark on synthetic traces, no record contribution
+SA10288	ex	EC3	meta router benchmark
+SA10289	ex	EC3	position on financial LLM validation, no concrete record model
+SA10290	ex	EC3	synthetic COA benchmark
+SA10291	unsure		communicates computer use agent status and supports action traceability over past GUI actions; possible observability tool
+SA10292	unsure		attribution of planning decisions to feedback components over agent trajectories by trajectory freezing; attribution over runs
+SA10293	ex	EC3	context cache for agents
+SA10294	ex	EC3	tool use cost analysis
+SA10295	ex	EC1	code model technical report
+SA10296	ex	EC3	monitor classifier for agent actions, no record model or capture contribution
+SA10297	ex	EC1	reward hacking training study
+SA10298	ex	EC3	benchmark of cheating rate by pass rate
+SA10299	ex	EC1	reward hacking fine tuning
+SA10300	ex	EC3	metric induction from feedback and trajectories for judges
+SA10301	ex	EC1	kernel generation benchmark
+SA10302	ex	EC1	slice discovery for models
+SA10303	ex	EC1	dimension reduction analysis
+SA10304	ex	EC3	verifier hardening for agent environments
+SA10305	ex	EC1	science benchmark
+SA10306	ex	EC4	object trajectories in video
+SA10307	unsure		data quality and DataOps framework with audit logging and traceability for regulated data pipelines; unclear if run records are the contribution
+SA10308	ex	EC1	faithfulness metrics
+SA10309	unsure		LLM output drift in financial workflows with audit ready attestation and deterministic test harness; reproducibility of runs
+SA10310	ex	EC3	output consistency measurement, no record model
+SA10311	ex	EC1	econometric framework
+SA10312	ex	EC3	multi agent sentiment design, no record
+SA10313	ex	EC6	no abstract, blog item
+SA10314	ex	EC6	no abstract, interview
+SA10315	ex	EC1	no abstract, summarization metric title
+SA10316	ex	EC6	no abstract, technical report citation
+SA10317	ex	EC3	deterministic executor evaluation, no record contribution
+SA10318	ex	EC3	financial agent benchmark
+SA10319	ex	EC1	evaluation estimands framework
+SA10320	ex	EC1	benchmark theory

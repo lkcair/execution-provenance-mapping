@@ -1,0 +1,195 @@
+id	decision	criterion	reason
+SB04391	ex	EC1	review of ML force fields, no recorded execution
+SB05010	ex	EC1	MD transport coefficient statistics method
+SB05022	ex	EC1	solid-state heat transport physics
+SB05050	ex	EC1	language speed comparison for fluid simulation
+SB05053	ex	EC1	foundation atomistic models thermal conductivity
+SB05059	ex	EC1	AIMD cloud workflow throughput, no run record
+SB05104	ex	EC1	MD trajectory data sharing platform, no run provenance
+SB05125	unsure		reproducible DFT verification workflows, record unclear
+SB05168	ex	EC1	MD raw data sharing platform, no run provenance
+SB05177	ex	EC1	NOMAD notebooks toolkit, no execution record model
+SB05196	ex	EC1	DFT workflow for Cs-Te materials results
+SB05245	ex	EC1	materials screening position, no record contribution
+SB05248	ex	EC1	review of porous material screening
+SB05273	ex	EC1	bug study of Jupyter platform
+SB05340	ex	EC4	IoMT authentication review
+SB05344	ex	EC1	blockchain health record sharing, no execution record
+SB05345	ex	EC1	healthcare supply chain hyperautomation framework
+SB05346	ex	EC1	healthcare IoT security blockchain framework
+SB05349	ex	EC1	blockchain federated learning health data privacy
+SB05352	ex	EC4	IoV trust management, trust in other sense
+SB05353	ex	EC4	sleep IoT network intrusion detection
+SB05361	ex	EC1	pandemic testing simulation with federated ML
+SB05371	ex	EC5	bibliometric analysis of blockchain archives
+SB05376	ex	EC5	bibliometric analysis blockchain federated learning
+SB05378	ex	EC1	federated learning intrusion detection with ZKP
+SB05380	ex	EC5	review of federated learning in electricity markets
+SB05387	ex	EC1	IoT electronic evidence via smart contracts
+SB05391	unsure		blockchain ledger records FL training results
+SB05392	ex	EC5	systematic review blockchain in healthcare AI
+SB05393	ex	EC1	IDS with blockchain threat record, not a run
+SB06001	ex	EC5	survey of blockchain federated learning
+SB06004	ex	EC1	IoT security ML classifiers with blockchain
+SB06012	ex	EC4	network forensics anomaly detection, network audit trail
+SB06016	ex	EC5	tutorial on federated learning and blockchain in health
+SB06019	ex	EC5	survey of blockchain-based federated learning
+SB06027	ex	EC5	systematic review Hyperledger Fabric health records
+SB06031	ex	EC1	blockchain in manufacturing, conceptual viewpoint
+SB06034	ex	EC5	review of DLT for multi-robot systems
+SB06043	ex	EC5	systematic review of health provenance
+SB06044	ex	EC5	review of federated learning and blockchain IoT
+SB06057	ex	EC1	IoT healthcare blockchain authentication
+SB06058	ex	EC1	consensus algorithm for blockchain federated learning
+SB06067	ex	EC1	IoMT intrusion detection via blockchain FL
+SB06076	ex	EC5	review of blockchain healthcare data sharing
+SB06090	ex	EC1	blockchain valuation of health datasets
+SB06092	ex	EC5	systematic review of DLT-IoT architectures, no abstract
+SB06104	ex	EC5	review of blockchain federated learning methods
+SB06107	ex	EC1	zero-watermarking medical images with FL
+SB06119	ex	EC5	systematic review of blockchain federated learning
+SB06124	ex	EC5	chapter overview blockchain edge intelligence
+SB06125	ex	EC5	review of blockchain edge intelligence IoT
+SB06128	ex	EC4	IoMT key establishment protocol, security sense
+SB06131	ex	EC5	overview of FL blockchain DRL IoT
+SB06135	ex	EC5	survey of blockchain FL in healthcare
+SB06150	ex	EC5	survey of blockchain cybersecurity
+SB06238	ex	EC4	COVID contact tracing modelling
+SB06262	ex	EC5	review of AI network pharmacology
+SB06267	ex	EC5	scoping review of public reporting systems
+SB06275	ex	EC1	epidemic modelling challenges, reproducibility only generally
+SB06302	ex	EC1	mining Snakemake workflow design, no execution record
+SB06311	ex	EC1	OS tamper-evident log files, no workflow or agent
+SB06312	ex	EC1	blockchain tamper-proof generic log system
+SB06321	ex	EC1	reproducibility comprehensibility position, no record model
+SB06340	unsure		FAIR sensor pipeline with metadata, record unclear
+SB06341	ex	EC1	terrain computation framework performance
+SB06349	ex	EC6	AEA data editor report, editorial
+SB06360	ex	EC4	cyber attacker attribution from beacons
+SB06361	ex	EC1	microservice root cause, not in-scope system
+SB06362	ex	EC1	cloud application performance diagnosis
+SB06364	ex	EC1	kernel and distributed tracing of cloud latency
+SB06373	ex	EC1	open neuroscience platform overview
+SB06374	ex	EC1	containerized neuroimaging environment
+SB06376	ex	EC1	open science resource overview neuroimaging
+SB06377	unsure		reproducible ASL MRI pipelines, record unclear
+SB06378	ex	EC1	fMRI analysis platform, no execution record contribution
+SB06380	ex	EC1	brain-wide association sample size study
+SB06383	ex	EC1	brain simulation cloud service
+SB06384	ex	EC1	CNN denoising of diffusion imaging
+SB06388	ex	EC1	open science practices questionnaire
+SB06390	ex	EC2	neuroscience data archive, static datasets
+SB06397	ex	EC1	brain growth charts from MRI
+SB06400	ex	EC1	glaucoma white matter application study
+SB06401	ex	EC2	longitudinal connectome dataset description
+SB06403	ex	EC6	Brainhack community meeting format
+SB06404	ex	EC1	white matter development application study
+SB07001	ex	EC1	AI code transparency commentary, no run record
+SB07002	ex	EC2	athlete dMRI dataset description
+SB07016	ex	EC6	workshop proceedings, no abstract
+SB07023	ex	EC1	container sharing for reproducibility, no run record
+SB07025	ex	EC1	benchmark of tract segmentation models
+SB07026	ex	EC1	ten rules for neuroimaging study design
+SB07031	ex	EC1	neuroimaging education notebooks
+SB07035	ex	EC1	federated neuroimaging platform, no run record
+SB07039	ex	EC1	author data request response study
+SB07040	ex	EC1	diffusion MRI preprocessing communication
+SB07044	ex	EC5	pediatric brain MRI review
+SB07047	ex	EC5	review of executable publishing
+SB07048	ex	EC1	brain stimulation connectivity medical study
+SB07049	ex	EC5	review of dense longitudinal neuroimaging
+SB07051	ex	EC1	Neurodesk open data access use cases
+SB07052	ex	EC1	containerised neuroimaging artefact publishing
+SB07054	ex	EC1	scientific infrastructure perspective, no record model
+SB07055	ex	EC1	replicating a neuroscience result, no record
+SB07057	ex	EC5	catalog review of neuroimaging analysis platforms
+SB07060	ex	EC1	open neuroimaging guide for early career researchers
+SB07061	ex	EC1	brain mapping reproducibility essay
+SB07062	ex	EC1	modeling platform overview, no record model
+SB07064	ex	EC5	review of modular MRI pipelines
+SB07065	unsure		ARTS archive to recreate computational outputs
+SB07067	ex	EC5	review cookbook for MRI reproducibility
+SB07069	ex	EC5	review of multi-site MRI harmonization
+SB07074	ex	EC1	diffusion tractography b-value study
+SB07081	ex	EC1	concussion prognosis medical study
+SB07096	ex	EC5	review of image-based profiling
+SB07105	ex	EC4	compost microbiome trajectories
+SB07113	ex	EC5	open neurophysiology data overview
+SB07121	ex	EC6	Nature news feature on notebooks, no abstract
+SB07125	ex	EC5	literature analysis of data science work
+SB07135	ex	EC1	user interaction logs for intent, no system run
+SB07143	ex	EC1	analytic provenance of user interactions, no system run
+SB07181	ex	EC1	reproducibility terminology reflections
+SB07185	ex	EC1	UMAP reproducibility for tumors, title off-topic
+SB07196	ex	EC1	NLP workflow on clinical notes
+SB07200	ex	EC2	dataset versioning, static data metadata
+SB07208	unsure		workflow managers for reproducible pipelines, no abstract
+SB07209	ex	EC1	ML reproducibility publication standards
+SB07215	ex	EC1	biomedical rigor recommendations
+SB07216	ex	EC4	palliative care handover accountability
+SB07280	ex	EC1	geospatial users need-finding study
+SB07307	ex	EC1	urban visual analytics prototyping toolkit
+SB07327	ex	EC5	survey of poisoning attacks in FL
+SB07330	ex	EC1	Jupyter case studies, no record contribution
+SB07331	ex	EC1	reproducibility terminology philosophy
+SB07335	ex	EC5	review of reproducible drug discovery
+SB07336	ex	EC1	bitwise reproducible numerical solver, no run record
+SB07339	ex	EC6	conference initiative note, no abstract
+SB07340	ex	EC6	graduate curriculum, no abstract
+SB07341	ex	EC1	blockchain KYC access control
+SB07345	ex	EC1	AIGC product ownership on blockchain
+SB07354	ex	EC5	survey of blockchain data sharing
+SB07355	ex	EC1	smart contract language for workflows
+SB07367	ex	EC1	blockchain copyright registry
+SB07371	ex	EC5	systematic review of blockchain governance
+SB07377	ex	EC1	blockchain edge data management scheme
+SB07386	ex	EC2	dataset licensing ledger, static ownership metadata
+SB07387	ex	EC5	systematic review of AI and DLT
+SB07395	ex	EC1	container sprawl scheduling over Binder trace
+SB07398	ex	EC1	HPC container performance study
+SB07401	ex	EC1	containers for reproducibility discussion
+SB07405	ex	EC6	special section preface, editorial
+SB08016	ex	EC5	review of brain-computer interface data protection
+SB08019	ex	EC1	LLM use of creative content attribution, no run record
+SB08023	ex	EC5	AI in sterile compounding overview
+SB08024	ex	EC1	model-driven healthcare AI platform, no record
+SB08027	unsure		agent supervision of ML workflows, record unclear
+SB08045	ex	EC4	Kubernetes network zero trust
+SB08050	unsure		WMS workflows linking HCS data and analytic outputs
+SB08085	ex	EC1	Galaxy platform annual update, no record contribution
+SB08086	ex	EC2	FAIR research data objects platform
+SB08090	ex	EC6	symposium proceedings editorial
+SB08092	ex	EC2	FAIR principles for research software
+SB08095	ex	EC1	model explainability package, not run record
+SB08099	ex	EC1	fairness toolbox, garbled abstract
+SB08113	ex	EC1	reproducible builds supply chain
+SB08115	ex	EC1	Guix source archiving, software deployment not run record
+SB08117	ex	EC1	regional ocean modelling practices guidance
+SB08121	ex	EC1	Guix environment description, no run record
+SB08130	ex	EC1	Dockerfile writing rules
+SB08131	ex	EC5	systematic review of reproducibility debt
+SB08132	ex	EC6	web page on reproducible builds, no abstract
+SB08136	ex	EC6	issue tracker entry, no abstract
+SB08139	ex	EC6	GPU transport model preprint, off-topic
+SB08143	unsure		reproducibility in hybrid Earth system models, no abstract
+SB08146	ex	EC1	Guix Apptainer environments for materials workflows
+SB08150	ex	EC1	blockchain XGBoost assessment scoring
+SB08164	ex	EC1	streamflow forecasting workflow application
+SB08166	ex	EC1	remote sensing reproducibility advice
+SB08168	ex	EC6	thematic collection editorial
+SB08170	ex	EC2	Earth observation static metadata essay
+SB08171	ex	EC5	review of tropical forest remote sensing
+SB08175	ex	EC1	blockchain aircraft maintenance scheduling
+SB08184	ex	EC5	literature review AI blockchain aerospace
+SB08186	ex	EC1	blockchain aircraft maintenance records
+SB08190	ex	EC5	overview of blockchain in aviation
+SB08191	ex	EC1	Hyperledger Fabric performance, no abstract
+SB08192	ex	EC5	survey of blockchain aerospace defense
+SB08206	ex	EC1	ML protein engineering best practices
+SB08210	ex	EC1	ML classifier factors in biology
+SB08216	ex	EC1	benchmark data repositories analysis
+SB08221	ex	EC1	protein LLM data leakage study
+SB08224	ex	EC5	overview of ML reproducibility barriers
+SB08225	ex	EC1	FAIR notebooks for simulation workflows, no record
+SB08232	ex	EC5	survey of reproducible HPC research
+SB05406	ex	EC1	blockchain document integrity platform

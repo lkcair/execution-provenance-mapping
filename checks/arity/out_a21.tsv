@@ -1,0 +1,8 @@
+id	arity	evidence
+C17368	generic	Design paper, no run reported (Abstract: "This paper presents the design of AnkrShield AI Agent Governance")
+C15349	multi	"Rupert ... decomposes them into domain-specific tasks, dispatches them to managers"; live runs, Sec 2 and Table 1
+C11099	generic	Scenario-based user study of interface, no agent run recorded by the system (Abstract, Sec 6)
+C13628	single	AgentDojo suites run against one open-weights model behind a gate, no agent interaction (Abstract)
+C18175	single	"a foreign reasoning agent" emits intents to the control plane; one agent in the OpenKedge prototype benchmark (Sec 3, 5)
+C17672	single	One OpenClaw agent runtime driving ROS 2 robots, trials per model (Sec IV)
+C09050	generic	Protocol and architecture design with no run reported (Abstract: "theoretical foundations, architectural design")

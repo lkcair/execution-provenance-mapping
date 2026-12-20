@@ -1,0 +1,451 @@
+id	decision	criterion	reason
+W04131	ex	EC1	supply-chain product provenance via isotopes, no executed system
+W04137	ex	EC1	ML data platform for accelerator data, provenance only as metadata mention
+W04139	ex	EC1	dataset of art descriptions
+W04141	ex	EC2	preprocessed data tables with static provenance note
+W04148	ex	EC1	historical person data vocabulary
+W04152	unsure		policy-governed RAG with auditable, replayable, receipt-backed generation; record unclear
+W04153	ex	EC1	smart contract exploit dataset
+W04154	ex	EC1	smart contract exploit dataset
+W04156	unsure		no abstract; title on reproducible workflows and data provenance
+W04157	unsure		federated audit trails for AI-driven data engineering workflows
+W04158	ex	EC1	post-quantum cryptography for psychiatric models
+W04159	ex	EC4	archaeological provenance via isotopes
+W04161	unsure		MLOps platform comparison MLflow/Metaflow/ZenML; tracking of runs unclear
+W04163	ex	EC2	synthetic dataset output of a cleaning toolkit
+W04167	in		knowledge-graph data lineage over enterprise data pipelines
+W04169	ex	EC1	conceptual principles of transparency, no recorded execution
+W04170	ex	EC1	clinical AI governance framework
+W04171	ex	EC1	privacy risk scoring model
+W04172	ex	EC1	historical library dataset
+W04179	ex	EC1	provenance of cultural objects
+W04183	ex	EC1	attribution of predictions to training examples
+W04184	ex	EC5	literature review
+W04187	ex	EC6	workshop overview
+W04188	ex	EC1	binary provenance analysis
+W04190	ex	EC1	publishing hypotheses opinion
+W04191	ex	EC1	image authorship watermarking
+W04193	ex	EC1	manuscript history
+W04197	ex	EC1	blockchain latency queueing model for dataspace logging, no execution record contribution
+W04199	ex	EC1	quantum AI smart city framework
+W04203	ex	EC4	sediment provenance
+W04205	ex	EC1	R code for report tables
+W04209	ex	EC1	protein data bank portal
+W04213	unsure		clinical data governance architecture with audit logging and lineage across ETL pipelines
+W04215	ex	EC3	digitisation pipeline, page-level provenance only a side output
+W04218	ex	EC1	sensor registry metadata integration
+W04221	ex	EC1	book digitization history
+W04222	ex	EC1	robot policy watermarking
+W04223	ex	EC1	replication package unrelated
+W04225	unsure		reproducibility taxonomy with execution layer and PROV for data science
+W04226	unsure		reproducibility in HPC with provenance recording and workflows
+W04228	unsure		workflow-oriented versioned traceable clinical reporting; record unclear
+W04229	unsure		reproducible HPC simulation workflows; provenance unclear
+W04232	unsure		research data management for simulations with provenance availability
+W04233	ex	EC1	research finance app
+W04234	ex	EC1	identity governance controls
+W04236	unsure		data lake governance with lineage for data pipelines and AI workflows
+W04239	ex	EC1	retraction notice
+W04240	ex	EC1	retraction notice, genomic crypto system
+W04241	unsure		retracted; accountable data pipeline framework with provenance instrumentation
+W04246	ex	EC4	peer review of archaeological provenance
+W04247	ex	EC4	peer review of archaeological provenance
+W04249	unsure		automated review pipeline architecture; documentation of runs unclear
+W04253	ex	EC1	synthesis route visualization
+W04254	ex	EC1	attribution of RAG output to retrieved sources
+W04255	unsure		vision project on provenance in data preparation pipelines for ML
+W04256	ex	EC1	chatbot answers traceable to sources, not execution record
+W04257	ex	EC1	compliance gap analysis of audit forms
+W04258	ex	EC1	explanation stability study
+W04260	ex	EC1	ecology dataset
+W04261	ex	EC1	binding affinity dataset
+W04264	unsure		bioinformatics pipeline framework with cross-pipeline provenance tracking
+W04273	ex	EC3	KG construction workflow, no execution record contribution
+W04274	in		scientific workflow provenance management architecture
+W04275	ex	EC5	scoping review
+W04277	ex	EC1	SDG knowledge graph from open data
+W04280	ex	EC1	remote attestation of devices
+W04281	ex	EC1	CI/CD security and artifact supply chain
+W04282	ex	EC1	AI security framework
+W04285	ex	EC5	review of surveillance systems
+W04288	unsure		AutoML-governed pipelines with lineage tracking
+W04289	ex	EC1	semantic information management for tactical networks
+W04290	in		semantic data lineage tracking for ETL pipelines in graph database
+W04291	in		data provenance tracking for data linkage workflows in TRE for auditing
+W04296	unsure		ML model lifecycle validation artifacts and certificates
+W04298	ex	EC1	UX transparency for generative AI journalism
+W04299	unsure		metadata-driven governance automation for real-time ML pipelines
+W04300	ex	EC1	scholarly metadata extraction
+W04303	ex	EC1	code release of literature atlas pipeline
+W04304	ex	EC1	web archive integrity
+W04306	ex	EC1	healthcare data exchange encryption
+W04311	ex	EC1	transformer hallucination filter
+W04314	unsure		STAC extension with DAG representation of geospatial processing workflows for lineage
+W04315	ex	EC5	systematic review
+W04317	ex	EC2	static dataset metadata standards
+W04318	ex	EC1	dataset usage detection in trained models
+W04319	ex	EC1	lab artifact hub
+W04320	ex	EC1	unrelated computational paradigm
+W04321	ex	EC1	financial data pipeline performance, no record contribution
+W04322	ex	EC4	isotope provenance
+W04323	ex	EC1	generative music comparison
+W04324	ex	EC5	systematic survey, other sense of attribution
+W04329	unsure		semantic integration of pharma manufacturing data for provenance
+W04330	in		provenance for virtual certification simulation processes
+W04331	ex	EC5	survey
+W04335	ex	EC1	AI research tools review
+W04338	ex	EC1	table transformation tool
+W04339	ex	EC4	host-level OS provenance for APT detection
+W04340	ex	EC2	AI bill of materials, static metadata
+W04341	ex	EC1	bias in multi-institutional training
+W04344	ex	EC4	art provenance research
+W04346	ex	EC1	philology framework
+W04351	unsure		workflow instrument for fusion data harmonization with provenance
+W04353	ex	EC1	ERP data engineering maturity model
+W04355	unsure		auditable reproducible clinical metagenomic workflows with verifiable reporting
+W04357	ex	EC1	AI video production
+W04358	ex	EC5	systematic review
+W04361	unsure		traceable image-generation workflows recording prompt and parameter history
+W04362	ex	EC1	training data corpus
+W04363	ex	EC4	artifact surface fingerprint
+W04366	ex	EC1	dynamic workflow manager, no record contribution
+W04367	ex	EC1	policy spatial footprint econometrics
+W04368	ex	EC4	isotope forensic provenancing
+W04370	ex	EC1	research infrastructure overview
+W04371	ex	EC6	keynote slides
+W04372	ex	EC2	static metadata for AI-ready data
+W04373	ex	EC1	ontology of brain model specifications, no run record
+W04377	ex	EC1	IoT dataset
+W04380	unsure		standardized Scipion workflow for tomogram reconstruction; provenance unclear
+W04382	unsure		experiment tracking infrastructure for quantum software development
+W04383	ex	EC1	topological AI engines
+W04384	ex	EC1	text origin detection dataset
+W04385	unsure		runtime governable architecture for agentic enterprises
+W04386	in		provenance and observability for genomics computational workflows
+W04389	ex	EC2	static drone metadata
+W04390	unsure		AI certification framework with regulatory transparency; record unclear
+W04391	ex	EC1	copyright legal analysis
+W04393	ex	EC1	bias testing process framework
+W04395	unsure		research data management to automated workflows in materials science
+W04396	in		unified workflow and data provenance framework
+W04400	in		provenance-aware Earth observation workflows openEO
+W04401	ex	EC1	thesis on data poisoning and ownership verification
+W04402	ex	EC1	image manipulation detection
+W04405	unsure		ontology-driven semantic provenance of biological data transformations
+W04409	ex	EC1	training data provenance verification by detection
+W04410	ex	EC1	hyperparameter lists
+W04411	ex	EC1	federated learning framework
+W04413	ex	EC1	chemistry ontologies infrastructure
+W04415	ex	EC1	talk on autonomous labs
+W04418	in		transparent ETL and data lineage frameworks for AI in finance
+W04420	ex	EC1	training-time markers
+W04421	unsure		trust-aware data pipelines with provenance stages for AI accelerators
+W04423	ex	EC1	photo authenticity verification
+W04425	ex	EC1	lakehouse architecture with federated learning and blockchain
+W04429	in		data provenance tracking in orchestrated data pipelines
+W04430	unsure		security-aware data pipelines with provenance tracking, thesis
+W04431	ex	EC2	ML bill of materials, static
+W04432	ex	EC1	enterprise integration patterns
+W04435	ex	EC1	data governance framework
+W04438	ex	EC1	spectra dataset
+W04439	ex	EC1	database data fabric
+W04440	ex	EC1	forensic DNA database datasets
+W04443	ex	EC5	scoping survey
+W04446	ex	EC1	counterfeit pattern detection
+W04448	ex	EC6	poster abstract on CF conventions
+W04450	ex	EC1	street view acquisition pipeline, no record contribution
+W04452	ex	EC4	food provenance
+W04453	ex	EC1	Wikidata ontology workflow
+W04454	ex	EC4	soil geographic origin
+W04455	ex	EC4	biomarker provenance
+W04456	ex	EC1	data quality validation lakehouse
+W04459	ex	EC1	genomics random forests
+W04461	ex	EC1	data marketplace
+W04464	ex	EC1	video forensics
+W04465	ex	EC1	data security architecture
+W04466	ex	EC4	viral lineage
+W04467	ex	EC1	virome workflows, no record contribution visible
+W04469	ex	EC1	synthetic image detection
+W04474	ex	EC4	archaeological provenance dataset
+W04475	ex	EC1	vulnerability detection
+W04478	ex	EC1	image watermarking
+W04480	in		workflow framework with provenance capture and metadata for scientific workflows
+W04485	ex	EC1	business model essay
+W04487	ex	EC1	generative model risk essay
+W04490	ex	EC2	static dataset documentation
+W04494	ex	EC1	C2PA image evidence
+W04495	ex	EC1	glossary dataset
+W04496	ex	EC1	glossary dataset
+W04498	ex	EC6	Russian language, data management method
+W04500	ex	EC1	graphic design history
+W04502	ex	EC6	Japanese language thesis on data provenance for stream processing
+W04507	ex	EC1	road damage dataset
+W04508	ex	EC1	malware dataset
+W04509	unsure		machine-readable AI governance artifacts with telemetry signals and decisions
+W04513	ex	EC1	repository presentation
+W04514	ex	EC2	dataset file provenance audit, static
+W04515	ex	EC1	credit risk dataset
+W04516	ex	EC1	air quality dataset
+W04517	ex	EC1	intrusion dataset
+W04519	ex	EC1	network capture dataset
+W04520	ex	EC1	tabular prediction reproducibility dataset
+W04522	unsure		verifiable client training execution in federated learning
+W04524	ex	EC1	practitioner survey dataset
+W04526	ex	EC1	replication package
+W04527	ex	EC1	taxonomic curation R tools
+W04528	unsure		presentation on recording workflow execution provenance in LabID; may be too short
+W04535	ex	EC1	star catalogue
+W04537	ex	EC1	reproducibility package for biomarker study
+W04539	ex	EC1	3D scan database
+W04540	ex	EC1	digital heritage thesis
+W04542	ex	EC1	documentation corpus
+W04545	ex	EC1	forest LiDAR data platform
+W04546	ex	EC1	network co-simulation dataset
+W04551	ex	EC1	Go engine
+W04553	ex	EC6	poster abstract
+W04554	ex	EC4	book review
+W04555	ex	EC1	medical AI review text
+W04557	ex	EC1	manuscript project template, no run record
+W04558	ex	EC1	image manipulation detection
+W04559	ex	EC1	water quality dataset
+W04560	unsure		no abstract; provenance-controlled pipeline for corpus analysis
+W04564	ex	EC4	physical supply chain traceability
+W04565	unsure		blockchain traceability records of AI-driven inspection
+W04567	ex	EC1	IoT blockchain heart failure
+W04568	ex	EC1	simulation study dataset
+W04571	ex	EC1	calibration benchmark
+W04572	ex	EC1	LLM disclosure checklist
+W04573	ex	EC1	seismic susceptibility audit of analytic choices
+W04575	ex	EC2	curated cohort dataset
+W04576	unsure		cloud continuum experimentation architecture with observability and reproducibility
+W04577	unsure		MLOps framework for reproducible deployment and auditable monitoring
+W04578	ex	EC4	tree-ring chronology
+W04579	ex	EC2	metadata interoperability
+W04580	unsure		provenance anchors for AI-generated commits in version control
+W04582	ex	EC1	protein prediction plugin
+W04583	ex	EC4	food supply chain provenance
+W04586	ex	EC5	review
+W04589	ex	EC5	review
+W04592	ex	EC1	digital twin architecture
+W04593	ex	EC4	agricultural supply chain
+W04594	ex	EC1	project evaluation framework
+W04595	ex	EC1	governance framework
+W04596	in		content-addressed reproducible workflow with explicit execution graph and verification
+W04597	ex	EC1	mathematics note
+W04604	ex	EC2	materials dataset
+W04605	ex	EC1	climate data subset
+W04606	ex	EC1	genomics resource
+W04607	in		data lineage-aware framework with fine-grained lineage tracking for pipelines
+W04608	unsure		provenance-driven data model covering computational transformations
+W04611	ex	EC1	publication dataset
+W04612	ex	EC1	image classification benchmark
+W04614	ex	EC1	crowd counting with blockchain
+W04616	ex	EC1	mask detection
+W04618	unsure		deployed ML platform with persistent provenance in auditable workflow
+W04619	unsure		content provenance of human-AI creation workflows
+W04621	ex	EC1	art history digital humanities
+W04623	ex	EC1	prediction framework for lockers
+W04625	in		agentic architecture preserving traceable record of retrieval, validation and reasoning
+W04626	ex	EC1	edge AI exposure monitoring
+W04627	ex	EC2	research data repository
+W04628	unsure		FAIR lakehouse for seismological workflows with traceability
+W04629	unsure		auditable state-transition curation workflow with audit records
+W04630	ex	EC1	transcript dataset for taxonomy study
+W04632	unsure		content-addressed fault-tolerant data pipeline
+W04633	unsure		auditable figure generation and audit failures
+W04634	ex	EC1	metadata uploader poster
+W04635	ex	EC1	repository scaffold
+W04637	ex	EC1	mathematics note
+W04638	ex	EC1	FAIR data management workflow for lab assets
+W04639	ex	EC1	digital twin requirements
+W04640	ex	EC1	trustworthy healthcare AI framework
+W04644	unsure		generative AI quality auditing framework with traceability
+W04645	ex	EC1	data documentation generation
+W04646	ex	EC1	digital twin visualization
+W04647	ex	EC4	rock provenance geochemistry
+W04648	ex	EC1	wildfire dataset
+W04650	ex	EC2	annotation catalog metadata
+W04652	ex	EC1	code release soil albedo
+W04653	unsure		governed ML framework; lineage unclear
+W04654	in		preprocessing framework with decision provenance for auditable analytics
+W04655	ex	EC1	document similarity analysis
+W04657	ex	EC1	GWAS ML study
+W04659	ex	EC1	dataset
+W04660	ex	EC1	pipeline code release for inventory
+W04661	ex	EC1	lunar boulder dataset
+W04663	ex	EC2	compiled materials dataset
+W04664	ex	EC1	instrument inspection system
+W04665	ex	EC1	logic workflow pattern theory
+W04666	ex	EC1	digital art computing framework
+W04667	ex	EC1	GeoAI land-cover workflow, no execution record contribution
+W04669	ex	EC4	agricultural supply chain
+W04671	ex	EC1	deepfake attribution
+W04672	ex	EC1	media authentication
+W04673	ex	EC1	hydrogen decision framework
+W04674	ex	EC1	liver injury prediction
+W04678	ex	EC1	image integrity
+W04681	ex	EC2	AIBOM static metadata completeness
+W04683	ex	EC1	document provenance on blockchain
+W04684	unsure		pyiron-based hybrid workflow procedure layer; provenance unclear
+W04685	ex	EC1	mining data management
+W04687	ex	EC1	design risk prediction
+W04688	ex	EC4	sediment provenance
+W04689	ex	EC2	DOI metadata quality monitoring
+W04690	ex	EC1	no abstract; audit of dataset lineage in literature, not executions
+W04691	ex	EC1	AFM analysis framework
+W04692	unsure		microservice architecture for reproducible AI pipelines combining tracking and lifecycle
+W04693	ex	EC1	geospatial data quality
+W04694	unsure		MLOps monitoring taxonomy for observability of deployed ML systems
+W04695	ex	EC1	reproducibility code archive
+W04696	ex	EC1	student dataset
+W04697	ex	EC4	fish habitat provenance
+W04698	ex	EC1	regulatory automation model
+W04700	ex	EC1	SHAP audit protocol, not a run record
+W04701	ex	EC1	music corpus
+W04702	ex	EC1	LLM extraction notebook, no record contribution
+W04703	ex	EC1	plagiarism detection
+W04704	ex	EC1	chemistry dataset
+W04706	ex	EC1	reproducibility package
+W04707	ex	EC5	narrative review
+W04708	ex	EC1	ceramic analysis workflow
+W04709	ex	EC4	shell origin
+W04712	ex	EC1	thermochemical tables
+W04713	ex	EC1	reservoir modeling workflow documentation
+W04714	ex	EC1	robotic dataset
+W04715	unsure		semantic execution framework with agents and provenance policies
+W04716	ex	EC1	verification kit
+W04718	ex	EC1	subtitle annotation framework
+W04719	ex	EC1	intrusion detection framework
+W04720	ex	EC1	data trust framework
+W04721	ex	EC1	telescope data-reduction platform, no record contribution in abstract
+W04722	ex	EC4	supply chain deforestation traceability
+W04723	unsure		provenance-audited simulation and load transfer workflow
+W04724	ex	EC1	blockchain rail benchmark
+W04725	unsure		provenance-aware knowledge discovery pipeline across modalities
+W04726	unsure		provenance-aware ledger for AI-assisted research workflows
+W04727	ex	EC1	source alignment of extracted passages, not run record
+W04729	ex	EC1	claim ledger, versioned knowledge not executions
+W04730	ex	EC1	PyTorch library
+W04731	ex	EC4	specimen tracking
+W04732	ex	EC1	manufacturing framework dataset
+W04733	ex	EC1	mathematics methodology
+W04734	ex	EC4	isotope provenance
+W04737	ex	EC2	device database
+W04738	unsure		reproducibility core with manifest, logs and ledger of evaluated checks
+W04739	ex	EC1	reproducibility package
+W04740	ex	EC1	skin cancer deep learning
+W04741	ex	EC1	reproducible research package
+W04742	ex	EC1	reproducibility package
+W04744	ex	EC1	isotope computation workflow
+W04745	ex	EC1	statistics dataset
+W04746	unsure		reproducible data-engineering framework preserving lineage of derived results
+W04748	ex	EC1	physics reproducibility workflow
+W04749	ex	EC1	psychophysics infrastructure
+W04751	ex	EC1	image enhancement protocol
+W04752	ex	EC1	lexicon protocol
+W04753	ex	EC1	benchmark code release
+W04758	ex	EC5	review
+W04759	ex	EC5	review
+W04761	ex	EC1	safety gateway for chatbot
+W04763	unsure		memory DBMS for AI agents retaining evidence, timing, workflow context
+W04764	unsure		scientific kernel for agentic architectures with reproduction gates
+W04766	ex	EC4	supply chain traceability
+W04767	unsure		secure model-lifecycle layer for federated learning
+W04768	unsure		semantic documentation of ML analysis stages for reproducibility
+W04770	ex	EC1	patient education architecture
+W04772	ex	EC1	acoustic dataset
+W04773	unsure		reproducible experiment execution with provenance of wireless packet runs
+W04774	ex	EC1	stress prediction
+W04778	in		knowledge graph bridging workflows, run-time provenance and tool registries
+W04780	ex	EC1	generative media provenance C2PA
+W04783	ex	EC5	survey
+W04784	ex	EC1	data economics position
+W04785	ex	EC1	agent orchestration routing, no record
+W04790	ex	EC5	systematic review
+W04791	ex	EC5	systematic review
+W04792	ex	EC5	systematic survey, physical goods
+W04793	ex	EC1	AI math research integration essay
+W04794	ex	EC1	cognitive profiling leakage control
+W04795	ex	EC1	manuscript project template, no run record
+W04796	ex	EC1	terrain workflow, correction provenance side output
+W04798	ex	EC1	lithological mapping
+W04799	ex	EC1	archaeological analysis workflow
+W04800	ex	EC2	static dataset
+W04801	ex	EC1	rule-based service verification, not in-scope run record
+W04802	ex	EC1	agrifood platform
+W04803	ex	EC1	security protocol monitoring
+W04804	ex	EC4	music identity registry
+W04806	ex	EC1	credit transfer protocol
+W04808	ex	EC1	virtual cell thesis
+W04809	unsure		W7 provenance metadata for digitization workflows
+W04810	ex	EC1	music ML web interface
+W04812	ex	EC1	proteomics dataset
+W04813	ex	EC1	education framework
+W04814	unsure		agentic prompt orchestration with forensic audit battery and provenance
+W04816	ex	EC1	governance infrastructure record, unfocused
+W04817	ex	EC1	inference loop essay
+W04818	ex	EC1	reproducibility package
+W04819	ex	EC1	replication files
+W04820	unsure		audit and accountability protocol observing traces of autonomous systems
+W04821	unsure		audit and accountability protocol recording traces of autonomous systems
+W04822	ex	EC1	poster on co-development architecture, no record
+W04823	unsure		local agent planning, executing and recording simulation workflows
+W04825	ex	EC1	intrusion detection code release
+W04830	ex	EC4	music label protocol
+W04831	unsure		ESM workflow task management with provenance tracking
+W04832	ex	EC1	metadata annotation with LLM
+W04834	unsure		AI-assisted requirements framework with auditable reproducible outputs
+W04836	unsure		accountable agents architecture for workflow execution and state changes
+W04837	ex	EC1	commentary
+W04838	ex	EC1	clause-level provenance of generated statements, attribution of output
+W04839	ex	EC1	model selection for remote sensing workflows, no record
+W04840	in		runtime tracking of algorithms, datasets and dependencies reached by a run with provenance
+W04841	ex	EC1	medical imaging analysis code
+W04843	ex	EC1	remote sensing position
+W04847	ex	EC1	access governance model
+W04848	ex	EC1	blockchain federated learning
+W04850	ex	EC1	low-code data architecture
+W04853	ex	EC1	federated poisoning defence
+W04856	in		provenance and lineage control for big data pipelines for auditability
+W04857	ex	EC1	robotic skill transfer
+W04859	ex	EC1	workflow scheduling optimization
+W04861	ex	EC1	Raman measurement workflow
+W04868	ex	EC1	audio dataset visual analytics
+W04869	ex	EC1	quantum control admissibility
+W04871	ex	EC1	energy measurement reporting standard
+W04872	in		execution observation, input/output fingerprints and provenance graph for computational workflows
+W04874	ex	EC1	book translation
+W04875	in		provenance capture and visualization of runtime process adaptations
+W04876	ex	EC1	bibliometric pipeline tool, no record
+W04877	ex	EC5	review chapter
+W04878	ex	EC5	survey
+W04879	ex	EC5	systematic review
+W04883	ex	EC1	spectrum operations knowledge graph
+W04886	ex	EC1	FAIR data science framework
+W04890	ex	EC1	leakage in clinical ML
+W04891	ex	EC1	LLM security review
+W04894	ex	EC1	surrogate modelling workflow
+W04895	ex	EC1	CFD code archive
+W04897	ex	EC2	knowledge base resource
+W04898	ex	EC1	reproducibility artifacts for evaluation
+W04902	ex	EC1	governance source registry
+W04903	ex	EC2	image dataset metadata
+W04904	ex	EC1	reproducibility materials
+W04905	ex	EC1	curriculum atlas
+W04906	in		approval-to-action trace benchmark and ledger of coding agent executions
+W04907	unsure		agent versus model identity at inference time; verification of computing identity
+W04908	unsure		Ethereum composition of workflow execution, delegation and provenance for agents
+W04909	ex	EC1	security framework
+W04910	ex	EC1	development methodology
+W04911	ex	EC1	AI TRiSM monograph on defences
+W04912	ex	EC1	digital government book
+W04913	ex	EC5	mapping study protocol
+W04914	ex	EC1	corpus construction
+W04915	ex	EC1	replication package
+W04916	ex	EC1	Petri net orchestration semantics, no record
+W04918	ex	EC1	LLM agreement study data
+W04920	ex	EC1	dataset artifact audit
+W04921	ex	EC1	pest management system
+W04923	unsure		Nextflow workflow with versioned structured exports for auditability
+W04925	ex	EC1	education on AI accountability
+W04926	ex	EC1	IP evidence preservation framework

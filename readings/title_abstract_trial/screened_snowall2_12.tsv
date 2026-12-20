@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+SB12000	ex	EC3	federated data science system, no run record contribution
+SB12001	ex	EC3	title shows ML debugging slicing, not run records
+SB12002	ex	EC3	title shows pipeline discovery, no record focus
+SB12003	ex	EC3	title shows pipeline system infrastructure only
+SB12004	ex	EC2	title shows model storage by task similarity
+SB12005	ex	EC1	financial settlement replication, no workflow run record
+SB12006	ex	EC1	title shows AI governance frameworks, no run record
+SB12007	ex	EC5	review of AI forensic auditing for fraud
+SB12008	ex	EC5	survey of efficient DL training
+SB12009	ex	EC1	GRC risk management with AI, no run record
+SB12010	ex	EC4	FAccT community meta-study
+SB12011	ex	EC5	MLOps overview paper
+SB12012	ex	EC5	general AI survey
+SB12013	ex	EC5	survey on asset administration shells
+SB12014	ex	EC5	process mining overview chapter
+SB12015	ex	EC4	biomedical mathematical modelling primer
+SB12016	ex	EC2	simulation study artifacts, no run record
+SB12017	ex	EC4	Wnt signalling biology model
+SB12018	ex	EC4	Wnt pathway biology study
+SB12019	ex	EC4	kinetic modelling of biochemical networks
+SB12020	ex	EC4	beta-cell biology simulation model
+SB12021	ex	EC4	Wnt receptor trafficking biology model
+SB12022	ex	EC4	muscle hypertrophy mechanistic model
+SB12023	ex	EC4	mitochondrial fission biology preprint
+SB12024	ex	EC2	assurance cases for simulation validation, no run record
+SB12025	ex	EC1	self-adaptive simulation models vision
+SB12026	ex	EC1	rule-based simulation language and engine
+SB12027	ex	EC1	simulation models for self-adaptive software engineering
+SB12028	ex	EC4	LRP6 raft signalling biology model
+SB12029	ex	EC6	Dagstuhl seminar report, no abstract
+SB12030	ex	EC3	tool misuse benchmark scores, no record contribution
+SB12031	ex	EC3	fine-tuning for on-device tool calling
+SB12032	ex	EC1	position on small language models in agents
+SB12033	ex	EC3	text-to-SQL benchmark, no run record
+SB12034	ex	EC3	text-to-SQL language model
+SB12035	ex	EC1	LLM database diagnosis, not agent run record
+SB12036	ex	EC3	self-repair code generation evaluation
+SB12037	ex	EC5	survey of augmented language models
+SB12038	ex	EC3	title shows agent runtime, no record focus
+SB12039	ex	EC3	issue study of MAS repositories, not run records
+SB12040	ex	EC5	systematic review of no-code UI generation
+SB12041	ex	EC3	no-code agentic workflow builder, no run record
+SB12042	ex	EC3	title shows metaphor detection agents
+SB12043	ex	EC1	living publications commentary
+SB12044	ex	EC3	generates multi-agent workflows, no run record
+SB12045	ex	EC3	office meeting multi-agent framework
+SB12046	ex	EC3	multi-agent ideation, user study
+SB12047	ex	EC5	systematic review of low-code with AI
+SB12048	ex	EC6	recommender agents tutorial
+SB12049	ex	EC1	interaction protocol requirement patterns, no run record
+SB12050	ex	EC3	geospatial agentic workflow generation
+SB12051	ex	EC3	interview study of multi-agent design
+SB12052	ex	EC3	dynamic agent creation framework
+SB12053	ex	EC3	text analytics agent system usability
+SB12054	ex	EC3	LLM teaching plan refinement
+SB12055	ex	EC3	AutoGen for IDS dataset analysis
+SB12056	ex	EC3	agent hallucination mitigation experiment
+SB12057	ex	EC5	perspective on generative AI data analysis
+SB12058	ex	EC1	training data extraction attack
+SB12059	ex	EC1	legal tribunal decision on chatbot
+SB12060	ex	EC2	IMAS data structure conventions for simulation I/O
+SB12061	ex	EC4	plasma physics simulation study
+SB12062	ex	EC3	title shows data access optimization for ML
+SB12063	ex	EC3	fusion design software suite
+SB12064	ex	EC4	gyrokinetic analysis library
+SB12065	ex	EC4	fusion surrogate optimization
+SB12066	ex	EC3	integrated modeling workflow, no run record
+SB12067	ex	EC4	plasma transport reduced models
+SB12068	ex	EC4	plasma microtearing simulation
+SB12069	ex	EC3	fusion modeling workflow, no run record
+SB12070	ex	EC6	IMAS open source release notice
+SB12071	ex	EC4	fusion turbulence neural network
+SB12072	ex	EC6	DDI product documentation
+SB12073	ex	EC1	health surveillance data secondary analysis
+SB12074	ex	EC4	table detection from scanned images
+SB12075	unsure		SDTA transformation algebra, may document script provenance
+SB12076	unsure		transformation scripts documented in SDTL, run record unclear
+SB12077	ex	EC6	language specification documentation
+SB12078	unsure		transformation history documentation, title suggests record
+SB12079	ex	EC2	statistical information model spec, static
+SB12080	ex	EC4	psychology replication project
+SB12081	ex	EC2	FAIR data management case study, static metadata
+SB12082	unsure		visual programming GIS with reproducibility framework
+SB12083	ex	EC5	scoping review of FAIR in health
+SB12084	ex	EC1	data sharing stakeholder essay
+SB12085	unsure		materials science workflow integration with FAIR, provenance unclear
+SB12086	ex	EC3	KG explanations for drug predictions
+SB12087	ex	EC2	annotating protocols with nanopublications
+SB12088	ex	EC5	review of neuronal recording analysis
+SB12089	ex	EC5	mapping of foundational ontologies
+SB12090	ex	EC5	comparison of neurophysiology repositories
+SB12091	ex	EC4	spike train surrogate methods
+SB12092	ex	EC4	neural latent embedding method
+SB12093	ex	EC2	ontology compliance checks, static metadata
+SB12094	ex	EC4	mouse visual system dataset
+SB12095	ex	EC2	neurophysiology data sharing guidelines
+SB12096	ex	EC5	review of statistical methods for brain areas
+SB12097	ex	EC2	FAIRsharing ontology record
+SB12098	ex	EC4	spike pattern statistics encyclopedia entry
+SB12099	ex	EC3	federated graph learning communication efficiency
+SB12100	ex	EC1	MoE inference caching system
+SB12101	ex	EC4	WiFi respiratory sensing
+SB12102	ex	EC3	federated learning training efficiency
+SB12103	ex	EC4	facial expression recognition model
+SB12104	ex	EC3	federated fine-tuning forgetting mitigation
+SB12105	ex	EC3	federated LoRA fine-tuning efficiency
+SB12106	ex	EC4	RFID handwriting recognition
+SB12107	ex	EC3	semi-supervised federated training method
+SB12108	ex	EC4	WiFi pulmonary function sensing
+SB12109	ex	EC1	end-cloud inference pipeline optimization
+SB12110	unsure		zero-knowledge proof attesting executed training iterations
+SB12111	ex	EC3	federated NAS training framework
+SB12112	ex	EC3	personalized federated learning method
+SB12113	ex	EC3	federated learning model migration
+SB12114	ex	EC4	WiFi fingerprint attack
+SB12115	ex	EC1	LLM watermark stealing attack
+SB12116	ex	EC3	federated NAS framework
+SB12117	ex	EC1	zero-knowledge proofs for LLM outputs, no run record
+SB12118	ex	EC4	proof-of-learning blockchain consensus incentive
+SB12119	ex	EC3	decentralized federated aggregation
+SB12120	ex	EC4	WiFi gesture recognition
+SB12121	ex	EC3	federated learning regularization
+SB12122	ex	EC1	text watermarking for source tracing
+SB12123	ex	EC4	WiFi emotion recognition
+SB12124	ex	EC2	attesting static training data properties
+SB12125	unsure		zero-knowledge proof of DL training process legitimacy
+SB12126	ex	EC1	image watermark for generative outputs
+SB12127	ex	EC3	label noise suppression method
+SB12128	ex	EC4	WiFi gesture recognition
+SB12129	ex	EC1	zero-knowledge inference proofs, no run record
+SB12130	unsure		auditable unlearning with proofs and hash chains
+SB12131	ex	EC1	zero-knowledge CNN prediction proofs
+SB12132	ex	EC3	asynchronous federated learning algorithm
+SB12133	ex	EC3	hierarchical federated aggregation
+SB12134	ex	EC5	survey of membership inference
+SB12135	ex	EC1	zero-knowledge ML proofs overview
+SB12136	ex	EC4	WiFi activity recognition
+SB12137	ex	EC4	WiFi activity recognition
+SB12138	ex	EC3	decentralized federated learning communication
+SB12139	ex	EC4	acoustic keystroke eavesdropping attack
+SB12140	ex	EC3	title shows federated learning efficiency
+SB12141	ex	EC1	title shows zero-knowledge conversions
+SB12142	ex	EC3	adaptive ML query processing
+SB12143	ex	EC4	LLM for single-cell biology
+SB12144	ex	EC3	image clustering with language
+SB12145	unsure		LLM analytics system with explainability, lineage unclear
+SB12146	ex	EC1	vision paper on AI data systems
+SB12147	ex	EC3	semantic operator optimization
+SB12148	ex	EC2	annotated tabular dataset
+SB12149	ex	EC3	declarative AI workload optimizer
+SB12150	ex	EC3	visual instruction tuning dataset
+SB12151	ex	EC1	LLM impact on data management vision
+SB12152	ex	EC3	LLM-guided text clustering
+SB12153	ex	EC1	ChatGPT in peer review discussion
+SB12154	ex	EC6	framework product page, no abstract
+SB12155	ex	EC3	title shows learned query optimizer
+SB12156	ex	EC3	prompt generation for knowledge probing
+SB12157	ex	EC2	container image delivery with Merkle trees
+SB12158	ex	EC1	geospatial indexing for data integration
+SB12159	ex	EC5	design space analysis of notebook systems
+SB12160	in		record-replay logging of ML training runs
+SB12161	ex	EC3	neural network pruning method
+SB12162	ex	EC3	title gives no record focus
+SB12163	ex	EC3	stock prediction code repository
+SB12164	ex	EC3	reactive notebook test suite, no record
+SB12165	ex	EC3	notebook checkpointing productivity evaluation
+SB12166	unsure		notebook session state versioning and time travel, record role unclear
+SB12167	ex	EC1	dataset version storage optimization
+SB12168	ex	EC3	notebook replays used to learn recommendations
+SB12169	ex	EC1	SQL cursor loop optimization
+SB12170	ex	EC1	SQL anti-pattern detection
+SB12171	ex	EC6	library page, no abstract
+SB12172	ex	EC6	Python docs page
+SB12173	ex	EC6	citation fragment, not a study
+SB12174	ex	EC6	experiments page, no abstract
+SB12175	ex	EC3	live programming feedback in editor
+SB12176	ex	EC1	serverless GPU notebook platform
+SB12177	ex	EC3	notebook result caching, not a run record
+SB12178	ex	EC3	natural language notebooks with verification
+SB12179	ex	EC1	Julia notebook JIT compilation
+SB12180	ex	EC3	runtime info only as LLM input for crash prediction
+SB12181	ex	EC3	regression assertions for ML notebooks
+SB12182	ex	EC1	static analysis of leakage, no recorded run
+SB12183	ex	EC1	notebook scope language construct
+SB12184	ex	EC4	GPU shader code mining
+SB12185	ex	EC1	design-time ML bug validation proposal
+SB12186	ex	EC3	run-time info feeds static bug detection
+SB12187	unsure		notebook dependency tree to trace back steps
+SB12188	in		logging incremental notebook executions framework
+SB12189	ex	EC3	notebook cell dependency visualization tools
+SB12190	ex	EC1	selective execution design for pipelines
+SB12191	ex	EC1	notebook refactoring study
+SB12192	ex	EC1	static data leakage analysis
+SB12193	ex	EC1	static data leakage detection
+SB12194	ex	EC4	GPU shader code graph analysis
+SB12195	unsure		notebook reproducibility monitor tracks execution order
+SB12196	ex	EC3	title shows workflow execution in Jupyter, no record focus
+SB12197	ex	EC6	course tutorial on Jupyter reproducibility
+SB12198	ex	EC3	interactive text analytics platform
+SB12199	ex	EC1	dataframe query latency
+SB12200	ex	EC3	title shows notebook regression testing
+SB12201	ex	EC1	title shows static leakage analysis
+SB12202	ex	EC3	title shows notebook state management
+SB12203	ex	EC4	gene ontology evolution
+SB12204	ex	EC1	corpus knowledge graph platform
+SB12205	ex	EC1	newsroom knowledge graph platform
+SB12206	ex	EC1	tourism knowledge graph
+SB12207	ex	EC6	graph database product page
+SB12208	ex	EC6	web framework documentation
+SB12209	unsure		prov Python package, provenance library, no abstract
+SB12210	ex	EC6	tool documentation, no abstract
+SB12211	ex	EC6	web framework documentation
+SB12212	unsure		reproducible knowledge graph generation toolbox, no abstract
+SB12213	ex	EC5	review of KGs LLMs and mass spectrometry
+SB12214	ex	EC5	review of wearable sensing and AI
+SB12215	ex	EC3	title shows knowledge recommendation method
+SB12216	ex	EC1	survey of knowledge engineers using LLMs
+SB12217	ex	EC5	review of IoT data provenance
+SB12218	ex	EC1	knowledge graph construction reproducibility
+SB12219	ex	EC3	agentic workflow serving resource optimization
+SB12220	ex	EC3	agent placement and migration at edge
+SB12221	ex	EC3	agentic AI benchmark scores
+SB12222	ex	EC3	multi-agent paper writing scaffold, no record
+SB12223	ex	EC3	GUI agent benchmark and framework
+SB12224	ex	EC1	programmable LLM serving system
+SB12225	ex	EC3	multi-agent serving latency scheduler
+SB12226	ex	EC3	KV cache management for agent workflows
+SB12227	ex	EC5	overview of LLM agent systems
+SB12228	ex	EC3	sparse attention mechanism
+SB12229	ex	EC3	agent search and self-learning
+SB12230	ex	EC3	LLM application workflow orchestration speedup
+SB12231	ex	EC1	distributed prompt scheduling
+SB12232	ex	EC3	parallel function calling compiler
+SB12233	ex	EC1	single GPU LLM inference
+SB12234	ex	EC1	model scaling and sharding
+SB12235	ex	EC6	benchmarking tool page, no abstract
+SB12236	ex	EC6	model release blog, no abstract
+SB12237	ex	EC6	inference benchmark web page
+SB12238	ex	EC6	router repository page
+SB12239	ex	EC6	evaluation framework repository, no record focus
+SB12240	ex	EC6	serving framework repository page
+SB12241	ex	EC6	research agent repository page
+SB12242	ex	EC6	router repository page
+SB12243	ex	EC6	industry blog post
+SB12244	ex	EC6	API reference page
+SB12245	ex	EC5	review of agentic AI benchmarks and regulation
+SB12246	ex	EC4	wireless sensing communication RL
+SB12247	ex	EC4	radar-communication antenna design
+SB12248	ex	EC3	explainable RAG perturbation, not run record
+SB12249	ex	EC4	wireless secrecy sensing optimization
+SB12250	ex	EC3	title shows causal explainability of agents, no record focus
+SB12251	ex	EC4	model interpretability concepts
+SB12252	ex	EC4	sparse autoencoder interpretability
+SB12253	ex	EC4	counterfactual explanation package
+SB12254	ex	EC4	explanation simulatability evaluation
+SB12255	ex	EC1	healthcare fairness framework
+SB12256	ex	EC4	circuit discovery interpretability
+SB12257	ex	EC4	GPT-2 circuit interpretability
+SB12258	ex	EC4	XAI opinion for libraries
+SB12259	ex	EC5	review of interpretability methods
+SB12260	ex	EC4	transformer relevance visualization
+SB12261	ex	EC5	review of radiology AI interpretability
+SB12262	ex	EC4	circuits interpretability introduction
+SB12263	ex	EC6	book on agentic AI theories, no abstract
+SB12264	ex	EC4	SHAP reliability in RL
+SB12265	ex	EC6	workshop listing, no abstract
+SB12266	ex	EC3	agriculture LLM agent application
+SB12267	ex	EC3	title shows state tracking probe to predict performance
+SB12268	ex	EC4	materials Kikuchi pattern simulation
+SB12269	ex	EC4	EBSD analysis toolbox
+SB12270	ex	EC4	alloy phase stability study
+SB12271	ex	EC4	EBSD pattern simulation
+SB12272	ex	EC5	review of human-centered XAI
+SB12273	ex	EC5	overview of AI against illicit trafficking
+SB12274	unsure		audit trails instrumenting a voice assistant for data access
+SB12275	ex	EC1	XAI by design case study
+SB12276	ex	EC1	provenance for environmental management documents, no system run
+SB12277	ex	EC1	explainable design methodology
+SB12278	ex	EC3	regional centre infrastructure, reproducibility not a record model
+SB12279	ex	EC4	Jovian radio occultation modelling
+SB12280	ex	EC2	semantic artefact catalogue, static metadata
+SB12281	unsure		astronomy provenance capture and query BoF report
+SB12282	ex	EC6	package entry, no abstract
+SB12283	ex	EC2	FAIRness assessment of data centre
+SB12284	ex	EC2	astronomy data stewardship and FAIR
+SB12285	ex	EC5	narrative review of digital twins for stroke
+SB12286	ex	EC4	vehicle logging with RFID and blockchain
+SB12287	ex	EC3	MRI analysis toolbox
+SB12288	ex	EC4	HPC ecological impact
+SB12289	ex	EC6	neuroimaging dataset guide, no abstract
+SB12290	ex	EC2	decentralized research data management perspective
+SB12291	ex	EC3	interactive neuroscience computing platform
+SB12292	ex	EC5	review of ML for irrigation
+SB12293	ex	EC5	review of fMRI in schizophrenia
+SB12294	ex	EC4	vision for digital brain research
+SB12295	ex	EC4	brain development data resource
+SB12296	ex	EC5	AI in neuro-oncology recommendations review
+SB12297	ex	EC2	FAIR laboratory medicine data
+SB12298	ex	EC2	materials data curation standards
+SB12299	ex	EC4	metabolic syndrome brain study
+SB12300	ex	EC4	dMRI motion correction benchmark
+SB12301	ex	EC5	review of deep learning in neuroimaging
+SB12302	ex	EC4	exposome brain health prediction
+SB12303	ex	EC3	reproducing FSL analysis in Nipype, no record contribution
+SB12304	ex	EC4	handgrip strength biomarker
+SB12305	ex	EC1	commentary on gait data curation
+SB12306	ex	EC4	neuroimaging comment letter
+SB12307	ex	EC3	voice-driven hydrology assistant platform
+SB12308	ex	EC1	data management for literature reviews
+SB12309	unsure		DataLad tracking of processing steps for dataset
+SB12310	ex	EC4	neuroimaging data resource
+SB12311	unsure		re-executable run records in neuroimaging workflow chapter
+SB12312	ex	EC6	book introduction on neuroimaging datasets
+SB12313	unsure		automated analysis workflows with continuous updates, record unclear
+SB12314	ex	EC4	federated bone scan classification
+SB12315	ex	EC2	data governance architecture
+SB12316	ex	EC3	notebook layout plugin
+SB12317	in		dataset of Jupyter activity logs
+SB12318	unsure		Kishu demo, no abstract, notebook state tracking
+SB12319	in		compressing cell execution logs in notebooks
+SB12320	unsure		reproducing notebook workflows, no abstract
+SB12321	ex	EC4	robotic chemistry platform
+SB12322	ex	EC4	self-driving lab for materials
+SB12323	ex	EC5	review of self-driving labs
+SB12324	ex	EC5	account on building a self-driving lab
+SB12325	ex	EC4	chemical synthesis robot execution
+SB12326	ex	EC4	extracting synthesis actions from text
+SB12327	ex	EC4	LLM planning for chemistry robots
+SB12328	ex	EC5	review of self-driving labs
+SB12329	ex	EC5	review of low-cost self-driving labs
+SB12330	ex	EC5	review of self-driving labs and policy
+SB12331	ex	EC4	chemical programming language for robots
+SB12332	ex	EC4	robot platform Python interface
+SB12333	ex	EC4	chemical programming language blueprints
+SB12334	ex	EC4	organic chemistry synthesis procedure
+SB12335	ex	EC4	chemistry procedure corpus
+SB12336	ex	EC4	chemical procedure conversion review tool
+SB12337	ex	EC4	viewpoint on explainable AI in healthcare
+SB12338	unsure		layered AI trust architecture with cryptographic audit trails
+SB12339	unsure		agent governance twin with observation and persistent history
+SB12340	ex	EC4	spike train detector tool
+SB12341	ex	EC3	reversibility gate for agent actions, no record
+SB12342	ex	EC3	confidence synthesis framework
+SB12343	ex	EC3	attention-based circuit breaker for agents
+SB12344	unsure		agent actions sealed in tamper-evident record
+SB12345	ex	EC3	type-theoretic verification in AI governance
+SB12346	ex	EC3	fMRI preprocessing protocol, no record contribution
+SB12347	ex	EC4	brain association sample size study
+SB12348	ex	EC5	review of connectomics open data
+SB12349	ex	EC6	consortium comment, no abstract
+SB12350	ex	EC4	pediatric dMRI data resource
+SB12351	ex	EC2	neuroscience data and tool portal
+SB12352	ex	EC3	tractometry software ecosystem
+SB12353	ex	EC5	review of neuroimaging psychiatry practices
+SB12354	ex	EC4	optical imaging brain study
+SB12355	ex	EC4	BOLD physiology study
+SB12356	ex	EC4	neuroimaging meta-analysis
+SB12357	ex	EC4	brain state dynamics study
+SB12358	unsure		lab notebook with signed immutable records of research activity
+SB12359	ex	EC4	brain lateralization biology
+SB12360	ex	EC4	brain development and literacy
+SB12361	ex	EC4	fMRI EEG dataset
+SB12362	ex	EC2	neuroimaging data format, title shows static storage
+SB12363	ex	EC4	infant MRI deep learning comparison
+SB12364	ex	EC4	brain aging deep learning
+SB12365	ex	EC4	EEG dual-task study
+SB12366	ex	EC4	brain functional topography
+SB12367	ex	EC4	infant brain topography
+SB12368	ex	EC4	subliminal valuation fMRI
+SB12369	ex	EC4	bipolar brain biomarker
+SB12370	ex	EC4	vagus nerve stimulation study
+SB12371	ex	EC4	brain lateralization study
+SB12372	ex	EC5	narrative review of AI in epilepsy
+SB12373	ex	EC4	fMRI test-retest dataset
+SB12374	ex	EC1	AI ethics essay
+SB12375	ex	EC1	AI governance and constitutional history essay
+SB12376	ex	EC1	position essay on runtime governance
+SB12377	ex	EC1	ethics terminology framework
+SB12378	ex	EC6	executive brief on governance architecture
+SB12379	ex	EC4	climate projection assessment
+SB12380	ex	EC4	psychology analytic reproducibility study
+SB12381	ex	EC6	news feature, no abstract
+SB12382	ex	EC6	comment piece on open science
+SB12383	ex	EC4	ecology analyst variation study
+SB12384	ex	EC4	T cell single-cell profiling
+SB12385	ex	EC4	book on trust in science
+SB12386	ex	EC4	blood processing delay study
+SB12387	ex	EC1	team practices for research reproducibility
+SB12388	ex	EC6	policy commentary, no abstract
+SB12389	ex	EC6	workshop summary on data sharing policy
+SB12390	ex	EC1	ethics in data publication recommendations
+SB12391	ex	EC1	open data metrics commentary
+SB12392	ex	EC4	scientific misconduct psychology survey
+SB12393	ex	EC6	news piece, no abstract
+SB12394	ex	EC6	editorial-style comment
+SB12395	ex	EC4	immune ageing profiling
+SB12396	ex	EC4	immune ageing preprint
+SB12397	ex	EC1	title shows software transparency architecture, no run record
+SB12398	ex	EC4	nursing intervention study
+SB12399	ex	EC3	RNA design pipeline, no record contribution

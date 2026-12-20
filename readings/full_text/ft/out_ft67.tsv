@@ -1,0 +1,41 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W08363	ex	EC6	no full text (zenodo 403, retry later)																															
+W08364	ex	EC6	no full text (preprints.org access denied by bot check)																															
+W08375	ex	EC6	no full text (publisher access denied by bot check)																															
+W08379	ex	EC6	no full text (zenodo 403, retry later)																															
+W08385	in		meets IC1-IC4 on full text	2026	arXiv	preprint	SE	solution	workflow	capture|tool	calls|lineage	names_only	capture_library	own_schema	Qiskit|MLflow|QProv|LangChain	single	none	none	none	none	reproducibility	online	none	no	example	2 demonstration scenarios; 20 QA pairs over 4 generator models (RAGAS), no provenance-completeness evaluation	no	1	0.5	0	1	0	Sec III.C (assistant inserts MLflow tracking calls aligned to QProv), Sec IV (demos), Sec V.A (RAGAS on QA only), Sec V.D threats	authors: Mahee Gamage, Vlad Stirbu; venue: arXiv 2609.05039 (quantum software workflows). Borderline: provenance is produced by LLM-injected MLflow calls, evaluation covers the assistant, not the records; storage backend of MLflow not specified; future work: formal provenance completeness assessment
+W08447	ex	EC6	no full text (zenodo 403, retry later)																															
+W08448	ex	EC6	no full text (publisher bot check; Unpaywall link blocked)																															
+W08463	ex	EC6	no full text (zenodo 403, retry later)																															
+W08466	ex	EC6	no full text (zenodo 403, retry later)																															
+W08473	ex	EC6	no full text (closed access IEEE, no open copy found)																															
+W08494	ex	EC6	no full text (philpapers bot check)																															
+W08521	ex	EC3	generic HIPAA pipeline security framework; audit logs and lineage are one control among encryption and access control; no record model, capture or query contribution																															
+W08522	ex	EC6	no full text (zenodo 403, retry later)																															
+W08536	ex	EC6	not English or Portuguese (French, African journal)																															
+W08537	in		meets IC1-IC4 on full text	2026	Eras (IEEE) / arXiv 2605.29973	conference	other	solution	workflow	model|capture|store_query	calls|lineage|failure	versions	capture_library|logs_post_hoc	prov_o	RoboVAST|ROS 2|Nav2|Gazebo|OpenSCENARIO|DCAT	single	triple_store	recursive_query	none	none	reproducibility	post_hoc	none	no	case_study	1 campaign: 400 configurations x 10 runs = 4000 runs, 290 failed, graph of 307127 triples	yes	1	1	1	0.5	1	Sec IV (PROV-O/DCAT metamodels, JSON-LD), Sec V.B (plugin capture of metadata, test.xml, rosbag, deterministic run ids), Sec VI (SPARQL queries via property paths, Lst 3-4), Sec VII conclusion	authors: Argentina Ortega, Samuel Wiest, Frederik Pasch, Nico Hochgeschwender; venue: Eras 2026 (IEEE). Robot simulation test campaign as workflow; some metadata added manually; authors state models hard to generalize, vocabulary gaps; store is JSON-LD files queried as RDF with SPARQL
+W08561	ex	EC6	software record, no paper (Dataverse replication data of a Zenodo paper)																															
+W08582	ex	EC6	no full text (zenodo 403, retry later)																															
+W08675	ex	EC6	software record, no paper (data repository reproducibility metadata)																															
+W08680	ex	EC6	no full text (zenodo 403, retry later)																															
+W08699	ex	EC6	no full text (zenodo 403, retry later)																															
+W08762	ex	EC6	no full text (CERN Document Server record without open PDF link)																															
+W08763	ex	EC6	no full text (CERN Document Server record without open PDF link)																															
+W08764	ex	EC6	abstract-only (conference abstract, project announcement); no full text																															
+W08770	ex	EC6	abstract-only (conference abstract); no full text																															
+W08779	ex	EC6	no full text (zenodo 403, retry later)																															
+W08792	ex	EC6	no full text (zenodo 403, retry later)																															
+W08793	in		meets IC1-IC4 on full text	2026	International Journal of Computational Science and Engineering Research	journal	SE	solution	ml_pipeline	capture|tool	calls|lineage	content_hash	capture_library	own_schema	PyTorch|Hydra|Nix|Sigstore cosign|OCI	single	files	none	signature	run	reproducibility|audit	both	none	no	experiment	2 tasks (WNUT 2017, SQuAD v1.1), CPU and A100, 3 replicas per condition, 3 stress perturbations, 1 external replication	yes	1	1	1	0.5	1	Sec 3.2 hash-locked config and dataset fingerprints, Sec 3.3 signed JSON-LD receipt per run (commit, container digest, hardware, RNG scope map, metrics), Sec 3.4 CI quorum, Sec 4 results, Sec 5 limitations	authors: Gudla, Nutipalli, Rao, Poudel; venue: IJCSER 2026. JSON-LD receipts but no PROV-O stated; release said to include code, capsules and receipts but no URL in the text; reported runs enforce 1 dataset per task, quorum of 2 planned; bitwise determinism sensitive to kernels
+W08795	ex	EC6	no full text (zenodo 403, retry later)																															
+W08811	ex	EC6	no full text (closed access IEEE, no open copy found)																															
+W08812	ex	EC6	no full text (ACM bot check)																															
+W08817	ex	EC6	no full text (zenodo 403, retry later)																															
+W08821	ex	EC6	no full text (zenodo 403, retry later)																															
+W08822	ex	EC6	no full text (zenodo 403, retry later)																															
+W08825	ex	EC6	no full text (zenodo 403, retry later)																															
+W08862	ex	EC6	no full text (zenodo 403, retry later)																															
+W08883	ex	EC6	no full text (closed access, no open copy found)																															
+W08895	ex	EC6	no full text (zenodo 403, retry later)																															
+W08907	in		meets IC1-IC4 on full text	2026	Neuroinformatics	journal	other	solution	workflow	capture|tool	calls|lineage	content_hash	native_events	own_schema	brain_sim|NumPy|PyQt5	single	files	none	content_addressing	run	reproducibility	post_hoc	none	no	case_study	1 benchmark scenario, archived run bundle, 133 automated tests	yes	1	0.5	0.5	1	1	Sec 3.12 (run manifest with effective config, seeds, environment, input hashes, artifact inventory; replay mode), Sec 5.3-5.4, Sec 7; code at github.com/eyasudesalegne/SACS	authors: Eyasu Desalegne Beyene, Erkan Atmaca; venue: Neuroinformatics 2026. Borderline: simulation framework where run_manifest.json and replay are one component; hashes cover key inputs, not outputs; authors state no formal interchange standard such as PROV is used
+W08914	ex	EC6	no full text (zenodo 403, retry later)																															
+W08917	in		meets IC1-IC4 on full text	2026	Research Square (preprint)	preprint	AI	evaluation	workflow	model|capture|benchmark	calls|memory|lineage	content_hash	capture_library	prov_export	Ollama|OpenAI API|Anthropic API|Google AI Studio|DeepSeek|Perplexity|Together AI	several	files	none	content_addressing	call	reproducibility|audit	post_hoc	none	no	experiment	4104 logged runs, 8 models and 9 deployments, 5 API providers, 4 tasks incl. multi-turn and RAG	yes	1	1	1	1	1	Methods, Protocol design (Prompt Cards, 24-field Run Cards, PROV-JSON translation, audit completeness and ablation), Results on non-determinism, Discussion (differential diagnosis via hashes, <1% overhead), limitations paragraph	authors: Lucas Rover, Hugo Valadares Siqueira, Eduardo Tadeu Bacalhau, Anibal Tavares de Azevedo, Yara de Souza Tadano; venue: Research Square preprint. system_type workflow: single LLM inference calls plus multi-turn and RAG pipelines, not tool-using agents; code and data at github.com/Roverlucas/genai-reproducibility-protocol; limitations: 8 models, 30 English abstracts, 2 providers for multi-turn/RAG

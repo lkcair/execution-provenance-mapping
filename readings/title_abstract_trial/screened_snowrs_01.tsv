@@ -1,0 +1,393 @@
+id	decision	criterion	reason
+SA01000	ex	EC4	OS-level provenance graphs for APT intrusion detection
+SA01002	ex	EC4	OS endpoint provenance graphs for EDR
+SA01003	ex	EC1	guardrail taxonomy and reference architecture, no execution record
+SA01004	ex	EC1	foundation models report, no execution record
+SA01005	ex	EC5	systematic survey of prompting
+SA01006	unsure		agentic service episodes with evidence plane and schemas; unclear whether run records are a contribution
+SA01007	unsure		runtime assurance over agent approvals using logged changes; audit of executions may be central
+SA01009	ex	EC5	review of DataOps and MLOps in ITS
+SA01010	ex	EC1	agent specification sign-off design, no execution record contribution
+SA01011	ex	EC1	LLM diagnosis of serverless metrics, not a recorded agent or workflow run
+SA01012	ex	EC1	software pattern and contracts for agent integration, no record
+SA01013	ex	EC1	agent OS security enforcement, no record contribution
+SA01014	ex	EC1	position on human oversight, no record
+SA01015	ex	EC1	continuous readiness assurance of agents via dependency checks, no run record
+SA01016	ex	EC1	interview study of building SE agents
+SA01017	unsure		drift detection over LLM application behavior in production with governance; telemetry use unclear
+SA01018	unsure		reference architecture with Evidence and Feedback layer capturing run evidence for attribution
+SA01019	ex	EC1	attack on multi-agent workflow planning, no record
+SA01020	ex	EC5	survey of tool use in LLM agents
+SA01021	ex	EC1	typed runtime for long-context reasoning, no record
+SA01022	ex	EC1	PII anonymization pipeline, no record
+SA01023	ex	EC1	safety case construction, no execution record
+SA01024	ex	EC1	LLM assistants in Capella, no record
+SA01025	ex	EC1	multi-agent debate for harmful query generation
+SA01026	ex	EC1	architecture comparison of microservices and LLM-MAS
+SA01027	ex	EC1	SRE multi-agent framework, no record contribution
+SA01028	ex	EC1	RAGOps lifecycle and design considerations, no record contribution
+SA01029	ex	EC1	title only, agent orchestration for metadata extraction, not a record topic
+SA01030	ex	EC1	Arabic LLM adaptation, no record
+SA01031	ex	EC1	hallucination detection model
+SA01032	ex	EC1	title only, AI-augmented development processes
+SA01033	ex	EC1	identifier renaming
+SA01034	ex	EC1	code LLM, attribution tracing of training data only
+SA01035	ex	EC1	title only, LLM for SE tasks
+SA01036	ex	EC5	survey of LLMs
+SA01037	ex	EC1	conversational programming assistant study
+SA01038	ex	EC5	systematic mapping of software assistants
+SA01039	ex	EC1	Copilot grounded theory study
+SA01040	ex	EC1	pair programming agent design
+SA01041	ex	EC1	code LM evaluation
+SA01042	ex	EC1	Codex code generation model
+SA01043	ex	EC1	chatbot tool review
+SA01044	ex	EC1	IDE code generation user study, events only for study
+SA01045	ex	EC5	survey of deep learning for SE
+SA01046	ex	EC1	title only, domain-specific languages
+SA01047	ex	EC1	IDE command recommenders
+SA01048	ex	EC1	title only, conversational assistant for Java
+SA01049	ex	EC1	mining AI mentions in code comments
+SA01050	unsure		AI-IDE architecture tracing assistant contributions for accountability and project insights
+SA01051	ex	EC1	AI applications overview
+SA01052	ex	EC1	title only, chemical discovery agent assistant design
+SA01053	ex	EC3	agent capability evaluation, trajectories only for scores
+SA01054	ex	EC5	survey of text watermarking
+SA01055	ex	EC1	AI control protocols, no record
+SA01056	ex	EC1	post-training enhancement review
+SA01057	ex	EC1	secure coding benchmark
+SA01058	ex	EC3	agent benchmark, score only
+SA01059	ex	EC1	watermarking impossibility
+SA01060	ex	EC1	RL agents for Werewolf
+SA01061	ex	EC1	encoded reasoning defense, no record model
+SA01062	ex	EC1	KYC policy for compute providers
+SA01063	ex	EC1	safety evaluation framework and repository of evaluations
+SA01064	ex	EC1	LLM self-critique planning study
+SA01065	ex	EC1	incident response framework policy
+SA01066	ex	EC3	LM emulated sandbox with LM judge of failures, no record contribution
+SA01067	ex	EC1	cognitive architecture for language agents
+SA01068	ex	EC1	adversarial images
+SA01069	ex	EC3	LLM-as-agent benchmark, scores only
+SA01070	ex	EC1	adversarial suffix attacks
+SA01071	ex	EC1	risk assessment techniques review
+SA01072	ex	EC1	frontier AI regulation policy
+SA01073	ex	EC1	biosecurity risk analysis
+SA01074	ex	EC1	risk taxonomy
+SA01075	ex	EC1	LLM misuse study
+SA01076	ex	EC1	formal corrigibility
+SA01077	ex	EC1	social media ranking audit, not a computational run record
+SA01078	ex	EC1	model evaluation position
+SA01079	ex	EC1	emergence in networks
+SA01080	unsure		runtime monitor over event sequences of a deployed ML system, fairness verdicts; record role unclear
+SA01081	ex	EC1	persuasive message generation
+SA01082	ex	EC1	LLM agent for experiments, no record contribution
+SA01083	ex	EC1	ethics benchmark for game agents
+SA01084	ex	EC1	evolution argument essay
+SA01085	ex	EC2	static documentation graph of assets and dependencies
+SA01086	ex	EC1	AI democratisation concepts
+SA01087	ex	EC1	digital commons governance
+SA01088	ex	EC1	public data trust
+SA01089	ex	EC1	privacy technologies for governance, no run record
+SA01090	ex	EC1	GPT-4 technical report
+SA01091	ex	EC1	title only, platform self-preferencing
+SA01092	ex	EC1	governance and model audit blueprint, no execution record
+SA01093	ex	EC3	tool-use training of LM, no record
+SA01094	ex	EC1	release methods framework
+SA01095	ex	EC1	co-writing user experiment
+SA01096	ex	EC1	collective response systems
+SA01097	ex	EC1	RL adaptation agent
+SA01098	ex	EC1	constitutional AI training
+SA01099	ex	EC1	algorithmic monoculture
+SA01100	ex	EC1	harm taxonomy
+SA01101	ex	EC1	safety engineering frameworks interview
+SA01102	unsure		continuous auditing of AI systems, tool and framework assessment; may include audit over run data
+SA01103	ex	EC1	alignment problem essay
+SA01104	ex	EC1	causal agent definition
+SA01105	ex	EC1	AI functionality failures policy
+SA01106	ex	EC1	critique model training
+SA01107	ex	EC1	audit ecosystem policy design, no execution record
+SA01108	ex	EC1	interview study on model monitoring needs, no record model
+SA01109	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01110	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01111	ex	EC1	generalist agent model
+SA01112	ex	EC2	documentation framework for deployed RL systems, living document not run record
+SA01113	ex	EC1	LLM scaling study
+SA01114	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01115	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01116	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01117	ex	EC1	RL control of plasma
+SA01118	ex	EC1	chain of thought prompting
+SA01119	ex	EC1	MARL environment framework
+SA01120	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01121	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01122	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01123	ex	EC4	healthcare worker virus surveillance
+SA01124	ex	EC5	survey of data hiding
+SA01125	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01126	unsure		title only, recorders; may concern black box recording for AI, no abstract
+SA01127	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01128	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01129	ex	EC1	scaling laws
+SA01130	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01132	ex	EC1	title only, news item
+SA01133	ex	EC1	LLM controller agent, no record
+SA01134	ex	EC1	title only, political economy of open AI
+SA01135	ex	EC1	title only, planning benchmark
+SA01136	ex	EC1	title only, chemistry tool agent
+SA01137	ex	EC1	title only, AGI levels
+SA01138	ex	EC1	title only, phishing
+SA01139	ex	EC1	title only, news item
+SA01140	ex	EC1	title only, regulation text on record retention
+SA01141	ex	EC1	title only, regulation text on record retention
+SA01142	ex	EC1	policy, ethics, or social analysis with no execution record
+SA01143	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01144	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01145	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01146	ex	EC1	title only, regulation proposal text
+SA01147	ex	EC4	social media mental health
+SA01148	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01149	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01150	ex	EC1	LLM population consensus study
+SA01151	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01152	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01153	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01154	unsure		title only, auditing responsible AI systems with general-purpose AI; no abstract
+SA01155	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01159	unsure		analysis of agent trajectories linking messages, policy events and state in multi-agent exchange
+SA01160	unsure		governance framework with scope ledger and pre-action check validated on agent run logs
+SA01161	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01163	unsure		trace-only black-box detector over cross-run agent traces, audit-like method
+SA01164	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01165	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01166	ex	EC1	conceptual overview of sub-agent architectures
+SA01167	ex	EC1	position on recommender systems
+SA01169	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01170	ex	EC5	systematic review of agentic AI governance
+SA01171	ex	EC1	cryptographic authority gate for agents, no record model
+SA01172	ex	EC1	identity layer for embodied agents, no record model
+SA01173	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01174	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01175	ex	EC3	benchmark with checks on episode logs but scores agents, no record contribution
+SA01176	ex	EC5	review of agent identity and lifecycle governance
+SA01177	ex	EC1	agent evaluation framework, no record model
+SA01178	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01179	ex	EC1	policy, governance, or conceptual work with no execution record
+SA01180	ex	EC1	cryptographic proofs of policy, not run records
+SA01182	ex	EC1	device orchestration with generated code
+SA01183	ex	EC5	review of agent security threats
+SA01184	ex	EC5	survey of multi-agent LLM frameworks
+SA01185	ex	EC1	interview study of agent oversight
+SA01186	ex	EC1	title only, corporate governance
+SA01187	unsure		gateway instrumented to emit structured telemetry correlated in SIEM for injection detection; single-LLM gateway, record role plausible
+SA01188	ex	EC1	governance, design, or application work with no execution record contribution
+SA01189	ex	EC5	survey of agentic AI in healthcare
+SA01190	ex	EC1	governance, design, or application work with no execution record contribution
+SA01191	ex	EC1	governance, design, or application work with no execution record contribution
+SA01192	ex	EC1	governance, design, or application work with no execution record contribution
+SA01194	ex	EC1	governance, design, or application work with no execution record contribution
+SA01195	unsure		versioned project-state model linking intent, artifacts and evidence for agent-submitted changes; record role unclear
+SA01196	ex	EC1	governance, design, or application work with no execution record contribution
+SA01197	ex	EC5	survey of agentic AI
+SA01198	ex	EC5	survey of agent security
+SA01199	ex	EC5	survey of meta-learning
+SA01200	ex	EC1	governance, design, or application work with no execution record contribution
+SA01201	ex	EC1	governance, design, or application work with no execution record contribution
+SA01202	ex	EC1	governance, design, or application work with no execution record contribution
+SA01203	ex	EC1	title only, vision transformer inference over UDP
+SA01204	ex	EC5	survey of legal alignment
+SA01205	ex	EC5	taxonomy and review of AI risks
+SA01206	ex	EC1	governance, design, or application work with no execution record contribution
+SA01207	ex	EC1	governance, design, or application work with no execution record contribution
+SA01208	ex	EC5	systematic review of digital governance
+SA01209	ex	EC1	governance, design, or application work with no execution record contribution
+SA01210	ex	EC5	review of agentic AI in cybersecurity
+SA01211	ex	EC5	review of CBT emotional AI
+SA01212	ex	EC1	governance, design, or application work with no execution record contribution
+SA01213	ex	EC5	survey of agentic AI
+SA01214	ex	EC1	governance, design, or application work with no execution record contribution
+SA01215	ex	EC5	review of LLM autonomous agents
+SA01216	ex	EC1	governance, design, or application work with no execution record contribution
+SA01217	ex	EC1	governance, design, or application work with no execution record contribution
+SA01218	ex	EC1	governance, design, or application work with no execution record contribution
+SA01219	ex	EC1	governance, design, or application work with no execution record contribution
+SA01220	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01221	ex	EC4	network threat detection with blockchain log of security events, not agent run records
+SA01222	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01223	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01224	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01225	ex	EC5	review of loss functions
+SA01226	ex	EC1	title only, fictional case study of clinical trial agent
+SA01227	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01228	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01229	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01230	ex	EC5	bibliometric review
+SA01231	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01232	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01233	ex	EC5	title only, survey
+SA01234	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01235	ex	EC5	review of AI in orthopedic surgery
+SA01236	ex	EC5	review of AI agents versus agentic AI
+SA01237	ex	EC5	survey of Internet of Agents
+SA01238	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01239	ex	EC5	title only, systematic review
+SA01240	ex	EC1	user study of AI influencers
+SA01241	ex	EC1	e-learning video web service
+SA01242	ex	EC3	detection of malicious assistants from simulated interaction data, no record contribution
+SA01243	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01244	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01245	ex	EC1	model popularity forecasting
+SA01246	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01247	unsure		position on agent episodic memory as a record of what the agent does, enabling monitoring; role of record unclear
+SA01248	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01249	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01250	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01251	ex	EC4	telephone scam warnings
+SA01252	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01253	ex	EC1	conceptual, design, or application work with no execution record contribution
+SA01254	ex	EC1	government policy on monitoring data sharing, no record model
+SA01255	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01256	ex	EC5	literature review of safety research
+SA01257	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01258	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01259	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01260	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01261	ex	EC5	tutorial and survey
+SA01262	ex	EC5	review of AI agents in finance
+SA01264	ex	EC1	title only, benchmark of agent compliance with deny signals
+SA01265	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01266	ex	EC5	survey of agentic AI
+SA01267	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01268	ex	EC3	chain of thought faithfulness evaluation, traces only as input
+SA01269	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01270	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01271	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01272	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01273	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01274	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01275	ex	EC5	survey of bias in IR
+SA01276	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01277	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01278	ex	EC1	data science agent without record contribution
+SA01279	ex	EC1	code completion evaluation
+SA01280	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01281	ex	EC5	survey of hallucination
+SA01282	ex	EC3	benchmark scoring models on issue resolution
+SA01283	ex	EC5	survey of LLM evaluation
+SA01284	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01285	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01286	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01287	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01288	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01289	ex	EC1	model, conceptual, or evaluation work with no execution record contribution
+SA01290	ex	EC1	title only, GitHub
+SA01292	ex	EC1	distributed tracing of microservice systems, not an in-scope system type
+SA01293	ex	EC1	MMLU benchmark
+SA01294	ex	EC5	survey of explainable AI
+SA01295	ex	EC4	thesis on cosmogenesis, unrelated sense of agents
+SA01296	ex	EC1	title only, reasoning model training
+SA01297	unsure		title only, LLM observability tool Arize Phoenix; may be product documentation
+SA01298	unsure		title only, ML monitoring tool WhyLabs; may be product documentation
+SA01299	ex	EC1	title only, web framework
+SA01300	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01301	ex	EC5	survey of reward hacking
+SA01302	ex	EC1	LLM agents performing microservice root cause analysis, agent runs not recorded as contribution
+SA01303	ex	EC1	security analysis of agent platform, no record model
+SA01304	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01305	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01306	ex	EC1	vision and roadmap for agentic SE, no record model
+SA01307	unsure		agent-native application architecture with control plane mediating agent interactions; abstract truncated, record role unclear
+SA01308	ex	EC3	training on self-generated traces
+SA01309	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01310	ex	EC3	web agent benchmark, score only
+SA01311	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01312	ex	EC3	process reward model, step traces only as training input
+SA01313	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01314	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01315	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01316	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01317	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01318	ex	EC3	process supervision data for training
+SA01319	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01320	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01321	ex	EC3	process feedback for training
+SA01322	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01323	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01324	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01325	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01326	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01327	ex	EC1	model, benchmark, or reasoning study with no execution record contribution
+SA01328	ex	EC1	title only, causal reasoning benchmark
+SA01329	ex	EC1	title only, multi-agent software development framework
+SA01330	ex	EC1	title only, agent collaboration framework
+SA01331	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01332	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01333	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01334	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01335	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01336	ex	EC3	agent replication benchmark with LLM judge, score only
+SA01337	ex	EC1	title only, legal text
+SA01338	ex	EC1	title only, unclear entry
+SA01339	ex	EC1	title only, standards committee
+SA01340	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01341	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01342	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01343	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01344	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01345	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01346	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01347	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01348	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01349	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01350	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01351	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01352	ex	EC1	workflow model generation from text, no execution record
+SA01353	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01354	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01355	ex	EC4	static analysis dependency graph
+SA01356	ex	EC4	static data dependence analysis
+SA01357	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01358	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01359	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01360	ex	EC4	web request hijacking
+SA01361	ex	EC4	static program slicing
+SA01362	ex	EC5	survey of agent memory
+SA01363	ex	EC1	prompt injection defense, agent design, or reasoning study with no execution record contribution
+SA01364	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01365	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01366	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01367	ex	EC5	survey of agent planning
+SA01368	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01369	ex	EC5	survey of personal LLM agents
+SA01370	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01371	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01372	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01373	ex	EC1	title only, prompt security
+SA01374	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01375	ex	EC4	static analysis of agent skills
+SA01377	in		auditing agent trajectories before actions, with attribution tracing what supplied each value, plus benchmark of attacked and benign executions
+SA01378	unsure		ledger of harm over executed history and dependency evidence along observable flows; record role unclear
+SA01380	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01381	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01382	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01383	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01385	unsure		tracks state contamination with a skill impact graph during runs; record role unclear
+SA01386	ex	EC3	probing hidden states, no record
+SA01387	ex	EC3	hidden-state steering with trajectories as training input
+SA01388	ex	EC5	systematic analysis of papers and systems on agent security
+SA01389	ex	EC1	conversation claim dependency verifier, not an execution record
+SA01390	ex	EC3	safety memory distilled from trajectory used for risk scoring, no record contribution
+SA01391	ex	EC5	survey of MCP security
+SA01392	unsure		source attribution of pending actions via counterfactual re-execution at tool boundaries
+SA01394	in		monitors agent-tool interactions through an information flow graph of the run to enforce policy
+SA01395	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01396	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01397	ex	EC1	control-flow graph enforcement defense, no execution record
+SA01398	ex	EC1	title only, safety steering
+SA01399	unsure		causal models discovered from business process event logs; method over execution records
+SA01401	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01402	ex	EC1	security, agent design, or model study with no execution record contribution
+SA01403	unsure		causal dependency discovery from business process event logs; method over execution records
+SA01404	ex	EC1	nondeterminism of code generation outputs, no record
+SA01405	ex	EC5	survey of LLMs for SE
+SA01406	ex	EC4	medical biomarkers study
+SA01407	ex	EC1	research manifesto for AI-augmented BPM, no record model
+SA01408	ex	EC1	title only, nondeterminism of deterministic settings, no record topic

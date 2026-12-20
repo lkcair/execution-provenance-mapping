@@ -1,0 +1,139 @@
+G5144	ex	IC2	Benchmark of clinical safety and empathy of LLM chatbot answers; no execution record studied.
+G3724	unsure		Policy-agnostic metric attributing agent errors to exploration or exploitation from trajectories; benchmark or run analysis unclear.
+G2332	ex	IC1	Interpretable ML audit of children's YouTube video features; no computational execution records.
+G1265	ex	IC2	Multi-agent LLM framework for candidate assessment; auditable reports, no contribution on execution records.
+G3126	ex	EC4	Traces mean stigmergic marks in a Linked Data medium for agent coordination, not execution records.
+G0441	ex	IC2	Tool-using agent for long egocentric video reasoning; video logs are inputs, no record contribution.
+G5247	ex	IC2	Audits reward labels of SWE-Gym training tasks for coding agents; training data quality, not run records.
+G1174	ex	EC3	Token logs of ReAct variants used only for cost-accuracy Pareto benchmark evaluation.
+G5305	ex	IC2	Benchmark scoring intermediate clay and final videos of a generation pipeline; output checklists, not records.
+G0557	ex	IC1	Adversarial perturbation localization and intent explanation on images for unmanned systems forensics.
+G0436	ex	IC2	Trained LLM emits structured reasoning and search trace for QA; trace is output format, no record contribution.
+G1865	ex	IC2	Zero-trust supply chain security for MCP tool definitions; integrity and authorization, no execution record.
+G3138	ex	IC1	SSH certificate-based remote access system for computing servers; no execution records studied.
+G0673	ex	EC3	Student error traces used only as input to LLM feedback generation and its evaluation.
+G1216	ex	EC3	Failure-annotated tool-use traces distilled into agent memory to improve performance; traces as input only.
+G1571	ex	IC1	Tram maintenance logs and weather data for failure prediction; not records of computational executions.
+G0146	ex	IC1	Indexing for static value-flow analysis queries over C/C++ code; no execution records.
+G5002	ex	EC3	Agent interaction evidence feeds memory for self-evolution of decentralized MAS; traces used as input only.
+G0339	ex	IC1	Predictive maintenance on factory sensor and failure logs; no computational execution records.
+G4901	ex	EC3	Serving system for multi-model agents; replayed agent traces used only as evaluation workload.
+G5785	ex	IC2	Benchmark of LLM information seeking in clinical cases; model evaluation, no contribution on records.
+G2486	ex	IC1	Activity recognition from household water flow traces; no computational execution records.
+G1646	unsure		LLM training framework with governance layer giving audit logging and traceability across model lifecycle; record role unclear.
+G1398	ex	IC2	LLM home automation scheduling from dialogue logs; no contribution on execution records.
+G1106	ex	EC3	Cloud workload traces used only as input for RL load balancing evaluation.
+G5220	ex	EC3	Benchmark of agent self-improvement checking answers against recorded play; records feed a benchmark score.
+G1549	ex	IC2	Security-by-design methodology bounding agentic ERP authority; no execution record contribution shown.
+G2873	ex	EC4	Observation-action trajectories of drones for imitation learning; trajectory in robot sense.
+G0066	ex	IC2	Multi-agent architecture specification for athlete monitoring; replay mentioned, no record contribution.
+G2660	ex	EC3	Expert multi-agent log data used only to train action prediction models in RoboCup.
+G1672	ex	IC2	Multilayer security model for agentic 6G networks; decision auditing peripheral, no execution record contribution.
+G5759	ex	IC2	Finance agent benchmark on IPO filings with automated rubric generation; no record contribution.
+G1346	ex	IC1	LLM retrieval over semiconductor failure analysis reports and test logs; not computational execution records.
+G0002	ex	IC1	Finite-element mesh format conversion and validation; no execution records of a computational workflow.
+G0690	ex	EC5	PRISMA-guided survey of AI lifecycle management in urban infrastructure; secondary study.
+G0288	ex	IC1	Posterior estimation of silent versus lost packets in multi-agent RL communication; no execution records.
+G3272	ex	EC4	Track and trace refers to parcel logistics, served by a multi-agent LLM assistant.
+G2196	ex	IC1	STPA hazard analysis across autonomous driving system lifecycle; no execution records studied.
+G6245	ex	IC2	Defense raising empirical privacy lower bound of DP-SGD; privacy auditing, not execution records.
+G5749	ex	IC2	Rubric-based evaluation framework for personal health agents; output evaluation, no record contribution.
+G5486	ex	IC2	Latent robustness diagnostics for clinical LLMs under perturbations; model evaluation, no records.
+G1131	ex	IC2	Multi-agent RAG discussion with a recorder agent logging insights; logs are method output, no record contribution.
+G2957	ex	EC4	Well log measurements for mechanical earth modeling; log in geophysical sense.
+G0853	ex	IC2	Multi-agent LLM ontology generation from text; no contribution on execution records.
+G0142	ex	IC1	Multi-agent static audit aligning documentation and code for logic flaws; no execution records.
+G1769	ex	IC1	Jupyter toolbox for musical microrhythm analysis; no execution records of computations studied.
+G3069	ex	EC3	Successful agent traces used only as input to concept learning for goal recognition.
+G5666	ex	IC2	Shared coordination graph improving LLM agent team efficiency; coordination method, no record contribution.
+G2341	ex	IC1	Multi-agent LLM log parsing on LogHub system logs; logs not from workflows, pipelines, or agents.
+G1353	ex	IC2	Multi-agent architecture formalising security risk elicitation; traceability of model elements, not execution records.
+G3266	ex	EC3	Benchmark of interactive data analysis agents; interaction logs serve evaluation and reflection only.
+G3031	ex	IC2	AI and IoT data processing platform description; no contribution on execution records.
+G1339	ex	EC4	Multi-agent image forgery detection; traces mean pixel manipulation evidence.
+G3132	ex	EC3	Network communication logs used only to train deep models predicting transfer throughput.
+G3506	ex	EC3	Benchmark of LLM bargaining decisions used to study model release effects on market payoffs.
+G5004	ex	IC2	Empirical study of AI agent Infrastructure-as-Code pull requests; studies outputs, not execution records.
+G5188	ex	IC1	Audit of AI-generated numerical kernels and Lean formal library; no execution records studied.
+G6049	unsure		Deterministic ABM-LLM simulation with SHA-256 artifact identity for exact run replication; record role partly unclear.
+G0694	ex	IC2	Budget-aware tool selection for LLM agents; no contribution on execution records.
+G2041	ex	IC1	LLM in-context policies predicting startup success; no execution records studied.
+G1088	ex	IC1	Persona extraction from call center logs for requirements; human interaction logs, not computational executions.
+G2135	ex	IC1	Loan default prediction ML models; studies loan data, not execution records of the pipeline.
+G2959	ex	EC3	Testing traces of scientific applications used only to train cloud instance recommendation models.
+G5362	ex	IC2	Web app for venue recommendation and deadline tracking; agent change log is incidental.
+G2158	ex	IC2	Control server for interactive intervention in neural network training; not a contribution on run records.
+G4307	ex	IC1	Roadmap for pluralistic alignment research; no execution records studied.
+G3801	unsure		Benchmark for Java framework migration by coding agents; failure taxonomy derived from adjudicated agent traces.
+G5027	ex	IC1	Analysis of Discord bot user reviews and S&P auditing tool; no execution records.
+G2023	ex	EC4	Digital traces means users' Facebook posts used to predict preferences.
+G0171	ex	IC1	EV charging session fault classification; records are charging sessions, not computational executions.
+G5255	ex	IC1	Audit priors from vulnerability root-cause reports for C/C++ code review; no execution records.
+G0584	ex	IC2	LLM-free embodied agent with traceable knowledge priors; decision method, no record contribution.
+G0705	ex	EC4	Speculative design pictorial on algorithmic workplace visibility; traces mean workers' digital footprints.
+G5338	ex	EC3	Revising agent decision rules; business process event logs used only as replay data for prediction.
+G0631	ex	EC4	Visualization of nanopore ionic current traces; trace in a biophysical signal sense.
+G0261	ex	IC2	Trajectory-aware LLM agent for molecular lead optimization; trajectories are decision method, no record contribution.
+G2912	ex	IC1	AFM force mapping analysis pipeline for tissue mechanics; laboratory measurements, not execution records.
+G5894	ex	EC1	Living database of AI benchmarks keeping source identities and citations; provenance of data sources.
+G4553	ex	IC2	Deployed enterprise tool-augmented agent with latency optimization; no contribution on execution records.
+G6000	unsure		Empirical analysis of 7,955 agent issue-resolution trajectories for code reasoning forms, then a new scaffold.
+G3385	unsure		SeekBench: step-level expert annotation of search agent traces assessing evidence grounding; benchmark versus run analysis.
+G2571	ex	EC4	Formation tracking control of multi-agent systems; tracking and agents in control theory sense.
+G0618	ex	IC2	LLM design assistant adapting digital twin models; event logs only background, no record contribution.
+G5316	unsure		Audit of agent skill uptake using trajectory-level engagement and failure mechanisms across runs.
+G3924	unsure		Shapley credit assignment for multi-agent LLM portfolio system recording each rebalance in a five-layer causal trace.
+G1843	ex	EC4	Audit means financial fraud auditing of corporate disclosures by a multi-agent system.
+G5224	ex	IC2	EDA-aware GPU optimization coding agent; no contribution on execution records.
+G3162	ex	IC1	Ride-hailing customer data analytics in Tableau and Jupyter; no execution records studied.
+G3483	ex	IC1	Combinatorics result on Bruhat intervals suggested by AlphaEvolve; no execution records.
+G5527	ex	IC2	Algorithmic audit of news outlets surfaced by LLMs; output audit, not execution records.
+G2026	ex	EC4	Well log data interpretation with ML for reserves; log in petrophysical sense.
+G1086	ex	IC2	Secure agentic RL framework for SaaS; traceable logs only mentioned, no record contribution shown.
+G1159	ex	IC2	Evaluation of agentic pipelines and calibration for medical QA; no contribution on execution records.
+G2586	ex	IC1	Extended reality music performance with swarm agents; no execution records studied.
+G2976	ex	EC4	Analysis of NS-3 VANET network simulation trace files for network metrics; network tracing sense.
+G5963	ex	IC2	LLM agents and Lean certify semigroup identity bases; proof results, not execution records.
+G5885	ex	EC3	Teacher agent traces used only to distill a small video QA model.
+G5082	ex	EC3	Empirical test repair study; LLM reasoning traces used to derive a taxonomy guiding repair.
+G1457	unsure		Multi-agent energy advisory tying each quantitative span in agent prose to a tool output; tool-grounding audit.
+G6055	ex	IC2	Audited evaluation of migration agent experience memory and reference leakage; evaluation method, not records.
+G1035	ex	EC3	Hierarchical multi-agent LLM serving scheduler; Azure traces used only as replay workload.
+G5771	ex	IC2	Agentic LLM severity phenotyping from EHR data; no contribution on execution records.
+G2889	ex	IC1	Configuration management for train maintenance data; no computational execution records.
+G2718	ex	EC4	Supply chain product traceability and counterfeit detection; trajectories of physical products.
+G0361	ex	IC2	Federated threat detection with blockchain governance for vehicles; model registry incidental to security contribution.
+G1137	unsure		Governance agents for embodied hospital AI storing decision metadata and trust records on permissioned blockchain for auditability.
+G5558	ex	EC3	LM agents read distributed system logs to diagnose and heal faults; logs used as input only.
+G0601	ex	EC1	Historical study of British agriculture in Iraq from archival correspondence; no computational execution.
+G4095	ex	IC2	LLM agent autonomously calibrates a quantum processor via skills; audit records incidental, no record contribution.
+G1653	ex	IC2	RAG tutoring with MCP and ACP protocols; context management, no contribution on execution records.
+G2995	ex	EC4	Raspberry cultivar field experiment; trace means to examine correlations.
+G2169	ex	EC3	Multi-agent edge-cloud task scheduling; cluster trace dataset used only as simulation input.
+G2694	ex	IC1	ML pipeline for thrombin inhibitor peptide prediction; no execution records studied.
+G3609	ex	IC2	Runnable financial tool-use benchmark for LLM agents; evaluation, no contribution on records.
+G6249	ex	IC1	Implementation of undetectable backdoor for Random Fourier Features models; no execution records.
+G0033	ex	IC2	Multi-agent writing assessment with per-agent contribution auditing of scores; no execution record contribution.
+G1105	ex	IC2	Reliability-governed multi-agent RAG for finance with auditable traces mentioned; no record contribution.
+G2166	ex	EC3	ML I/O admission policy for flash storage; production traces used only for training and evaluation.
+G1579	ex	IC1	Position paper on offensive AI agents for cyber defense; no execution records studied.
+G5369	ex	EC4	LLM social simulation benchmark; human trace means participants' discussion history.
+G0926	ex	EC4	LLM-agent residential energy simulation; traces mean simulated occupancy and activity patterns.
+G6200	ex	EC4	Outlier detection on federal spending data; audit in the financial sense.
+G0826	ex	EC3	LLM verification IP synthesis loop; compiler diagnostics and simulation logs used only as feedback.
+G2650	ex	EC3	Runtime traces of Windows applications used only as features for exploitation detection.
+G6093	ex	IC2	Autonomous multi-agent ligand design deriving design principles; no contribution on execution records.
+G4244	ex	EC3	Agent exploration traces converted to user journeys for mobile app test coverage; traces as input.
+G0883	ex	EC4	Model checking ATL* over infinite and finite traces; trace in the formal logic sense.
+G5160	ex	IC2	Execution-free rubric scoring of coding agent patches; evaluates outputs, not execution records.
+G2797	ex	EC3	Multi-agent anomaly detection over microservice logs and spans; traces used only for detection.
+G4100	ex	EC3	Skill assessment framework collecting sandbox execution evidence only to score utility, cost, and safety.
+G0852	ex	IC2	Information-flow control middleware limiting privacy leakage in agent messages; protects disclosures, not records.
+G5108	unsure		SkillCache compiles one completed agent invocation trace into a replayable parameterized capsule; trace capture for reuse.
+G6165	ex	EC4	Phylomemy visualization of knowledge evolution; digital traces mean textual publication records.
+G2652	ex	EC4	Multi-agent energy management in residential communities; data traces mean household energy measurements.
+G5125	ex	IC2	Effect of conversation history budgets on agent token use and scores; memory evaluation, no record contribution.
+G0220	ex	IC1	Retrospective on NFR classification with citation review and replication; no execution records studied.
+G1342	ex	EC3	Microservice metrics, logs, and traces used as input to multi-agent graph model for fault localization.
+G4903	ex	EC5	Overview of agentic robots research in seventeen categories; secondary study.
+G5497	ex	IC2	Graph algorithm agent with MCP tools and benchmarks on tool calls; no contribution on execution records.

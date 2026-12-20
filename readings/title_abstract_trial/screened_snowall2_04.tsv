@@ -1,0 +1,408 @@
+id	decision	criterion	reason
+SB04000	ex	EC5	survey of LLM visualization interaction
+SB04001	ex	EC1	volume visualization agents, no run record
+SB04002	ex	EC1	chart generation from language
+SB04003	ex	EC1	conversational text-to-vis task
+SB04004	ex	EC1	flow visualization language interface
+SB04005	ex	EC5	survey of visualization DSLs
+SB04006	ex	EC5	community perspective on autonomous experimentation
+SB04007	ex	EC1	NL2VIS benchmark synthesis
+SB04008	ex	EC1	visualization recommender API
+SB04009	ex	EC1	linear probes for deception
+SB04010	ex	EC6	model announcement product page
+SB04011	ex	EC1	EO and AI community framework
+SB04012	ex	EC1	SME AI adoption projects
+SB04013	unsure		workflow-as-a-service framework, provenance unclear
+SB04014	ex	EC1	reanalysis dataset description
+SB04015	ex	EC5	systematic review of workflow brokers
+SB04016	ex	EC1	AI marketplace platform
+SB04017	ex	EC1	energy AI project overview
+SB04018	ex	EC1	self-play data pipeline for training
+SB04019	ex	EC1	long-context RL training recipe
+SB04020	ex	EC1	reflective scoring model training
+SB04021	ex	EC1	agent reflection and memory method
+SB04022	ex	EC1	rationale generation for scoring
+SB04023	ex	EC5	survey of in-context learning
+SB04024	ex	EC1	title shows no run record
+SB04025	ex	EC1	faithful rationale inference method
+SB04026	ex	EC4	RL intrusion defense, other sense
+SB04027	ex	EC1	medical QA model
+SB04028	ex	EC2	reporting guideline checklist, no run record
+SB04029	ex	EC1	LLM clinical decision benchmark
+SB04030	ex	EC5	survey of RAG LLMs
+SB04031	ex	EC5	literature review human evaluation
+SB04032	ex	EC1	clinical agent evaluation perspective
+SB04033	ex	EC1	scientific text extraction
+SB04034	ex	EC1	clinical NER prompting
+SB04035	ex	EC5	review of healthcare LLMs
+SB04036	ex	EC5	overview of LLMs in medicine
+SB04037	ex	EC1	clinical agent evaluation perspective
+SB04038	ex	EC1	clinical summarization evaluation
+SB04039	ex	EC5	narrative review generative AI medicine
+SB04040	ex	EC5	review of health care LLMs
+SB04041	ex	EC1	regulatory argument for medical LLMs
+SB04042	ex	EC5	survey of LLMs in biomedicine
+SB04043	ex	EC5	overview of ChatGPT in medicine
+SB04044	ex	EC1	summarization quality evaluation
+SB04045	ex	EC1	ChatGPT suggestions for decision support
+SB04046	ex	EC1	generalist medical AI vision
+SB04047	ex	EC1	ethics perspective on medical LLMs
+SB04048	ex	EC1	retrieval-augmented clinical LLM
+SB04049	ex	EC1	medical QA benchmark and model
+SB04050	ex	EC1	ChatGPT exam performance
+SB04051	ex	EC1	oncology clinical guideline
+SB04052	ex	EC1	glioblastoma consensus review
+SB04053	ex	EC1	oncology clinical guideline
+SB04054	ex	EC1	explanation faithfulness measurement
+SB04055	ex	EC1	distributed Datalog reasoner
+SB04056	ex	EC1	Vadalog reasoning architecture
+SB04057	ex	EC1	rule learning link prediction
+SB04058	ex	EC1	LLM formal verification of code
+SB04059	ex	EC3	reasoning graph used for RL reward
+SB04060	ex	EC1	financial report agent, no record contribution
+SB04061	ex	EC3	trajectories used to train data agents
+SB04062	ex	EC1	RL algorithm
+SB04063	ex	EC1	reasoning verification graph
+SB04064	ex	EC1	table RL method
+SB04065	ex	EC1	query compiler for RAG
+SB04066	ex	EC1	deep research agent method
+SB04067	ex	EC3	tool use reward design for training
+SB04068	ex	EC1	NL2SQL RL model
+SB04069	ex	EC1	RL training system
+SB04070	ex	EC1	search RL training
+SB04071	ex	EC3	tool reasoning self-training
+SB04072	ex	EC1	agentic search reasoning method
+SB04073	ex	EC1	tabular LLM model
+SB04074	ex	EC5	survey of RAG trustworthiness
+SB04075	ex	EC1	fine-tuning infrastructure
+SB04076	ex	EC1	citation generation for chatbots
+SB04077	ex	EC1	RAG chunking
+SB04078	ex	EC1	NLP evaluation position
+SB04079	ex	EC1	data analysis agent method
+SB04080	ex	EC1	structured data QA reasoning
+SB04081	ex	EC1	numerical reasoning QA benchmark
+SB04082	ex	EC6	conference proceedings entry
+SB04083	ex	EC6	conference proceedings entry
+SB04084	ex	EC1	table QA dataset
+SB04085	ex	EC6	tutorial abstracts
+SB04086	ex	EC1	theorem proving agent framework
+SB04087	ex	EC1	formal prover model
+SB04088	ex	EC1	theorem proving tree search
+SB04089	ex	EC1	theorem proving toolkit
+SB04090	ex	EC4	error correcting codes
+SB04091	ex	EC1	trust evaluation agent orchestration
+SB04092	unsure		ZKP audit evidence in MLOps lifecycle
+SB04093	ex	EC5	systematic survey of ZKP for ML
+SB04094	ex	EC1	agent tool routing design pattern
+SB04095	ex	EC1	trustworthy AIGC network services
+SB04096	ex	EC1	title shows no run record
+SB04097	ex	EC1	secure development framework, supply chain
+SB04098	ex	EC1	agent abstention evaluation
+SB04099	ex	EC3	correction rules for coding agents
+SB04100	unsure		durable gated state verifies agent success claims
+SB04101	ex	EC1	tool failure benchmark
+SB04102	ex	EC1	tool hallucination benchmark
+SB04103	ex	EC1	agent stopping behavior study
+SB04104	ex	EC1	generated code security benchmark
+SB04105	ex	EC1	SWE-bench patch correctness study
+SB04106	ex	EC1	backend code generation benchmark
+SB04107	ex	EC1	LLM-as-judge for SE tasks
+SB04108	ex	EC1	patch correctness assessment
+SB04109	ex	EC1	vulnerability detection dataset
+SB04110	ex	EC1	LLM vulnerability reasoning evaluation
+SB04111	ex	EC1	Copilot code security replication
+SB04112	ex	EC1	Copilot code weaknesses study
+SB04113	ex	EC1	vulnerability repair evaluation
+SB04114	ex	EC1	security prompt dataset
+SB04115	ex	EC1	user study insecure code
+SB04116	ex	EC1	vulnerability example dataset
+SB04117	ex	EC1	Copilot vulnerability comparison
+SB04118	ex	EC1	Copilot code security assessment
+SB04119	ex	EC1	CVE fixes dataset
+SB04120	ex	EC1	agent harness, title shows no record
+SB04121	unsure		dataset on localizing failure origins in agent repair runs
+SB04122	ex	EC6	model system card, product documentation
+SB04123	ex	EC1	GUI test synthesis agent
+SB04124	ex	EC1	judge contamination study
+SB04125	ex	EC1	test report prioritization
+SB04126	ex	EC1	GUI testing agent benchmark
+SB04127	ex	EC1	GUI agent action model
+SB04128	ex	EC1	mobile agent safety benchmark
+SB04129	ex	EC1	assertion generation study
+SB04130	ex	EC1	LLM UI exploration runtime
+SB04131	ex	EC1	test report clustering
+SB04132	ex	EC1	GUI testing agent
+SB04133	ex	EC5	roadmap on test oracle automation
+SB04134	ex	EC1	video bug report duplicates
+SB04135	ex	EC1	mobile device agent
+SB04136	ex	EC1	LLM GUI testing method
+SB04137	ex	EC5	survey of LLM software testing
+SB04138	ex	EC1	GUI testing benchmark
+SB04139	ex	EC1	test report consistency detection
+SB04140	ex	EC4	OS kernel audit logging security
+SB04141	ex	EC4	OS audit log approximation forensics
+SB04142	ex	EC1	data readiness patterns for training data
+SB04143	ex	EC1	language model release
+SB04144	ex	EC1	climate surrogate model
+SB04145	ex	EC2	dataset cards static documentation
+SB04146	ex	EC2	model cards design study
+SB04147	ex	EC1	XAI design interviews
+SB04148	unsure		statistical analysis of coding agent trajectories
+SB04149	ex	EC1	seismic surrogate model
+SB04150	ex	EC5	review of oil exploration AI
+SB04151	ex	EC1	seismic surrogate architecture
+SB04152	ex	EC5	tutorial review seismic fidelity
+SB04153	ex	EC1	microseismic location method
+SB04154	ex	EC1	downhole object detection
+SB04155	ex	EC1	waveform inversion uncertainty
+SB04156	ex	EC1	CO2 leakage uncertainty simulation
+SB04157	ex	EC1	seismic horizon extraction
+SB04158	ex	EC1	seismic wavefield compression
+SB04159	ex	EC1	seismic migration on vector processor
+SB04160	ex	EC1	title shows inversion method
+SB04161	ex	EC1	HPC porting of simulation
+SB04162	ex	EC1	title shows engineering method
+SB04163	ex	EC1	simulation output pattern checking
+SB04164	ex	EC5	systematic review of conceptual modelling
+SB04165	ex	EC5	GAN guide survey
+SB04166	ex	EC1	LLM data repair for visualization
+SB04167	in		root cause fixes from past pipeline runs
+SB04168	ex	EC5	systematic review of ML pipelines
+SB04169	ex	EC1	automated pipeline construction search
+SB04170	ex	EC1	counterfactual explanation privacy
+SB04171	ex	EC5	title shows state of the art overview
+SB04172	ex	EC1	training data explanation for fairness
+SB04173	unsure		root cause of pipeline failure via data profiles
+SB04174	unsure		root cause of system failure via data profiles
+SB04175	ex	EC1	fairness explanation by unlearning
+SB04176	unsure		ML pipeline inspection, possible lineage tracking
+SB04177	ex	EC1	plausibility checks in data exploration
+SB04178	in		performance metadata reproducibility for workflows
+SB04179	unsure		reproducible ML workflows, abstract truncated
+SB04180	ex	EC5	review of containerization for reproducibility
+SB04181	unsure		MPI run event capture and storage, system scope unclear
+SB04182	ex	EC1	profiler toolkit description, not workflow run
+SB04183	in		workflow-level trace analysis tool Chimbuko
+SB04184	ex	EC3	performance data used for anomaly classifier
+SB04185	ex	EC1	in situ analysis infrastructure
+SB04186	ex	EC1	HPC data service components
+SB04187	ex	EC1	workflow mini-apps for benchmarking
+SB04188	unsure		anomaly detection over workflow traces in Chimbuko
+SB04189	ex	EC1	HEP data service
+SB04190	ex	EC6	workshop lightning talk summary
+SB04191	ex	EC1	streaming pipeline framework
+SB04192	ex	EC1	online analysis co-design motif
+SB04193	ex	EC5	clarifies meaning of reproducibility
+SB04194	ex	EC1	reproducibility policy argument
+SB04195	ex	EC1	reproducibility policy argument
+SB04196	ex	EC1	reproduction teaching repository
+SB04197	ex	EC5	survey of scientific rigor
+SB04198	ex	EC1	title shows no run record
+SB04199	ex	EC1	numerical integration method
+SB04200	ex	EC1	molecular photophysics
+SB04201	ex	EC1	lyophilization process model
+SB04202	ex	EC1	quantum simulation method
+SB04203	ex	EC1	neuroscience recordings analysis
+SB04204	ex	EC4	ecological agent-based model
+SB04205	ex	EC1	WiFi material sensing
+SB04206	ex	EC1	ODE learning method
+SB04207	ex	EC1	epilepsy neuroscience study
+SB04208	ex	EC1	quantum dot fluorescence
+SB04209	ex	EC1	quantum dynamics symmetry
+SB04210	ex	EC1	connectome topology tool
+SB04211	ex	EC1	gene network evolution
+SB04212	ex	EC1	network multistability
+SB04213	ex	EC5	mini review of Julia signal analysis
+SB04214	ex	EC1	bacterial chemotaxis
+SB04215	ex	EC4	ecological interaction model
+SB04216	ex	EC1	active matter hydrodynamics
+SB04217	ex	EC1	spin dynamics approximation
+SB04218	ex	EC1	LLM over linked open data
+SB04219	ex	EC1	epidemic compartmental model
+SB04220	ex	EC1	stochastic physics model
+SB04221	ex	EC1	latent differential equation model
+SB04222	ex	EC1	collagen assembly modelling
+SB04223	ex	EC1	neuroscience perspective on metastability
+SB04224	ex	EC1	network dynamics physics
+SB04225	ex	EC1	tipping dynamics
+SB04226	ex	EC1	physiological signal analysis software
+SB04227	ex	EC1	cloudiness climate model
+SB04228	ex	EC1	network synchronization physics
+SB04229	ex	EC1	Mars shoreline crater study
+SB04230	ex	EC1	vertex model mechanics
+SB04231	ex	EC1	X-ray data analysis packages
+SB04232	ex	EC1	stochastic integral algorithms
+SB04233	ex	EC1	neural coding theory
+SB04234	ex	EC4	socio-ecological agent-based model
+SB04235	ex	EC5	fractal dimension review
+SB04236	ex	EC1	generative model title only
+SB04237	ex	EC6	correction notice
+SB04238	ex	EC6	software release note without abstract
+SB04239	ex	EC2	FAIR principles for software
+SB04240	ex	EC1	software citation guidance
+SB04241	ex	EC1	science gateway authentication
+SB04242	ex	EC2	FAIR principles for software position
+SB04243	ex	EC6	retraction notice
+SB04244	ex	EC6	retraction notice
+SB04245	ex	EC6	retracted clinical registry paper
+SB04246	ex	EC1	data citation metadata
+SB04247	ex	EC2	persistent identifiers for FAIR
+SB04248	unsure		evidence graph ontology, title only
+SB04249	ex	EC6	software tutorial
+SB04250	ex	EC2	AI-ready genomic dataset recommendations
+SB04251	ex	EC1	OMOP concept mapping tool
+SB04252	ex	EC2	AI-ready dataset project description
+SB04253	ex	EC5	narrative review of neonatal sepsis AI
+SB04254	ex	EC1	FAIR microservices position
+SB04255	ex	EC1	benchmark framework, no run record contribution
+SB04256	ex	EC5	capability comparison of EEG tools
+SB04257	ex	EC6	German language paper
+SB04258	in		blockchain checkpoints and hashes for stream reproducibility
+SB04259	ex	EC4	OS kernel provenance collection
+SB04260	ex	EC1	benchmark settings sampling study
+SB04261	ex	EC1	police data analysis pipeline
+SB04262	ex	EC5	research agenda on LLM supply chain
+SB04263	ex	EC1	interview study of MLOps practice
+SB04264	ex	EC2	open science best practices for artifacts
+SB04265	ex	EC1	data preparation challenges
+SB04266	ex	EC1	data science communication interviews
+SB04267	ex	EC5	review of irreproducibility sources
+SB04268	ex	EC1	title shows resampling variability study
+SB04269	ex	EC1	database benchmark sensitivity study
+SB04270	ex	EC1	cross-ledger protocol
+SB04271	ex	EC2	pipeline sharing platform vision
+SB04272	ex	EC1	Airbnb data analysis
+SB04273	ex	EC1	containerized genomic reproducibility setup
+SB04274	ex	EC1	feature selection in forecasting pipeline
+SB04275	ex	EC1	flow origin in transaction networks
+SB04276	ex	EC1	AI safety developer concerns
+SB04277	ex	EC1	title shows data management challenges
+SB04278	ex	EC1	data preparation tool
+SB04279	ex	EC1	data bindings for claims in documents
+SB04280	ex	EC1	shale adsorption prediction model
+SB04281	ex	EC1	biomedical ML platform and benchmark
+SB04282	ex	EC1	well connectivity analysis
+SB04283	ex	EC1	therapeutics datasets and benchmarks
+SB04284	ex	EC5	survey of AI accountability
+SB04285	ex	EC1	materials database infrastructure
+SB04286	ex	EC1	materials database infrastructure
+SB04287	ex	EC1	pseudopotential library
+SB04288	ex	EC1	materials database project
+SB04289	ex	EC2	metadata schema listing
+SB04290	ex	EC1	data management guidelines
+SB04291	unsure		simulation record reuse tool, title only
+SB04292	ex	EC1	crystal dataset
+SB04293	ex	EC1	coating simulation study
+SB04294	ex	EC1	crystal database and screening
+SB04295	ex	EC1	surface science study
+SB04296	ex	EC5	survey of crystal prototypes
+SB04297	ex	EC1	materials alloy database
+SB04298	ex	EC1	cathode screening workflow results
+SB04299	ex	EC2	materials data platform metadata
+SB04300	ex	EC5	review of materials science agents
+SB04301	ex	EC1	crystal defect study
+SB04302	ex	EC1	catalysis data science, title only
+SB04303	ex	EC1	band gap prediction diagnostics
+SB04304	ex	EC1	crystal structure diffusion model
+SB04305	ex	EC5	review of generative crystal models
+SB04306	ex	EC6	journal editorial
+SB04307	ex	EC5	review of AI scaffold design
+SB04308	ex	EC1	first-principles materials study
+SB04309	ex	EC1	biomaterials mechanics
+SB04310	ex	EC1	electrostatics simulation method
+SB04311	ex	EC1	DFT structure dataset
+SB04312	ex	EC1	chemical structure identifier
+SB04313	ex	EC1	adsorption recommendation model
+SB04314	ex	EC5	review of interatomic potentials
+SB04315	ex	EC1	lab sample data platform
+SB04316	ex	EC1	excited-state ML potential
+SB04317	ex	EC1	spectroscopy study
+SB04318	ex	EC1	alloy hardening ML study
+SB04319	unsure		workflow task records with failures, auditable dataset
+SB04320	ex	EC1	atomistic data visualization tool
+SB04321	ex	EC1	quantum annealing optimization
+SB04322	ex	EC1	ceramics data-driven, title only
+SB04323	unsure		lab orchestration representation, title only
+SB04324	ex	EC1	spectroscopy ML, title only
+SB04325	ex	EC5	survey of agentic materials science
+SB04326	ex	EC1	thin film physics study
+SB04327	ex	EC3	benchmark data used to predict runtimes
+SB04328	ex	EC1	literature extraction pipeline
+SB04329	ex	EC1	data distribution diagnosis platform
+SB04330	ex	EC1	crystal graph network model
+SB04331	ex	EC1	ab initio workflow toolkit, no record contribution
+SB04332	ex	EC1	literature data extraction pipeline
+SB04333	ex	EC5	review of materials informatics
+SB04334	ex	EC1	materials AI challenges, title only
+SB04335	ex	EC1	Wannier optimization method
+SB04336	ex	EC1	battery interface study
+SB04337	ex	EC1	surface chemistry optimizer
+SB04338	ex	EC1	symmetry learning in ML models
+SB04339	ex	EC5	state of research overview of interactive HPC
+SB04340	ex	EC1	photoemission physics study
+SB04341	ex	EC1	materials API generation toolkit
+SB04342	ex	EC5	survey of journal data policies
+SB04343	ex	EC2	training dataset curation
+SB04344	ex	EC5	overview of ML materials tools
+SB04345	ex	EC1	surface science study
+SB04346	ex	EC1	code accuracy benchmarking
+SB04347	ex	EC6	community summit report, no record model
+SB04348	ex	EC1	interatomic potential study
+SB04349	ex	EC1	force field error analysis
+SB04350	ex	EC1	saddle point algorithm
+SB04351	ex	EC5	perspective on tolerance factors
+SB04352	ex	EC1	diffusion model for crystals
+SB04353	ex	EC1	crystal structure prediction, title only
+SB04354	ex	EC1	materials design workflow ecosystem, no record shown
+SB04355	ex	EC5	review of DFT functionals
+SB04356	ex	EC1	input file generation
+SB04357	ex	EC1	thin film deposition
+SB04358	ex	EC1	molecular dynamics of silica
+SB04359	ex	EC5	review of mobility prediction
+SB04360	ex	EC1	materials AI, title only
+SB04361	ex	EC5	review of AI-guided ZnO synthesis
+SB04362	ex	EC1	electrolyte simulation study
+SB04363	ex	EC1	Raman spectroscopy study
+SB04364	ex	EC1	thermal conductivity simulation
+SB04365	ex	EC5	review of ML for energy materials
+SB04366	ex	EC1	compound search ML, title only
+SB04367	ex	EC1	electrocatalysis experiment database
+SB04368	ex	EC1	thermal transport physics
+SB04369	ex	EC1	ML potential body-order analysis
+SB04370	ex	EC5	review of AI for sustainable materials
+SB04371	ex	EC1	ion diffusion screening method
+SB04372	ex	EC5	review of AI for tissue engineering
+SB04373	ex	EC1	solar cell prediction, title only
+SB04374	ex	EC5	review of materials informatics tools
+SB04375	ex	EC1	quantum dot physics
+SB04376	ex	EC5	review of ML in X-ray diffraction
+SB04377	ex	EC1	density of states model
+SB04378	ex	EC5	review of ML for perovskites
+SB04379	ex	EC1	molecular dynamics repository
+SB04380	ex	EC1	solar cell simulation study
+SB04381	unsure		AiiDAlab workflow app, provenance not stated
+SB04382	ex	EC1	molecular dynamics of nanoparticles
+SB04383	ex	EC1	heat conduction physics
+SB04384	ex	EC1	Wannier workflow robustness
+SB04385	ex	EC1	materials platform and database
+SB04386	ex	EC1	materials database overview
+SB04387	ex	EC1	quantum transport package
+SB04388	ex	EC5	review of AI in materials
+SB04389	ex	EC1	training dataset for potentials
+SB04390	ex	EC1	crystal foundation model
+SB04391	ex	EC5	review of ML force fields
+SB04392	ex	EC1	superconductor screening study
+SB04393	ex	EC1	microscopy, title only
+SB04394	ex	EC1	foundation model accuracy comparison
+SB04395	ex	EC1	molecular dynamics prediction model
+SB04396	ex	EC1	statistics of algorithm performance
+SB04397	ex	EC1	saddle search acceleration
+SB04398	ex	EC1	equivariant ML representation
+SB04399	ex	EC1	crystal defects, title only
+SB04400	ex	EC1	DFT materials database
+SB04401	ex	EC1	heat conductivity physics
+SB04402	ex	EC1	superconductivity prediction
+SB04403	ex	EC1	superconductor ab initio study
+SB04404	ex	EC5	review of nanoparticle synthesis and ML
+SB04405	ex	EC1	DFT parameter protocols
+SB04406	ex	EC5	review of MOFs DFT and ML

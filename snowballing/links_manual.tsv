@@ -1,0 +1,27 @@
+citing	cited	reason
+C01688	C01726	reference [64] of C01688 cites the 2019 SBSI version of Polyflow; the selected study is its 2020 journal version
+R0005	S0449	R0005 found by forward snowballing from S0449 (cites it)
+R0006	S0449	R0006 found by forward snowballing from S0449 (cites it)
+W10929	R0010	R0010 found by backward snowballing from W10929
+C18224	R0012	R0012 found by backward snowballing from C18224
+R0017	C05958	R0017 found by forward snowballing from C05958 (cites it)
+R0018	C05958	R0018 found by forward snowballing from C05958 (cites it)
+W03233	R0019	R0019 found by backward snowballing from W03233
+R0022	S0535	R0022 found by forward snowballing from S0535 (cites it)
+R0023	C03944	R0023 found by forward snowballing from C03944 (cites it)
+W23919	R0025	R0025 found by backward snowballing from W23919
+R0026	C17813	R0026 found by forward snowballing from C17813 (cites it)
+R0027	C17813	R0027 found by forward snowballing from C17813 (cites it)
+R0029	C18397	R0029 found by forward snowballing from C18397 (cites it)
+C15621	R0032	R0032 found by backward snowballing from C15621
+R0006	R0033	R0033 found by backward snowballing from R0006
+R0038	R0019	R0038 found by forward snowballing from R0019 (cites it)
+R0022	R0039	R0039 found by backward snowballing from R0022
+R0038	R0043	R0043 found by backward snowballing from R0038
+R0068	G3892	Semantic Scholar forward snowballing of G3892 (16/12/2026): R0068 cites it
+G5191	R0069	Semantic Scholar backward snowballing of G5191 (16/12/2026): reference list of G5191
+R0070	G6057	Semantic Scholar forward snowballing of G6057 (16/12/2026): R0070 cites it
+C07537	R0063	OpenCitations backward snowballing of C07537 (16/12/2026): reference list of C07537
+R0067	C05585	OpenCitations forward snowballing of C05585 (16/12/2026): R0067 cites it
+G6153	R0067	Semantic Scholar backward snowballing of G6153 (16/12/2026): reference list of G6153
+R0150	W57023	full text reference [8] of R0150 cites "Authenticated and Offline-Verifiable Agent-to-Agent Messaging for LLM Agents" (hyphen lost in the text extraction); OpenAlex cites:W7131383823 lists R0150 (18/12/2026)

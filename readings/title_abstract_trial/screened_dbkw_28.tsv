@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C14634	ex	EC1	cropland segmentation pipeline, no execution record
+C14635	ex	EC1	title only, agricultural advisory, no record topic
+C14636	ex	EC1	AI advice for soybean producers
+C14637	ex	EC4	abstract argumentation semantics
+C14638	ex	EC1	title only, authority enforcement architecture, no run record
+C14639	ex	EC1	power and network monitoring gateway, no run record
+C14640	ex	EC5	review of LLM agent externalization
+C14641	unsure		title suggests observable traces of repair agent runs
+C14642	ex	EC4	model merging subspace analysis
+C14645	ex	EC3	reasoning traces analyzed as input only
+C14649	ex	EC1	LLM factor attribution faithfulness, not run record
+C14650	ex	EC1	agentic kernel synthesis, no record contribution
+C14653	ex	EC1	title only, instructional design
+C14656	ex	EC3	failed trajectories used for training
+C14657	unsure		title suggests telemetry traces of agent runs
+C14664	unsure		RO-Crate profile with provenance metadata of datasets
+C14673	unsure		agent execution control plane, may record action audit
+C14674	ex	EC4	embodied question answering
+C14675	ex	EC1	knowledge tracing models
+C14676	ex	EC1	persistent relational substrate, no run record
+C14679	ex	EC1	title only, fault tolerance infrastructure chapter
+C14680	unsure		evidence-backed permission graphs over agent runtime state
+C14684	ex	EC3	coding benchmark scoring, no record contribution
+C14686	ex	EC4	multi-agent RL spectrum coordination
+C14687	ex	EC1	messaging substrate experiment dataset, not run records
+C14688	ex	EC3	shared insight library, not run record
+C14689	ex	EC4	federated MARL cyber defense
+C14690	ex	EC4	offline RL alignment training
+C14691	ex	EC1	title only, household cooperation agents
+C14693	ex	EC1	simulation agent framework, no record contribution
+C14694	ex	EC1	in-context world representations
+C14696	ex	EC4	information flow inside model internals
+C14697	ex	EC1	bug detection agent framework
+C14698	ex	EC1	DNS blocking of LLM services
+C14699	ex	EC1	LLM-native figures concept
+C14702	ex	EC3	disclosure review benchmark and agent
+C14703	ex	EC3	tool-call captures only for grading benchmark
+C14705	ex	EC1	financial deliberation protocol, no record
+C14706	ex	EC1	title only, agreement detection in conferences
+C14709	ex	EC4	temporal knowledge graph fine-tuning
+C14710	ex	EC4	financial strategy evolution game
+C14711	ex	EC3	self-evolving agent benchmark using experience
+C14716	ex	EC3	agent resilience evaluation, no record contribution
+C14717	ex	EC4	pinwheel scheduling theory
+C14718	ex	EC1	title only, financial analysis framework
+C14719	ex	EC1	reconciliation root cause of financial records, not runs
+C14720	ex	EC1	reconciliation root cause of financial records, not runs
+C14721	ex	EC1	agentic reporting workflow, no record contribution
+C14723	ex	EC4	trading agent reinforcement learning architecture
+C14727	ex	EC4	clinical phase I trial
+C14729	ex	EC1	agreement independence statistical model
+C14732	ex	EC4	multi-agent control systems
+C14733	ex	EC3	patch evaluation with LLM judge
+C14734	ex	EC4	swarm interpretability toy model
+C14736	ex	EC1	multi-agent biology network curation
+C14740	ex	EC1	flood risk LLM framework
+C14741	ex	EC4	reinforcement learning policy
+C14743	ex	EC1	retail agentic automation, no record contribution
+C14744	ex	EC3	execution state used as agent memory
+C14747	ex	EC1	title only, focus group simulation
+C14748	unsure		detecting rogue agents from tool call and action monitoring
+C14750	unsure		visual analytics of RAG retrieval and filtering steps
+C14751	ex	EC3	repository effects on agent outcomes
+C14752	unsure		auditable proof agent with traceable verification evidence
+C14753	ex	EC3	finance agent benchmark and harness
+C14754	ex	EC1	AI risk governance prediction accountability, no run record
+C14756	ex	EC1	digital forensics AI artifact, not run records
+C14757	ex	EC1	bank audit trail forensic claims, not computational runs
+C14758	ex	EC4	art connoisseurship archive
+C14760	ex	EC3	research judgment benchmark
+C14761	ex	EC3	trading agent evaluation benchmark
+C14763	ex	EC3	forest scene reasoning question answering
+C14764	ex	EC1	title only, agent reliability for self-hosted models
+C14765	ex	EC3	agent memory curation
+C14768	ex	EC1	social network behavior analysis of agents
+C14769	unsure		offline auditing and runtime monitoring of AI behavior
+C14772	ex	EC1	security formalism, no record contribution
+C14773	ex	EC3	runtime skill abstraction for agents
+C14774	ex	EC4	grassroots social contracts
+C14777	ex	EC1	MLOps deployment agents, no record contribution
+C14778	ex	EC5	systematic review of pathology AI
+C14780	ex	EC4	knowledge tracing educational dataset
+C14782	ex	EC1	actuarial risk toll for agent actions, no run record
+C14783	ex	EC1	title only, agentic AI foundations chapter
+C14784	ex	EC1	title only, knowledge materialization reproducibility theory
+C14785	ex	EC1	modular AI architecture chapter
+C14786	ex	EC3	agent memory substrate
+C14795	unsure		RAG observation and agent verification framework
+C14796	unsure		provenance requirements for reconstructing human-AI decisions
+C14797	ex	EC5	survey of determinism in financial AI
+C14798	ex	EC5	security survey of audio agents
+C14801	in		agent governance telemetry event contract
+C14805	ex	EC4	philosophy of AI ethics
+C14806	unsure		blockchain provenance audit of LLM inference
+C14807	ex	EC1	title only, governance commentary
+C14808	ex	EC1	title only, inventory agent architecture
+C14811	ex	EC1	AI governance conceptual synthesis
+C14812	ex	EC1	title only, ethical misalignment risks
+C14813	unsure		reconstructing and defending AI decisions framework
+C14815	ex	EC1	title only, statistics data science agents
+C14817	ex	EC1	decision rights framework for incident response
+C14820	ex	EC1	maintenance agent workflow, no record contribution
+C14823	ex	EC4	genomic repository security audit
+C14824	ex	EC1	organizational AI governance ontology
+C14825	ex	EC1	AI for chemistry perspective
+C14829	ex	EC3	agent memory for user behavior
+C14831	ex	EC5	survey of agentic CI/CD
+C14832	ex	EC1	financial reconciliation agents
+C14834	ex	EC4	social capital simulation
+C14835	ex	EC4	internal model reasoning lifecycle
+C14842	ex	EC1	title only, book on agentic intelligence
+C14843	ex	EC1	contract clause ontology
+C14847	ex	EC4	emotional AI law
+C14848	ex	EC4	philosophy of solipsism
+C14852	ex	EC1	security cascade risk measurement
+C14857	ex	EC5	integrative review of AI coworkers
+C14858	ex	EC5	survey of log-based causal analysis
+C14859	ex	EC5	survey of semantic communication
+C14861	ex	EC1	conceptual data quality framework, no record
+C14863	ex	EC1	transcriptomics agent orchestration
+C14866	ex	EC1	survey response prediction agents
+C14867	ex	EC1	title only, framework defects empirical study
+C14869	ex	EC1	AI generated content authentication, not runs
+C14870	unsure		diagnosing multi-agent LLM systems from interaction discourse
+C14871	ex	EC1	process traces from discharge letters, not system runs
+C14874	ex	EC1	delegation theory for multi-agent systems
+C14875	ex	EC4	economic world models simulation
+C14877	ex	EC5	scoping review of knowledge grounding
+C14878	ex	EC3	agent failure study without record contribution
+C14880	ex	EC1	title only, book chapter on production
+C14881	unsure		platform consolidating knowledge across computational runs
+C14888	ex	EC1	orchestration platform benchmark, not records
+C14891	ex	EC1	academic search agent commentary
+C14893	unsure		claim-level auditability of deep research agent reports
+C14894	ex	EC1	financial workflow decision layer
+C14896	ex	EC1	hospital quality improvement AI
+C14897	ex	EC4	gameplay traces causal induction
+C14902	ex	EC1	personalization recommender position
+C14903	ex	EC3	skill learning from agent histories
+C14906	ex	EC1	SDG policy sequencing pipeline
+C14907	ex	EC5	review of LLM agents in financial markets
+C14908	ex	EC1	naval planning agent orchestration
+C14909	ex	EC1	agentic AI pipeline generation, no record contribution
+C14910	ex	EC1	long-video retrieval agent
+C14912	ex	EC1	agentic dataset search
+C14913	ex	EC4	ISAC network agent compiler
+C14914	ex	EC3	trajectories distilled into skills
+C14918	ex	EC5	critical review of agentic AI
+C14920	ex	EC4	model internal activation tracing
+C14923	ex	EC1	agent-oriented programming paradigm
+C14924	ex	EC4	ontology of attraction philosophy
+C14926	ex	EC1	agent calibration to deployment requirements
+C14927	ex	EC1	title only, modular multi-agent framework
+C14929	ex	EC1	title only, asset management communication
+C14931	ex	EC1	policy verification loop for car agent
+C14932	ex	EC1	workflow generation from requirements, no record
+C14933	ex	EC1	clinical multi-agent decision system
+C14937	ex	EC1	generative content quality essay
+C14941	ex	EC4	bus control reinforcement learning
+C14942	ex	EC1	smart microscopy framework concept
+C14943	ex	EC4	seaweed microbiome review
+C14945	ex	EC5	survey of agentic inference co-design
+C14946	ex	EC1	human-centered AI in creative work
+C14949	ex	EC1	hyperpersonalisation essay
+C14950	ex	EC1	title only, cost governance reference architecture
+C14951	ex	EC4	spine imaging generative AI review
+C14955	ex	EC1	glucose regulation agent
+C14956	ex	EC1	banking agent framework
+C14957	ex	EC5	survey of multi-agent memory
+C14958	ex	EC1	title only, clinical LLM threshold transparency
+C14960	ex	EC3	backdoor defense for agent harness
+C14961	ex	EC1	urban design workflow case study
+C14963	ex	EC1	agentic architecture evolution, no record
+C14964	ex	EC1	title only, ontology for human-AI collaboration
+C14966	ex	EC4	LLM convention consensus dynamics
+C14972	ex	EC5	survey of agent harness design
+C14973	ex	EC1	tourism data semantic access
+C14974	ex	EC1	enterprise RAG learning engine
+C14976	ex	EC1	title only, agentic AI foundations chapter
+C14977	ex	EC4	object-goal navigation
+C14979	ex	EC3	title only, reasoning traces for generalization study
+C14980	ex	EC1	AI patent mining
+C14981	ex	EC4	model internal decision tracing
+C14985	ex	EC1	knowledge architecture for agents, not run record
+C14988	in		graph workflows from agent execution traces
+C14992	ex	EC4	classroom network simulation
+C14997	ex	EC3	hypothesis generation benchmark
+C14999	ex	EC4	cyber situational awareness model
+C15000	ex	EC4	agent post-training distillation
+C15001	unsure		research state continuity and auditability for AI research sessions
+C15004	ex	EC1	title only, QSP workflow for ageing hypotheses
+C15005	ex	EC1	title only, industrial knowledge GraphRAG
+C15007	ex	EC4	deliberation simulation
+C15008	ex	EC4	recursive self-improvement populations
+C15010	ex	EC1	software process essay on agents
+C15013	ex	EC5	survey of workflow optimization
+C15014	ex	EC1	title only, maintenance knowledge graph
+C15015	ex	EC1	agent governance constitution mining
+C15016	ex	EC3	adaptation evaluation of agents
+C15019	ex	EC4	model representation tracing
+C15020	ex	EC5	critical review of image engineering
+C15021	ex	EC1	issue discussion dataset, not runs
+C15022	ex	EC4	reinforcement learning with language models
+C15025	ex	EC4	human AI relational ontology
+C15027	unsure		execution logs turned into ledger for agent recovery
+C15031	ex	EC1	AI footprint governance in libraries
+C15033	ex	EC1	urban mobility agent architecture
+C15035	ex	EC4	model circuit tracing
+C15036	in		auditable experimental records of research agents
+C15039	ex	EC1	prior authorization policy computability
+C15040	ex	EC1	urban design data platform vision
+C15041	ex	EC1	de-anonymization risk by agents
+C15042	ex	EC6	front matter, no content
+C15043	ex	EC1	audit of forecasting evidence, not system runs
+C15045	ex	EC6	front matter, no content
+C15050	ex	EC4	quantum semantic communication theory
+C15051	ex	EC1	title only, runtime policy enforcement limits
+C15052	ex	EC1	title only, agent architecture chapter
+C15054	ex	EC1	title only, agentic medicine chapter
+C15057	ex	EC1	fault diagnosis agent verification
+C15058	ex	EC4	AI selfhood philosophy
+C15061	ex	EC1	cooperative driving knowledge graph reasoning
+C15065	ex	EC4	asynchronous RL training stability
+C15066	ex	EC1	educational question generation
+C15068	ex	EC4	game theory hallucination mitigation
+C15069	ex	EC3	game generation benchmark
+C15070	ex	EC3	game agent evaluation benchmark
+C15074	ex	EC1	tool access gating security, no record contribution
+C15075	ex	EC1	personal AI identity architecture
+C15077	ex	EC1	brand identity knowledge graph audit
+C15078	unsure		audit trail framework for AI in newsrooms
+C15079	ex	EC4	Kubernetes intrusion detection
+C15080	ex	EC1	game development agent framework
+C15081	ex	EC1	GDPR and AI Act legal analysis
+C15082	ex	EC1	title only, embodied task planning
+C15084	ex	EC5	systematic review of GenAI in operations
+C15085	ex	EC1	maintenance DataOps solution
+C15086	ex	EC4	social network of chatbots analysis
+C15087	unsure		auditable evidence synthesis with provenance tracking
+C15088	ex	EC4	world model theory of agents
+C15089	ex	EC3	eval generation for data analysis agents
+C15091	ex	EC1	title only, synthetic health data generation
+C15092	ex	EC4	HAP power allocation
+C15094	ex	EC5	systematic review of GenAI copyright
+C15095	ex	EC1	textbook on generative AI
+C15097	ex	EC1	legal analysis of research misconduct
+C15098	ex	EC1	generative art workflows project
+C15099	ex	EC1	title only, film and VFX
+C15100	ex	EC1	PLM CAD integration with GenAI
+C15102	ex	EC1	AI for social impact position
+C15103	ex	EC1	title only, GenAI data workflows chapter
+C15104	ex	EC1	product photography visual workflows
+C15105	ex	EC1	title only, translation revision workflows
+C15106	ex	EC1	marine documentation access
+C15107	ex	EC4	surrogate structural modeling
+C15108	ex	EC5	review of deepfake videos
+C15109	ex	EC4	human-like agent control
+C15110	ex	EC5	critical review of health data science
+C15113	ex	EC4	reputation and cooperation theory
+C15114	ex	EC1	6G RAN agents, no record contribution
+C15115	ex	EC1	literature extraction agent framework
+C15117	ex	EC1	agents tuning genome models, no record contribution
+C15118	ex	EC1	governed GenAI in CI/CD, no record model
+C15119	ex	EC4	urban simulation infrastructure
+C15120	ex	EC1	web content detection
+C15121	ex	EC1	seismic processing agent, no record contribution
+C15124	ex	EC4	geometric freeze-tag problem
+C15126	ex	EC4	hidden state geometry analysis
+C15130	unsure		provenance profile for EO derived product workflows
+C15135	ex	EC1	cognitive architecture release, no record
+C15136	ex	EC6	podcast episode summary
+C15138	ex	EC6	podcast episode summary
+C15140	ex	EC4	step evaluation from model layers
+C15142	ex	EC4	knowledge tracing model
+C15143	ex	EC1	title only, bias audit governance
+C15145	ex	EC1	energy transactions blockchain, not run records
+C15147	ex	EC4	emergent language platform
+C15150	ex	EC1	institutional knowledge retrieval architecture
+C15151	ex	EC1	LLM-driven execution mesh, no record focus
+C15154	ex	EC1	agentic hardware verification
+C15157	ex	EC1	long-video agent memory
+C15158	ex	EC3	privacy evaluation in agent simulation
+C15160	ex	EC1	title only, governance chapter without record focus
+C15162	ex	EC1	title only, agent governance architecture
+C15163	ex	EC3	governability benchmark, trail incidental
+C15165	ex	EC1	agricultural extension AI interviews
+C15171	ex	EC1	lethal systems accountability argument
+C15176	ex	EC1	vector subscriptions policy matching
+C15177	unsure		compliance clauses generating audit evidence by construction
+C15178	ex	EC1	title only, public health research system
+C15182	ex	EC4	robot swarm role reassignment
+C15183	ex	EC3	collaborative memory governance viewpoint
+C15184	ex	EC1	policy hallucination architecture for BPM
+C15185	ex	EC1	governed runtime evolution, no record model
+C15186	ex	EC1	institutional knowledge governance
+C15188	ex	EC1	tool call gateway with safety gates
+C15190	unsure		governed decision substrate, accountability beyond logs
+C15191	ex	EC1	self-evolving investing agents
+C15193	ex	EC1	enterprise ontology governance argument
+C15200	ex	EC1	performance management framework
+C15201	ex	EC1	agent identity and access management report
+C15206	ex	EC1	AI content labelling law, not run records
+C15207	ex	EC1	title only, AI ESG governance
+C15208	unsure		tamper-evident evidence of AI policy enforcement
+C15209	ex	EC1	agent governance architecture, no record focus
+C15211	unsure		lifecycle integrity of delegated AI workflow execution
+C15213	ex	EC1	data protection law analysis
+C15214	ex	EC1	coding capacity allocation experiment
+C15215	ex	EC1	title only, B2B agent guardrails
+C15218	ex	EC1	customer data platform governance review
+C15221	ex	EC1	pathogen identification system
+C15222	ex	EC3	policy simulation benchmark
+C15225	ex	EC1	title only, knowledge expansion copilot
+C15226	unsure		graph aggregation of evidence across agent operations
+C15227	ex	EC1	gradient-flow multi-agent system
+C15230	ex	EC4	cognitive externalization philosophy
+C15231	ex	EC1	edge orchestration, telemetry incidental
+C15232	ex	EC3	knowledge graph from maintenance logs as input
+C15234	ex	EC1	code execution latency method
+C15235	ex	EC1	title only, SQL Server graph databases
+C15236	ex	EC3	process event logs used as input to prediction model
+C15237	ex	EC1	graph database performance benchmark
+C15238	ex	EC1	skill retrieval for agents
+C15241	ex	EC4	drug discovery graph learning
+C15243	ex	EC4	vector graph wiring technique
+C15244	ex	EC1	workflow scheduling edge cloud
+C15251	ex	EC1	title only, offloading of agent workflows
+C15258	ex	EC4	knowledge graph foundation models
+C15260	ex	EC1	GraphRAG grounding in SAP
+C15262	ex	EC1	diagnosis benchmark with evidence records, not runs
+C15264	ex	EC3	query synthesis for training web agents
+C15265	ex	EC4	polarization attack on agent memory
+C15269	ex	EC1	gratitude reputation ledger among agents
+C15270	ex	EC4	ESG agent-based market model
+C15271	ex	EC1	maritime intelligence book
+C15272	ex	EC4	nanoparticle synthesis review
+C15273	ex	EC4	nanoparticle synthesis review
+C15274	ex	EC1	power system agent, no record contribution
+C15278	ex	EC3	memory benchmark instrument
+C15279	ex	EC1	satellite mission plan compiler
+C15281	ex	EC1	agent reproduces physics papers, no record contribution
+C15283	ex	EC1	triple source attribution in text extraction
+C15291	ex	EC4	group selection of prompts
+C15292	ex	EC3	travel planning benchmark
+C15294	ex	EC4	value preferences analysis
+C15295	ex	EC4	spatial memory for embodied exploration
+C15296	ex	EC3	poker agent benchmark
+C15299	ex	EC1	prompt injection and PII proxy, no record
+C15303	ex	EC4	GUI agent training environments
+C15306	ex	EC4	agent environment synthesis
+C15307	ex	EC3	agent memory benchmark
+C15309	ex	EC1	delegated deliberation system
+C15310	ex	EC3	agent memory benchmark
+C15312	ex	EC6	Indonesian text, agriculture framework
+C15314	ex	EC4	knowledge graph model generalization
+C15315	ex	EC1	hallucination conceptual review in education
+C15321	ex	EC1	title only, hardware chapter
+C15322	ex	EC4	embodied planning grounding
+C15325	ex	EC1	minimal agent framework
+C15326	ex	EC1	hypothesis generation harness study
+C15328	ex	EC4	quadruped robot runtime
+C15329	ex	EC3	harness self-evolution from execution evidence
+C15331	ex	EC5	survey of harness-aware evaluation
+C15333	ex	EC1	AI in art marketing
+C15334	ex	EC5	narrative review of dental AI
+C15336	ex	EC1	time series agent harness
+C15338	ex	EC4	worm behavior machine learning
+C15339	ex	EC3	harness evolution from feedback
+C15340	ex	EC3	safety benchmark for agent harnesses
+C15343	ex	EC1	hallucination attribution to evidence
+C15344	unsure		tamper-evident audit trail of federated learning updates
+C15352	ex	EC4	decompilation for security
+C15355	ex	EC3	agent evaluation benchmark framework
+C15358	ex	EC4	inference serving profiling
+C15360	ex	EC4	semantic communication in networks
+C15361	ex	EC4	inference hardware analysis
+C15362	ex	EC4	card game agents
+C15363	ex	EC3	agent memory caching
+C15364	ex	EC1	knowledge graph from literature
+C15366	ex	EC3	production traces used for scheduling backtests
+C15367	ex	EC4	coalition detection from internal representations
+C15368	ex	EC1	license supply chain of LLMware, not runs
+C15369	ex	EC4	reasoning trace exposure attack
+C15370	ex	EC3	skill poisoning attack
+C15371	ex	EC1	network incident response agents
+C15373	ex	EC4	assistive agent architecture
+C15374	ex	EC4	sports reinforcement learning
+C15375	ex	EC1	title only, engineering change graph
+C15377	ex	EC4	multi-robot task planning
+C15379	ex	EC1	hierarchical agent architecture, no record
+C15381	ex	EC1	source provenance in RAG graph, not runs
+C15382	ex	EC3	regression panel selection for agent evaluation
+C15383	ex	EC4	UAV search agents
+C15384	in		LLM observability platform architecture and benchmark
+C15385	ex	EC1	EU AI Act classification analysis
+C15387	ex	EC1	title only, electricity plan selection
+C15389	ex	EC1	watermarking of generated text
+C15391	ex	EC3	agent memory module
+C15392	ex	EC1	paper-to-code reproduction agents
+C15395	ex	EC4	multi-agent RL delegation

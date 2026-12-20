@@ -1,0 +1,451 @@
+id	decision	criterion	reason
+N0187	in		
+N0188	ex	EC3	trajectory failure labels guide harness vs weight training; no record contribution
+N0189	ex	EC3	benchmark metrics over trajectories
+N0190	ex	EC3	RL credit assignment training
+N0191	ex	EC3	traits mined from trajectories, input to another task
+N0192	ex	EC3	judge benchmark on trajectories
+N0193	ex	EC3	attack and boundary verification, no run record
+N0194	ex	EC3	meta-evaluation dataset of judge critiques
+N0195	ex	EC3	recovery from misbehaviors, traces only input
+N0196	ex	EC1	graph-guided investigation of operational data, not agent run record
+N0197	in		
+N0198	ex	EC3	process reward model intervention
+N0199	ex	EC5	survey
+N0200	ex	EC3	metrics over benchmark runs
+N0201	ex	EC3	benchmark
+N0202	in		
+N0203	ex	EC3	safety framework, no run record
+N0204	ex	EC1	defect detection of agent code
+N0205	ex	EC3	benchmark environment
+N0206	ex	EC3	pre-execution tool-call validation
+N0207	ex	EC3	decision model benchmark
+N0208	unsure		post-hoc attribution in MAS lifecycle
+N0209	ex	EC3	evaluation criteria over trajectories
+N0210	ex	EC3	failure recovery learning
+N0211	ex	EC3	RL reward shaping
+N0212	ex	EC3	context policy learning from trajectories
+N0213	ex	EC3	tool-agent repair search
+N0214	unsure		records aligned checkpoints of agent context and environment
+N0215	ex	EC3	reflection RL
+N0216	ex	EC3	red-teaming
+N0217	ex	EC3	harness adaptation for cost
+N0218	ex	EC1	implementation bug study of agent code
+N0219	ex	EC3	MAS reasoning design
+N0220	ex	EC3	validation for efficiency
+N0221	ex	EC3	automation bias evaluation
+N0222	ex	EC3	error cascade monitoring classifier, no record contribution
+N0223	ex	EC3	multi-model framework
+N0224	ex	EC3	skill proposer self-improvement
+N0225	unsure		recoverability replay/checkpoint of tool agent execution
+N0226	ex	EC3	evaluation position
+N0227	ex	EC3	formal retry model
+N0228	ex	EC3	activation steering
+N0229	ex	EC5	survey
+N0230	ex	EC3	network procedure execution
+N0231	ex	EC3	verifier framework
+N0232	ex	EC3	test-time compute
+N0233	ex	EC3	reflection
+N0234	ex	EC3	semantic gates defense
+N0235	ex	EC3	fuzzing agent
+N0236	ex	EC3	alignment measurement
+N0237	ex	EC3	GUI failure empirical study, no record contribution
+N0238	ex	EC3	failure taxonomy, no record model
+N0239	ex	EC3	judge benchmark
+N0240	ex	EC3	steering learning
+N0241	unsure		observes what each hop received in tool calls
+N0242	ex	EC3	training voice agents
+N0243	ex	EC3	inference harness
+N0244	unsure		production evaluation with logged conversations and replay
+N0245	ex	EC3	self-healing framework
+N0246	ex	EC3	memory architecture
+N0247	ex	EC3	MAS evolution
+N0248	ex	EC3	memory search
+N0249	ex	EC3	framework testing
+N0250	unsure		graph-guided diagnosis of agent trajectories
+N0251	ex	EC3	failure recovery planning for platform
+N0252	ex	EC3	robust agentic system design
+N0253	ex	EC3	skill refinement
+N0254	ex	EC3	MAS orchestration design
+N0255	ex	EC3	workspace optimization
+N0256	in		
+N0257	ex	EC3	data curation pipeline
+N0258	ex	EC3	workflow optimization using traces as input
+N0259	ex	EC3	benchmark for MCP agents
+N0260	ex	EC3	MAS architecture
+N0261	ex	EC3	SRE agent system
+N0262	ex	EC3	dependency reliability analysis, no record
+N0263	ex	EC3	position on human-agent communication
+N0264	ex	EC3	specification position
+N0265	ex	EC3	workflow memory
+N0266	ex	EC3	scaling evaluation
+N0267	ex	EC3	call-site contracts study
+N0268	ex	EC3	swarm automation
+N0269	ex	EC3	reply usability
+N0270	ex	EC3	training
+N0271	ex	EC3	steering
+N0272	ex	EC3	social dynamics framework
+N0273	ex	EC3	failure study of DS agents, no record contribution
+N0274	ex	EC3	experience paper on porting pipeline
+N0275	ex	EC3	software quality discussion
+N0276	ex	EC3	fault injection evaluation
+N0277	ex	EC3	uncertainty vision
+N0278	ex	EC3	stylised model
+N0279	ex	EC3	inference compute
+N0280	ex	EC3	critique
+N0281	ex	EC3	failure prediction input traces
+N0282	unsure		process-level checks over agent skill runs
+N0283	ex	EC3	benchmark
+N0284	ex	EC3	agent architecture
+N0285	ex	EC3	harness evolution
+N0286	in		
+N0287	ex	EC3	orchestration evolution
+N0288	ex	EC3	MAS architecture
+N0289	ex	EC3	communication control
+N0290	ex	EC3	experimental framework
+N0291	ex	EC3	inference-time verification
+N0292	ex	EC3	skill correctness
+N0293	ex	EC3	team replacement experiment
+N0294	ex	EC3	degradation study
+N0295	ex	EC3	MAS answer selection
+N0296	ex	EC5	review
+N0297	ex	EC3	uncertainty quantification
+N0298	ex	EC1	de-identification
+N0299	ex	EC3	skill failure study
+N0300	ex	EC3	feedback mechanism
+N0301	unsure		resume contract for checkpointed execution state in agent workflow frameworks
+N0302	ex	EC3	planning failure taxonomy
+N0303	ex	EC3	termination decision
+N0304	ex	EC3	reliability memory
+N0305	ex	EC3	migration method
+N0306	ex	EC3	benchmark
+N0307	ex	EC3	coordination experiment
+N0308	ex	EC3	KV-cache integrity attack
+N0309	ex	EC1	world model evaluation
+N0310	ex	EC3	analysis framework
+N0311	ex	EC3	synchronization protocol
+N0312	ex	EC3	abstention
+N0313	ex	EC3	concurrency anomaly formalization
+N0314	ex	EC3	adversarial resilience
+N0315	ex	EC3	specification method
+N0316	ex	EC3	concurrency position
+N0317	ex	EC3	accuracy cost evaluation
+N0318	ex	EC3	orchestration design
+N0319	ex	EC3	code complexity study
+N0320	ex	EC3	scenario generation
+N0321	ex	EC3	reliability theory
+N0322	ex	EC1	feedback generation
+N0323	ex	EC3	harness benchmark
+N0324	ex	EC3	scenario generation framework
+N0325	ex	EC3	benchmark
+N0326	unsure		auditable harness architecture position
+N0327	ex	EC3	memory
+N0328	ex	EC3	agentic discovery
+N0329	unsure		goal-level accounting of agent execution energy
+N0330	unsure		re-executable verification record for agent outputs
+N0331	ex	EC3	evolution analysis
+N0332	ex	EC3	trust position without record model
+N0333	unsure		execution-process defect ontology and benchmark for coding agents
+N0334	ex	EC3	sycophancy study
+N0335	ex	EC3	benchmark
+N0336	ex	EC3	fault-tolerance framework
+N0337	ex	EC3	RAG assessment architecture
+N0338	ex	EC3	benchmark
+N0339	ex	EC3	task graph coordination
+N0340	ex	EC3	coordination framework
+N0341	ex	EC3	benchmark
+N0342	ex	EC3	fine-tuning
+N0343	ex	EC3	coordination method
+N0344	ex	EC3	failure benchmark, no record contribution
+N0345	ex	EC3	MAS design blueprint, observability a side feature
+N0346	ex	EC3	agent OS, record not the contribution
+N0347	ex	EC3	role clarity
+N0348	ex	EC3	decentralized reasoning
+N0349	ex	EC3	MAS design from traces as input
+N0350	ex	EC3	benchmark
+N0351	ex	EC3	deadlock prevention
+N0352	ex	EC3	search budget
+N0353	ex	EC3	memory for game variance
+N0354	ex	EC3	security framework
+N0355	ex	EC3	consensus evaluation
+N0356	ex	EC3	training
+N0357	ex	EC3	estimation
+N0358	ex	EC3	policy optimization
+N0359	ex	EC3	memory
+N0360	ex	EC3	compiler optimization
+N0361	ex	EC3	technical report
+N0362	ex	EC3	declarative architecture
+N0363	ex	EC3	agent optimization
+N0364	ex	EC3	risk taxonomy
+N0365	ex	EC3	training data generation
+N0366	ex	EC3	identity failure study
+N0367	ex	EC3	benchmark
+N0368	ex	EC3	reference architecture
+N0369	ex	EC3	adversarial benchmark
+N0370	ex	EC3	protocol engineering
+N0371	ex	EC3	MAS generation
+N0372	ex	EC3	hallucination mitigation
+N0373	ex	EC3	pentest agent evaluation
+N0374	ex	EC3	analytics runtime
+N0375	ex	EC3	training
+N0376	ex	EC3	input reformulation
+N0377	ex	EC3	debate vs vote
+N0378	ex	EC3	parameter failure taxonomy
+N0379	ex	EC3	malicious agent detection
+N0380	ex	EC3	architecture study
+N0381	ex	EC1	DRG grouper benchmark, no run record
+N0382	ex	EC3	no contribution about execution record
+N0383	ex	EC3	no contribution about execution record
+N0384	ex	EC5	survey
+N0385	ex	EC3	no contribution about execution record
+N0386	ex	EC3	no contribution about execution record
+N0387	ex	EC3	no contribution about execution record
+N0388	ex	EC3	no contribution about execution record
+N0389	ex	EC3	no contribution about execution record
+N0390	ex	EC3	no contribution about execution record
+N0391	ex	EC3	no contribution about execution record
+N0392	ex	EC3	no contribution about execution record
+N0393	unsure		typed report boundary making defense agent actions attributable
+N0394	ex	EC3	no contribution about execution record
+N0395	ex	EC3	no contribution about execution record
+N0396	ex	EC3	no contribution about execution record
+N0397	ex	EC3	no contribution about execution record
+N0398	ex	EC3	no contribution about execution record
+N0399	ex	EC5	scoping review
+N0400	ex	EC3	no contribution about execution record
+N0401	ex	EC3	no contribution about execution record
+N0402	ex	EC3	no contribution about execution record
+N0403	ex	EC3	no contribution about execution record
+N0404	ex	EC3	no contribution about execution record
+N0405	ex	EC3	no contribution about execution record
+N0406	ex	EC3	no contribution about execution record
+N0407	ex	EC3	no contribution about execution record
+N0408	ex	EC3	no contribution about execution record
+N0409	ex	EC3	no contribution about execution record
+N0410	ex	EC3	no contribution about execution record
+N0411	ex	EC3	no contribution about execution record
+N0412	ex	EC3	no contribution about execution record
+N0413	ex	EC3	no contribution about execution record
+N0414	ex	EC3	no contribution about execution record
+N0415	ex	EC3	no contribution about execution record
+N0416	ex	EC3	no contribution about execution record
+N0417	ex	EC3	no contribution about execution record
+N0418	unsure		checkpoint inspection of LLM workflow executions
+N0419	ex	EC3	no contribution about execution record
+N0420	ex	EC3	no contribution about execution record
+N0421	ex	EC3	no contribution about execution record
+N0422	in		
+N0423	ex	EC3	no contribution about execution record
+N0424	ex	EC3	no contribution about execution record
+N0425	ex	EC3	no contribution about execution record
+N0426	ex	EC3	perspective on safety topology
+N0427	ex	EC3	no contribution about execution record
+N0428	ex	EC3	no contribution about execution record
+N0429	ex	EC3	no contribution about execution record
+N0430	ex	EC3	no contribution about execution record
+N0431	ex	EC2	packaging of research artefacts with static metadata
+N0432	ex	EC1	game-theoretic responsibility model, no recorded run
+N0433	ex	EC3	no contribution about execution record
+N0434	ex	EC3	no contribution about execution record
+N0435	ex	EC3	no contribution about execution record
+N0436	ex	EC3	no contribution about execution record
+N0437	ex	EC3	no contribution about execution record
+N0438	ex	EC3	no contribution about execution record
+N0439	ex	EC3	no contribution about execution record
+N0440	ex	EC3	no contribution about execution record
+N0441	ex	EC3	no contribution about execution record
+N0442	ex	EC3	no contribution about execution record
+N0443	ex	EC3	no contribution about execution record
+N0444	ex	EC3	no contribution about execution record
+N0445	ex	EC3	no contribution about execution record
+N0446	ex	EC3	no contribution about execution record
+N0447	ex	EC3	no contribution about execution record
+N0448	ex	EC3	no contribution about execution record
+N0449	ex	EC3	no contribution about execution record
+N0450	ex	EC3	no contribution about execution record
+N0451	ex	EC3	no contribution about execution record
+N0452	ex	EC3	no contribution about execution record
+N0453	ex	EC3	no contribution about execution record
+N0454	ex	EC3	no contribution about execution record
+N0455	ex	EC3	no contribution about execution record
+N0456	ex	EC3	no contribution about execution record
+N0457	ex	EC3	no contribution about execution record
+N0458	ex	EC3	no contribution about execution record
+N0459	ex	EC3	no contribution about execution record
+N0460	ex	EC3	no contribution about execution record
+N0461	ex	EC3	no contribution about execution record
+N0462	ex	EC1	security log threat hunting benchmark, not agent run record
+N0463	ex	EC1	security log investigation benchmark
+N0464	ex	EC3	no contribution about execution record
+N0465	in		
+N0466	in		
+N0467	ex	EC3	no contribution about execution record
+N0468	ex	EC3	no contribution about execution record
+N0469	ex	EC3	no contribution about execution record
+N0470	ex	EC3	no contribution about execution record
+N0471	ex	EC3	no contribution about execution record
+N0472	ex	EC3	no contribution about execution record
+N0473	unsure		persistent execution graph with recorded dependencies
+N0474	ex	EC3	no contribution about execution record
+N0475	ex	EC3	no contribution about execution record
+N0476	ex	EC3	no contribution about execution record
+N0477	ex	EC3	no contribution about execution record
+N0478	ex	EC3	no contribution about execution record
+N0479	ex	EC3	no contribution about execution record
+N0480	ex	EC3	no contribution about execution record
+N0481	ex	EC3	no contribution about execution record
+N0482	ex	EC3	no contribution about execution record
+N0483	ex	EC3	no contribution about execution record
+N0484	ex	EC3	no contribution about execution record
+N0485	ex	EC3	no contribution about execution record
+N0486	ex	EC3	no contribution about execution record
+N0487	ex	EC3	no contribution about execution record
+N0488	ex	EC1	software build artifact provenance, not a computational run in scope
+N0489	ex	EC1	package registry release evidence
+N0490	ex	EC3	no contribution about execution record
+N0491	ex	EC3	no contribution about execution record
+N0492	ex	EC3	no contribution about execution record
+N0493	ex	EC3	no contribution about execution record
+N0494	unsure		evaluation harness with released agent logs and LLM-aided log inspection
+N0495	ex	EC3	no contribution about execution record
+N0496	ex	EC3	no contribution about execution record
+N0497	unsure		log-based recovery for agent frameworks
+N0498	ex	EC3	no contribution about execution record
+N0499	ex	EC3	no contribution about execution record
+N0500	ex	EC1	static SQL column lineage extraction
+N0501	ex	EC3	identity credentials
+N0502	ex	EC3	authorization token protocol
+N0503	ex	EC3	no contribution about execution record
+N0504	unsure		state snapshots and compensating-action records for agent runs
+N0505	ex	EC3	no contribution about execution record
+N0506	ex	EC3	no contribution about execution record
+N0507	ex	EC3	no contribution about execution record
+N0508	ex	EC3	no contribution about execution record
+N0509	ex	EC3	no contribution about execution record
+N0510	ex	EC3	no contribution about execution record
+N0511	ex	EC1	software supply chain SLSA
+N0512	ex	EC3	no contribution about execution record
+N0513	ex	EC3	no contribution about execution record
+N0514	ex	EC3	no contribution about execution record
+N0515	ex	EC3	no contribution about execution record
+N0516	in		
+N0517	ex	EC3	no contribution about execution record
+N0518	ex	EC3	no contribution about execution record
+N0519	ex	EC3	no contribution about execution record
+N0520	ex	EC3	no contribution about execution record
+N0521	ex	EC3	no contribution about execution record
+N0522	ex	EC5	survey
+N0523	ex	EC3	incident catalog and type-system mitigation, no record model
+N0524	in		
+N0525	ex	EC3	no contribution about execution record
+N0526	ex	EC3	no contribution about execution record
+N0527	ex	EC5	survey
+N0528	ex	EC3	no contribution about execution record
+N0529	ex	EC3	no contribution about execution record
+N0530	ex	EC3	no contribution about execution record
+N0531	ex	EC3	no contribution about execution record
+N0532	ex	EC3	no contribution about execution record
+N0533	ex	EC3	no contribution about execution record
+N0534	ex	EC3	no contribution about execution record
+N0535	ex	EC3	no contribution about execution record
+N0536	ex	EC3	no contribution about execution record
+N0537	ex	EC3	no contribution about execution record
+N0538	ex	EC3	no contribution about execution record
+N0539	ex	EC3	no contribution about execution record
+N0540	ex	EC3	no contribution about execution record
+N0541	ex	EC3	no contribution about execution record
+N0542	ex	EC3	no contribution about execution record
+N0543	ex	EC3	no contribution about execution record
+N0544	in		
+N0545	ex	EC3	no contribution about execution record
+N0546	ex	EC3	no contribution about execution record
+N0547	ex	EC3	no contribution about execution record
+N0548	ex	EC3	no contribution about execution record
+N0549	ex	EC3	no contribution about execution record
+N0550	ex	EC3	no contribution about execution record
+N0551	ex	EC3	no contribution about execution record
+N0552	ex	EC3	no contribution about execution record
+N0553	ex	EC3	no contribution about execution record
+N0554	ex	EC3	no contribution about execution record
+N0555	ex	EC3	no contribution about execution record
+N0556	ex	EC3	no contribution about execution record
+N0557	ex	EC3	no contribution about execution record
+N0558	ex	EC3	no contribution about execution record
+N0559	ex	EC1	source-code study of harness architecture
+N0560	ex	EC3	no contribution about execution record
+N0561	ex	EC3	no contribution about execution record
+N0562	ex	EC3	no contribution about execution record
+N0563	ex	EC3	no contribution about execution record
+N0564	ex	EC3	no contribution about execution record
+N0565	ex	EC3	no contribution about execution record
+N0566	in		
+N0567	ex	EC3	no contribution about execution record
+N0568	ex	EC3	no contribution about execution record
+N0569	ex	EC3	no contribution about execution record
+N0570	ex	EC3	no contribution about execution record
+N0571	ex	EC3	no contribution about execution record
+N0572	ex	EC3	no contribution about execution record
+N0573	ex	EC3	no contribution about execution record
+N0574	ex	EC3	no contribution about execution record
+N0575	ex	EC3	no contribution about execution record
+N0576	ex	EC3	no contribution about execution record
+N0577	ex	EC3	no contribution about execution record
+N0578	ex	EC3	no contribution about execution record
+N0579	unsure		accepted-lineage authorization state over tool-call workflow steps
+N0580	ex	EC3	no contribution about execution record
+N0581	ex	EC3	no contribution about execution record
+N0582	ex	EC3	no contribution about execution record
+N0583	ex	EC3	no contribution about execution record
+N0584	ex	EC1	source-code taxonomy of scaffolds
+N0585	ex	EC3	no contribution about execution record
+N0586	ex	EC3	no contribution about execution record
+N0587	ex	EC3	no contribution about execution record
+N0588	ex	EC3	no contribution about execution record
+N0589	unsure		analytic provenance summarization of data analysis workflows, empirical study
+N0590	ex	EC3	no contribution about execution record
+N0591	ex	EC3	no contribution about execution record
+N0592	ex	EC3	no contribution about execution record
+N0593	in		
+N0594	ex	EC3	no contribution about execution record
+N0595	ex	EC3	no contribution about execution record
+N0596	ex	EC3	no contribution about execution record
+N0597	ex	EC3	no contribution about execution record
+N0598	ex	EC3	no contribution about execution record
+N0599	ex	EC3	no contribution about execution record
+N0600	ex	EC3	no contribution about execution record
+N0601	ex	EC3	no contribution about execution record
+N0602	ex	EC3	no contribution about execution record
+N0603	ex	EC3	no contribution about execution record
+N0604	ex	EC3	no contribution about execution record
+N0605	ex	EC3	no contribution about execution record
+N0606	ex	EC3	no contribution about execution record
+N0607	ex	EC3	no contribution about execution record
+N0608	ex	EC3	no contribution about execution record
+N0609	ex	EC3	no contribution about execution record
+N0610	ex	EC3	no contribution about execution record
+N0611	ex	EC3	no contribution about execution record
+N0612	ex	EC3	no contribution about execution record
+N0613	unsure		audit logging and traceability in data pipelines
+N0614	ex	EC3	no contribution about execution record
+W00008	ex	EC5	scoping review
+W00011	unsure		lab data provenance within workflows
+W00013	ex	EC4	isotope provenance
+W00024	ex	EC4	historical document
+W00026	ex	EC1	graph dataset
+W00027	ex	EC1	blockchain V2V sharing
+W00030	ex	EC4	geological provenance
+W00034	ex	EC1	health information exchange
+W00035	ex	EC4	sediment provenance
+W00037	ex	EC1	social media information provenance
+W00038	ex	EC4	provenance meta learning, method selection
+W00041	ex	EC4	geological provenance
+W00047	unsure		seismic workflow with runtime provenance capture as a part
+W00052	ex	EC3	big data pipeline, no record contribution
+W00054	in		
+W00055	unsure		title only: data lineage in ML workflow management system
+W00059	unsure		workflow platform relying on AiiDA automatic provenance
+W00061	ex	EC1	media provenance
+W00062	unsure		artifact-based simulation workflows with provenance reporting
+W00064	ex	EC3	workflow software, no record contribution
+W00068	ex	EC1	epidemic prediction
+W00070	ex	EC4	geological provenance

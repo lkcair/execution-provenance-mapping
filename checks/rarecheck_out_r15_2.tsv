@@ -1,0 +1,44 @@
+id	facet	value	verdict	quote	where	note
+C01793	behaviors	routing	WRONG	Routes single input to one of multiple outputs	Sec 2, Table 2 (routing constructs)	Workflow control-flow constructs (XOR-split) of scientific workflows, not routing among candidate agents
+C03296	model	ontology_other	BORDERLINE	to record and publish provenance	Abstract	RO-Crate (JSON-LD, Schema.org vocabularies) is a metadata packaging spec, no domain OWL ontology stated
+C05475	model	prov_o	CORRECT	describing our W3C PROV Model for RCE Workflow	Sec 2	Own PROV model for RCE workflow runs
+C05732	behaviors	parallel	WRONG	employing a Fully Sharded Data Parallel	Abstract	Parallel only describes the AI training setup; the yProv record holds no parallel branches or join
+C06209	contribution	integration	BORDERLINE	building up provenance services shared by	Abstract	Aim is a shared service across WfMS but the implementation shown covers Cylc only
+C11476	model	prov_o	CORRECT	extends the BDI4JADE platform with provenance-awareness based on the W3C PROV model	Abstract	Variant of PROV for BDI agent runs
+C12613	integrity_scope	run	BORDERLINE	targets these via hash-chained provenance	Abstract; Sec III-F	Events chained h_i=SHA256(h_i-1		e_i) with run/step IDs; whether one chain per run or global is not stated
+C13040	integrity_scope	chain_of_runs	BORDERLINE	its linkage to the previous root	Sec III (storage)	Merkle roots R_t chain lifecycle stage snapshots on-chain; links stages of an AI lifecycle, runs not named as such
+C17775	behaviors	parallel	WRONG	Parallel execution leads to fewer alignment cases because	Results/Limitations	Concurrency named only as a limitation; no parallel branches modeled in the trace
+C18110	behaviors	routing	WRONG	represents skills as attributed plan graphs structured by hierarchical	Abstract	Plan-graph decision nodes inside one skill; no choice among candidate agents
+C18887	behaviors	routing	WRONG	agent AI system that integrates deterministic agent orchestration	Abstract	Fixed LangGraph sequence logged by TraceManager; no routing decision recorded (no routing text found)
+C18910	behaviors	parallel	BORDERLINE	fork, prune, graft, merge conflict	Evaluation of the case	Graph primitives for branching and merging are implemented but stated as not exercised or evaluated; review article
+C19008	integration	joint_query	BORDERLINE	auditable across heterogeneous agent frameworks without relying on	Abstract; Sec IV-F	Conceptual design with MCP layer and graph query classes; no multi-source joint query shown; evaluation only planned
+C19038	integrity_scope	run	CORRECT	evidence chain is append-only within an operation	Sec IV-F	Chain per operation, verified against a terminal seal, so a whole run is covered
+C19040	integrity_scope	run	CORRECT	aggregating component hashes into tamper-evident commitment	Sec IV-C, Fig	Merkle root over all component hashes of one decision provenance graph
+C19155	behaviors	routing	WRONG	the Orchestrator invokes each sub-agent in sequence	Sec 3 (architecture)	Strictly sequenced pipeline; ambiguity routed to humans; no routing among candidates recorded
+C19645	behaviors	routing	BORDERLINE	Paraphrasing a routing prompt changes the routing decision	Sec III-D	Routing stage (query to domain subgraph) is one decision in an RCA over compositional agents; not a choice among agents as such
+S0172	reasoning	rules_on_demand	BORDERLINE	a transactional checker recognises the fixed six-rule certificate	Abstract; Sec 3	Fixed rule set checked over finished traces (certification), not reachability or inference over the record at query time
+S0449	reasoning	labeling_index	BORDERLINE	lightweight annotation propagation approach to propagate metadata such as lineage information from operator to operator	Abstract	Row-level identifier annotations carried through operators, not a reachability labeling index
+S0535	behaviors	parallel	BORDERLINE	ensembles of simulations with tasks executed in parallel	Sec II-III	Parallel patterns described for workflows and Pipeline/Stage/Task model; the metadata record of parallel branches and join is not detailed
+S0535	contribution	integration	CORRECT	framework that integrates a diversity	Conclusions	Integrates RCT, Chimbuko, Darshan, Mochi and others for performance metadata
+W00054	behaviors	parallel	CORRECT	to profile and debug parallel executions of workflows through queries to a database	Abstract	Per-activation records with machine and performance data of activations executed in parallel in Chiron; join not modeled
+W00103	behaviors	parallel	BORDERLINE	corresponds to a Dataset entity in the PROV-Df model	Sec 2	RDD partitions processed in parallel are modeled as datasets; parallel branches as such are not described
+W00150	model	prov_o	CORRECT	Database follows PROV-Wf [6]. It adheres the W3C PROV	Sec 3	PROV-Wf is a W3C PROV compliant extension
+W01069	integration	joint_query	CORRECT	We used federation for the OMERO and ReceptorLight databases provided by the rdf4j SPARQL Endpoint	Sec Implementation	SPARQL over virtual RDF graph federating two sources plus provenance graph
+W01571	behaviors	parallel	CORRECT	Its logical model extends the PROV standard to precisely record parallel data-streaming applications.	Abstract	dispel4py streaming workflows
+W01674	reasoning	rules_on_demand	BORDERLINE	Pellet reasoner [59] and OWLAPI framework were used to process the inferences.	Sec 3.2 (Step 2)	SWRL rules run by a reasoner during the analysis pipeline, then data loaded to a graph; not at query time strictly
+W02916	model	ontology_other	CORRECT	associating an ontology named OntoExpLine	Sec 1, 4	OntoExpLine domain ontology integrating ProvONE branch
+W02916	reasoning	rules_on_demand	BORDERLINE	employs reasoners to derive a script-based workflow based on the abstract experiment representation and to support analytical queries	Abstract	Reasoners derive scripts and support queries but provenance is queried in a SQL database
+W03008	contribution	integration	CORRECT	Provenance is collected at the hardware, system software, and	Sec III (Fig 1)	Layered framework combining Dask scheduler and worker logs, Darshan I/O, Mofka streaming
+W03233	behaviors	parallel	WRONG	because they provide parallelism for different data	Sec 1	Parallelism is a Spark property; the record holds no parallel branches
+W04491	explanation_as_provenance	yes	CORRECT	producing versioned models, explanation artefacts, drift indicators, and tamper-evident evidence bundles	Sec 1	SHAP and LIME reports stored in evidence bundles and decision dossiers
+W04651	reasoning	labeling_index	WRONG	manifests are indexed via hash-map structures	Sec 4	Hash-map lookup of commits and manifests, not a reachability labeling index
+W06169	integrity_scope	chain_of_runs	CORRECT	and the previous ledger hash	Sec III	Each ledger event carries the previous ledger hash, chaining events across all inference runs
+W06798	behaviors	parallel	WRONG	indexed in parallel as a document in OpenSearch	Sec IV	Parallel refers to indexing; Nextflow task parallelism is not modeled in the record
+W06798	contribution	integration	CORRECT	pipeline consolidates the traces produced by nf-prov and	Sec IV	Consolidates two trace sources and prospective with retrospective provenance, with content index
+W06987	behaviors	parallel	WRONG	GitHub Actions Workflow Execution Metadata	Title; Sec III	Parallel appears only as parallel collection workers; dataset holds run, job and step metadata
+W10180	behaviors	parallel	BORDERLINE	Availability of all events to call a Parallel join gateway	Sec V mapping	Colored Petri net patterns with parallel service calls and join mapped to BPMN; focus is CEP service provenance
+W10929	contribution	integration	CORRECT	traceability and trust, integrating data from	Abstract	Wrapper integrates heterogeneous provenance from SWMSs on Hyperledger
+W23919	behaviors	routing	CORRECT	delegation and why agents were chosen	Sec 3.2-3.3	DirectorAgent delegation to SubAgents with ranked plans and counterfactual non-chosen plans in the graph
+W31490	behaviors	parallel	WRONG	Agents communicate asynchronously	Sec IV	Asynchronous messaging captured as events; no parallel branches and join modeled
+W36447	explanation_as_provenance	yes	BORDERLINE	models each recovery intervention as a structured explanation artifact linking trigger conditions	Abstract	Explanation artifacts with audit metadata link to events but are rule-based diagnoses, not attributions or counterfactual estimates
+W57516	evaluation	industrial	BORDERLINE	We report on a production	Sec I-II	Production deployment in a university clinical ML research project (EyeAI), not a company system

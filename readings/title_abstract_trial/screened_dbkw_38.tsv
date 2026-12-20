@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+W02200	ex	EC1	vehicle telemetry for driver feedback, not run record
+W02201	ex	EC1	tensor deflation algorithm
+W02202	ex	EC1	railway sensor dataset
+W02203	ex	EC1	prostate MRI lesion detection
+W02205	ex	EC1	title only, deploying pipelines no record focus
+W02207	ex	EC1	synthetic data for pallet detection
+W02208	ex	EC1	model fusion method
+W02209	ex	EC1	healthcare API regulation and data governance
+W02210	ex	EC1	PCB component recognition, no abstract
+W02211	ex	EC6	peer review report, no abstract
+W02212	ex	EC6	peer review report, no abstract
+W02213	ex	EC4	visual tracking metrics, other sense
+W02215	ex	EC1	quantum optical sensing
+W02216	ex	EC1	physics teaching with deep learning
+W02217	ex	EC1	physics informed neural network
+W02218	ex	EC1	hyperelastic model discovery
+W02219	ex	EC1	title only, ML pipeline tutorial no record focus
+W02220	ex	EC1	sparse DL compiler
+W02221	ex	EC1	workflow scheduling, no record, no abstract
+W02222	ex	EC6	title only, uninformative
+W02223	ex	EC1	pose dataset for art history
+W02224	ex	EC1	metaverse security challenges, no abstract
+W02225	ex	EC1	personalized experimentation policy optimization
+W02227	ex	EC1	sewer pipe prediction
+W02228	ex	EC1	SLAM error prediction
+W02230	ex	EC6	preface, no content
+W02232	ex	EC3	poisoning attack defence, no abstract
+W02235	ex	EC1	genetic programming selection algorithm
+W02237	ex	EC5	survey of proof of deep learning
+W02239	ex	EC1	health data provenance core set, not execution runs
+W02247	in		ML experiment logging framework with ontology
+W02248	ex	EC6	title only, uninformative
+W02249	ex	EC6	title only, uninformative
+W02250	ex	EC1	diffusion model for radio maps
+W02251	ex	EC1	quantum dot characterisation hardware
+W02252	ex	EC1	SAP workflow rule re-execution, no abstract
+W02254	ex	EC1	Holocaust testimony recording ethics
+W02255	ex	EC1	flow field reconstruction with VAE
+W02258	ex	EC1	data drift detection in dialog systems
+W02260	unsure		quality control framework, reproducibility, abstract truncated
+W02261	ex	EC1	museum object provenance, not execution
+W02262	ex	EC4	visual tracking, no abstract
+W02263	ex	EC1	SAP workflow restart admin note, no abstract
+W02267	ex	EC3	RAG runbooks use logs only as retrieval input
+W02268	ex	EC1	Galaxy workflow reusability, no abstract, no record focus
+W02269	ex	EC1	adversarial attack simulation library
+W02270	ex	EC5	review of Alzheimer detection methods
+W02273	ex	EC1	structured variational autoencoders
+W02274	ex	EC1	knowledge graph recommender model
+W02275	ex	EC1	hardware Trojan detection
+W02278	ex	EC1	image restoration network
+W02279	ex	EC4	ray tracing cores for neighbor search
+W02280	ex	EC1	rumor classification
+W02282	ex	EC1	detecting LLM survey responses
+W02283	ex	EC1	technical debt in data science pipelines, no abstract
+W02284	ex	EC4	visual tracking, no abstract
+W02285	unsure		SAP workflow monitoring, no abstract, may cover run logs
+W02286	ex	EC6	title only, date heading
+W02287	ex	EC6	title only, date heading
+W02289	ex	EC6	title only, date heading
+W02290	ex	EC6	title only, date heading
+W02292	ex	EC4	scanpath generation model
+W02293	ex	EC1	ptychography imaging method
+W02294	ex	EC6	screen capture video caption
+W02295	ex	EC1	reservoir screening workflow, petrophysics
+W02296	ex	EC4	manuscript and book scholarship
+W02297	ex	EC4	object tracking vision
+W02298	ex	EC2	semantic data reservoir, no abstract, static metadata
+W02299	ex	EC1	seismic noise removal
+W02300	ex	EC1	seismic traveltime simulation
+W02302	unsure		data pipeline root cause remediation, abstract truncated
+W02303	ex	EC1	cervical cytology learning
+W02305	ex	EC1	semiconductor defect detection
+W02306	ex	EC1	spatial regression with deep learning
+W02309	ex	EC1	title only, sequential pipelines
+W02310	ex	EC1	parking management vision system
+W02311	ex	EC1	relapse detection challenge
+W02314	ex	EC1	decentralized optimization theory
+W02316	ex	EC1	supply chain vulnerability classification
+W02319	ex	EC1	geospatial data overview
+W02320	ex	EC1	instruction tuning study
+W02321	ex	EC1	contrastive learning theory
+W02322	ex	EC1	spherical neural operators
+W02323	ex	EC1	spiking language model
+W02325	ex	EC1	taxi demand prediction
+W02326	ex	EC4	visual tracking, no abstract
+W02329	ex	EC1	workflow scheduling in cloud, no record
+W02330	ex	EC1	classroom activity recognition
+W02331	ex	EC1	stylometric text tool
+W02332	ex	EC6	title only, date heading
+W02333	ex	EC1	multimode fiber imaging
+W02334	ex	EC1	saffron ecotype classification
+W02337	ex	EC1	decentralized optimization algorithm
+W02338	ex	EC1	AI governance title only, no record focus
+W02339	ex	EC1	specimen data portal sharing
+W02340	ex	EC1	equivariant networks theory
+W02341	ex	EC1	MLOps title only, no record focus
+W02343	ex	EC1	multimodal CAD interface
+W02347	ex	EC1	edge analytics platform for vehicles
+W02348	ex	EC1	Scheme interpreter project
+W02350	ex	EC4	legal lineage in civil law
+W02351	ex	EC2	training data repository for earth observation
+W02353	ex	EC1	hearing aid technology review
+W02354	ex	EC1	quaternion calculus
+W02356	ex	EC1	ML lifecycle title only, no record focus
+W02357	ex	EC5	neonatal AI systematic review
+W02360	unsure		provenance tracking practices in data integration flows, interview study
+W02362	ex	EC1	digital humanitarianism book review
+W02364	unsure		observational data workflows transparency and reproducibility, abstract truncated
+W02365	ex	EC1	oral cancer prediction model
+W02367	ex	EC6	title only, date heading
+W02368	ex	EC6	title only, date heading
+W02369	ex	EC6	title only, date heading
+W02370	ex	EC6	title only, date heading
+W02371	ex	EC1	tools title only, no record focus
+W02372	ex	EC1	pipeline tools title only, no record focus
+W02374	ex	EC1	pipeline management title only, no record focus
+W02376	ex	EC1	cross-ledger commit protocol
+W02380	ex	EC1	MLOps title only, no record focus
+W02381	ex	EC1	lesion segmentation model
+W02382	ex	EC1	Arabic sentiment dataset
+W02384	ex	EC1	depth estimation explainability
+W02385	ex	EC1	driving scene anomaly detection
+W02386	ex	EC1	kNN machine translation speedup
+W02387	ex	EC1	fault tolerance checkpointing for ML, no run record model
+W02388	ex	EC5	smart healthcare IoT challenges overview
+W02389	ex	EC1	environmental health prediction
+W02391	unsure		traceable health data for ML training, no abstract
+W02395	ex	EC1	tissue morphology classification
+W02396	ex	EC1	lung sound classification
+W02397	ex	EC1	pipeline troubleshooting title only, no record focus
+W02404	ex	EC6	title only, date heading
+W02405	ex	EC1	nuclei segmentation
+W02406	ex	EC1	UAV stereo dataset
+W02408	ex	EC1	deep representation theory
+W02409	ex	EC4	Unity ML-Agents title only, RL toolkit
+W02411	ex	EC1	bacterial genome prediction
+W02412	ex	EC1	citizen science astronomy
+W02415	ex	EC1	ML pipeline construction language, no abstract
+W02417	ex	EC1	UX lifecycle title only
+W02419	ex	EC1	XR user identification model
+W02421	ex	EC1	federated segmentation augmentation
+W02422	ex	EC1	video saliency network
+W02423	ex	EC4	visual object tracking, no abstract
+W02424	ex	EC4	visual tracking datasets, no abstract
+W02426	ex	EC1	topological feature visualization
+W02428	ex	EC1	speech enhancement network
+W02429	ex	EC1	code vulnerability detection
+W02430	ex	EC1	breast ultrasound lesion detection
+W02432	ex	EC6	title only, date heading
+W02433	ex	EC6	title only, date heading
+W02434	ex	EC1	variational quantum circuits weights
+W02436	ex	EC1	quantum convolutional networks analysis
+W02438	ex	EC1	vulnerability detection learning
+W02444	ex	EC1	mixed reality lab title only, no record focus
+W02446	ex	EC1	writing notebooks title only
+W02447	ex	EC1	in-memory ML accelerator
+W02448	ex	EC1	explainable clustering of spectrum
+W02449	ex	EC1	polyp detector
+W02451	ex	EC6	no title or abstract in record
+W02452	ex	EC6	no title or abstract in record
+W02453	ex	EC6	no title or abstract in record
+W02454	ex	EC6	no title or abstract in record
+W02455	ex	EC6	no title or abstract in record
+W02456	ex	EC6	no title or abstract in record
+W02457	ex	EC6	no title or abstract in record
+W02458	ex	EC1	Ising machine optimisation
+W02460	ex	EC4	3D object tracking, no abstract
+W02461	ex	EC1	asset lifecycle standards, no abstract
+W02462	ex	EC6	appendix fragment, no abstract
+W02463	ex	EC6	front matter
+W02464	ex	EC4	VANET attack detection, no abstract
+W02466	ex	EC1	scripts in interaction, no abstract
+W02468	ex	EC1	weak lensing neural networks
+W02469	ex	EC1	forward-forward learning algorithm
+W02471	ex	EC1	data-centric view, no abstract
+W02474	ex	EC1	workflow fault-tolerant scheduling, no record
+W02475	ex	EC1	consent in MLOps title only, no record focus
+W02480	ex	EC1	enterprise workflow modelling, no abstract
+W02481	ex	EC1	gravitational wave detection pipeline
+W02482	ex	EC4	geology magmatic arc
+W02484	ex	EC1	hotel recommendation NLP
+W02485	ex	EC1	operator state model, physiological
+W02486	ex	EC1	stroke prognosis commentary
+W02487	ex	EC1	oil source contribution method, no abstract
+W02488	ex	EC1	pedagogical workflow, no abstract
+W02489	ex	EC1	neural ODE solver
+W02490	ex	EC1	autoencoder approximation theorem
+W02496	ex	EC5	review of pipeline anomaly detection, no abstract
+W02497	ex	EC4	shark conservation news feature
+W02499	ex	EC5	lensing review
+W02501	ex	EC5	UAV learning survey
+W02504	ex	EC4	Quran text style lineage, not execution
+W02505	ex	EC1	error taxonomy for clinical NLP
+W02507	ex	EC1	Bayesian hyperparameter optimization method
+W02508	ex	EC1	malware visualization detection
+W02510	ex	EC1	cardiac MRI reconstruction
+W02511	ex	EC4	eye tracking method
+W02512	ex	EC1	fiber loss prediction
+W02513	ex	EC6	acknowledgments, no content
+W02514	ex	EC1	MRI parameter estimation
+W02515	ex	EC1	loss weighting for segmentation
+W02517	ex	EC1	FAIR data management for landslide data
+W02518	ex	EC1	energy clustering thesis
+W02519	ex	EC1	GDP nowcasting
+W02521	ex	EC1	Kafka Spark ingestion throughput
+W02523	ex	EC5	point cloud defect survey
+W02525	ex	EC1	5G app lifecycle security, no abstract
+W02526	ex	EC1	affordance labeling
+W02527	ex	EC6	title only, uninformative
+W02528	ex	EC1	AI code generation governance in Java
+W02533	ex	EC5	6G multiple access survey
+W02537	ex	EC1	identity and access management graphs
+W02545	ex	EC1	binary network training comparison
+W02547	unsure		MLOps with MLflow tracking, no abstract
+W02548	ex	EC1	MLOps pipeline title only, no record focus
+W02549	ex	EC1	data anonymization library
+W02550	ex	EC1	lab transcriptomic protocol, no abstract
+W02551	ex	EC1	ML lifecycle management overview in data platforms
+W02552	ex	EC1	neural tangent kernel theory
+W02553	ex	EC1	polyp segmentation active learning
+W02554	ex	EC6	book appendix, no abstract
+W02555	ex	EC1	Apple Vision Pro in surgery
+W02556	ex	EC1	geochemistry dissertation
+W02557	ex	EC1	lifecycle analogy, no abstract
+W02558	ex	EC1	adversarial text examples
+W02563	ex	EC1	deepfake and identity theft detection
+W02564	ex	EC5	narrative review of surgery AI
+W02566	ex	EC1	workflow scheduling algorithm, no record
+W02568	ex	EC1	pipeline failure likelihood model
+W02569	ex	EC1	CO2 transport emulators
+W02570	ex	EC1	chest X-ray classification
+W02571	ex	EC1	feature distillation segmentation
+W02576	ex	EC1	driver monitoring dataset
+W02577	ex	EC1	water quality classification
+W02578	ex	EC1	modulation classification
+W02579	ex	EC1	digital twin for vehicle simulation
+W02580	ex	EC1	diffusion model RL fine-tuning
+W02581	ex	EC1	EEG fatigue detection
+W02582	ex	EC1	stroke stenting commentary
+W02583	ex	EC1	traffic arrival curve reconstruction
+W02585	ex	EC4	fashion history biography
+W02586	ex	EC1	cue scripts title only
+W02589	ex	EC1	MLOps chapter title only, no record focus
+W02591	ex	EC1	broad AI governance book
+W02592	ex	EC6	bibliography, no content
+W02593	ex	EC1	gravitational wave search network
+W02595	ex	EC1	underwater image restoration
+W02599	ex	EC1	blockchain federated learning, no abstract
+W02601	ex	EC6	book review
+W02603	ex	EC1	video anomaly detection
+W02604	ex	EC1	breast cancer classification
+W02605	ex	EC1	biodiversity data standards FAIR
+W02609	ex	EC1	diffusion model training loss
+W02610	ex	EC1	quantum classification
+W02611	ex	EC1	acoustic vehicle counting
+W02612	ex	EC1	microscopy image synthesis
+W02614	ex	EC5	systematic review of causal reasoning in SQA
+W02615	ex	EC1	rail defect detection
+W02616	ex	EC4	network attack mitigation, no abstract
+W02617	ex	EC1	astrophysics ML spectral pipeline
+W02618	ex	EC1	certified adversarial defense
+W02620	ex	EC1	multi-task NLP position paper, no abstract
+W02621	ex	EC1	reservoir characterization workflow
+W02623	ex	EC1	chemistry instrument setup
+W02626	ex	EC1	LoRA merging method
+W02627	ex	EC4	cloud policy book
+W02628	ex	EC1	ML pipelines architecture, no abstract
+W02629	ex	EC1	mobile video analysis system
+W02631	ex	EC1	LLM proof synthesis, run record not studied
+W02632	ex	EC1	neural audio codecs
+W02634	ex	EC1	PLM integration product text
+W02638	ex	EC1	test-time adaptation
+W02639	ex	EC4	book review on repatriation
+W02640	ex	EC1	medical commentary
+W02643	ex	EC1	causal machine learning estimators
+W02644	ex	EC1	CO2 monitoring plan workflow, no abstract
+W02645	ex	EC1	German clinical language models
+W02648	ex	EC1	solar spectra compression
+W02650	ex	EC1	deep learning confidence intervals
+W02651	ex	EC1	network pruning uncertainty
+W02652	ex	EC1	Wikipedia path prediction graphs
+W02654	ex	EC1	containers vs serverless for pipelines, no record
+W02658	ex	EC1	continual learning pathology
+W02659	ex	EC1	label noise histopathology
+W02660	ex	EC4	wireless spectrum sharing
+W02661	ex	EC1	data engineering title only, no record focus
+W02662	ex	EC1	ML system performance prediction
+W02666	ex	EC6	title only, uninformative
+W02668	ex	EC1	data engineering title only, no record focus
+W02670	ex	EC1	data governance tools title only, no run record
+W02674	ex	EC1	data preparation title only, no record focus
+W02677	ex	EC1	data validation tool chapter, no abstract
+W02679	ex	EC1	pandas chapter, no abstract
+W02680	ex	EC1	Polars chapter, no abstract
+W02681	ex	EC1	wave dynamics model reconstruction
+W02682	ex	EC1	dataset distillation
+W02683	ex	EC1	structural design diffusion
+W02685	ex	EC1	spurious correlation mitigation
+W02686	ex	EC1	CSI compression
+W02689	ex	EC4	particle tracking in physics experiment, no abstract
+W02690	ex	EC5	IoT malware survey
+W02691	ex	EC1	seismocardiogram deep learning
+W02692	ex	EC1	polyp detection imaging
+W02693	ex	EC5	cognitive radio review
+W02694	ex	EC1	phase recovery comparison
+W02695	ex	EC4	COVID tracking deep learning review
+W02696	ex	EC4	particle tracking vision
+W02697	ex	EC1	battery dispatch RL comparison, no abstract
+W02698	ex	EC4	droplet tracking vision
+W02699	ex	EC1	deepfake fraud title only
+W02700	ex	EC1	pipeline defect detection magnetic
+W02701	ex	EC1	stochastic approximation convergence
+W02702	ex	EC6	title only, uninformative
+W02703	ex	EC4	vehicle tracking, no abstract
+W02704	ex	EC1	photonic PUF security
+W02708	ex	EC1	Parkinson severity network
+W02710	ex	EC1	quantum architecture search
+W02712	ex	EC1	procurement workflow automation, no record model
+W02714	ex	EC1	CPS performance evaluation statistics
+W02715	ex	EC2	dataset licensing provenance, no run record
+W02716	ex	EC1	behaviour analysis software framework
+W02717	ex	EC1	silicon allotrope discovery
+W02718	ex	EC1	flint chemistry classification, no abstract
+W02719	ex	EC1	code review dataset distillation
+W02720	ex	EC1	DNA classification with compressors
+W02721	ex	EC1	gene property benchmark
+W02722	ex	EC6	title only, uninformative
+W02723	ex	EC1	workflow resource management, no record, no abstract
+W02724	ex	EC6	editorial
+W02725	ex	EC6	editorial
+W02726	ex	EC6	editorial on geological provenance
+W02727	ex	EC1	chest X-ray loss function
+W02728	ex	EC1	noise cancellation sampling rate
+W02730	ex	EC4	video tracking, no abstract
+W02731	ex	EC1	electricity price forecasting
+W02732	ex	EC1	printed MLP hardware training
+W02733	ex	EC1	moire physics learning
+W02734	ex	EC1	malware detection hardware
+W02735	ex	EC1	automotive MLOps title only, no record focus
+W02736	ex	EC6	title only, uninformative
+W02737	ex	EC1	MLOps automation title only, no record focus
+W02740	ex	EC1	CCUS data workflow, no abstract
+W02741	ex	EC1	data pipeline engineering chapter, no abstract
+W02742	ex	EC1	data pipeline engineering chapter, no abstract
+W02743	ex	EC1	data pipeline engineering chapter, no abstract
+W02744	ex	EC1	REST API chapter, no abstract
+W02745	ex	EC1	ML pipeline chapter, no abstract
+W02746	ex	EC1	Kafka pipeline chapter, no abstract
+W02747	ex	EC1	pipeline inspection analytics, no abstract
+W02748	ex	EC1	alcohol detection hyperdimensional computing
+W02750	ex	EC1	zero trust architecture overview
+W02752	ex	EC1	material property prediction
+W02753	ex	EC1	vocalization classification pipeline
+W02754	ex	EC1	MLOps deployment with GenAI, no record model
+W02756	ex	EC1	brain coexpression data platform
+W02758	ex	EC1	neural functional networks theory
+W02760	ex	EC1	signal deconvolution
+W02763	ex	EC1	strong lens detection
+W02764	ex	EC5	workflow scheduling survey and algorithm, no record
+W02765	ex	EC1	climate downscaling models
+W02766	ex	EC1	Arabic semantic search benchmark
+W02768	ex	EC1	AutoML pipelines title only, no record focus
+W02771	ex	EC1	adversarial attack on intrusion detectors
+W02772	ex	EC1	landscape change analysis
+W02773	ex	EC5	cybersecurity frameworks overview
+W02774	ex	EC1	magnetic energy optimization
+W02776	ex	EC1	microstructure evolution network
+W02778	ex	EC1	fairness optimization
+W02779	ex	EC1	FAQ question answering, no abstract
+W02782	ex	EC1	intrusion detection pretraining
+W02783	ex	EC1	feature engineering title only
+W02784	ex	EC1	federated privacy obfuscation
+W02786	ex	EC1	neural potential library
+W02787	ex	EC1	fever detection thermography
+W02788	ex	EC1	fraud detection GNN
+W02789	ex	EC1	linear solver algorithms
+W02790	ex	EC1	sentence encoder fine-tuning
+W02791	ex	EC1	dialogue post-editing dataset
+W02793	unsure		RO-Crate for federated analysis requests, abstract truncated
+W02796	ex	EC1	flame physics-informed network
+W02797	ex	EC6	title only, uninformative
+W02800	ex	EC5	compositionality review
+W02802	ex	EC1	AI data engineer competency study
+W02804	ex	EC1	language model regularization
+W02805	ex	EC6	front matter
+W02806	ex	EC6	front matter
+W02807	ex	EC6	front matter
+W02808	ex	EC1	jailbreak optimization
+W02811	ex	EC1	generative AI in drug discovery commentary
+W02813	ex	EC4	coltan geochemical fingerprinting, no abstract
+W02816	ex	EC1	big data chapter, no abstract
+W02817	ex	EC1	data validation chapter, no abstract
+W02818	ex	EC1	orchestration chapter, no abstract, no record focus
+W02819	ex	EC1	coronal field operator model
+W02820	ex	EC1	action counting network
+W02821	ex	EC1	GPU data wrangling chapter, no abstract
+W02823	ex	EC1	machine unlearning evaluation, no abstract
+W02825	ex	EC1	neural network theory
+W02826	unsure		data lineage and provenance reference framework for auditable processing

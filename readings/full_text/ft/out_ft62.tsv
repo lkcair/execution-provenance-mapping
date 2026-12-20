@@ -1,0 +1,41 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W05933	ex	EC6	no full text (DOI paywalled IEEE, no open copy via Unpaywall or arXiv)																															
+W05936	ex	EC6	product documentation (CRAN package manual), not a study																															
+W05976	ex	EC6	software record, no paper																															
+W05977	ex	EC6	software record, no paper																															
+W05978	ex	EC6	software record, no paper																															
+W06025	ex	EC6	software or data record, no paper text																															
+W06085	ex	EC6	software or data record, no paper text																															
+W06338	ex	EC6	software record, no paper																															
+W06216	ex	EC6	poster, no paper text																															
+W06229	ex	EC6	presentation slides only, no paper																															
+W06106	ex	EC6	no full text (ACM landing page refused download)																															
+W06112	ex	EC6	no full text (no open link found)																															
+W06113	ex	EC6	no full text (publisher download refused)																															
+W06131	ex	EC6	no full text (paywalled, no open copy)																															
+W06169	ex	EC6	no full text (paywalled, no open copy)																															
+W06211	ex	EC6	no full text (paywalled, no open copy)																															
+W06215	ex	EC6	no full text (SSRN download refused)																															
+W06243	ex	EC6	no full text (paywalled, no open copy)																															
+W06259	ex	EC6	no full text (paywalled, no open copy)																															
+W06263	ex	EC6	no full text (publisher download refused)																															
+W06292	ex	EC6	no full text (publisher download refused)																															
+W06293	ex	EC6	no full text (preprint download refused; also duplicate of W06292)																															
+W06309	ex	EC6	no full text (paywalled, no open copy)																															
+W06352	ex	EC6	no full text (ChemRxiv download refused by bot check)																															
+W05947	in			2026	arXiv	preprint	AI	solution	ml_pipeline	tool|capture|model	calls|loop_retry|check_approval|failure|lineage	content_hash	capture_library	own_schema	LiteLLM|TRL|Unsloth|AlignTune	single	files	none	content_addressing	record	audit|reproducibility|debugging	post_hoc	none	no	experiment	1500 chunks, 3 generators (Qwen3 1.7B/4B/8B), 2 judges; evaluates gates and recovery, not the provenance chain	yes	1	1	0.5	0.5	1	Sec 2.2 (per-sample append-only ProvenanceRecord: step, version, UTC time, config hash, notes), Sec 2.4 (manifest.json, checksums.txt SHA-256), Sec 9 (empirical studies test gates/recovery)	authors: Bhattacharjee, Sharma, Sankarapu, Seth; venue: arXiv 2606.21631 (Lexsi Labs). BORDERLINE: provenance chain is one feature of a data-curation library for LLM post-training; evaluation does not test the record; no integrity chain across records, only file checksums. Core evaluation in companion study
+W05949	in			2026	Zenodo	grey	Sec	solution	ml_pipeline	capture|tool	calls	versions	capture_library	own_schema	llama-cpp-python|TPM 2.0	single	files	none	signature	call	audit|reproducibility|compliance	online	none	no	experiment	1 prompt x 5 runs, 1 model (Qwen2.5-0.5B quantized)	yes	1	1	0.5	0.5	1	Sec V.D (receipt = response + UTC timestamp + SHA-256 digest + TPM RSA-2048 signature), Sec VI results, Sec IV scope	authors: Atalkar, Syed, Ghate, Bhuskade, Gupta; venue: Zenodo preprint (PRMIT&R India). BORDERLINE: record is a signed receipt of one LLM inference (output + timestamp only, no prompt or model identity in the receipt); no agent or pipeline; minimal evaluation; Zenodo code release v0.0.3
+W05968	in			2026	BMD project deliverable D5.1 (Zenodo)	grey	other	solution	workflow	tool|capture|store_query	calls|parallel|lineage	versions	native_events	ontology_other	Argo Workflows|Kubernetes|Workflow Run RO-Crate|Cordra	single	document	none	none	none	reproducibility|audit	post_hoc	none	no	example	1 deployment at Julich, species distribution workflow example	yes	1	0.5	0	0.5	1	Exec summary, Sec 1 (retrospective provenance), Sec 3 architecture (WROC to WRROC, Cordra), Sec 4 lifecycle, Sec 5 deployment, Sec 6 future work	authors: Perzlmaier, Bauer, Khan, Oeser, Weiland; venue: Biodiversity Meets Data (Horizon Europe) deliverable D5.1, Zenodo. Project report, not peer reviewed; provenance detail delegated to WRROC spec; no measured evaluation; Argo workflows not portable to other engines
+W06284	in			2026	Digital Building Permitting (CRC Press book chapter)	grey	other	solution	workflow	model|store_query	calls|check_approval|lineage|accountability	versions	declared	own_schema	BCF|IDS|ISO 19650	several	none	none	none	none	audit|accountability	post_hoc	none	no	example	1 synthetic residential permit scenario, 10 events, 5 competency questions	no	1	0.5	0	1	0	Sec 4 (event model, Table 1 fields, Audit-BCF profile Tables 2-3), Sec 5 (scenario, CQs), Sec 6 (limits)	authors: Dhotre, Xu, Amor; venue: CRC Press book chapter (Digital Building Permitting, 2026/27). Entity-activity-agent aligned with PROV-DM but not formal PROV-O; append-only log, no tamper evidence beyond append-only; PoC code not published; synthetic scenario only; not validated in a live municipality
+W05963	ex	EC1	d-post captures provenance of instrument file drops into folders for an RDM platform (data origin, not execution of a computational system)																															
+W06077	ex	EC3	data-contract framework; lineage used for design-time impact prediction, no recorded runs, no evaluation on runs																															
+W06088	ex	EC1	Betwixt represents provenance of human review of semantic claims, not an execution record of a computational system																															
+W06158	ex	EC4	"provenance" is taxonomic origin of peptides (biology); an ML pipeline paper with no run record																															
+W06159	ex	EC3	route-selection scoring model; route card is a pre-execution decision object, no recorded runs, no evaluation (worked example only)																															
+W06225	ex	EC3	BCI software; decoder lineage in SQLite is one feature and not evaluated; evaluation tests real-time decoding																															
+W06262	ex	EC3	static analysis quality gates for AI-generated code; score history is not an execution record of agent runs																															
+W06285	ex	EC3	case study of source-monitoring failures in a memory agent; lineage stamping is a minor cure whose mechanism is withheld; contribution is the phenomenon																															
+W06308	ex	EC3	auditable dual-LLM appraisal workflow for evidence synthesis; evidence line-number provenance is a feature of the application, no record model, capture or query contribution																															
+W06359	ex	EC3	authorization control pattern (gates, permit receipts) with no recorded runs and no evaluation; receipts are authorization artifacts																															
+W06312	ex	EC3	engineering profile for agent continuity; append-only ledger is runtime state, no results reported																															
+W06132	ex	EC6	talk abstract only, no paper text																															

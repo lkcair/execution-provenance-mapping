@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C09243	ex	EC1	cultural understanding probing, no run record
+C09245	ex	EC1	persona evaluation of agents, no record
+C09246	ex	EC1	biomedical agents overview, no provenance
+C09248	ex	EC4	synthetic microservice trace generation
+C09249	ex	EC5	materials science LLM review
+C09250	ex	EC5	cheminformatics systematic review
+C09253	ex	EC4	logging statement code generation
+C09254	ex	EC4	nanoparticle review, other sense
+C09255	ex	EC1	legal society simulation framework
+C09256	ex	EC1	law-following agent design, no record
+C09257	ex	EC1	leader election simulation
+C09261	ex	EC4	MARL policy training
+C09263	ex	EC4	policy optimization for game agents
+C09264	ex	EC4	MARL cyber defence training
+C09265	ex	EC1	social simulation of agents
+C09266	ex	EC1	diagnostic retrieval agents, no record
+C09267	ex	EC3	training on reasoning traces
+C09268	ex	EC1	vulnerability report triage with ML
+C09269	ex	EC1	dataset usage watermark detection
+C09270	ex	EC3	resource exploitation attack on MCP
+C09271	ex	EC1	legal liability discussion for public-sector AI
+C09273	ex	EC4	satellite RL controller
+C09275	ex	EC1	EU AI Act policy lessons, no run record
+C09277	ex	EC1	agent autonomy levels, no record model
+C09278	ex	EC1	logistics prediction application
+C09279	ex	EC1	optimization modeling agents with Graph-RAG
+C09283	ex	EC1	OpenTelemetry for generic app security anomalies
+C09284	ex	EC3	synthetic modeling traces to train assistants
+C09285	ex	EC1	legal liability analysis for agents
+C09289	ex	EC1	RAG platform, no run record
+C09290	ex	EC4	MCTS planning algorithm
+C09292	ex	EC3	MCP tool-use benchmark score
+C09293	ex	EC1	LLM-in-the-loop Bayesian optimization
+C09298	ex	EC1	bias evaluation of LLM agents
+C09299	ex	EC1	agent market behavior experiment
+C09300	ex	EC1	web vulnerability reproduction agent evaluation
+C09303	ex	EC1	cadastre exploration agents
+C09306	ex	EC1	personalized education agents
+C09307	ex	EC1	negotiation agents simulation
+C09308	ex	EC1	ontology development for energy data
+C09309	ex	EC4	model lineage in functional sense, not runs
+C09311	ex	EC1	text to knowledge graph tool
+C09312	ex	EC1	text to knowledge graph tool
+C09313	ex	EC4	model interpretability tracing
+C09314	ex	EC1	multi-agent decision optimization, no record
+C09315	ex	EC1	output linguistic compliance experiment
+C09316	unsure		no abstract, reproducibility caching may record LLM calls
+C09318	ex	EC4	model collapse dynamics
+C09319	ex	EC1	authorship policy review for LLM use
+C09323	ex	EC1	robot plan execution, no record
+C09324	ex	EC1	causal inference agents, no record
+C09326	ex	EC5	survey of tool-learning agents
+C09327	ex	EC1	extraction workflow, no provenance contribution
+C09329	ex	EC1	abstract screening collaboration accuracy
+C09331	ex	EC1	diagnosis agents framework
+C09332	ex	EC1	data marketplace simulation
+C09333	ex	EC5	overview chapter on LLM MAS
+C09334	ex	EC5	literature review of math MAS
+C09336	ex	EC4	V2X network telemetry
+C09337	ex	EC1	multi-view clustering agent
+C09338	ex	EC1	traffic signal control agent
+C09339	ex	EC4	OS provenance graph APT detection
+C09340	unsure		autonomous auditors with blockchain, audit trail role unclear
+C09341	ex	EC4	educational knowledge tracing
+C09343	ex	EC1	sentiment analysis multi-agent
+C09344	ex	EC1	social influence in cooperative MAS
+C09345	ex	EC1	voice multi-agent architecture
+C09346	ex	EC5	knowledge graph construction survey
+C09347	ex	EC4	robot manipulator control
+C09348	ex	EC1	chemical process optimization agents
+C09349	ex	EC4	traffic modeling reinforcement learning
+C09350	ex	EC4	hardware information flow tracking
+C09351	ex	EC4	educational knowledge tracing
+C09352	ex	EC1	home energy coordination agents
+C09354	ex	EC1	tutoring multi-agent framework
+C09355	ex	EC1	crypto portfolio agents
+C09356	ex	EC4	threat intelligence graph construction
+C09357	ex	EC1	game-theoretic LLM model
+C09360	ex	EC1	LLM vulnerability detection
+C09361	ex	EC1	agentic architecture, no record contribution
+C09362	ex	EC1	learner interaction data reports, not system runs
+C09363	ex	EC1	layout generation with LLMs
+C09364	ex	EC4	human proxy for agent team training
+C09365	ex	EC1	conversation syntax adaptation study
+C09366	ex	EC1	art installation
+C09367	ex	EC1	paper reproduction benchmark scoring
+C09368	ex	EC1	AI governance policy discussion
+C09370	ex	EC1	language model technical report
+C09371	ex	EC1	video QA multi-agent reasoning
+C09373	ex	EC4	cooperative MARL optimization
+C09374	ex	EC4	drone ray tracing path planning
+C09375	ex	EC4	cell lineage tracing in biology
+C09378	ex	EC4	robot trajectory tracking control
+C09379	ex	EC1	legal commentary on EU AI Act
+C09380	ex	EC1	multimodal RAG agent architecture
+C09383	ex	EC4	medical dialogue RL
+C09387	ex	EC1	multi-agent coding, no record
+C09388	ex	EC1	optical network failure prediction
+C09389	ex	EC1	ML for DevOps optimization, no run record
+C09391	ex	EC1	medical ML survey-like, no run record
+C09395	ex	EC1	ML theory comparison
+C09396	ex	EC1	ML technique comparison for biomechanics
+C09397	ex	EC5	overview of cloud ML workflows
+C09399	ex	EC1	oil production ML application
+C09400	ex	EC3	prompt injection attack on debate systems
+C09401	ex	EC4	federated learning resource allocation
+C09404	ex	EC1	psychiatric interview agents
+C09405	ex	EC1	liver diagnosis agents
+C09406	ex	EC1	code review agents
+C09407	ex	EC1	foundation model for agents
+C09408	ex	EC4	medical imaging
+C09410	ex	EC1	AI agent technology analysis
+C09411	ex	EC1	medical imaging agent system, no record focus
+C09412	ex	EC1	agent builds models, no record contribution
+C09414	unsure		structured prompt execution for LLM pipelines, runtime records unclear
+C09417	ex	EC1	topic modeling agents
+C09418	ex	EC4	physics ontology manifesto
+C09419	ex	EC1	deep search agent framework
+C09420	ex	EC1	moral judgment experiment
+C09421	ex	EC1	finance disagreement agents
+C09422	ex	EC1	PCOS diagnosis agents
+C09423	ex	EC4	navigation memory maps for embodied agents
+C09425	ex	EC1	legal liability mapping under AI Act
+C09426	ex	EC4	edge server monitoring MARL
+C09427	ex	EC3	multilingual agent benchmark score
+C09428	ex	EC1	stock analysis agents
+C09429	ex	EC1	image self-correction agents
+C09430	ex	EC1	prompt optimization agents
+C09431	ex	EC4	RL self-play training
+C09435	ex	EC1	prompt engineering practice
+C09436	ex	EC1	digital object materiality essay
+C09437	ex	EC1	synthesis procedures from literature, not computational run
+C09438	ex	EC1	clinical dialogue safety evaluation
+C09439	ex	EC1	vulnerability detection agents
+C09440	unsure		MCP security layer, logging or audit role unclear
+C09443	ex	EC1	healthcare MCP architecture, no record
+C09444	ex	EC3	agent evaluation framework scoring
+C09445	ex	EC1	MCP server vulnerability detection
+C09446	ex	EC1	autonomy assessment from code, no run record
+C09447	ex	EC1	temporal knowledge stress test
+C09448	ex	EC4	quantum work measurement
+C09449	ex	EC4	mechanical engineering design
+C09452	ex	EC1	medical RAG agent framework
+C09453	ex	EC1	appointment scheduling agents
+C09455	ex	EC3	agent memory benchmark
+C09456	ex	EC3	agent memory architecture
+C09457	ex	EC5	survey of MAS memory
+C09458	ex	EC5	survey of agent memory
+C09460	ex	EC4	RL memory benchmark
+C09461	ex	EC3	memory poisoning attack
+C09462	ex	EC3	memory retrieval method
+C09463	ex	EC3	agent memory framework
+C09464	ex	EC4	meta RL algorithm
+C09466	ex	EC1	meta-prompt optimization
+C09467	ex	EC4	RL benchmark suite
+C09468	ex	EC4	metabolic biology
+C09471	ex	EC1	military targeting ontology, not a run record
+C09473	ex	EC4	toxicology review
+C09474	ex	EC1	ontology reflections for security tool
+C09475	ex	EC4	materials alloying
+C09476	unsure		observability framework for enterprise LLM apps, agent scope unclear
+C09478	ex	EC4	OS provenance graph intrusion detection
+C09479	in		runtime governance telemetry for agentic AI
+C09480	ex	EC4	microbial biology review
+C09481	ex	EC4	biomedical study
+C09483	ex	EC1	vendor stack overview
+C09484	ex	EC4	public health study
+C09485	ex	EC4	nanoparticle chemistry
+C09489	unsure		telemetry and prompt traces in IDE, record role secondary
+C09490	ex	EC1	no abstract, title not about records
+C09491	ex	EC1	e-commerce support agent
+C09492	ex	EC1	marketing explainable GenAI, no record
+C09496	ex	EC1	hallucination mitigation framework
+C09497	unsure		blame assignment in multi-agent systems, no abstract
+C09498	ex	EC4	ophthalmology review
+C09499	ex	EC5	crowd navigation survey
+C09500	ex	EC3	agent ML engineering environment
+C09501	ex	EC1	R package for ML workflows, no record contribution
+C09503	ex	EC1	knowledge graph reasoning agent
+C09506	ex	EC1	GUI agent model
+C09507	ex	EC3	mobile agent benchmark
+C09508	ex	EC4	federated learning optimization
+C09509	ex	EC4	federated learning optimization
+C09510	ex	EC4	MARL task offloading
+C09511	ex	EC3	LLM consuming observability data
+C09512	ex	EC4	Islamic education model
+C09513	ex	EC4	AI safety objective function
+C09515	ex	EC1	planning prompting method
+C09516	ex	EC4	attacker modeling from OS audit logs
+C09517	ex	EC1	emotion modeling in MLLMs
+C09518	ex	EC1	network formation simulation
+C09519	ex	EC4	OS audit log provenance graph generation
+C09521	ex	EC3	CoT monitorability evaluation metric
+C09522	ex	EC1	psychiatric diagnosis agents
+C09523	ex	EC1	simulation automation agents
+C09525	ex	EC1	tool agent stability experiments
+C09527	ex	EC1	ideation knowledge graph
+C09528	ex	EC4	financial audit quality sense
+C09529	ex	EC1	opinion simulation
+C09530	ex	EC1	document-grounded conversational system
+C09531	ex	EC1	metadata curation agents
+C09532	unsure		compliant fraud surveillance agents, audit trail role unclear
+C09533	ex	EC1	crypto trend prediction agents
+C09534	ex	EC4	vehicular edge MARL
+C09535	ex	EC1	LLM judge debate method
+C09536	ex	EC4	quality assurance root cause, not run record
+C09539	ex	EC1	text-to-Cypher GraphRAG
+C09540	ex	EC4	MARL policy optimization
+C09542	ex	EC1	perspective on multi-agent LLM collaboration
+C09547	ex	EC4	MARL task offloading
+C09549	ex	EC4	decentralized MARL algorithm
+C09550	ex	EC4	UAV flocking control
+C09551	ex	EC4	Wi-Fi channel access MARL
+C09553	ex	EC1	security trade-off simulation, no record
+C09556	ex	EC1	MAS control theory, no record
+C09557	ex	EC5	systematic review of clinical MAS
+C09558	ex	EC1	tax fraud MAS architecture
+C09560	ex	EC1	misinformation agents framework
+C09561	ex	EC1	procurement agents framework
+C09565	ex	EC1	hallucination mitigation tutorial
+C09567	ex	EC4	model collapse training study
+C09570	ex	EC4	UAV search RL
+C09571	ex	EC4	vehicle coverage MARL
+C09572	ex	EC1	image domain shift agent
+C09573	ex	EC1	eye-tracking analysis
+C09575	ex	EC1	trust mechanism for cooperation, no record
+C09576	ex	EC1	watermarking multi-agent system
+C09579	ex	EC4	cardiology study
+C09580	ex	EC5	narrative review of digital classics
+C09581	ex	EC4	finetuning activation diffing
+C09582	ex	EC4	genome biology
+C09585	ex	EC1	agricultural data mining
+C09586	ex	EC1	toxicology AI overview
+C09587	ex	EC6	onboarding presentation
+C09588	ex	EC5	taxonomy and literature survey
+C09589	ex	EC4	6G network telemetry
+C09590	ex	EC4	lexical semantic change simulation
+C09591	ex	EC1	workflow automation for traffic datasets
+C09592	ex	EC1	personal ontology for ethical AI
+C09593	ex	EC3	network leakage attack on agents
+C09594	ex	EC4	MARL value learning
+C09595	ex	EC4	neural cellular automata biology
+C09598	ex	EC4	neuroscience review
+C09599	ex	EC1	cultural heritage static provenance of collections
+C09600	ex	EC4	educational knowledge tracing
+C09601	ex	EC4	financial auditing sense
+C09606	ex	EC1	agentic workflow builder, no record in title
+C09607	ex	EC4	evolutionary game theory
+C09610	ex	EC4	actinide chemistry
+C09611	ex	EC4	microbiology study
+C09613	ex	EC1	normative active inference model
+C09614	ex	EC4	educational knowledge tracing
+C09615	ex	EC6	no content, title NOTES
+C09616	ex	EC5	systematic review of AI in energy
+C09617	ex	EC4	fog RAN reinforcement learning
+C09618	ex	EC4	UAV obstacle avoidance RL
+C09619	ex	EC1	agent design empirical study on benchmarks
+C09620	ex	EC4	biocontrol relation classification
+C09621	ex	EC1	programming model
+C09622	ex	EC4	explainable RL human metrics
+C09625	unsure		no abstract, observability instrumentation title
+C09626	ex	EC1	meeting inclusion agents design
+C09627	ex	EC4	MARL training scheme
+C09628	ex	EC4	OS audit log APT reconstruction
+C09629	ex	EC4	ontology matching
+C09630	ex	EC1	output tracing to training data
+C09633	ex	EC4	philosophy of behavior
+C09634	ex	EC1	text origin attribution
+C09635	in		Merkle-committed agent transitions and reasoning
+C09636	ex	EC4	mobile network coverage geometry
+C09637	ex	EC4	RL discount factor
+C09638	ex	EC4	mechanistic interpretability replication
+C09639	ex	EC1	agentic plan generation application
+C09640	unsure		auditable genomic curation framework, audit trail unclear
+C09641	ex	EC4	online allocation fairness
+C09642	ex	EC1	course recommendation agents
+C09644	ex	EC4	serverless edge scheduling
+C09648	ex	EC1	ontology philosophy of LLM design
+C09650	ex	EC1	cyberbullying detection ontology
+C09651	ex	EC5	ontology state of the art overview
+C09652	ex	EC4	ontology disambiguation
+C09653	ex	EC4	economics ontology generation
+C09656	ex	EC1	construction data ontology
+C09657	ex	EC5	survey of building energy ontologies
+C09658	ex	EC1	ontology LLM systems engineering
+C09662	ex	EC4	6G digital twin
+C09663	ex	EC1	ontology reasoning layer, no run record
+C09664	ex	EC1	conceptual OS essay
+C09666	ex	EC1	multimodal reasoning prompting
+C09667	ex	EC1	agent definition language, no run record
+C09668	ex	EC1	fuel break open data repository
+C09669	ex	EC4	RL ad hoc teamwork
+C09670	ex	EC1	video reasoning model
+C09672	ex	EC1	agriculture LLM system
+C09673	ex	EC1	CFD agents automation
+C09675	ex	EC1	research agent system
+C09677	ex	EC1	no abstract, microservice telemetry demo
+C09678	ex	EC3	shopping behavior dataset for simulation
+C09680	ex	EC1	regulatory sandbox policy
+C09683	ex	EC1	query rewriting agents
+C09685	ex	EC1	CRISP-DM preprocessing comparison, no record
+C09689	ex	EC4	cell biology
+C09690	ex	EC4	fleet maintenance
+C09691	ex	EC1	ML workflow optimization, no record in title
+C09692	ex	EC4	multi-agent path finding
+C09693	ex	EC1	payment workflow automation
+C09695	ex	EC1	parallel agent latency method
+C09696	ex	EC3	game agent benchmark
+C09697	ex	EC4	O-RAN reinforcement learning
+C09699	ex	EC1	loyalty program architecture
+C09700	ex	EC1	SDLC automation agents
+C09705	ex	EC4	oncology review
+C09707	ex	EC5	survey of OS agents
+C09708	ex	EC4	quantum networks
+C09709	unsure		no abstract, OpenTelemetry API for R code
+C09710	unsure		no abstract, OpenTelemetry SDK for R code
+C09712	ex	EC1	project management tools overview
+C09713	ex	EC3	video benchmark
+C09715	ex	EC4	clinical antibiotic audit
+C09717	ex	EC4	MARL communication
+C09718	ex	EC3	jailbreak safety evaluation
+C09719	ex	EC1	paper to agent conversion
+C09720	ex	EC1	paper to code agents
+C09721	ex	EC3	agent benchmark
+C09722	unsure		reasoning provenance layer for conversational AI, vague
+C09723	unsure		paradata documenting data workflows, computational scope unclear
+C09724	ex	EC1	agentic organizations vision
+C09726	ex	EC4	neuroscience study
+C09730	ex	EC4	cyber attribution tactics
+C09731	ex	EC4	distributed optimization theory
+C09732	ex	EC3	patching benchmark
+C09735	ex	EC4	forestry pathogen provenances
+C09736	ex	EC1	EU AI Act overview for healthcare
+C09738	ex	EC6	peer review report
+C09739	ex	EC4	pharmacology study
+C09740	ex	EC3	RL for reasoning traces
+C09741	ex	EC1	privacy governance framework, no record
+C09742	ex	EC1	audit working paper design, not run record
+C09743	ex	EC4	accounting information system
+C09744	ex	EC1	literature extraction pipeline, no record
+C09746	ex	EC1	OpenTelemetry overhead on generic distributed systems
+C09747	ex	EC4	medical imaging model
+C09748	ex	EC1	legal QA with LLMs
+C09750	ex	EC4	moral legal ontology
+C09753	ex	EC1	e-learning agent framework
+C09754	ex	EC4	perspective taking training
+C09755	ex	EC4	MARL interpretability
+C09756	ex	EC4	petrography
+C09757	ex	EC4	geology
+C09758	ex	EC4	medicinal chemistry review
+C09759	ex	EC1	omics discovery agents
+C09760	ex	EC1	management theory for AI agents
+C09761	ex	EC4	photodynamic chemistry
+C09762	ex	EC4	plant genomics
+C09763	ex	EC4	timber provenance trial
+C09764	ex	EC1	visual reasoning task
+C09765	ex	EC4	image classifier pretraining
+C09766	ex	EC4	safe RL
+C09770	ex	EC4	risk-aware MDP theory
+C09771	ex	EC1	AI Act requirements, no record focus
+C09772	ex	EC1	platform moderation policy
+C09773	ex	EC4	drug delivery study
+C09775	ex	EC4	world model learning
+C09778	unsure		policy cards with evidentiary requirements, record role unclear
+C09783	ex	EC1	no abstract, title not about records
+C09786	ex	EC1	AI ethics teaching
+C09788	ex	EC4	network telemetry poster
+C09789	ex	EC1	generative AI practice guide
+C09790	ex	EC4	quantum language models
+C09791	ex	EC1	ML in ab initio workflows, no record
+C09793	ex	EC4	driving scene knowledge graph
+C09794	ex	EC1	API defect prediction
+C09795	ex	EC6	preface
+C09798	ex	EC1	social media simulation
+C09799	ex	EC5	systematic review LLM in BI
+C09800	ex	EC1	federated privacy framework
+C09801	ex	EC1	federated MAS privacy concept
+C09802	ex	EC1	privacy framework for agents, no abstract
+C09805	ex	EC4	O-RAN orchestration
+C09806	ex	EC4	storage placement RL
+C09807	ex	EC1	intent modeling for dialogue agents
+C09808	ex	EC4	strategy logic theory
+C09809	ex	EC4	procedural city generation
+C09810	ex	EC3	guideline execution training
+C09811	ex	EC4	aircraft process mapping
+C09813	ex	EC1	developer interview study of agent use
+C09815	ex	EC3	program trace search optimization
+C09817	ex	EC4	mental health review
+C09820	ex	EC1	prompt optimization for populations
+C09823	unsure		no abstract, LLM supervision of RPA workflow runs
+C09825	ex	EC3	RL tool-call hacking mitigation
+C09826	ex	EC3	propensity safety benchmark
+C09827	ex	EC1	exploration agent framework
+C09829	ex	EC4	pharmacology study
+C09831	ex	EC1	reporting guideline protocol for AI use
+C09834	ex	EC1	database schema provenance, no executed system
+C09835	ex	EC4	OS provenance graph APT detection
+C09837	unsure		ethical firewall with immutable decision certification, audit role unclear
+C09838	ex	EC4	MARL algorithm theory
+C09840	ex	EC1	synthetic graph generation

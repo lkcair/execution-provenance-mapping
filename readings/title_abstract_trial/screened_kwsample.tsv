@@ -1,0 +1,201 @@
+id	decision	criterion	reason
+C11863	ex	EC5	Survey, review, or overview
+W13098	ex	EC1	No recorded execution of an in-scope system as object of study
+C06324	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W09499	ex	EC1	No recorded execution of an in-scope system as object of study
+W02115	ex	EC1	No recorded execution of an in-scope system as object of study
+W14518	ex	EC1	No recorded execution of an in-scope system as object of study
+C16229	ex	EC1	No recorded execution of an in-scope system as object of study
+C13094	ex	EC1	MCP deployment design patterns, no execution record contribution
+C06552	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W08834	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C13558	ex	EC1	No recorded execution of an in-scope system as object of study
+C08562	ex	EC1	No recorded execution of an in-scope system as object of study
+C13612	ex	EC1	Title only: LLM RCA over microservice telemetry, microservices not an in-scope system
+W06139	ex	EC1	No recorded execution of an in-scope system as object of study
+W07403	ex	EC1	No recorded execution of an in-scope system as object of study
+C18089	ex	EC3	Traces or agent histories used only as input or evaluation, no record contribution
+W06307	ex	EC1	No recorded execution of an in-scope system as object of study
+C05080	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C15026	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W10867	ex	EC5	Survey, review, or overview
+W00978	ex	EC1	No recorded execution of an in-scope system as object of study
+C17991	ex	EC1	No recorded execution of an in-scope system as object of study
+C08310	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C06344	ex	EC1	No recorded execution of an in-scope system as object of study
+W09364	ex	EC1	No recorded execution of an in-scope system as object of study
+W16722	ex	EC1	No recorded execution of an in-scope system as object of study
+W03361	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W07058	ex	EC1	No recorded execution of an in-scope system as object of study
+C07496	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C05568	ex	EC6	No abstract or non-study front/back matter, keynote, or empty record
+C05878	ex	EC1	No recorded execution of an in-scope system as object of study
+C07523	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C10213	ex	EC3	Traces or agent histories used only as input or evaluation, no record contribution
+C02435	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C02651	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C12294	unsure		Incident report on a deployed multi-agent system; unclear whether run logs are analysed as a record
+W02655	ex	EC6	No abstract or non-study front/back matter, keynote, or empty record
+C01907	ex	EC1	No recorded execution of an in-scope system as object of study
+C02989	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C06757	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C17106	ex	EC3	Traces or agent histories used only as input or evaluation, no record contribution
+W13605	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C09096	ex	EC6	No abstract or non-study front/back matter, keynote, or empty record
+W02359	unsure		Provenance and traceability of data flows in medical data integration centers; interview study, pipeline record contribution unclear
+C06602	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C03225	ex	EC1	No recorded execution of an in-scope system as object of study
+C08016	ex	EC1	No recorded execution of an in-scope system as object of study
+W07459	ex	EC1	No recorded execution of an in-scope system as object of study
+W01987	ex	EC1	No recorded execution of an in-scope system as object of study
+W00276	ex	EC1	No recorded execution of an in-scope system as object of study
+C03067	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W11823	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C04782	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C01166	ex	EC1	No recorded execution of an in-scope system as object of study
+C02998	ex	EC1	No recorded execution of an in-scope system as object of study
+C10540	ex	EC1	No recorded execution of an in-scope system as object of study
+C15131	unsure		Runtime state and execution evidence for GIS agent workflows; unclear if the record is a contribution
+C05269	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C08115	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W03327	ex	EC1	No recorded execution of an in-scope system as object of study
+C12162	ex	EC1	No recorded execution of an in-scope system as object of study
+C04929	ex	EC1	No recorded execution of an in-scope system as object of study
+C02619	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C07964	ex	EC5	Survey, review, or overview
+C01835	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W10606	ex	EC1	No recorded execution of an in-scope system as object of study
+C11043	ex	EC1	No recorded execution of an in-scope system as object of study
+W10863	ex	EC1	No recorded execution of an in-scope system as object of study
+C00830	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W11985	ex	EC1	No recorded execution of an in-scope system as object of study
+C12802	ex	EC3	Traces or agent histories used only as input or evaluation, no record contribution
+C01078	ex	EC1	No recorded execution of an in-scope system as object of study
+W01101	ex	EC1	No recorded execution of an in-scope system as object of study
+C07184	ex	EC6	No abstract or non-study front/back matter, keynote, or empty record
+C09488	unsure		Root Cause of Failure taxonomy over multi-agent chatbot interactions; may be evaluation only
+W12500	ex	EC1	No recorded execution of an in-scope system as object of study
+W01622	ex	EC1	No recorded execution of an in-scope system as object of study
+C16939	ex	EC1	No recorded execution of an in-scope system as object of study
+C06197	ex	EC1	No recorded execution of an in-scope system as object of study
+W01871	ex	EC1	No recorded execution of an in-scope system as object of study
+C07022	ex	EC1	No recorded execution of an in-scope system as object of study
+W00619	ex	EC1	No recorded execution of an in-scope system as object of study
+C00662	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C10761	ex	EC6	No abstract or non-study front/back matter, keynote, or empty record
+C00247	ex	EC6	No abstract or non-study front/back matter, keynote, or empty record
+C11155	ex	EC1	No recorded execution of an in-scope system as object of study
+C13274	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C18684	ex	EC1	No recorded execution of an in-scope system as object of study
+C06769	ex	EC3	Traces or agent histories used only as input or evaluation, no record contribution
+W05797	ex	EC1	No recorded execution of an in-scope system as object of study
+W12815	ex	EC1	No recorded execution of an in-scope system as object of study
+C14969	ex	EC1	No recorded execution of an in-scope system as object of study
+C02152	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C01588	ex	EC1	No recorded execution of an in-scope system as object of study
+C00476	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W01670	ex	EC1	No recorded execution of an in-scope system as object of study
+W15829	ex	EC1	No recorded execution of an in-scope system as object of study
+C02054	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C05065	ex	EC1	No recorded execution of an in-scope system as object of study
+C03117	ex	EC1	No recorded execution of an in-scope system as object of study
+C18730	ex	EC1	No recorded execution of an in-scope system as object of study
+C02325	unsure		Title only: performance analysis of ML workflows (run telemetry)
+W14619	ex	EC1	No recorded execution of an in-scope system as object of study
+C00779	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C08871	ex	EC1	No recorded execution of an in-scope system as object of study
+W05266	in		Blockchain registry of verifiable lifecycle provenance records (dataset preparation, delivery, derivative model creation) for ML data streams
+W10417	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C05619	ex	EC1	No recorded execution of an in-scope system as object of study
+W09495	ex	EC1	No recorded execution of an in-scope system as object of study
+C18312	ex	EC1	No recorded execution of an in-scope system as object of study
+C01298	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W14866	unsure		Archived audit record of one pipeline run (2 iterations, candidates); unclear contribution
+W02046	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W08681	ex	EC1	No recorded execution of an in-scope system as object of study
+C08751	ex	EC1	No recorded execution of an in-scope system as object of study
+C06607	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C08519	ex	EC1	No recorded execution of an in-scope system as object of study
+C13725	ex	EC3	Traces or agent histories used only as input or evaluation, no record contribution
+C18002	ex	EC1	No recorded execution of an in-scope system as object of study
+C02626	ex	EC1	No recorded execution of an in-scope system as object of study
+W00859	ex	EC1	No recorded execution of an in-scope system as object of study
+C02942	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C01250	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C03639	ex	EC1	No recorded execution of an in-scope system as object of study
+W08297	unsure		Reproducible ML workbench; unclear whether runs are recorded
+C18023	ex	EC1	No recorded execution of an in-scope system as object of study
+W16371	ex	EC1	No recorded execution of an in-scope system as object of study
+W15416	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C08270	ex	EC1	No recorded execution of an in-scope system as object of study
+C09204	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W12195	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C13255	ex	EC3	Traces or agent histories used only as input or evaluation, no record contribution
+C03652	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C02880	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C16668	ex	EC1	No recorded execution of an in-scope system as object of study
+W11002	unsure		Reproducible containerized workflow builder with notebooks; unclear whether runs are recorded
+W16752	ex	EC1	No recorded execution of an in-scope system as object of study
+C06980	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C19421	ex	EC1	No recorded execution of an in-scope system as object of study
+W10461	ex	EC1	No recorded execution of an in-scope system as object of study
+C04358	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C07860	ex	EC5	Survey, review, or overview
+C06827	ex	EC6	No abstract or non-study front/back matter, keynote, or empty record
+W16468	ex	EC1	No recorded execution of an in-scope system as object of study
+W11457	ex	EC1	No recorded execution of an in-scope system as object of study
+C02676	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W06253	ex	EC1	No recorded execution of an in-scope system as object of study
+W03577	ex	EC1	No recorded execution of an in-scope system as object of study
+W09862	ex	EC1	No recorded execution of an in-scope system as object of study
+C08713	ex	EC6	No abstract or non-study front/back matter, keynote, or empty record
+C06720	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W00189	ex	EC1	No recorded execution of an in-scope system as object of study
+C02178	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C06825	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C16655	ex	EC3	Traces or agent histories used only as input or evaluation, no record contribution
+W03609	ex	EC6	No abstract or non-study front/back matter, keynote, or empty record
+C00846	ex	EC1	No recorded execution of an in-scope system as object of study
+C08775	ex	EC5	Survey, review, or overview
+C01340	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+W06458	ex	EC1	No recorded execution of an in-scope system as object of study
+C15797	ex	EC1	No recorded execution of an in-scope system as object of study
+C02762	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C15125	ex	EC1	No recorded execution of an in-scope system as object of study
+C12895	ex	EC1	No recorded execution of an in-scope system as object of study
+W02810	ex	EC1	No recorded execution of an in-scope system as object of study
+W10591	ex	EC1	No recorded execution of an in-scope system as object of study
+C19437	ex	EC3	Traces or agent histories used only as input or evaluation, no record contribution
+C19253	ex	EC3	Traces or agent histories used only as input or evaluation, no record contribution
+W13830	ex	EC1	No recorded execution of an in-scope system as object of study
+C04784	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C09665	ex	EC1	No recorded execution of an in-scope system as object of study
+W05427	ex	EC1	No recorded execution of an in-scope system as object of study
+C03383	ex	EC5	Survey, review, or overview
+C08746	ex	EC1	No recorded execution of an in-scope system as object of study
+W07881	ex	EC1	No recorded execution of an in-scope system as object of study
+W02193	ex	EC6	No abstract or non-study front/back matter, keynote, or empty record
+C08272	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C09566	ex	EC1	No recorded execution of an in-scope system as object of study
+C01214	ex	EC1	No recorded execution of an in-scope system as object of study
+C02082	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C12670	ex	EC1	No recorded execution of an in-scope system as object of study
+W05494	ex	EC5	Survey, review, or overview
+C04562	ex	EC1	No recorded execution of an in-scope system as object of study
+W05309	ex	EC1	No recorded execution of an in-scope system as object of study
+W15189	ex	EC1	No recorded execution of an in-scope system as object of study
+C11000	ex	EC1	No recorded execution of an in-scope system as object of study
+C14652	ex	EC1	No recorded execution of an in-scope system as object of study
+C12514	ex	EC5	Survey, review, or overview
+C09051	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C02877	ex	EC4	Agent/trace/provenance in another sense, or off-topic domain
+C17040	ex	EC1	No recorded execution of an in-scope system as object of study
+W04278	ex	EC1	No recorded execution of an in-scope system as object of study
+W01436	ex	EC1	No recorded execution of an in-scope system as object of study
+W02780	ex	EC1	No recorded execution of an in-scope system as object of study
+C03956	ex	EC1	No recorded execution of an in-scope system as object of study
+C17468	ex	EC1	No recorded execution of an in-scope system as object of study
+W11706	ex	EC1	No recorded execution of an in-scope system as object of study
+W03682	ex	EC1	No recorded execution of an in-scope system as object of study
+C12684	ex	EC1	No recorded execution of an in-scope system as object of study
+W07999	ex	EC5	Survey, review, or overview

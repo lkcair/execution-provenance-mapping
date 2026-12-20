@@ -1,0 +1,253 @@
+id	decision	criterion	reason
+W16363	ex	EC6	software release and manuals of a causal solver; no study of execution records
+W16365	unsure		audit protocol for repeated LLM-call experiments with logged records and provenance module; unclear if run record is a contribution
+W16367	ex	EC1	philosophy essay on classifier policy; no executed system record
+W16368	unsure		solver verification catalog with hash-chained provenance ledger for a simulation campaign; unclear if runs are recorded
+W16373	ex	EC1	generic constitutional runtime architecture with event history; not an agent, workflow, or ML system
+W16374	ex	EC1	provenance of personal context sources and claims; no recorded run of an in-scope system
+W16376	ex	EC1	abstract identity theory of execution; no recorded run of an in-scope system
+W16377	ex	EC1	abstract operator theory of identity continuity; no recorded run
+W16378	ex	EC1	abstract continuity system architecture; no recorded run of an in-scope system
+W16379	ex	EC1	conceptual continuity-native cloud model; no execution record contribution
+W16380	ex	EC1	verification receipts for software artifacts; artifact attestation, no agent/workflow/ML run record
+W16381	ex	EC1	astronomical dataset migration with lineage of data files; data provenance only
+W16382	ex	EC6	reproducibility artifact deposit for a quantum study; not a study
+W16384	ex	EC1	legal doctrine for AI evidence admissibility; no record model of an executed system
+W16386	ex	EC1	audit of student AI interaction logs in assessments; no computational system run recorded
+W16388	ex	EC1	cosmology synthesis manuscript; no execution record contribution
+W16390	ex	EC1	abstract identity ontology; no recorded run of an in-scope system
+W16391	ex	EC1	astrophysics validation cycle; not about execution records
+W16392	ex	EC2	static signed manifest schema for paper agents; no recorded run
+W16395	ex	EC1	framework for mapping field theories across corpora; no execution record
+W16397	ex	EC6	reproducibility package of a manuscript; not a study
+W16398	ex	EC1	identity decomposition ontology; no recorded run of an in-scope system
+W16401	ex	EC1	theory of execution identity and collapse; no execution record contribution
+W16402	ex	EC1	model theft forensics by output geometry; model identity, no run record
+W16404	ex	EC4	biology perspective; trace in chemical sense
+W16405	ex	EC1	project notice for a field compute atlas; no execution record of an in-scope system
+W16407	in		agentic AI governance; proposes evidence-schema refinements linking receipts across multi-agent executions and attested reversibility provenance
+W16408	ex	EC1	archive governance tiers for platforms; no recorded run
+W16409	unsure		LLM-generated pipelines executed with an 8-layer execution hash for provenance and fault localization; record may be a side contribution
+W16412	ex	EC1	persona minting procedure; no executed system record
+W16413	ex	EC1	vision on attestation trust aging for verifiable inference; no run record model
+W16414	ex	EC1	custody of hypothesis candidates and their evidence state; no run record of an in-scope system
+W16416	ex	EC1	benchmark of epistemic-role disclosure to decision makers; no execution record
+W16417	ex	EC5	historical survey of runtime governance terminology
+W16420	ex	EC1	conceptual governance overlay for AI-mediated resolution; no recorded run
+W16425	ex	EC1	generic integrity enforcement layer; not an agent, workflow, or ML run record
+W16431	ex	EC4	archaeology of casks; provenance of physical goods
+W16433	ex	EC6	simulator and analysis artefact deposit for an HPC study; not a study
+W16434	ex	EC1	mathematical living-code framework; no execution record of an in-scope system
+W16436	ex	EC4	provenance of an archaeological artifact
+W16437	unsure		book with auditable reasoning traces and tamper-evident decision records for algorithmic decision systems; unclear if runs are recorded and evaluated
+W16439	ex	EC1	engineering evidence selection in steel-pipe manufacturing; no computational run
+W16441	unsure		EOSC execution platform with provenance tracking among other services; record may be a side contribution
+W16442	ex	EC3	external memory and governance substrate for LLM cognition; no contribution about the run record
+W16444	ex	EC1	speculative engine specification; no execution record of an in-scope system
+W16447	ex	EC1	marketing note on generative engine optimization; no executed system
+W16450	ex	EC1	mathematical framework with sealed receipts; no agent, workflow, or ML run record
+W16451	ex	EC1	position on one-person labs as evaluation unit; no record model
+W16460	ex	EC1	authority of proof checkers; no agent, workflow, or ML run record
+W16462	ex	EC1	quantization benchmark of LLM agent behaviors; the object is model quality, not the execution record
+W16464	ex	EC4	quantum hardware benchmark; provenance means oracle-construction class
+W16465	ex	EC4	quantum benchmark specification; provenance means oracle-construction class
+W16466	ex	EC4	quantum hardware benchmark results; provenance means oracle-construction class
+W16467	ex	EC4	quantum search benchmark; provenance means oracle-construction class
+W16469	ex	EC1	essay on RDF versus LPG graph formats; no executed system record
+W16470	unsure		theory of receipts reconstructing the route of LLM system executions incl. tool calls, with route audits; unclear if a concrete record of real runs
+W16473	ex	EC1	numerology ledger and reproducibility package; no in-scope executed system
+W16474	unsure		proposed deterministic biomarker pipeline architecture with cryptographic provenance sealing; not implemented, record role unclear
+W16475	ex	EC1	speculative research-card ledger system; no execution record
+W16476	ex	EC1	brand proof marketing framework; no executed system
+W16477	ex	EC1	mathematical formalism for transformer architecture; no run record
+W16480	ex	EC1	esoteric archive document; no executed system record
+W16482	ex	EC1	speculative physics book series; no executed system record
+W16483	ex	EC1	speculative physics book annexes; no executed system record
+W16484	ex	EC1	astronomical engineering plan; no executed system record
+W16486	ex	EC6	replication package of an LLM pipeline substitutability audit; artifact deposit, not a study
+W16487	ex	EC1	mathematics research atlas; no execution record
+W16488	ex	EC1	methodological discovery protocol; no executed system
+W16489	ex	EC1	essay on Tesla legacy; no executed system
+W16491	ex	EC1	speculative essay on SHA-256 inversion; no executed system record
+W16492	ex	EC1	abstract identity geometry; no recorded run of an in-scope system
+W16493	unsure		joint state model of agent participation with lineage and fault localization on synthetic episodes; unclear if it records agent runs
+W16498	ex	EC1	speculative physics book annexes; no executed system record
+W16501	ex	EC1	zero-knowledge web server protocol; no agent, workflow, or ML run record
+W16502	ex	EC1	neural network behavioral fingerprinting for model identity; no run record
+W16504	ex	EC1	EEG analysis draft; no executed computational system record
+W16506	ex	EC1	speculative essay on SHA-256 reversibility; no in-scope run record
+W16507	ex	EC6	dataset and decision record deposit of a simulation experiment; not a study
+W16508	ex	EC6	software and reproducibility package deposit; not a study
+W16509	ex	EC6	dataset and decision record deposit; not a study
+W16510	ex	EC6	software and reproducibility package deposit; not a study
+W16511	ex	EC6	dataset and decision record deposit; not a study
+W16512	ex	EC6	software and reproducibility package deposit; not a study
+W16513	ex	EC6	dataset and decision record deposit; not a study
+W16514	ex	EC6	software and reproducibility package deposit; not a study
+W16515	ex	EC1	conceptual semantic computing infrastructure; no run record of an in-scope system
+W16516	ex	EC6	frozen executable artifact deposit for an LLM pilot; not a study
+W16517	ex	EC6	data and code reproducibility package; not a study
+W16518	ex	EC6	replication archive for a numismatics study; not a study
+W16522	ex	EC6	source code and synthetic results deposit for tomography; not a study
+W16525	ex	EC6	analysis code release for a survey study; not a study
+W16526	ex	EC6	reproducibility release of an engineering simulation; not a study
+W16528	ex	EC1	conceptual LLM OS for epistemic correction with source provenance; no run record contribution
+W16529	unsure		representation layer for agent architectures with a memory record contract for replay and audit of memory writes; unclear if it records runs
+W16530	ex	EC1	security advisory format for MCP tools; supply-chain style metadata, no run record
+W16532	ex	EC6	cosmology reproducibility archive; not a study
+W16534	unsure		safety-by-design evidence architecture with attestation and provenance producing assurance bundles for agentic deployments; unclear if runs are recorded
+W16535	unsure		policy provenance records linking AI agent judgments to rule decisions, execution, and outcomes; conceptual, record role unclear
+W16536	unsure		emotion model framework orchestrating components with ontological provenance traces of each run; code deposit, record may be a side feature
+W16537	ex	EC1	viewpoint on causal building performance modelling; no execution record
+W16538	ex	EC1	dissertation on LLM factuality and claim-to-source attribution; output attribution, no run record
+W16540	unsure		hash-chained decision-provenance capsules for AI governance and autonomous cyber response; synthesis report, record model unclear
+W16541	ex	EC6	ADS-B recordings and reproducibility package; dataset deposit, not a study
+W16542	ex	EC6	genomic prediction reproducibility package; not a study
+W16543	ex	EC1	AI-generated psychology reliability proposal; no executed system record
+W16544	unsure		chapter on traceability and auditing of AI model lifecycles and decision provenance in smart cities; unclear if runs are recorded
+W16547	unsure		authority provenance procedure to reconstruct whether AI agent actions stayed within authorization, applied to incident records; conceptual, record contribution unclear
+W16549	ex	EC1	physics simulation framework; per-run provenance stamps are incidental, no record contribution
+W16551	ex	EC6	model weights and dataset metadata deposit; not a study
+W16555	unsure		multi-agent LLM runtime where every committed conclusion carries a provenance chain with proofs; unclear if the record is of runs or of sources
+W16556	ex	EC1	recursive self-improvement framework with belief provenance; no run record
+W16557	ex	EC1	digital twin reference implementation with identity-graph provenance; no run record
+W16558	ex	EC6	materials research project deposit; not a study
+W16559	unsure		transformer laboratory with trace checkpoints and execution receipts for failure localization; record may be a side contribution
+W16560	ex	EC1	conceptual GenAI logistics policy roadmap; no executed system record
+W16562	in		records provenance dependencies of agent writes to shared state as a graph and computes blast radius for containment
+W16563	ex	EC5	survey of transparency in agentic AI
+W16565	ex	EC1	audit protocol of neurosurgery literature reporting; no computational run record
+W16567	ex	EC6	project preservation bundle deposit; not a study
+W16568	ex	EC6	software description stub; not a study
+W16570	unsure		captures and verifies signed retrieval evidence across agent applications with lineage and audits; may be retrieval-context provenance only
+W16571	ex	EC1	local trust enforcement security framework; no agent, workflow, or ML run record
+W16573	ex	EC1	OS-level sealing engine; no agent, workflow, or ML run record
+W16574	ex	EC4	causal estimation dynamics for control; provenance in another sense
+W16575	ex	EC6	reproducibility software deposit for a container attestation audit; not a study
+W16577	ex	EC6	software and materials deposit for an audit protocol of study specifications; not a study
+W16578	unsure		runtime governance framework for agentic AI with Merkle-anchored provenance and LangGraph/MCP adapters; record may be a side contribution
+W16579	ex	EC6	hypothesis-forming monograph on autonomous biolabs; no implementation or results
+W16582	ex	EC1	mathematical theory of quantum views; no in-scope run record
+W16584	ex	EC6	code and processed data deposit for a statistics article; not a study
+W16586	ex	EC1	conceptual working paper on LLM process regulation; no run record
+W16592	ex	EC1	forecasting registration with data audit; data provenance only
+W16596	ex	EC4	release of an OS provenance-graph intrusion detection toolkit
+W16597	ex	EC1	recoverability constitution annexes; no executed system record
+W16598	ex	EC1	control theory working paper; no execution record
+W16600	ex	EC1	domain-neutral continuity specification; no in-scope run record
+W16602	ex	EC1	quantum computing program proposal; no execution record
+W16603	ex	EC1	annotated UML requirements dataset; no executed system record
+W16607	ex	EC1	speculative essay on SHA-256 reversibility; no in-scope run record
+W16608	ex	EC6	protocol freeze deposit for chemistry calculations; not a study
+W16609	ex	EC1	generic constitutional computation framework with receipts; not an agent, workflow, or ML system
+W16610	unsure		dataset of proof-action traces with a unified schema for auditing high-risk AI action systems; unclear if traces come from real runs
+W16611	ex	EC1	conceptual AWS ecosystem substrate analysis; no run record
+W16612	ex	EC1	conceptual Google ecosystem substrate analysis; no run record
+W16613	ex	EC1	conceptual Meta ecosystem substrate analysis; no run record
+W16614	ex	EC1	conceptual hyperscaler series overview; no run record
+W16615	ex	EC1	conceptual Microsoft ecosystem substrate analysis; no run record
+W16616	ex	EC1	on-device command parser model; no execution record contribution
+W16617	ex	EC1	attribution doctrine for agency; no executed system record
+W16618	ex	EC1	recoverability constitutional covenant; no executed system record
+W16620	ex	EC1	recoverability doctrine; no executed system record
+W16622	ex	EC1	syntactic computability theory; provenance in a formal sense, no run record
+W16623	ex	EC1	humanity constitution doctrine; no executed system record
+W16624	ex	EC1	operator transform specification for texts; no executed system record
+W16625	ex	EC1	universal living-system governance framework; no executed system record
+W16626	ex	EC6	support documents and session notes deposit; not a study
+W16628	ex	EC1	conceptual distributed intelligence architecture; no run record
+W16629	ex	EC6	turbulence data cutouts deposit; not a study
+W16630	ex	EC4	provenance of radioactive aerosols
+W16631	unsure		multi-model cognitive architecture preserving provenance and lineage-tracked evidence of committed results; record may be a side contribution
+W16632	ex	EC6	traffic research software deposit; not a study
+W16633	ex	EC1	physics claim analysis grammar; no in-scope run record
+W16635	ex	EC1	evidence protocol for measuring AI search visibility; no agent, workflow, or ML run record contribution
+W16636	ex	EC6	metadata archive of a measurement pipeline; dataset deposit, not a study
+W16638	ex	EC6	reproduction archive and container for an auditable agentic genomics pipeline; artifact deposit, the manuscript is a separate record
+W16639	ex	EC6	provenance package of an object detection study; artifact deposit, not a study
+W16640	ex	EC1	Blender extension for acoustic object packages; asset provenance only
+W16641	ex	EC6	executed evidence dataset of an in-silico trial; not a study
+W16642	ex	EC6	GNN repository and dataset deposit; not a study
+W16643	ex	EC6	simulation data and analysis code deposit; not a study
+W16644	unsure		open protocol for representing and verifying execution-time evidence of consequential AI execution; specification draft, system and record scope unclear
+W16646	in		proof-carrying decision objects with lineage, attestations, and deterministic replay data for AI governance, with a conformance bundle that verifies them
+W16648	in		provenance architecture for longitudinal human-AI interaction records with execution-context binding, implemented and tested
+W16649	ex	EC1	thesis on software diversity; provenance links variants to built artifacts, supply-chain style
+W16650	ex	EC6	SAT proof verification artifact deposit; not a study
+W16652	ex	EC1	conceptual analysis of verifiable rewards and governance; no run record
+W16653	ex	EC1	conceptual synthesis contract for agent fan-out outputs; claim provenance, no run record model
+W16654	ex	EC6	reproducibility artifact deposit for an agent assurance paper; the paper is a separate record
+W16656	ex	EC1	work-in-progress architecture notice; no execution record contribution
+W16657	ex	EC6	replication package of an LLM code reconstruction study; not a study
+W16658	ex	EC1	cybersecurity lab construction journal; no agent, workflow, or ML run record
+W16659	ex	EC6	preregistration of an AI benchmark; no results
+W16660	ex	EC6	superseding preregistration; no results
+W16661	ex	EC6	superseding preregistration; no results
+W16662	ex	EC6	camera-ready artifact release for a VLM study; not a study
+W16663	ex	EC1	acoustic object exchange standard; asset provenance only
+W16664	ex	EC4	digital heritage reconstruction; provenance of artefacts
+W16665	unsure		computer-vision experimentation platform recording full run provenance in a versioned run.json; record may be a side feature
+W16667	ex	EC1	physics harmonic analysis volume; no in-scope run record
+W16671	ex	EC2	CodeMeta metadata profile for software verification provenance; static software metadata
+W16672	ex	EC1	executable documentation knowledge graph with review provenance; no in-scope run record
+W16673	ex	EC1	diplomatic protocol study; no computational system
+W16674	ex	EC4	Windows process telemetry dataset for malware injection detection
+W16675	ex	EC6	code, configuration, and results deposit of a canal study; not a study
+W16677	ex	EC6	coastal hazard web application release; not a study
+W16679	ex	EC6	archival copy of WRF source code; not a study
+W16680	ex	EC1	quantum call preflight gate field report; no agent, workflow, or ML run record
+W16681	unsure		semantic layer for simulation scenarios with ontology and provenance qualifying outputs; unclear if simulation runs are recorded
+W16682	ex	EC3	proof traces used to grow neural circuits for continual learning; no contribution about the record
+W16685	unsure		architectural note on provenance generation at writes by execution cells in a coordination substrate; conceptual, system scope unclear
+W16687	unsure		claim-indexed model binding LLM repair statistics to instrumentation provenance, with a field-integrity audit of logged agent executions; record contribution unclear
+W16688	ex	EC6	preregistration and audit artifacts deposit; not a study
+W16689	ex	EC6	replication package of a code LLM difficulty study; not a study
+W16690	ex	EC6	podcast episode notes on agentic search tools; not a study
+W16694	ex	EC3	dossier of research errors using artifact chains as evidence; no contribution about the run record
+W16695	in		provenance audit of telemetry logged from tool-augmented LLM agent runs, detecting logging defects, with a fail-closed gate
+W16696	ex	EC1	finance signal audit with exchange data provenance; data provenance only
+W16697	ex	EC6	research software artifact for an LLM training study; not a study
+W16698	ex	EC1	schemas for auditing scientific claim status; no executed system record
+W16700	ex	EC6	replication material for a patent coding study; not a study
+W16702	unsure		forensic audit of feedback messages logged in agentic code repair runs to detect answer leakage; unclear if the record is a contribution
+W16706	unsure		benchmark protocol where hypothesis agents emit composition traces scored for provenance completeness; protocol only, record role unclear
+W16709	ex	EC6	HVAC simulation reproducibility package; not a study
+W16710	ex	EC6	scheduling benchmark verification package; not a study
+W16712	ex	EC6	QSAR study deposit; not a study
+W16713	ex	EC4	psychology theory of hallucinations; provenance in another sense
+W16714	ex	EC1	theory of suppression in machine-mediated retrieval; no run record
+W16715	unsure		evidence-state protocol for what remains admissible in a multi-stage AI evaluation record after failure, with a governed-agent case; record contribution unclear
+W16716	ex	EC1	essay on continuity architecture for recursive AI; no concrete record model
+W16718	ex	EC1	quantum error-correction checkpoint scheduling; no agent, workflow, or ML run record
+W16720	ex	EC6	code, results, and manuscript archive for an equation discovery study; not a study
+W16721	ex	EC1	structural media provenance metadata; provenance of media only
+W16724	unsure		runtime governance for agentic AI with a persistent episode state recording candidate changes, evidence provenance, authority, and external effects; record may be a side contribution
+W16725	ex	EC7	same study as W16724 (Figshare copy of the Zenodo version)
+W16726	unsure		audit of a neuro-symbolic NLI pipeline reconstructing stage-wise routing from its execution trace, with a trace-provenance checklist; record contribution unclear
+W16727	ex	EC4	tuberculosis genomics simulation; lineage in the bacterial sense
+W16730	ex	EC1	conceptual map of a sovereign AI infrastructure program; no record model
+W16731	ex	EC6	quantum reproducibility bundle release; not a study
+W16733	ex	EC6	CFD setup and results deposit; not a study
+W16734	ex	EC6	reviewer artifact of a language-agent benchmark; not a study
+W16735	ex	EC4	binary vulnerability discovery; provenance means taint data flow
+W16736	ex	EC6	withdrawn paper
+W16737	ex	EC1	quantum nonce proof record experiment; no agent, workflow, or ML run record
+W16738	ex	EC1	consumer interface specification; no run record
+W16739	ex	EC1	cosmogenesis hypothesis paper; no executed system record
+W16740	unsure		design discipline reconstructing the operating picture of work by humans and AI agents with actor and agency models; unclear if it models run records
+W16741	ex	EC6	air-quality data and scripts deposit; not a study
+W16742	ex	EC6	WRF simulation output dataset; not a study
+W16743	ex	EC6	ChIP-seq pipeline software release with provenance tracking; software documentation, not a study
+W16745	unsure		agent-to-agent protocol producing signed, replayable receipts of every decision with decision provenance; specification only, record scope unclear
+W16746	ex	EC1	conceptual governance of CI/CD security telemetry; no agent, workflow, or ML run record
+W16748	ex	EC1	typed state calculus with evidence chains; no in-scope run record
+W16749	ex	EC1	human thought provenance protocol; no executed system record
+W16750	ex	EC1	human thought provenance protocol testnet release; no executed system record
+W16755	ex	EC6	implementation archive of an ECG instrument campaign; not a study
+W16756	ex	EC6	prospective governance package deposit; not a study
+W16760	ex	EC1	Voynich manuscript structural analysis; no in-scope run record
+W16762	ex	EC1	software supply-chain admissibility from SBOM and provenance
+W16764	ex	EC6	not English or Portuguese (Thai)
+W16771	ex	EC1	hypothetical nanorobotic repair monograph; no in-scope run record
+W16774	ex	EC1	paper-structure package on meta fields of price; no executed system record
+W16775	ex	EC6	hydrometallurgy replication package; not a study

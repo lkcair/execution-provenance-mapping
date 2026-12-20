@@ -1,0 +1,5 @@
+id	arity	evidence
+C14769	single	LTL auditing and monitoring of the runs of one LLM-based agent at a time (Abstract, experiments)
+W37146	single	AgentLogs sessions, each the execution of one GitHub cloud coding agent on a task (Abstract)
+W68375	single	Truthgate records every call of one coding agent in a sandbox (Figure 1, Abstract)
+W64313	single	OnTrack monitors the trajectory of one LLM agent in real time (Abstract, Introduction)

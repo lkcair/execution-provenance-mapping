@@ -1,0 +1,30 @@
+R0121	ex	IC1	E-commerce behavior log ETL for session recommendation; not a computational execution record.
+R0122	ex	IC2	Causal memory schema for personalized LLM agents; memory of user preferences, not execution record.
+R0123	unsure		No abstract; LLM agents with verification for financial analysis, may involve verifiable traces.
+R0124	ex	IC2	Evidence memory and cache for agentic RAG accuracy; not modeling or capturing execution records.
+R0125	ex	IC2	Semantic routing of requests to LLMs in gateway; no execution record contribution.
+R0126	ex	IC1	Parameter-efficient LLM fine-tuning method; no execution record studied.
+R0127	ex	IC1	Multi-source retrieval-augmented generation fusion; no execution record.
+R0128	ex	IC1	Joint ranking of ads and organic results; unrelated to execution records.
+R0129	ex	IC1	No abstract; multimodal finance risk early warning, not execution records.
+R0130	ex	IC2	Semantic cache invalidation for LLM serving; change detection of documents, not execution records.
+R0131	ex	IC1	Noisy-label text classification with LLMs; no execution record.
+R0132	ex	IC1	Supply chain demand forecasting with graph attention; no computational execution record.
+R0133	ex	IC1	Credit card fraud detection model; transactions are not execution records of a computational system.
+R0134	ex	IC1	Knowledge graph fraud detection over financial entities; no execution record of a system.
+R0135	ex	IC1	No abstract; e-commerce supply chain order fulfillment optimization, not execution records.
+R0136	ex	IC2	Cost-efficient routing of LLM inference by difficulty; no execution record contribution.
+R0137	ex	IC2	Memory decay and refresh for LLM agents; agent memory management, not execution record.
+R0138	ex	IC2	Privacy-preserving claim messages among agents; protects context, not an execution record.
+R0139	ex	IC2	Routing among parametric memory, RAG, long-context; no execution record.
+R0140	ex	IC1	XBRL tagging and consistency checking of financial statements; no execution record.
+R0141	ex	IC1	No abstract; survey of blockchain light clients, not a workflow or agent execution record.
+R0142	ex	IC2	Blockchain consensus for Byzantine-robust LLM agents; no execution record modeling, capture, or audit.
+R0143	ex	IC1	Decentralized identifiers in 6G networks; identity management, no execution record.
+R0144	ex	IC1	Security analysis of DID services; identity systems, no execution record.
+R0145	ex	IC1	DID authentication for IoT with proof of membership; no execution record.
+R0146	ex	EC1	Certificate Transparency logs record certificate issuance, not computational executions.
+R0147	ex	IC1	Hash-chain mutual authentication for IoT nodes; no execution record.
+R0148	ex	EC1	Study of CT monitors over certificate logs; records describe certificates, not executions.
+R0149	unsure		No abstract; preserved evidence bundles for accountability of agent messaging, likely audit of agent runs.
+R0150	in		Tamper-evident offline verification of A2A agent runtime evidence records with signed receipts.

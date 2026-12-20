@@ -1,0 +1,411 @@
+id	decision	criterion	reason
+SA05000	unsure		Process-level trajectory checks and dependency attribution of failures, record role unclear
+SA05001	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05002	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05003	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05004	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05005	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05006	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05007	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05008	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05009	in		Diagnostic contract over execution records of multi-agent runs, with replay
+SA05010	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05011	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05012	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05013	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05014	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05015	unsure		Fine-grained execution event streams and Adherence measure, record may be side contribution
+SA05016	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05017	in		Content-addressed evidence graph with signed claims, accountability record of AI coding agent work
+SA05018	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05019	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05020	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05021	ex	EC6	tutorial, panel, or commentary
+SA05022	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05023	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05024	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05025	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05026	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05027	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05028	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05029	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05030	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05031	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05032	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05033	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05034	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05035	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05036	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05037	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05038	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05039	ex	EC5	survey or review
+SA05040	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05041	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05042	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05043	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05044	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05045	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05046	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05047	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05048	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05049	ex	EC5	survey or review
+SA05050	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05051	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05052	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05053	ex	EC5	survey or review
+SA05054	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05055	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05056	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05057	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05058	in		Failure attribution to skills by differential analysis of agent runs
+SA05059	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05060	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05061	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05062	unsure		Four-store record architecture for agent organizations, record may be central
+SA05063	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05064	unsure		Checkpoint and resume semantics of recorded workflow execution state in agent frameworks
+SA05065	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05066	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05067	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05068	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05069	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05070	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05071	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05072	ex	EC6	product documentation, grey source, or no abstract with off-topic title
+SA05073	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05074	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05075	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05076	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05077	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05078	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05079	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05080	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05081	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05082	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05083	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05084	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05085	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05086	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05087	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05088	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05089	ex	EC6	tutorial, panel, or commentary
+SA05090	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05091	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05092	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05093	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05094	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05095	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05096	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05097	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05098	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05099	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05100	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05101	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05102	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05103	ex	EC6	tutorial, panel, or commentary
+SA05104	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05105	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05106	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05107	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05108	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05109	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05110	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05111	ex	EC5	survey or review
+SA05112	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05113	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05114	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05115	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05116	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05117	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05118	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05119	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05120	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05121	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05122	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05123	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05124	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05125	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05126	unsure		Energy accounting across workflow attempts with reproducibility binding, may record runs
+SA05127	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05128	in		Auditable attestation record wire format for agent outputs
+SA05129	unsure		Row-level source traceability and audit taxonomy for agent curation pipeline
+SA05130	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05131	in		Unified trajectory representation from raw agent logs plus defect ontology for process-level evaluation
+SA05132	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05133	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05134	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05135	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05136	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05137	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05138	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05139	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05140	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05141	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05142	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05143	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05144	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05145	ex	EC5	survey or review
+SA05146	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05147	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05148	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05149	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05150	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05151	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05152	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05153	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05154	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05155	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05156	unsure		Introspection and undo of agent filesystem effects, effect record may be central
+SA05157	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05158	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05159	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05160	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05161	unsure		Detection of futile cycles over agent execution trajectories of a LangGraph application
+SA05162	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05163	ex	EC3	agent runtime OS, provenance or event record only a side feature
+SA05164	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05165	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05166	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05167	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05168	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05169	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05170	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05171	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05172	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05173	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05174	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05175	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05176	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05177	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05178	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05179	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05180	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05181	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05182	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05183	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05184	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05185	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05186	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05187	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05188	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05189	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05190	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05191	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05192	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05193	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05194	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05195	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05196	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05197	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05198	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05199	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05200	in		Pipeline and tooling for analysis of AI agent logs
+SA05201	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05202	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05203	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05204	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05205	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05206	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05207	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05208	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05209	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05210	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05211	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05212	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05213	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05214	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05215	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05216	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05217	ex	EC5	survey or review
+SA05218	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05219	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05220	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05221	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05222	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05223	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05224	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05225	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05226	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05227	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05228	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05229	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05230	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05231	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05232	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05233	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05234	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05235	ex	EC6	tutorial, panel, or commentary
+SA05236	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05237	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05238	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05239	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05240	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05241	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05242	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05243	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05244	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05245	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05246	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05247	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05248	ex	EC5	survey or review
+SA05249	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05250	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05251	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05252	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05253	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05254	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05255	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05256	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05257	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05258	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05259	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05260	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05261	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05262	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05263	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05264	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05265	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05266	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05267	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05268	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05269	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05270	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05271	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05272	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05273	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05274	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05275	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05276	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05277	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05278	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05279	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05280	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05281	ex	EC5	survey or review
+SA05282	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05283	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05284	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05285	ex	EC5	survey or review
+SA05286	ex	EC5	survey or review
+SA05287	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05288	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05289	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05290	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05291	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05292	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05293	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05294	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05295	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05296	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05297	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05298	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05299	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05300	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05301	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05302	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05303	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05304	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05305	ex	EC5	survey or review
+SA05306	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05307	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05308	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05309	ex	EC5	survey or review
+SA05310	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05311	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05312	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05313	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05314	ex	EC5	survey or review
+SA05315	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05316	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05317	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05318	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05319	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05320	ex	EC5	survey or review
+SA05321	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05322	ex	EC6	tutorial, panel, or commentary
+SA05323	ex	EC5	survey or review
+SA05324	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05325	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05326	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05327	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05328	ex	EC5	survey or review
+SA05329	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05330	ex	EC5	survey or review
+SA05331	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05332	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05333	unsure		Title duplicate of SA05156 (agent-native filesystems), no abstract
+SA05334	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05335	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05336	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05337	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05338	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05339	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05340	ex	EC5	survey or review
+SA05341	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05342	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05343	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05344	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05345	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05346	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05347	ex	EC5	survey or review
+SA05348	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05349	ex	EC5	survey or review
+SA05350	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05351	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05352	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05353	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05354	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05355	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05356	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05357	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05358	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05359	ex	EC6	product documentation, grey source, or no abstract with off-topic title
+SA05360	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05361	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05362	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05363	ex	EC6	product documentation, grey source, or no abstract with off-topic title
+SA05364	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05365	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05366	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05367	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05368	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05369	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05370	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05371	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05372	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05373	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05374	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05375	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05376	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05377	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05378	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05379	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05380	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05381	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05382	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05383	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05384	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05385	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05386	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05387	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05388	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05389	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05390	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05391	ex	EC4	other sense: MARL or RL training, network or domain telemetry, not execution provenance
+SA05392	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05393	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05394	ex	EC1	no recorded execution of an in-scope system: model, benchmark, or method study
+SA05395	ex	EC5	survey or review
+SA05396	ex	EC6	product documentation, grey source, or no abstract with off-topic title
+SA05397	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05398	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05399	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05400	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05401	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05402	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05403	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05404	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05405	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05406	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05407	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record
+SA05408	ex	EC6	product documentation, grey source, or no abstract with off-topic title
+SA05409	ex	EC3	agent or LLM study that uses runs or outputs for another task, no contribution about the execution record

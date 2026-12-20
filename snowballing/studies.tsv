@@ -1,0 +1,597 @@
+id	origin	direction	system_type	benchmark
+C00422	search		ml_pipeline	benchmark
+C00528	search		workflow	
+C01590	not reached		agent	
+C01595	search		workflow	
+C01688	search		ml_pipeline	control
+C01706	snowball round 2	BS	ml_pipeline	
+C01726	snowball round 1	BS	workflow	benchmark
+C01793	search		workflow	
+C02244	not reached		workflow	
+C03149	search		workflow	
+C03296	search		workflow	
+C03933	snowball round 1	BS and FS	ml_pipeline	
+C03941	search		workflow|ml_pipeline	
+C03944	search		workflow	
+C04005	not reached		agent	
+C04164	search		workflow|ml_pipeline	
+C04969	search		ml_pipeline	
+C05154	search		workflow	
+C05160	search		workflow	
+C05197	search		workflow	benchmark
+C05320	search		ml_pipeline	
+C05404	search		workflow|ml_pipeline	benchmark
+C05475	search		workflow	
+C05585	search		ml_pipeline	
+C05690	not reached		agent	
+C05732	search		workflow|ml_pipeline	
+C05784	search		agent	benchmark
+C05831	search		ml_pipeline	
+C05898	snowball round 1	FS	workflow|ml_pipeline	
+C05958	search		ml_pipeline	
+C06106	search		ml_pipeline	
+C06209	search		workflow	
+C06305	not reached		workflow	
+C06415	search		ml_pipeline	
+C06748	search		workflow|ml_pipeline	benchmark
+C06842	snowball round 1	FS	workflow|ml_pipeline	
+C06922	search		agent	
+C07085	search		agent	benchmark
+C07121	snowball round 1	BS	ml_pipeline	
+C07298	snowball round 1	BS and FS	ml_pipeline	
+C07344	snowball round 1	FS	ml_pipeline	
+C07345	not reached		workflow	
+C07346	not reached		workflow	
+C07355	not reached		workflow	
+C07537	search		agent	
+C07622	search		agent	
+C07641	search		agent	
+C07701	snowball round 1	BS	agent	
+C07798	search		agent	
+C07809	search		agent	
+C07932	search		agent	
+C08034	search		agent	
+C08088	search		agent	
+C08143	search		agent	
+C08557	search		ml_pipeline	benchmark
+C08575	search		agent	
+C08989	search		agent	
+C09067	search		workflow	benchmark
+C09160	search		agent	benchmark
+C09304	search		agent	
+C09382	search		agent	benchmark
+C09832	search		agent	control
+C09843	snowball round 1	FS	ml_pipeline	
+C09846	search		ml_pipeline	benchmark
+C10113	not reached		workflow	
+C10161	search		agent	
+C10467	not reached		agent	
+C10493	search		agent	benchmark
+C10598	search		agent	
+C10642	search		agent	
+C10645	search		agent	
+C10646	search		agent	benchmark
+C10657	search		agent	benchmark
+C10676	snowball round 1	BS and FS	ml_pipeline	benchmark
+C10750	not reached		agent	
+C10802	snowball round 1	BS and FS	agent	
+C11087	not reached		agent	
+C11099	snowball round 1	FS	agent	
+C11159	search		agent	
+C11192	search		agent	
+C11269	search		agent	
+C11278	not reached		agent	
+C11330	search		agent	
+C11410	search		agent	
+C11438	search		agent	
+C11476	search		agent	
+C11516	search		agent	
+C11552	snowball round 1	BS and FS	agent	
+C11583	search		agent	
+C11587	search		agent	
+C11599	search		agent	
+C11620	snowball round 1	FS	agent	
+C11653	search		agent	
+C11668	search		agent	
+C11675	search		agent	
+C11678	snowball round 1	BS and FS	agent	
+C11682	search		agent	
+C11684	search		agent	benchmark
+C11688	search		agent	
+C11888	search		agent	
+C11951	search		agent	
+C11953	search		agent	
+C11985	not reached		agent	
+C11996	search		agent	
+C12022	search		agent	
+C12024	snowball round 1	FS	agent	
+C12025	search		agent	
+C12029	search		agent	benchmark
+C12032	search		agent	
+C12036	snowball round 1	FS	agent	
+C12067	not reached		agent	
+C12137	not reached		agent	
+C12353	search		agent	
+C12472	search		agent	
+C12528	search		agent	
+C12598	search		agent	
+C12602	search		agent	
+C12605	search		agent	
+C12610	search		agent	
+C12626	search		agent	
+C12627	search		agent	
+C12641	search		agent	
+C12691	search		agent	
+C12825	search		agent	
+C12878	search		agent	
+C12922	search		agent	
+C13024	search		agent	
+C13040	search		ml_pipeline	
+C13082	search		agent	
+C13140	not reached		agent	
+C13185	search		agent	
+C13236	search		agent	
+C13239	search		agent	
+C13241	snowball round 1	FS	agent	
+C13242	snowball round 1	FS	agent	
+C13254	search		agent	
+C13323	search		agent	
+C13413	search		agent	
+C13414	search		agent	
+C13427	snowball round 1	BS	agent	
+C13563	not reached		workflow	
+C13633	search		agent	
+C13674	search		agent	
+C13675	search		agent	
+C13699	search		agent	
+C13745	not reached		agent	
+C13781	not reached		agent	
+C13799	search		agent	
+C13801	search		agent	
+C13840	search		agent	
+C13905	search		agent	
+C13917	search		agent	
+C13932	snowball round 1	FS	agent	
+C14002	search		agent	
+C14009	snowball round 1	BS and FS	agent	
+C14018	search		agent	
+C14049	search		agent	
+C14076	search		agent	
+C14116	search		agent	
+C14213	search		agent	
+C14264	search		agent	
+C14405	search		agent	
+C14437	search		agent	
+C14561	search		agent	
+C14583	snowball round 1	FS	agent	
+C14612	search		agent	
+C14657	not reached		agent	
+C14658	snowball round 1	BS and FS	agent	
+C14668	search		agent	
+C14671	snowball round 1	BS and FS	agent	
+C14769	search		agent	
+C14800	search		agent	
+C14821	search		agent	
+C14883	search		agent	
+C14892	search		agent	
+C14893	snowball round 1	FS	agent	
+C15027	snowball round 1	FS	agent	
+C15029	not reached		agent	
+C15212	search		agent	
+C15228	search		agent	
+C15229	snowball round 1	FS	agent	
+C15239	search		agent	
+C15256	snowball round 1	FS	agent	
+C15318	search		agent	
+C15398	search		agent	
+C15413	search		agent	
+C15434	snowball round 1	BS and FS	agent	
+C15469	not reached		agent	
+C15576	search		agent	
+C15621	search		agent	
+C15688	search		agent	
+C15739	search		agent	
+C15773	search		agent	
+C15877	search		agent	benchmark
+C15928	search		agent	
+C15948	search		agent	
+C16051	snowball round 1	FS	agent	
+C16056	search		agent	
+C16062	snowball round 1	BS and FS	agent	
+C16070	snowball round 1	BS and FS	agent	
+C16146	not reached		workflow	
+C16157	search		agent	
+C16182	search		agent	
+C16184	search		agent	
+C16289	not reached		agent	
+C16306	snowball round 1	BS and FS	agent	
+C16435	not reached		agent	
+C16509	search		agent	
+C16510	search		agent	
+C16574	search		agent	
+C16594	search		agent	
+C16599	search		agent	benchmark
+C16613	not reached		agent	
+C16614	search		agent	control
+C16619	search		agent	
+C16683	not reached		agent	
+C16748	snowball round 1	BS	agent	
+C16831	search		agent	
+C16880	not reached		agent	
+C17011	search		agent	
+C17027	search		agent	
+C17090	search		agent	
+C17191	search		agent	
+C17195	snowball round 1	BS and FS	agent	
+C17204	search		agent	benchmark
+C17235	snowball round 1	FS	workflow	
+C17238	snowball round 1	FS	ml_pipeline	
+C17247	not reached		agent	
+C17256	snowball round 1	FS	ml_pipeline	
+C17257	search		ml_pipeline	
+C17304	search		agent	
+C17316	search		agent	
+C17371	search		agent	
+C17384	search		agent	
+C17389	search		agent	
+C17429	search		agent	
+C17494	search		agent	
+C17529	not reached		agent	
+C17532	not reached		workflow	
+C17561	search		agent	
+C17575	search		agent	
+C17630	search		agent	
+C17650	snowball round 1	FS	ml_pipeline|agent	
+C17666	search		agent	
+C17668	search		agent	
+C17688	search		agent	
+C17706	not reached		ml_pipeline	
+C17775	search		agent	
+C17813	search		agent	
+C17828	snowball round 1	BS and FS	agent	
+C17893	search		agent	
+C17948	not reached		agent	
+C17969	search		agent	
+C17972	snowball round 1	FS	agent	
+C18007	search		agent	
+C18149	search		agent	
+C18224	search		agent	
+C18261	search		agent	
+C18397	search		ml_pipeline	
+C18425	snowball round 1	BS and FS	agent	
+C18535	not reached		agent	
+C18614	search		agent	
+C18644	not reached		agent	
+C18772	search		agent	
+C18887	search		agent	
+C18986	search		agent	
+C18987	search		agent	
+C19001	not reached		agent	
+C19004	search		agent	
+C19008	search		agent	
+C19013	search		agent	
+C19031	not reached		agent	
+C19040	search		agent	
+C19058	search		agent	
+C19067	not reached		agent	
+C19071	search		agent	
+C19080	search		agent	
+C19086	search		agent	
+C19088	search		agent	
+C19128	search		agent	
+C19141	search		agent	
+C19342	not reached		agent	
+C19361	search		agent	
+C19363	search		agent	
+C19449	snowball round 1	FS	agent	
+C19459	not reached		agent	
+C19480	search		agent	
+C19536	snowball round 2	BS	agent	
+C19592	search		agent	
+C19593	snowball round 1	BS and FS	agent	
+C19607	search		agent	
+C19619	not reached		agent	
+C19627	not reached		agent	
+C19630	search		agent	
+C19645	search		agent	
+C19666	search		agent	
+C19679	search		workflow|ml_pipeline	
+C19698	search		agent	
+C19703	search		agent	
+C19705	search		agent	
+C19708	snowball round 1	FS	agent	
+F0052	search		agent	
+F0308	search		agent	
+F0575	search		agent	
+F0629	search		agent	
+F0643	search		agent	
+F0884	search		workflow	
+F1047	search		agent	
+F1373	search		agent	
+F1387	search		agent	
+F1649	search		agent	
+F1733	search		workflow	
+F2147	search		ml_pipeline	
+F2610	search		agent	
+F2690	search		ml_pipeline	
+F2864	search		workflow	
+F2878	search		workflow	
+F2896	search		workflow	
+F2993	search		workflow	
+F3076	search		workflow	
+F4360	search		agent	
+F4376	search		agent	
+F4404	search		agent	
+F4413	search		agent	
+F4421	search		agent	
+F4430	search		agent	
+F4434	search		agent	
+F4439	search		agent	
+F4440	search		agent	
+F4451	search		agent	
+F4457	search		agent	
+F4459	search		agent	
+F4461	search		agent|workflow	
+G0310	search		ml_pipeline	
+G0719	search		agent	
+G0722	search		agent	
+G1005	search		agent	
+G1017	search		agent	
+G1163	search		agent	
+G2152	search		ml_pipeline	
+G2382	search		agent	
+G2465	search		workflow	
+G3092	search		agent	
+G3892	search		agent	
+G4311	search		agent	
+G5014	search		agent	
+G5102	search		agent	
+G5103	search		agent	
+G5191	search		agent	
+G5196	search		agent	
+G5297	search		agent	
+G5311	search		agent	
+G5337	search		agent	
+G5353	search		agent	
+G5355	search		agent	
+G5376	search		agent	
+G5955	search		agent	
+G6057	search		agent	
+G6062	search		agent	
+G6083	search		agent	
+G6103	search		agent	
+G6153	search		ml_pipeline	
+G6158	search		ml_pipeline	
+H0032	search		agent	
+H0036	search		agent	
+H0044	search		agent	
+N0008	search		agent	
+N0011	search		agent	
+N0053	search		agent	
+N0059	snowball round 1	FS	agent	
+N0061	snowball round 1	BS and FS	agent	
+N0069	snowball round 1	FS	agent	
+N0145	snowball round 1	BS and FS	agent	
+N0149	search		agent	
+N0152	search		agent	
+N0155	search		agent	
+N0156	search		agent	
+N0166	search		agent	
+N0167	snowball round 1	FS	agent	
+N0187	snowball round 1	BS and FS	agent	
+N0197	snowball round 1	BS and FS	agent	benchmark
+N0202	search		agent	
+N0250	snowball round 1	BS and FS	agent	
+N0256	snowball round 1	BS and FS	agent	
+N0286	search		agent	
+N0422	snowball round 1	BS	agent	
+N0465	search		agent	
+N0466	search		agent	
+N0516	search		ml_pipeline	benchmark
+N0524	snowball round 1	BS	workflow	benchmark
+N0593	search		agent	
+N0641	not reached		agent	
+N0652	snowball round 1	BS	workflow|ml_pipeline	
+N0661	search		workflow	benchmark
+N0665	snowball round 1	BS and FS	workflow	
+N0694	search		ml_pipeline	benchmark
+N0801	search		workflow	
+N0804	not reached		workflow	
+N0810	not reached		workflow	
+N0811	not reached		workflow	
+N0814	search		workflow|ml_pipeline	
+N0822	search		workflow	
+N0827	snowball round 2	BS	workflow	
+N0841	snowball round 1	FS	workflow	
+N0899	search		agent	
+N0923	snowball round 3	FS	workflow	
+N0926	snowball round 2	BS	ml_pipeline	
+N0943	not reached		workflow	
+N0967	search		workflow	
+P0023	not reached		agent	
+P0068	search		agent	
+P0070	search		agent	
+P0075	not reached		agent	
+R0001	snowball round 1	BS and FS	workflow	
+R0005	snowball round 1	FS	ml_pipeline	
+R0006	snowball round 1	FS	workflow	
+R0012	search		agent	
+R0017	snowball round 1	FS	agent	
+R0018	snowball round 1	FS	ml_pipeline	
+R0019	snowball round 1	BS	workflow	
+R0022	snowball round 1	FS	workflow	
+R0023	snowball round 1	FS	workflow	
+R0026	search		agent	
+R0027	search		agent	
+R0029	snowball round 1	FS	ml_pipeline	
+R0033	snowball round 1	FS	workflow|ml_pipeline	
+R0038	snowball round 1	FS	workflow	
+R0039	snowball round 2	BS	workflow	
+R0043	snowball round 1	FS	workflow	
+R0067	snowball round 1	BS and FS	ml_pipeline	
+R0068	snowball round 1	FS	agent	
+R0069	snowball round 1	BS	agent	
+R0070	snowball round 1	FS	agent	
+R0079	snowball round 1	FS	agent	
+R0149	snowball round 1	FS	agent	
+R0150	snowball round 1	FS	agent	
+S0001	search		agent	
+S0002	snowball round 1	BS and FS	agent	
+S0005	snowball round 1	FS	agent	
+S0009	snowball round 1	FS	agent	
+S0015	search		agent	
+S0024	search		agent	
+S0025	snowball round 1	FS	agent	
+S0034	snowball round 1	FS	agent	
+S0037	search		agent	
+S0047	snowball round 1	BS	agent	
+S0057	not reached		agent	
+S0070	search		agent	
+S0071	search		agent	
+S0083	snowball round 1	FS	agent	
+S0085	search		agent	
+S0087	snowball round 1	BS	agent	
+S0127	search		agent	
+S0147	search		agent	
+S0151	search		agent	
+S0154	snowball round 1	BS and FS	agent	
+S0168	snowball round 1	FS	agent	
+S0172	search		agent	
+S0226	snowball round 1	FS	agent	
+S0227	snowball round 1	FS	agent	
+S0234	search		ml_pipeline	
+S0250	snowball round 1	FS	agent	
+S0263	snowball round 1	BS and FS	agent	
+S0280	search		agent	
+S0321	snowball round 1	FS	agent	
+S0323	search		agent	
+S0350	snowball round 1	FS	agent	
+S0448	search		ml_pipeline	
+S0449	search		ml_pipeline	
+S0452	snowball round 1	BS and FS	workflow	
+S0465	snowball round 2	BS	ml_pipeline	
+S0485	snowball round 1	BS	workflow	
+S0495	snowball round 1	FS	workflow	
+S0534	snowball round 1	FS	ml_pipeline	
+S0535	search		workflow	
+S0612	snowball round 1	BS	ml_pipeline	
+S0661	search		workflow	
+S0662	not reached		workflow	
+S0715	snowball round 1	BS	ml_pipeline	
+S0718	not reached		agent	
+S0727	snowball round 2	BS	workflow	
+S0728	snowball round 1	FS	workflow	
+S0747	snowball round 1	BS	ml_pipeline	
+W00097	search		workflow|ml_pipeline	
+W00103	search		workflow	
+W00222	not reached		workflow	
+W00224	search		workflow	
+W00268	search		ml_pipeline	benchmark
+W00405	search		workflow	
+W00432	not reached		ml_pipeline	
+W00545	search		workflow	
+W00600	snowball round 4	BS	workflow	
+W00750	search		workflow	
+W00862	search		workflow	
+W00884	search		workflow	
+W00938	snowball round 1	BS	workflow	
+W00939	search		workflow	
+W00998	search		workflow|ml_pipeline	
+W01008	search		ml_pipeline	
+W01069	search		workflow	
+W01149	not reached		workflow	
+W01181	search		workflow	
+W01184	not reached		workflow	
+W01298	search		workflow	benchmark
+W01535	search		workflow	
+W01571	search		workflow	
+W01674	search		workflow	
+W02012	search		workflow	
+W02103	not reached		ml_pipeline	
+W02138	search		ml_pipeline	
+W02234	search		ml_pipeline	
+W02247	not reached		ml_pipeline	
+W02401	search		workflow	
+W02541	search		ml_pipeline	
+W02574	snowball round 1	FS	ml_pipeline	
+W02647	snowball round 1	FS	workflow	
+W02649	search		workflow	
+W02798	search		workflow	
+W02913	snowball round 1	BS and FS	ml_pipeline	
+W02916	search		workflow	
+W03008	search		workflow	
+W03233	search		workflow	
+W03369	search		workflow	
+W03401	search		ml_pipeline	
+W03477	not reached		ml_pipeline	
+W03773	not reached		ml_pipeline	
+W03842	search		ml_pipeline	
+W03859	search		workflow	
+W03927	not reached		workflow	
+W03939	search		ml_pipeline	
+W04017	not reached		workflow	
+W04161	search		ml_pipeline	
+W04291	snowball round 2	BS	workflow	
+W04491	search		ml_pipeline	
+W04906	snowball round 2	FS	agent	
+W05064	search		ml_pipeline	
+W05273	search		ml_pipeline	
+W06562	search		workflow	
+W06798	search		workflow	
+W06987	search		workflow	
+W07232	search		ml_pipeline	
+W07276	not reached		workflow	
+W08793	not reached		ml_pipeline	
+W09656	search		workflow	
+W09838	snowball round 2	FS	ml_pipeline	
+W10081	snowball round 2	BS	ml_pipeline	
+W10180	search		workflow	
+W10201	snowball round 2	BS	workflow	
+W10230	search		workflow	
+W10929	search		workflow	
+W11027	not reached		agent	
+W12795	not reached		workflow	
+W12819	snowball round 3	FS	ml_pipeline	
+W12860	not reached		workflow	
+W13261	not reached		workflow	
+W23919	search		agent	
+W26239	search		agent	
+W27718	not reached		agent	
+W28314	search		agent	
+W28520	search		agent	
+W28680	not reached		agent	
+W29054	search		agent	
+W29962	not reached		agent	
+W30246	snowball round 1	FS	agent	
+W30335	search		agent	
+W31490	search		agent	
+W32045	search		agent	
+W33901	search		agent	
+W34354	search		agent	
+W34577	search		agent	
+W35755	search		agent	
+W36126	search		agent	
+W36447	search		agent	
+W37146	search		agent	
+W37701	search		agent	
+W37719	search		agent	
+W37997	not reached		agent	
+W38253	search		agent	
+W38290	not reached		agent	
+W38300	snowball round 1	FS	agent	
+W38446	snowball round 2	FS	agent	
+W38532	search		agent	
+W57023	search		agent	
+W57181	not reached		agent	
+W57516	search		agent	
+W58154	not reached		agent	
+W59134	snowball round 1	FS	agent	
+W60058	search		agent	
+W61361	not reached		agent	
+W64313	search		agent	
+W64337	not reached		agent	
+W65182	search		workflow	
+W65571	snowball round 1	FS	agent	
+W67257	search		agent	
+W68195	not reached		agent	
+W68375	search		agent	

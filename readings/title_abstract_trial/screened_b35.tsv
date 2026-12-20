@@ -1,0 +1,331 @@
+id	decision	criterion	reason
+W14383	ex	EC6	reproducibility archive of a quantum simulation preprint, software deposit not a study
+W14384	ex	EC1	mathematical and hardware programme; provenance incidental, no recorded run of a system in scope
+W14386	ex	EC1	conceptual monograph on health decision loops; no recorded execution record contribution
+W14387	ex	EC4	evolutionary hereditary lineages, other sense
+W14388	unsure		per-inference signed logging certificates for EU AI Act Art. 12; unclear whether AI system runs are recorded and evaluated
+W14391	ex	EC6	source and analysis archive of a dermoscopy model, software deposit
+W14392	ex	EC6	TACAS artifact for active automata learning, software deposit
+W14393	ex	EC6	replication package for accessibility testing, software deposit
+W14394	ex	EC6	upstream patch artifact for emulation platform, software deposit
+W14395	ex	EC6	source and git history snapshot, software deposit
+W14397	ex	EC6	code and outputs repository for biomechanics study, data deposit
+W14398	ex	EC6	code and checkpoints for reactor RL study, software deposit
+W14399	ex	EC6	code and frozen results of clinical simulation study, software deposit
+W14400	ex	EC6	code and data release for granular physics study, software deposit
+W14402	ex	EC6	code, data and infrastructure logs of ML inference routing paper, data deposit
+W14403	ex	EC6	code and data for numerical analysis article, software deposit
+W14404	ex	EC6	code, data and run logs for spline smoothing study, data deposit
+W14405	ex	EC6	reproducibility software and frozen results for GNN fMRI audit, software deposit
+W14406	ex	EC6	code and outputs for crop yield XAI manuscript, software deposit
+W14408	ex	EC6	code and result summaries for classifier holdout study, software deposit
+W14409	ex	EC6	code and results for degradation model simulation, software deposit
+W14411	ex	EC6	code and simulation data for deconvolution study, data deposit
+W14412	ex	EC6	EEG decoding analysis code, software deposit
+W14413	ex	EC6	licensing correction of a neural network code release, software deposit
+W14414	ex	EC6	simulation code for a manuscript table, software deposit
+W14415	ex	EC6	code and frozen simulation outputs for clinical early-warning study, software deposit
+W14416	ex	EC6	companion deposit of code and data for freight forecasting paper
+W14417	ex	EC6	computational artifacts for decoherence simulation, software deposit
+W14418	ex	EC6	research code and simulation data for OFDM receiver, software deposit
+W14420	unsure		dataset of 1,000 SE environments linked to agent execution records and replays; unclear if the record itself is the object
+W14421	ex	EC6	coding dataset of documentary analysis, data deposit
+W14422	ex	EC2	file format bundling AI character assets with rights and provenance metadata; no run recorded
+W14424	ex	EC6	reproducibility archive for Kuramoto network simulations, software deposit
+W14427	ex	EC6	container image of ColabFold, software deposit
+W14428	ex	EC1	provenance of corpus evidence behind feedback results; no run record contribution
+W14430	ex	EC1	philosophical essay on authorship with generative AI
+W14431	ex	EC6	withdrawn companion code and data package
+W14432	ex	EC6	companion reproducibility package with hash manifest, software deposit
+W14434	ex	EC6	data, code and results of a bioinformatics study, deposit
+W14436	ex	EC6	harmonized legal-compliance dataset with extractors, data deposit
+W14437	ex	EC6	harmonized court-compliance dataset with extractors, data deposit
+W14438	ex	EC6	derived evidence archive of RUL benchmark audit, data deposit
+W14439	unsure		ML lifecycle spec where every phase stores queryable facts with provenance; unclear if runs are recorded or evaluated
+W14440	ex	EC6	run artifacts and logs for two papers, data deposit
+W14443	ex	EC1	planning files for AI-assisted writing projects; no executed computational system recorded
+W14444	ex	EC1	chemical structure dataset with literature provenance
+W14445	ex	EC6	computational evidence archive for physics comment, software deposit
+W14446	ex	EC6	computational evidence archive for physics comment, software deposit
+W14449	ex	EC6	computational evidence archive for physics comment, software deposit
+W14450	ex	EC3	execution-layer spec of an LLM system (primitives, credential gating); no contribution about the run record
+W14451	ex	EC6	computational provenance deposit for a manuscript, not a study
+W14452	ex	EC6	computational records deposit of AI data analysis runs, not a study
+W14454	ex	EC3	runtime memory and session snapshot spec of an LLM system; no run record or audit contribution
+W14455	unsure		compute receipts recording requested computation, code, inputs, outputs on ICP; unclear if system type is in scope
+W14456	ex	EC6	reproducibility package for knot representation computations, software deposit
+W14457	ex	EC1	compressed representations for agents; provenance only a guardrail, no recorded run
+W14459	ex	EC6	research data archive of LLM feature-model experiments, data deposit
+W14461	ex	EC6	workshop report, not a study
+W14462	ex	EC1	methodology for auditable scientific reasoning; no executed computational system
+W14463	unsure		authorization architecture for agentic AI with provenance logging of gated actions; record may be a side contribution
+W14464	ex	EC6	research software release for tool-interface assurance, software deposit
+W14466	ex	EC1	parsing and reconstruction engine; provenance of parsed data only
+W14467	ex	EC1	theory of semantic binding; no recorded execution
+W14468	ex	EC6	specification pack for a constitutional computing stack, not a study
+W14469	ex	EC3	governed context management for AI working state; memory, no run record contribution
+W14470	ex	EC1	epistemic governance specification; no recorded execution
+W14471	unsure		smart-contract enforcement of AI ethical states with signed provenance binding AI verdicts; unclear if AI runs are recorded
+W14472	unsure		software discipline with receipts, event sourcing and replay determinism for agent-built systems; unclear system scope and evaluation
+W14473	unsure		drift detection spec for agent systems with replayable rationale artifacts and extractor provenance; record may be side contribution
+W14474	ex	EC1	physical computing hardware roadmap; no recorded run of a system in scope
+W14475	ex	EC6	public reproducibility artifact of sequential-systems paper, software deposit
+W14476	unsure		no abstract; RDF construction with provenance, could record a KG construction pipeline
+W14478	unsure		no abstract; attribution in knowledge provenance graphs, unclear whether runs or only sources are recorded
+W14479	ex	EC6	replay harness deposit for anomaly detection study, software deposit
+W14480	ex	EC1	abstract computational model of programme expression; no system run record
+W14481	ex	EC6	frozen reproduction artifact of context-graph agent benchmark, software deposit
+W14482	ex	EC6	companion code and simulations for a case study, software deposit
+W14483	ex	EC1	conceptual essay on continuity across strata
+W14484	ex	EC1	mathematical framework on continuity and identity; no recorded execution
+W14485	ex	EC6	authorship and rights disclaimer, not a study
+W14486	ex	EC1	speculative admissibility architecture; no recorded run of a system in scope
+W14487	ex	EC1	working paper on continuity preservation concepts; no executed system
+W14488	ex	EC1	conceptual architecture for consequence fidelity in distributed systems; no recorded run
+W14489	ex	EC1	conceptual ontology of execution identity and drift; no recorded run of a system in scope
+W14490	ex	EC1	conceptual continuity layer for general computation; no implementation or recorded run
+W14491	ex	EC1	speculative specification for governed LLM outputs; no executed system
+W14492	ex	EC6	archival package of cryptographic migration assurance implementation, software deposit
+W14494	ex	EC6	software and reproducibility artifacts for numerical testing, deposit
+W14495	ex	EC6	authorship and rights disclaimer, not a study
+W14496	ex	EC6	software and evidence package for reservoir computing evaluation, deposit
+W14498	ex	EC6	data and code packages for genomics study, deposit
+W14500	ex	EC6	generated lunar scene dataset, data deposit
+W14501	ex	EC6	agent-based coral simulation data, data deposit
+W14502	ex	EC6	data and code release for DuckDB timing study, deposit
+W14504	ex	EC6	prototype tool deposit for correction persistence in assistants, software deposit
+W14506	ex	EC6	manuscript and simulation data deposit for statistics study
+W14510	ex	EC6	cost-estimating software release with run logs, software deposit not a study
+W14511	ex	EC1	legal and philosophical essay on prompt ownership
+W14512	ex	EC6	deposit of an LLM council review session record, not a study
+W14513	ex	EC6	archival deposit of a mathematics manuscript
+W14514	ex	EC4	literary drama, other sense of provenance
+W14515	ex	EC6	code and retained data for a theory paper, deposit
+W14516	ex	EC6	reference implementation and data for outlier detection, deposit
+W14519	unsure		operating layer for SE agents with append-only audit trails and verifiable task records; record is one of several features, evaluation unclear
+W14520	ex	EC6	recognition benchmark deposit with transition ledgers, data deposit
+W14521	ex	EC6	code, data and supplementary methods for forecasting study, deposit
+W14522	ex	EC1	mathematical audit of layer laws; no system run record
+W14526	ex	EC6	implementation freeze record of a mathematical audit engine, deposit
+W14527	ex	EC6	protocol freeze record for mathematical audit, deposit
+W14539	ex	EC6	numerical protocol freeze record, deposit
+W14542	unsure		pre-LLM execution gate for agentic systems with provenance/trajectory checks; unclear whether the run is recorded or only filtered
+W14545	ex	EC1	secure software update governance and build provenance; supply-chain scope
+W14546	ex	EC6	crane control benchmarking software release, software deposit
+W14547	ex	EC1	philosophical essay on AI creativity
+W14549	ex	EC1	conceptual cross-domain governance architecture; no recorded run
+W14550	ex	EC1	speculative literary architecture document; no computational system record
+W14551	ex	EC1	speculative literary architecture document; no computational system record
+W14556	ex	EC6	inspection and traceability artifact package for a simulation study, deposit
+W14557	unsure		companion code for provenance stamps on AI agent CRM writes and an audit of real exports; code deposit, the article may hold the study
+W14560	ex	EC6	code and reproducibility materials for ICU model study, deposit
+W14562	ex	EC6	vehicular simulation dataset, data deposit
+W14563	ex	EC4	requirements-to-architecture traceability in quantum software
+W14565	ex	EC1	theoretical monograph on model collapse; no recorded run
+W14566	ex	EC6	translated preregistration protocol correction, deposit
+W14568	ex	EC2	crosswalk of software metadata schemas, static metadata
+W14569	ex	EC6	simulation code and data correction release, deposit
+W14571	ex	EC6	erosion model reproduction data, data deposit
+W14576	ex	EC1	measurement architecture for human capability after AI use; no system run record
+W14577	ex	EC6	curated wearable signal dataset, data deposit
+W14580	ex	EC6	supplementary datasets for a cooperation model, deposit
+W14581	ex	EC6	use case specification corpus of an attestation framework, not a study
+W14583	ex	EC1	symbolic analysis of occult sigils; no computational system
+W14585	ex	EC6	preservation release of forecasting data and scripts, deposit
+W14586	ex	EC6	opinion article on monitoring versus authorization for agents; no concrete record model or study
+W14589	ex	EC6	cosmology reproduction package, deposit
+W14591	ex	EC6	computational materials for planetary study, deposit
+W14592	ex	EC6	data and analysis code for breeding study, deposit
+W14593	ex	EC6	molecular dynamics data and code, deposit
+W14594	ex	EC6	data and analysis code for AI item-generation study, deposit
+W14595	ex	EC6	camera validation data and code, deposit
+W14596	ex	EC6	chemistry data and scripts, deposit
+W14597	ex	EC6	data and checkpoints for ENSO explanation study, deposit
+W14599	ex	EC6	data and code for district heating control study, deposit
+W14600	ex	EC6	data and code for spin-model simulation study, deposit
+W14603	ex	EC6	data and code for hygroelectric study, deposit
+W14605	ex	EC6	data and code for gamma spectra identification, deposit
+W14606	ex	EC6	data and code for climate emergence study, deposit
+W14607	ex	EC6	data and code for prognostics evaluation study, deposit
+W14608	ex	EC6	data and code for meta-analysis study, deposit
+W14610	ex	EC6	research snapshot for EEG and language model audit study, deposit
+W14611	ex	EC6	data and code for work package release study, deposit
+W14612	ex	EC6	data and code for UAV continuation screening, deposit
+W14613	ex	EC6	data and EnergyPlus inputs for HVAC study, deposit
+W14614	ex	EC6	data and code for peat smoke hazard screening, deposit
+W14615	ex	EC6	data and code for aerosol monitoring study, deposit
+W14616	ex	EC6	data and code for Monte Carlo dosimetry, deposit
+W14618	ex	EC6	data and code reproducing climate figures, deposit
+W14620	ex	EC6	data and code for energy deployment study, deposit
+W14621	ex	EC6	data and code for structural variant annotation, deposit
+W14623	ex	EC6	data and replication code for economics study, deposit
+W14626	ex	EC6	data and code for seismic frame study, deposit
+W14627	ex	EC6	data and code for meal-plan rating study, deposit
+W14628	ex	EC6	simulation data and code for statistics algorithm, deposit
+W14629	ex	EC6	data and code for typhoon proxy study, deposit
+W14631	ex	EC6	data and code for fracture kinetics study, deposit
+W14632	ex	EC6	data and code for archaeological spatial model, deposit
+W14633	ex	EC6	data and code for molecular dynamics study, deposit
+W14634	ex	EC6	data and code for TCAD simulation study, deposit
+W14635	ex	EC6	data and code for remote-sensing invasion study, deposit
+W14636	ex	EC6	data and code for drone delivery timing study, deposit
+W14637	ex	EC6	data and evidence records for transmission line study, deposit
+W14638	ex	EC6	experimental data and code for optomechanics study, deposit
+W14639	ex	EC6	data and R code for leaf calibration study, deposit
+W14641	ex	EC6	simulation data and scripts for smart parking study, deposit
+W14642	ex	EC6	data and reproducibility package for MOSFET surrogate study, deposit
+W14643	ex	EC6	data and software for space physics study, deposit
+W14645	ex	EC6	seed-level data for RL EV charging audit, data deposit
+W14647	ex	EC6	radiative transfer simulation data, deposit
+W14648	ex	EC6	data and source for astrophysics study, deposit
+W14649	ex	EC6	processed data and checkpoints for reactor study, deposit
+W14650	ex	EC6	numerical outputs and run data of PINN study, data deposit
+W14651	ex	EC6	simulation dataset for concrete toughness PINN, data deposit
+W14652	ex	EC6	simulation dataset for microreactor study, data deposit
+W14653	ex	EC6	design data for accelerator coupler, data deposit
+W14654	ex	EC6	primary chemistry data with sample lineage, data deposit
+W14655	ex	EC6	data and model outputs for retrieval benchmark study, deposit
+W14657	ex	EC6	reduced numerical data for dipolar gas study, deposit
+W14658	unsure		no abstract; book chapter on data lineage and documentation, could cover pipeline lineage
+W14661	ex	EC6	data and scripts reproducing atmospheric figures, deposit
+W14662	ex	EC6	figure data for astrophysics paper, deposit
+W14664	ex	EC6	code and data for reactor deployment study, deposit
+W14665	ex	EC6	data and simulation outputs for aquaculture investment study, deposit
+W14666	ex	EC6	data and reproducibility package for pavement study, deposit
+W14667	ex	EC6	presentation on research data management and AI, not a study
+W14669	ex	EC6	covert channel laboratory artifact, software deposit
+W14670	ex	EC6	building energy simulation dataset and code, deposit
+W14671	ex	EC6	crawl snapshot of MCP directory with provenance logs, data deposit
+W14672	ex	EC6	train separation simulation dataset, data deposit
+W14673	ex	EC6	historical port dataset, data deposit
+W14674	ex	EC4	hydraulic model outputs for forest provenance trials, other sense; data deposit
+W14675	ex	EC6	TCAD transistor artefact set, data deposit
+W14677	ex	EC6	supernova reproducibility release, deposit
+W14678	ex	EC6	supernova reproducibility package, deposit
+W14679	ex	EC6	supernova reproducibility package, deposit
+W14680	ex	EC1	speculative lineage symbiote for human legacy; no recorded run
+W14681	ex	EC6	package description of a survey data cleaning tool with audit log, product documentation
+W14682	ex	EC1	essay on value of AI competence
+W14684	ex	EC1	LLM agents audit deceptive code artifacts in a repository; audit target is code, not execution records
+W14685	ex	EC6	research programme of open questions on decision records, no results
+W14686	ex	EC1	formal theory of learning accessibility decisions; no recorded system run
+W14687	ex	EC6	reproducibility package for clinical decision model, deposit
+W14688	ex	EC1	conceptual note on closure burden in human-AI work; no record contribution
+W14690	ex	EC1	homomorphic encryption conformance testing; no recorded run in scope
+W14691	ex	EC6	code for deconvolution benchmark, software deposit
+W14692	ex	EC3	zero-knowledge runtime enforcement for agents, explicitly instead of logging; no record contribution
+W14693	ex	EC2	static analysis of model deployment artifacts; no run recorded
+W14695	ex	EC6	firm-quarter panel dataset, data deposit
+W14696	ex	EC6	inference support software artifact with development history, deposit
+W14697	ex	EC1	Kubernetes security architecture with supply-chain provenance; no AI/workflow run record
+W14698	ex	EC1	DeFi lending state and governance provenance; no system run in scope
+W14700	ex	EC6	MRI regression test dataset, data deposit
+W14701	unsure		integrity-control architecture and protocol for AI financial decision support with traceability baseline and reconstruction completeness; results unclear
+W14702	ex	EC6	benchmark software release for generated backend services, deposit
+W14704	ex	EC6	artifacts to recompute tables of an article, deposit
+W14705	ex	EC6	derived data and code for transcriptomics analysis, deposit
+W14706	ex	EC6	derived data and scripts for NAND model study, deposit
+W14707	ex	EC6	derived data for spatial transcriptomics study, deposit
+W14708	ex	EC1	policy memo on proposal authority across domains; no recorded run
+W14709	ex	EC1	face verification KYC model; no execution record contribution
+W14710	ex	EC4	agricultural supply-chain traceability, provenance of physical goods
+W14711	unsure		governed lakehouse reference architecture with audit-grade evidence capture and provenance for data and AI pipelines; record may be side contribution
+W14712	ex	EC6	retrospective archive of analysis materials, deposit
+W14714	unsure		forensic framework with canonical event model and log stitching to reconstruct serverless execution timelines; unclear if workflows are in scope
+W14715	ex	EC6	reproducibility artifacts for scRNA-seq skill, deposit
+W14719	unsure		replayable attested authorization records for autonomous spacecraft AI decisions; unclear if a run record or control system
+W14720	ex	EC1	speculative drift healing for deterministic ledgers; no recorded run in scope
+W14723	ex	EC1	SBOM reachability and VEX attestation; software supply-chain scope
+W14724	unsure		re-scoring preserved agent session transcripts exposes a scorer failure and a guard; unclear if the guard is an audit method over run records
+W14725	ex	EC6	software release for galaxy flow reconstruction, deposit
+W14728	ex	EC1	speculative digital lifeform architecture; synthetic continuity benchmark, no system run record
+W14729	ex	EC1	digital twin and CPS synchronization; no AI/workflow run record
+W14730	ex	EC6	reproducibility deposit of digital-twin cyber-resilience framework
+W14733	ex	EC1	physics manuscript; provenance in archival sense
+W14734	ex	EC1	statistical model revision methodology; provenance of model failure, no recorded system run
+W14735	ex	EC6	audited rerun package with per-seed manifests, deposit
+W14737	ex	EC1	essay on misinformation responses; content provenance
+W14738	ex	EC1	mathematics monograph; no recorded run
+W14739	unsure		auditing whether agent tool-call claims match executions recorded by an out-of-band logging proxy; software deposit, method record may hold the study
+W14741	ex	EC6	derived results and simulation materials for MD method, deposit
+W14742	ex	EC1	health monitoring architecture for technical systems; no AI/workflow run record
+W14743	ex	EC1	conceptual architecture for embodied AI learning; no run record
+W14744	ex	EC6	computational experiments workspace for governance ABM, deposit
+W14745	unsure		replay-verifiable intent-trace buffer capturing authority, decision and evidence artifacts for audit; unclear which executed systems it records
+W14746	ex	EC6	analysis code and model weights for transcriptomics score, deposit
+W14748	unsure		policy and provenance layer with hash-bound evidence records for LLM-proposed code candidates; prototype snapshot, record may be side contribution
+W14749	ex	EC6	release notes of a quantum circuit library with run ledger, product documentation
+W14750	ex	EC6	turbulent flow DNS dataset, data deposit
+W14751	ex	EC1	controlled study of LLM memo quality; no execution-record contribution
+W14753	ex	EC1	doctrine on cryptographic authentication of AI artifacts; artifact signatures only
+W14754	ex	EC1	distribution strategies for signed CLI tooling; supply-chain scope
+W14755	ex	EC1	measurement of Docker image signatures and attestations; supply-chain scope
+W14756	ex	EC1	behavioral experiment on LLM error self-conditioning; no execution-record contribution
+W14757	in		typed append-only graph and minimum record profile for agentic payment histories from runtime admission to correction
+W14758	ex	EC1	source attribution conditioning in language model training; training-data attribution
+W14759	ex	EC3	authorization-first schema context for text-to-SQL agents; prompt-injection defence, no run record
+W14760	in		QC framework for a Nextflow pipeline parsing trace files and capturing per-output run provenance (hash, version, container, task metadata)
+W14764	ex	EC6	release notes of a risk index framework, product documentation
+W14765	ex	EC6	particle physics relational database, data deposit
+W14767	ex	EC1	position on digital twins for lab experiment planning; no run record contribution
+W14768	unsure		attack test batteries of a self-improving governance system with receipts and forged-record provenance findings; unclear system and record focus
+W14770	ex	EC6	stimulus generator software with provenance manifests, software deposit
+W14772	ex	EC6	binary analysis reference implementation artifact, deposit
+W14773	ex	EC3	program execution history used only as input to compiler optimization
+W14774	ex	EC6	supplementary code for PV microgrid study, deposit
+W14775	ex	EC4	sediment provenance in stratigraphic modeling, other sense
+W14776	ex	EC6	reproducibility package for dynamic-graph simulation, deposit
+W14777	unsure		formal runtime for LLM agents returning proof-carrying results with tool traces, effects and provenance; record may be side contribution
+W14780	ex	EC4	OS provenance graphs for APT detection
+W14781	unsure		governance architecture for enterprise LLM systems with an audit and traceability layer; record is one of six layers
+W14783	ex	EC1	conceptual framework for reconstructing past states; synthetic diagnostic only, no system run record
+W14784	ex	EC6	earthquake simulation platform software, deposit
+W14785	ex	EC1	position paper on post-execution legitimacy; no recorded run
+W14786	ex	EC6	code and derived statistics for climate study, deposit
+W14787	ex	EC6	crawl snapshot of MCP server records, data deposit
+W14788	ex	EC6	supplementary materials for compiler security contracts, deposit
+W14789	ex	EC6	anonymous artifact for authority core verification, deposit
+W14791	ex	EC6	release notes of an authorization conformance standard, product documentation
+W14793	unsure		presentation on RO-Crate and PROV-O executable research objects for simulations; form (slides) and run recording to check
+W14794	ex	EC6	numerical results archive for graph transport study, deposit
+W14796	ex	EC6	confirmatory simulation data and code for oversight study, deposit
+W14798	ex	EC6	ECG annotation research software, deposit
+W14799	ex	EC4	geological provenance in black shale, other sense
+W14801	ex	EC1	conceptual report on authority continuity in distributed systems; no recorded run
+W14802	ex	EC6	unfinished working draft dataset for dynamics study
+W14804	ex	EC4	host security telemetry provenance graphs for intrusion detection
+W14806	ex	EC1	no abstract; blockchain data provenance for smart grid state estimation, sensor data provenance only
+W14808	unsure		per-turn engine provenance check of the model behind LLM agent runtimes as admission control; unclear if a run record is kept
+W14810	ex	EC6	bioinformatics data repository with lineage identifiers, data deposit
+W14811	ex	EC1	deterministic natural-language compilation pipeline; no run record
+W14812	ex	EC2	cryptographic identity commitments for LLMs; model identity, no run recorded
+W14813	ex	EC1	conceptual corpus on substrate identity and behavioral provenance; no recorded run
+W14814	ex	EC1	conceptual identity primitive for AI systems; no recorded run
+W14817	in		enterprise AI control plane intercepting agent interactions and recording decision provenance, with reference implementation
+W14818	ex	EC1	working definition of enterprise knowledge representation
+W14819	ex	EC2	encrypted container format for research data with hash-chained lineage; static artifacts
+W14820	ex	EC6	research software for news entropy, software deposit
+W14825	unsure		one-line description of a research execution toolkit with digest-bound checkpoints and provenance; software deposit, study unclear
+W14826	ex	EC1	astrometric statistics with data provenance audit; no system run record
+W14827	ex	EC6	alpha research software for game-theoretic GNN compiler, deposit
+W14828	ex	EC1	proposed infrastructure decision architecture; no recorded run
+W14830	ex	EC1	governance methodology over a document corpus and LLM query routing; no run record contribution
+W14831	ex	EC1	theoretical note on multi-agent economic loops; no recorded run
+W14832	ex	EC6	computational supplement for QR label study, deposit
+W14833	ex	EC6	VQE benchmark data, data deposit
+W14835	ex	EC6	code and archived results for atmospheric escape study, deposit
+W14836	ex	EC6	restricted reproducibility deposit of LLM survey simulation records
+W14838	ex	EC6	research software and evidence package for software evolution study, deposit
+W14839	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14842	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14843	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14848	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14849	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14850	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14854	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14856	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14858	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14859	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14861	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14865	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit
+W14867	ex	EC6	single pipeline-run dataset of protein designs with provenance manifest, data deposit

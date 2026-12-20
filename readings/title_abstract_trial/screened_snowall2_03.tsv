@@ -1,0 +1,408 @@
+id	decision	criterion	reason
+SB03000	ex	EC3	synthetic task training data for agents
+SB03001	ex	EC3	task synthesis for agent training
+SB03002	ex	EC3	agent benchmark scoring, no record model
+SB03003	ex	EC3	training data synthesis for agents
+SB03004	ex	EC1	LLM inference engine KV cache
+SB03005	ex	EC3	run records only input to harness evolution
+SB03006	ex	EC3	environment synthesis for agent training
+SB03007	ex	EC3	multimodal agent model report
+SB03008	ex	EC4	embodied VLM model training
+SB03009	ex	EC3	GUI agent training flywheel
+SB03010	ex	EC3	model training with trajectories
+SB03011	ex	EC3	browser agent training and benchmark
+SB03012	ex	EC3	benchmark of harness evolution ability
+SB03013	ex	EC3	skill learning benchmark
+SB03014	ex	EC3	deep search capability benchmark
+SB03015	ex	EC3	proxy records calls only as RL training data
+SB03016	ex	EC3	general agent capability benchmark
+SB03017	ex	EC3	agentic model technical report
+SB03018	ex	EC3	coding model training report
+SB03019	ex	EC3	macOS agent benchmark scoring
+SB03020	ex	EC3	harness coding benchmark scoring
+SB03021	ex	EC3	benchmark built from sessions, scoring only
+SB03022	ex	EC3	assistant capability benchmark
+SB03023	ex	EC3	self-rewriting agent, failures only input
+SB03024	ex	EC3	CLI agent benchmark generator
+SB03025	ex	EC3	multimodal foundation model
+SB03026	ex	EC3	multimodal agent model report
+SB03027	ex	EC3	quantization routing for agent cost
+SB03028	ex	EC3	environment generation for agents
+SB03029	ex	EC3	web task benchmark for agents
+SB03030	ex	EC3	multilingual agent benchmark title only
+SB03031	ex	EC1	ethics governance, no run record
+SB03032	ex	EC2	reporting guideline for prediction models
+SB03033	ex	EC1	clinical AI draft replies study
+SB03034	ex	EC1	clinical LLM draft replies adoption
+SB03035	ex	EC1	ambient scribes clinical documentation
+SB03036	ex	EC1	LLM race-based medicine evaluation
+SB03037	ex	EC1	medical hallucination benchmark
+SB03038	ex	EC1	clinician view of dataset shift
+SB03039	ex	EC1	sepsis model external validation
+SB03040	ex	EC2	static model facts label for clinicians
+SB03041	ex	EC1	no abstract, title shows nothing relevant
+SB03042	unsure		OpenTelemetry GenAI conventions, no abstract
+SB03043	ex	EC1	FDA change control plan guidance
+SB03044	ex	EC1	health IT regulation rule
+SB03045	ex	EC1	ISO AI management standard
+SB03046	ex	EC3	driving scenario benchmark dataset
+SB03047	ex	EC4	in-vehicle conversational agent user study
+SB03048	ex	EC3	embodied agent safety benchmark
+SB03049	ex	EC3	LLM benchmark curation pipeline
+SB03050	ex	EC3	cockpit VLM benchmark
+SB03051	ex	EC4	household vehicle fleet simulation
+SB03052	ex	EC4	agent-based transport simulation framework
+SB03053	ex	EC1	foundation organization page
+SB03054	unsure		DVC data and model versioning, no abstract
+SB03055	ex	EC1	travel demand simulation software
+SB03056	ex	EC4	transport modeling workflow calibration
+SB03057	ex	EC1	dataflow modeling paradigm, no record shown
+SB03058	ex	EC1	decision rights theory framework
+SB03059	ex	EC1	dense retrieval training
+SB03060	ex	EC5	knowledge graph survey
+SB03061	unsure		agentic observability governance briefing, no abstract
+SB03062	ex	EC3	governance for coding agents, no run record
+SB03063	ex	EC1	OAuth security practice RFC
+SB03064	ex	EC3	prompt injection threat analysis
+SB03065	ex	EC3	commit-time authorization control
+SB03066	ex	EC3	authorization revocation protocol
+SB03067	ex	EC3	long-context generation benchmark
+SB03068	ex	EC3	design multi-agent framework
+SB03069	ex	EC1	malicious skill supply chain
+SB03070	ex	EC1	gRPC documentation
+SB03071	ex	EC1	static agent security scanner
+SB03072	ex	EC1	Docker seccomp documentation
+SB03073	ex	EC3	agent evaluation sandbox toolkit
+SB03074	ex	EC3	runtime risk gating policy
+SB03075	ex	EC3	video editing agent
+SB03076	ex	EC3	assistant memory write gate
+SB03077	ex	EC3	action revalidation for agents
+SB03078	ex	EC3	runtime monitor for generated code
+SB03079	unsure		open-effects record for agent evaluation runs
+SB03080	ex	EC3	agent self-evolution capability erosion
+SB03081	ex	EC3	agent experience memory evolution
+SB03082	ex	EC3	agent conversational memory system
+SB03083	ex	EC3	embodied exploration memory benchmark
+SB03084	ex	EC3	episodic memory RL for agents
+SB03085	ex	EC3	chat memory benchmark
+SB03086	ex	EC1	LM pipeline compiler, no record shown
+SB03087	ex	EC3	language feedback optimization, no abstract
+SB03088	ex	EC1	LLM uncertainty estimation
+SB03089	ex	EC1	weak supervision method
+SB03090	ex	EC1	model release blog
+SB03091	ex	EC4	clinical gait uncertainty calibration
+SB03092	ex	EC4	neuroscience foraging study
+SB03093	ex	EC4	mouse behavior platform
+SB03094	ex	EC1	research ops maturity model, no run record
+SB03095	ex	EC4	motion capture analysis pipeline
+SB03096	ex	EC4	animal behavior segmentation
+SB03097	ex	EC4	neuroscience connectomics dataset
+SB03098	unsure		neuro data workflows framework, record unclear
+SB03099	ex	EC4	text event causality identification
+SB03100	ex	EC4	MARL robustness under agent failure
+SB03101	ex	EC1	chain of thought faithfulness measure
+SB03102	ex	EC1	LLM causal hypothesis generation
+SB03103	ex	EC5	event causality survey
+SB03104	ex	EC1	causal inference with generated text
+SB03105	ex	EC4	NLP event causality identification
+SB03106	ex	EC1	LLM priors for causal discovery
+SB03107	ex	EC4	NLP event causality extraction
+SB03108	ex	EC1	psychology hypothesis generation
+SB03109	ex	EC1	LLM causal graph discovery
+SB03110	ex	EC1	LLM causal discovery
+SB03111	ex	EC1	fairness training data debugging
+SB03112	ex	EC1	open-weight LLM overview, no record
+SB03113	ex	EC5	LLM causal inference survey
+SB03114	ex	EC4	NLP event causality identification
+SB03115	unsure		agent-written KG store with trace and audit query
+SB03116	ex	EC3	agentic web testing oracle
+SB03117	ex	EC1	logic reasoning benchmark
+SB03118	ex	EC5	LLM agent review
+SB03119	ex	EC1	uncertainty of tool-using LLM QA
+SB03120	ex	EC3	multi-agent QA reasoning backtracking
+SB03121	ex	EC5	automatic programming overview
+SB03122	ex	EC3	agent prompting framework
+SB03123	ex	EC1	uncertainty for LLM systems, no abstract
+SB03124	ex	EC5	multi-agent communication survey
+SB03125	ex	EC5	agent AI survey
+SB03126	ex	EC1	queue control for agent service networks
+SB03127	ex	EC3	disaster management agent vision
+SB03128	ex	EC3	recommender multi-agent system
+SB03129	ex	EC1	agent voice representation interviews
+SB03130	ex	EC5	multimodal model review
+SB03131	ex	EC3	VR classroom agent design
+SB03132	ex	EC3	VR NPC agent design
+SB03133	ex	EC3	image co-creation system
+SB03134	ex	EC3	multi-agent filter bubble prototype
+SB03135	ex	EC1	prompt salience debugging tool
+SB03136	ex	EC5	biomedical agents vision
+SB03137	ex	EC3	multi-agent code generation survey study
+SB03138	ex	EC3	protein design agents platform
+SB03139	ex	EC3	meta-prompting scaffolding
+SB03140	ex	EC3	multi-robot LLM planning comparison
+SB03141	ex	EC1	LLM teachable agent education
+SB03142	ex	EC1	conflict simulation training system
+SB03143	ex	EC1	parallel generation prompting
+SB03144	ex	EC1	LLM ensembling
+SB03145	ex	EC1	hallucination detection by sampling
+SB03146	ex	EC6	product page for agent builder
+SB03147	ex	EC6	product page for agent platform
+SB03148	ex	EC3	visual debugging of LLM answer reasoning
+SB03149	ex	EC6	AI-generated podcast session summary
+SB03150	ex	EC3	multimedia analytics framework position
+SB03151	ex	EC1	causal discovery from event sequences
+SB03152	ex	EC1	causal clustering method
+SB03153	ex	EC1	temporal causal representation learning
+SB03154	ex	EC1	long-context RL training
+SB03155	ex	EC1	Granger causality Hawkes process
+SB03156	ex	EC1	causal structure from event sequences
+SB03157	ex	EC1	Hawkes causal structure learning
+SB03158	ex	EC1	prior knowledge causal structure learning
+SB03159	ex	EC1	model release blog
+SB03160	ex	EC3	static capability type safety harness
+SB03161	ex	EC1	access control explanation graph
+SB03162	ex	EC1	chain of thought faithfulness study
+SB03163	ex	EC1	interpretability tool user study
+SB03164	ex	EC3	LLM verifier scoring framework
+SB03165	ex	EC1	evolutionary LLM optimization
+SB03166	ex	EC1	LLM evolutionary optimization
+SB03167	ex	EC1	generative verifier training
+SB03168	ex	EC1	test-time compute scaling
+SB03169	ex	EC1	LLM critics for code review
+SB03170	ex	EC1	prompt evolution method
+SB03171	ex	EC1	theorem QA dataset
+SB03172	ex	EC1	prompt optimization, no abstract
+SB03173	unsure		path-level metrics over agent tool-call sequences
+SB03174	ex	EC3	data agent benchmark
+SB03175	unsure		interaction DAG process metrics for multi-agent runs
+SB03176	ex	EC3	multi-agent reward training
+SB03177	ex	EC1	debate for truthfulness
+SB03178	ex	EC3	distilling interaction graphs for training
+SB03179	ex	EC5	taxonomy of reasoning topologies
+SB03180	ex	EC3	multi-agent debate strategy benchmark
+SB03181	ex	EC3	multi-agent capability benchmark
+SB03182	ex	EC3	agent game benchmark
+SB03183	ex	EC3	credit assignment RL training, no abstract
+SB03184	ex	EC3	agent model release blog
+SB03185	ex	EC6	framework documentation
+SB03186	ex	EC4	IoT security runtime verification
+SB03187	ex	EC4	edge-IoT security monitoring
+SB03188	ex	EC4	IoT runtime verification fabric
+SB03189	ex	EC1	vehicle detection edge evaluation
+SB03190	ex	EC1	formal runtime monitor tool, no run record
+SB03191	ex	EC4	materials thin films
+SB03192	ex	EC2	AI-ready dataset framework
+SB03193	ex	EC4	condensed matter physics
+SB03194	ex	EC1	synchrotron data acquisition monitoring
+SB03195	ex	EC2	lab medicine metadata, no abstract
+SB03196	ex	EC4	materials physics
+SB03197	ex	EC2	lab data metadata opinion
+SB03198	ex	EC1	materials acceleration platforms overview
+SB03199	ex	EC1	data mesh concepts, no abstract
+SB03200	ex	EC1	FAIR materials data federation
+SB03201	ex	EC5	materials discovery review
+SB03202	ex	EC1	ML service pipeline for HEP, no record
+SB03203	ex	EC4	X-ray microscopy materials
+SB03204	ex	EC2	metadata for data reuse
+SB03205	ex	EC1	no abstract, title shows nothing relevant
+SB03206	ex	EC1	materials imaging gateway, no abstract
+SB03207	ex	EC3	pentest LLM benchmark
+SB03208	ex	EC3	pentest RL training
+SB03209	ex	EC1	attribution of LM output to web evidence
+SB03210	ex	EC3	decision classifiers for pentest agents
+SB03211	ex	EC3	memory hallucination benchmark
+SB03212	ex	EC3	memory selection for dialogue agents
+SB03213	ex	EC5	agent memory review
+SB03214	ex	EC3	memory lifecycle benchmark
+SB03215	unsure		localizing corrupted inference updates in conversation
+SB03216	ex	EC1	test-time scaling method
+SB03217	ex	EC5	robotics XAI survey
+SB03218	ex	EC2	frontier AI risk management framework
+SB03219	ex	EC5	deep learning review
+SB03220	ex	EC1	reinforcement learning textbook chapter
+SB03221	ex	EC1	AI ethics guidelines corporate law
+SB03222	ex	EC5	agent security survey
+SB03223	ex	EC5	LLM attack defense survey
+SB03224	ex	EC5	agent security survey
+SB03225	ex	EC3	hallucination detection by debate
+SB03226	ex	EC5	code generation survey
+SB03227	ex	EC4	blockchain for network orchestration
+SB03228	ex	EC5	consensus under attacks overview
+SB03229	ex	EC5	consensus attacks overview, no abstract
+SB03230	ex	EC1	language model architecture
+SB03231	ex	EC1	hallucination self reflection, no abstract
+SB03232	ex	EC4	cybercrime prosecution thesis
+SB03233	ex	EC3	pipeline reliability evaluation, no record model
+SB03234	ex	EC3	hiring pipeline fabrication mitigation
+SB03235	ex	EC5	knowledge graph introduction
+SB03236	ex	EC1	multiagent systems textbook
+SB03237	ex	EC3	multi-agent evolution framework
+SB03238	ex	EC1	text difficulty dataset
+SB03239	ex	EC3	task horizon capability metric
+SB03240	ex	EC1	vocabulary difficulty shared task
+SB03241	ex	EC6	demo repository
+SB03242	ex	EC1	vocabulary difficulty shared task
+SB03243	ex	EC6	repository of research framework
+SB03244	ex	EC6	repository, self-refinement
+SB03245	ex	EC6	repository of research agents
+SB03246	ex	EC6	coding agent product repository
+SB03247	ex	EC1	word sense disambiguation benchmark
+SB03248	ex	EC1	federated learning robustness
+SB03249	ex	EC1	IDE tool to launch experiments
+SB03250	ex	EC6	IDE product page
+SB03251	ex	EC6	SDK repository
+SB03252	ex	EC6	API reference page
+SB03253	ex	EC6	analyst press release
+SB03254	ex	EC6	extension repository
+SB03255	unsure		LangChain callback hooks, no abstract
+SB03256	ex	EC6	framework overview chapter
+SB03257	unsure		agent observability platform page, no abstract
+SB03258	ex	EC6	framework product page
+SB03259	ex	EC5	agent communication overview
+SB03260	ex	EC1	agent identity management with blockchain
+SB03261	ex	EC1	agent authentication protocol taxonomy
+SB03262	ex	EC5	agent safety guide, no record model
+SB03263	ex	EC1	agent capability discovery
+SB03264	ex	EC1	agent protocol layers
+SB03265	ex	EC1	zero trust identity, no abstract
+SB03266	ex	EC5	agent communication perspective
+SB03267	unsure		zero-trust agent architecture with causal chain auditing
+SB03268	ex	EC5	agent framework review
+SB03269	ex	EC1	MCP A2A interoperability study
+SB03270	ex	EC1	agent collaboration protocol architecture
+SB03271	ex	EC1	agent coordination infrastructure
+SB03272	ex	EC1	token exchange standard
+SB03273	ex	EC1	messaging privacy policy analysis
+SB03274	ex	EC4	agent-based teamwork simulation
+SB03275	unsure		MARL failure source attribution and propagation tracing
+SB03276	ex	EC3	communication topology optimization
+SB03277	ex	EC3	communication topology generation
+SB03278	ex	EC1	embedding resources
+SB03279	ex	EC1	LLM feature engineering search
+SB03280	ex	EC3	ML engineering agent tree search
+SB03281	ex	EC1	LLM feature generation
+SB03282	ex	EC1	LLM feature engineering
+SB03283	ex	EC4	synthetic transactions dataset generator
+SB03284	ex	EC1	LLM feature engineering method
+SB03285	ex	EC1	foundation language model
+SB03286	ex	EC1	automated feature generation
+SB03287	ex	EC1	crypto money laundering annotation agent
+SB03288	ex	EC3	activation-based malicious agent detection
+SB03289	ex	EC3	multi-agent hallucination check training
+SB03290	ex	EC1	hidden state hallucination probe
+SB03291	ex	EC4	time-series anomaly detection
+SB03292	ex	EC4	hidden state anomaly detection in LLMs
+SB03293	ex	EC3	multimodal reasoning benchmark
+SB03294	ex	EC1	process reward models
+SB03295	ex	EC1	math reasoning benchmark
+SB03296	ex	EC1	LLM benchmark contamination
+SB03297	ex	EC1	hallucination probes
+SB03298	ex	EC4	graph anomaly detection benchmark
+SB03299	ex	EC5	data contamination survey
+SB03300	ex	EC2	benchmark leakage detection and transparency card
+SB03301	ex	EC1	LLM query routing
+SB03302	ex	EC4	graph anomaly detection
+SB03303	ex	EC1	cascade inference cost learning
+SB03304	ex	EC4	anomaly detection under shift
+SB03305	ex	EC1	benchmark contamination study
+SB03306	ex	EC4	graph anomaly benchmark
+SB03307	ex	EC4	graph anomaly detection
+SB03308	ex	EC3	LLM societies of mind experiments
+SB03309	ex	EC4	anomaly detection benchmark
+SB03310	ex	EC1	data contamination study
+SB03311	ex	EC4	anomaly detection domain adaptation
+SB03312	ex	EC4	anomaly detection method
+SB03313	ex	EC6	model release page
+SB03314	ex	EC5	contamination survey
+SB03315	ex	EC4	time-series anomaly benchmark
+SB03316	ex	EC4	tabular anomaly detection
+SB03317	ex	EC3	biomedical agent capability
+SB03318	ex	EC4	metagenomics sequencing benchmark
+SB03319	ex	EC5	biological agents survey
+SB03320	ex	EC3	bioinformatics agent system, no record
+SB03321	ex	EC4	microbiome clinical study
+SB03322	ex	EC5	agentic bioinformatics overview
+SB03323	ex	EC3	bioinformatics agent workflow automation
+SB03324	ex	EC1	microbiome foundation model
+SB03325	ex	EC4	environmental microbiome study
+SB03326	ex	EC3	single-cell analysis agent
+SB03327	ex	EC4	antibiotic discovery deep learning
+SB03328	ex	EC3	bioinformatics agent
+SB03329	ex	EC1	metagenomics pipeline accuracy comparison
+SB03330	ex	EC3	omics analysis agent
+SB03331	ex	EC1	metagenomic pipeline tool
+SB03332	ex	EC5	tools review
+SB03333	ex	EC4	rhizosphere metagenomics
+SB03334	ex	EC1	metagenomics analysis pipeline tool
+SB03335	ex	EC4	resistance gene discovery
+SB03336	ex	EC3	user objective inference for LLM tools
+SB03337	ex	EC3	ML engineering agent
+SB03338	ex	EC1	multimodal model report
+SB03339	ex	EC1	AutoML user study
+SB03340	ex	EC1	notebook pain points interviews, no record
+SB03341	ex	EC1	notebook code synthesis tool
+SB03342	ex	EC6	product documentation
+SB03343	ex	EC1	UI paradigm essay
+SB03344	ex	EC4	education study, unrelated
+SB03345	ex	EC4	volatility competition page
+SB03346	ex	EC6	frontend tooling page
+SB03347	ex	EC3	agent memory evaluation, no abstract
+SB03348	unsure		agent memory mutation receipts and verifiable evidence
+SB03349	unsure		RCA justification state for accountability
+SB03350	ex	EC1	cloud incident RCA, not AI runs
+SB03351	ex	EC1	performative reinforcement learning theory
+SB03352	ex	EC1	performative prediction theory
+SB03353	ex	EC1	causal inference textbook
+SB03354	ex	EC1	language model protein homology
+SB03355	ex	EC3	scientific agent evaluation challenges
+SB03356	ex	EC5	biomedical agent review
+SB03357	ex	EC3	gene-set analysis agent
+SB03358	ex	EC1	biomedical language model
+SB03359	ex	EC1	medical QA model
+SB03360	ex	EC1	protein knowledgebase
+SB03361	ex	EC1	biomedical language model
+SB03362	ex	EC4	video generation dataset
+SB03363	ex	EC1	chemical reasoning benchmark
+SB03364	ex	EC3	robotic chemist multi-agent system
+SB03365	ex	EC1	scientific coding benchmark
+SB03366	ex	EC3	data discovery benchmark
+SB03367	ex	EC4	force field charge model
+SB03368	ex	EC1	prompt hacking dataset
+SB03369	ex	EC1	threat knowledge base fact sheet
+SB03370	ex	EC3	UAV agent control architecture
+SB03371	ex	EC5	agentic education review
+SB03372	ex	EC3	web agent safety benchmark
+SB03373	ex	EC3	embodied agent safety benchmark
+SB03374	ex	EC3	tool-use training corpus
+SB03375	ex	EC6	API specification page
+SB03376	ex	EC5	human evaluation review in healthcare
+SB03377	ex	EC1	customer support knowledge format
+SB03378	ex	EC1	hallucination judge evaluation
+SB03379	ex	EC1	reasoning length analysis
+SB03380	ex	EC1	LLM pipeline optimizer, no record
+SB03381	ex	EC4	pediatric rehabilitation robot
+SB03382	ex	EC1	LLM reliability study
+SB03383	ex	EC5	LLM evaluation survey
+SB03384	ex	EC3	prompt injection robustness evaluation
+SB03385	ex	EC6	industry report, no abstract
+SB03386	ex	EC1	vulnerability advisory
+SB03387	ex	EC6	agent repository
+SB03388	ex	EC6	SDK repository
+SB03389	ex	EC3	cryptographic policy enforcement for agents
+SB03390	ex	EC1	recursive query compilation
+SB03391	ex	EC1	SHAP and LIME perspective
+SB03392	ex	EC2	fairness datasets
+SB03393	ex	EC1	in-database ML training
+SB03394	ex	EC1	declarative ML Datalog
+SB03395	ex	EC1	missing answer query explanations
+SB03396	ex	EC1	Shapley feature importance critique
+SB03397	ex	EC1	why-not query provenance summaries
+SB03398	ex	EC3	robot action model architecture
+SB03399	unsure		quantum experiment framework with traceability and metadata
+SB03400	ex	EC1	workflow library for materials, no record shown
+SB03401	unsure		tracks terminal work to build reproducible workflows
+SB03402	ex	EC3	action model development guide
+SB03403	ex	EC1	lab workflow orchestration, no record shown
+SB03404	ex	EC1	self-driving lab workflow system, no abstract
+SB03405	unsure		reproduction of registry workflow executions
+SB03406	ex	EC1	visualization authoring DSL

@@ -1,0 +1,32 @@
+id	decision	criterion	reason	quote	where
+N0011	in	IC2	Cycle detection over OpenTelemetry-style span trajectories (span DAG, call stack) as an observability use of agent execution records.	unsupervised cycle detection framework that	Method
+N0032	ex	EC3	Execution histories only feed a conformal stopping gate and scorer; no contribution about the record itself.	We replay each policy on logged episodes to obtain its losses, then apply standard CRC to calibrate the stopping threshold.	Introduction
+N0053	in	IC2	Defines what execution evidence a run record must hold to judge duty fulfilment, tests record sufficiency and extracts relations from logs.	identical retained records can correspond to compliant and violating	Abstract
+N0068	ex	EC3	Learned predictor of errors over reasoning logs for Who&When; logs are only model input.	analyzing reasoning logs only after a failure has manifested	Abstract
+N0079	in	IC2	Control plane records every tool call in an append-only ledger, derives reliability from records, replay validator and signed tamper verifier.	operational reliability is derived from records	Introduction
+N0089	ex	EC3	Access-control labels on agent memory for prompt-injection defence; design only, no run record contribution.	ClawMMU is not yet implemented.	Related work table
+N0090	in	IC2	Agent runtime keeps state as append-only journaled Log with decisions journaled, enabling replay, rewind and fork of trajectories.	Because every view is a fold, replay, --continue, rewind and fork are not separate mechanisms	Design
+N0097	in	IC2	Studies provenance fields and runtime lineage records in multi-agent runs and shows lineage placement governs permission enforcement.	The runtime lineage record captures directly observable dependencies	Section 3.2
+N0099	in	IC2	Governed execution architecture with append-only JSONL ledger of adjudication, execution, receipt and close-out, and audit coverage measured.	append-only JSONL ledger	Method
+N0116	ex	EC3	Provenance gating of tool observations in reverse-engineering pipelines is a prompt-injection defence, not a run record contribution.	must preserve provenance and role constraints	Introduction
+N0167	in	IC2	Call-level execution contracts hash declared parameters and check execution records against them for reproducible agent runs.	Each tool invocation is linked to a pre-execution parameter declaration through SHA-256 hashing	Abstract
+N0178	ex	EC3	Tool-call session graphs serve only as input to a GNN attack classifier.	encodes each agent session as a graph (tool calls as nodes, sequential and data-flow links as edges)	Abstract
+N0208	ex	EC3	Execution DAGs are input to node-contribution scoring for reward training and attribution aid; no record contribution.	Modeling each execution as a directed acyclic graph, MAS-Gate combines within-node utility	Abstract
+N0241	in	IC2	Hop-level capture of what each hop received for tool calls, names the first hop that changed a call, failure attribution beyond trajectories.	the trajectory records the call and its result but not what a hop received	Introduction
+N0282	ex	EC3	Trajectory checks serve as evaluation metric for skill regressions; no contribution about the record.	assesses tool selection, argument correctness, execution ordering, and database integrity	Abstract
+N0299	ex	EC3	Differential run comparison to attribute failures to skills; traces are input to an empirical skill study.	differential analysis framework that attributes a failure or regression to a skill	Abstract
+N0393	ex	EC3	Defense agent library with typed action boundary; traces are incidental, record not the contribution.	a manifest-driven library of autonomous defense agents	Abstract
+N0418	in	IC2	Per-node checkpoint store, three trace views and fork or selective re-execution for LLM workflow runs.	Every completed node writes a checkpoint automatically	Section 6.2
+N0487	in	IC2	Experiment provenance for agentic ML development: append-only evidence ledger and per-run lineage validating comparison validity.	The protocol records the shared base, declared treatment, model	Contributions
+N0594	ex	EC3	Replays validation commands from trajectories to grade test evidence; record is input to a measurement study.	captures each validation command at its exact working-tree state, extracts a test-only patch, and replays the command	Abstract
+N0626	in	IC2	Trusted runtime execution record with authorization records decides safe checkpoint, fork, restore and merge of agent runs.	execution record that the Agent cannot modify	Abstract
+S0083	in	IC2	Models long-horizon agent run as goal, decision, artifact trajectory tree for post-run inspection, user-evaluated.	post-run sensemaking	Abstract
+S0085	in	IC2	Tool extracting and classifying agent interactions from console logs into timelines for observability.	Agent ATO extracts agent interactions	Abstract
+S0087	ex	EC3	Meerkat is a clustering plus agentic search judge over trace collections; traces only input.	combines clustering with agentic search to uncover violations specified in natural lan- guage	Abstract
+S0091	in	IC2	Records irreversible tool effects of agent runs and enforces replay-or-fork on restore.	records irreversible tool effects	Abstract
+S0095	in	IC2	Defines canonical EpisodeEvent and Evidence Record schemas with provenance references for agent test episodes.	Evidence Record Canonical record of a consequential admission/effect/reconciliation boundary.	Section 2.3
+S0096	in	IC2	Append-only event log with state reconstruction and audit replay of approvals and adjudications for agent workflows.	The log is append-only: new events are added	Architecture
+S0098	ex	EC3	Drift detection and release policy over telemetry; telemetry is input, not the contribution.	KAIZEN combines behavioral-semantic drift detection, budget-aware intervention selection, human-in-the-loop curation	Abstract
+S0108	ex	EC1	Receipts record web or API access policy decisions at a publisher edge, not an executed agent system run.	a compact decision record generated at a publisher or API edge	Abstract
+S0113	in	IC2	Explainable Action Chains record agent decisions as ordered units linking goals, states, actions, rationales, outcomes.	represents agent decisions as temporally ordered units linking goals, states, actions, rationales, and outcomes	Abstract
+S0114	in	IC2	Measures replay fidelity and capture fidelity of recorded tool paths in financial agents.	Capture fidelity separately asks whether that record preserves what actually ran.	Introduction

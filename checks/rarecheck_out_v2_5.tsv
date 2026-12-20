@@ -1,0 +1,11 @@
+id	facet	value	verdict	quote	where	note
+W05106	model	prov_o	CORRECT	PROV-O and P-Plan provide	line 71	
+W05106	integration	joint_query	BORDERLINE	queryable in the semantic chain	line 42	one system
+W03926	model	ontology_other	WRONG	(no ontology passage)	whole text	
+W04229	behaviors	parallel	WRONG	parallel computations	line 32	HPC parallelism, not recorded branches
+W04229	integrity_scope	run	BORDERLINE	stored in a path derived from the hash of all its inputs	line 143	per-node content addressing
+W06106	evaluation	industrial	BORDERLINE	deployed it on a sensitive financial data processing system	line 57	authors own deployment
+W06106	integrity_scope	chain_of_runs	BORDERLINE	integrity checks anchored on a hash	line 55	stages within a pipeline
+W02574	reasoning	labeling_index	WRONG	labels and predictions of a classifier	line 95	ML labels
+W01535	model	prov_o	NOTEXT			no txt saved
+W01535	contribution	integration	NOTEXT			no txt saved

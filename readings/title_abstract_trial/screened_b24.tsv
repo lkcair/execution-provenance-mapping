@@ -1,0 +1,4 @@
+id	decision	criterion	reason
+W10021	ex	EC1	provenance anchors LLM text to source documents (attribution to retrieved context), no recorded run
+W10026	unsure		validation framework with append-only event log and dependency-aware provenance of computational validation runs; release record, study type unclear
+W10027	ex	EC1	book edition; document provenance only

@@ -1,0 +1,35 @@
+R0080	ex	IC2	RAG corrective agent improving retrieval quality; no execution record contribution
+R0081	ex	IC1	Compression of retrieved documents for LMs; no workflow, pipeline, or agent execution records
+R0082	ex	IC1	Interview study on industrial RAG use cases and requirements; no execution records studied
+R0083	ex	IC1	Organizational survey on citizen developers in conversational AI projects; no execution records
+R0084	ex	IC1	LLM-as-judge confidence routing for evaluation; no execution records of a system
+R0085	ex	IC1	Survey of insider threat detection with machine learning; no workflow or agent execution records
+R0086	ex	IC1	Benchmark of jailbreak attacks on LLMs; no execution records
+R0087	ex	IC2	Perspective on safety risks of AI scientist agents; no record modeling, capture, or audit
+R0088	ex	IC2	LLM agent for tool orchestration with knowledge graph; contribution is tool use, not execution record
+R0089	ex	IC1	Slurm-native platform for hosting LLM services on HPC; no execution records
+R0090	ex	IC2	Backdoor attack for data exfiltration by tool-use agents; attack study, no record contribution
+R0091	ex	IC2	Benchmark of LLM container sandbox escape capability; no execution record contribution
+R0092	ex	IC2	Artifact package for denial-of-service vulnerability detection in agents; no record modeling or capture shown
+R0093	ex	IC2	Least-privilege enforcement for agent skills via action graphs; privilege control, not execution records
+R0094	ex	IC2	Red-teaming attack on agent reasoning cost; attack framework, no record contribution
+R0095	ex	IC2	Algorithm to combine cost-constrained runtime safety monitors; no execution record modeling or storage
+R0096	ex	IC1	Timestamp correctness for digital forensic event reconstruction; operating system events, not workflow or agent runs
+R0097	ex	IC1	Machine learning insider threat detection on user activity data; not a workflow or agent execution
+R0098	ex	IC2	Colmena steers HPC workflows with AI agents; contribution is adaptive steering, not the execution record
+R0099	ex	IC1	Systematic review of digital artefact authentication in forensics; no workflow or agent records
+R0100	ex	IC1	Network exfiltration detection with autoencoders on traffic metadata; no workflow or agent execution
+R0101	ex	IC1	HPC node utilization study from monitoring data; not workflow, pipeline, or agent execution records
+R0102	unsure		AUDITOR collects, stores, and serves accounting records of batch and cloud jobs; unclear if workflow records
+R0103	unsure		Horus captures causal events of distributed executions, stores them as graph and queries them; microservices rather than workflows
+R0104	ex	IC1	Supercomputer security testbed on attack logs; not workflow or agent execution records
+R0105	unsure		Abstract missing; title suggests an HPC workflow for secure partitions, unclear record contribution
+R0106	ex	IC2	Resource allocation policies for deadline-oriented HPC jobs; scheduling, not execution records
+R0107	ex	IC2	User separation security techniques on HPC systems; no execution record contribution
+R0108	ex	IC1	Pig genetic regulatory effects resource; no computational execution records
+R0109	ex	IC1	Pig genome functional annotation; biological data, no execution records
+R0110	ex	IC1	HIBLUP genetic evaluation software and algorithms; no execution records
+R0111	ex	IC1	Low-coverage sequencing and GWAS in pigs; no execution records
+R0112	ex	IC1	Genomic language models for pigs; no execution records
+R0113	ex	IC1	Benchmark of knowledge conflicts in LLMs; no execution records
+R0114	ex	IC1	Digital hadith authenticity framework; document provenance, not a computational execution

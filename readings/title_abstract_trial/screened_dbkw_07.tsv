@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C02814	ex	EC4	biocontrol fungus selection, not computational
+C02815	ex	EC4	analytical chemistry method
+C02816	ex	EC4	copper nanoprobe chemistry
+C02817	ex	EC4	mercury colorimetric sensing chemistry
+C02818	ex	EC4	selenium polysaccharide chemistry
+C02819	ex	EC4	SERS silver substrate materials
+C02820	ex	EC4	microgel beads materials
+C02821	ex	EC4	ZIF-8 SERS substrate materials
+C02822	ex	EC4	peptide nanoparticle theranostics
+C02823	ex	EC4	economic choice model, agent in economic sense
+C02824	ex	EC1	DRL service coordination, no run record
+C02825	ex	EC4	robot imitation learning, policy training
+C02826	ex	EC4	electrochemical microelectrode deposition
+C02827	ex	EC4	multi-agent control theory, predictive control
+C02828	ex	EC1	IoT semantic interoperability, no run record
+C02830	ex	EC1	simulation sensitivity analysis, no provenance record
+C02831	ex	EC1	sensor fusion framework, no execution record
+C02832	ex	EC1	UTM simulation platform, no run record
+C02833	ex	EC4	RL exploration reward shaping
+C02834	ex	EC4	wastewater SARS-CoV-2 surveillance review
+C02835	ex	EC4	MRI contrast agent clinical study
+C02837	ex	EC4	STL task decomposition, multi-agent control
+C02838	ex	EC4	economics of econometric instrumentation
+C02839	ex	EC4	carbon aerogel electrocatalysis, no abstract
+C02840	ex	EC4	electrochemical sensor for dye
+C02841	ex	EC4	principal-agent economics contracts
+C02842	ex	EC4	nerve agent colorimetric detection
+C02843	ex	EC4	plasma p-cresol analytical method
+C02844	ex	EC4	game theory learning dynamics
+C02845	ex	EC4	radiolabeling cell tracking, biomedical
+C02846	ex	EC1	systems engineering ontology, no run record
+C02847	ex	EC4	simulated biological fluids review
+C02848	ex	EC4	astrophysics simulation
+C02849	ex	EC4	nanoparticle metal ion sensing
+C02850	ex	EC4	pulmonary hypertension pharmacology
+C02851	ex	EC1	RL building control simulator, no run record
+C02852	ex	EC4	anaerobic digestion sludge energy
+C02853	ex	EC4	iron oxide nanoparticle synthesis
+C02854	ex	EC4	MARL traffic policy training
+C02855	unsure		pharma production data traceability and audit, unclear if computational runs
+C02856	ex	EC4	autonomous driving coordination, policy learning
+C02857	ex	EC4	tax compliance evolutionary economics
+C02858	ex	EC4	energy utility shaping, economics
+C02859	ex	EC4	fashion supply chain agency theory
+C02860	ex	EC4	COVID agent-based epidemic model
+C02861	ex	EC4	health sociology interviews
+C02862	ex	EC5	systematic review of software process soft computing
+C02863	ex	EC4	MADRL network architecture
+C02865	ex	EC1	smart contract call vulnerability prevention
+C02866	ex	EC4	silver nanocomposite dopamine sensor
+C02867	ex	EC4	stochastic game theory
+C02868	ex	EC1	multimodal AI for ACEs screening, no run record
+C02869	ex	EC4	sparse neural network training theory
+C02870	ex	EC4	spatial social networks geography
+C02871	ex	EC6	editorial special issue on software agents
+C02872	ex	EC4	antipsychotic pharmacology
+C02873	ex	EC4	physics phase transitions
+C02874	ex	EC4	pheromone trail physics simulation
+C02875	ex	EC4	Sri Lanka politics
+C02876	ex	EC4	mineral geochemistry
+C02878	ex	EC4	metagenomics isotope tracing, biology
+C02879	ex	EC4	strategic regression economics ML theory
+C02882	ex	EC4	physics education animation
+C02883	ex	EC4	strategic IV regression, causal inference
+C02884	ex	EC4	clinical platform trial randomization
+C02885	ex	EC4	streptococcal lipid biology
+C02886	ex	EC1	racing stress testing, no run record contribution
+C02887	ex	EC4	cardiotoxicity rat model
+C02888	ex	EC4	polysaccharide structure immunology
+C02889	ex	EC4	glass ceramics materials, no abstract
+C02890	ex	EC4	cooperative RL algorithm
+C02891	ex	EC5	agency theory literature review, economics
+C02892	ex	EC4	lead removal materials chemistry
+C02893	ex	EC4	iron oxide nanoparticle biomedical review
+C02894	ex	EC4	human-autonomy teaming design patterns
+C02895	ex	EC4	EU politics policy entrepreneurship
+C02896	ex	EC4	surfactant physical chemistry
+C02897	ex	EC4	NIR-II fluorescence surgical imaging
+C02898	ex	EC4	inflation expectations economics
+C02899	ex	EC4	mail art sustainability education
+C02900	ex	EC4	sustainability certification sociology
+C02901	ex	EC4	swarm gesture control
+C02902	ex	EC1	knowledge graph query processing, no abstract no run record
+C02903	ex	EC1	stream runtime verification, no abstract, not run provenance
+C02904	ex	EC4	cancer nanotherapy
+C02906	ex	EC4	barium hexaferrite materials
+C02907	ex	EC4	copper nanoparticle catalysis
+C02909	ex	EC4	electrochemical drug detection
+C02910	ex	EC4	laser ablation nanocomposite
+C02911	ex	EC4	chitosan catalyst chemistry
+C02912	ex	EC4	selenium nanoparticle rat study
+C02913	ex	EC1	synthetic travel demand generation, no run record
+C02915	ex	EC5	fMRI anesthesia systematic review
+C02916	ex	EC4	constitutional law corruption
+C02918	ex	EC4	MARL Kubernetes scheduling
+C02919	ex	EC4	cellular senescence medicine
+C02920	ex	EC4	NIR-II contrast agents thrombosis
+C02921	ex	EC4	smooth muscle biology review
+C02922	ex	EC4	Ising model tax evasion
+C02923	ex	EC4	copper nanocluster fluoride sensing
+C02925	ex	EC1	ML technology readiness levels, no run record
+C02926	ex	EC4	hedonic games property testing
+C02927	ex	EC1	testing platform with monitoring agents, no abstract
+C02928	ex	EC1	stock prediction text analysis, no abstract
+C02929	ex	EC4	mouse carcinogenesis model
+C02931	ex	EC4	bacterial zinc homeostasis
+C02932	ex	EC4	selenium nanoparticles infection review
+C02933	ex	EC4	human rights law
+C02935	ex	EC4	chondrocyte biology
+C02936	ex	EC4	BFT consensus accountability, blockchain protocol
+C02937	ex	EC4	antibiotics medicine
+C02939	ex	EC4	geochemistry subduction fluids
+C02940	ex	EC4	astrophysics cosmic rays
+C02941	ex	EC4	indoor air COVID commentary
+C02943	ex	EC1	personalised Moodle semantic web, no run record
+C02944	ex	EC4	drug discovery MDM2
+C02945	ex	EC4	chromium toxicology
+C02947	ex	EC1	runtime assertion checking, no abstract
+C02948	ex	EC4	financial audit quality survey
+C02949	ex	EC4	strategic regression theory, no abstract
+C02950	ex	EC4	magnetite nanoparticle electrochemistry, no abstract
+C02951	ex	EC4	cultural evolution model
+C02952	ex	EC4	SARS-CoV-2 genomics, no abstract
+C02953	ex	EC4	apelin agonist pharmacology
+C02954	ex	EC5	food systems review, food supply
+C02955	ex	EC4	epidemic contact tracing simulation
+C02956	ex	EC4	in-silico phytochemical docking, no abstract
+C02957	ex	EC4	political science reform theory
+C02958	ex	EC4	breast cancer biomarker, no abstract
+C02959	ex	EC4	TB outbreak genome sequencing
+C02960	ex	EC4	neuroelectronic materials
+C02961	ex	EC1	search engine result audit, no system run record
+C02964	ex	EC4	andrographolide cancer pharmacology
+C02965	ex	EC4	situation calculus logic
+C02966	ex	EC4	heroin electrochemical detection
+C02968	ex	EC4	RL history process formalism
+C02969	ex	EC4	economics survey preferences
+C02970	ex	EC4	electoral rules political science
+C02971	ex	EC4	cement physics
+C02972	ex	EC4	macaque COVID model
+C02974	ex	EC4	MARL communication mechanism
+C02975	ex	EC4	dental sealer microbiology
+C02976	ex	EC4	antibody therapy review
+C02977	unsure		PROV-JSONLD serialization, no abstract, PROV model of unclear run scope
+C02978	ex	EC4	COVID therapeutics review
+C02979	ex	EC4	political theory title, no abstract
+C02980	ex	EC4	qualitative research audit trail, not computational
+C02981	ex	EC4	agricultural mechanisation policy
+C02982	ex	EC4	metal nanoparticle synthesis
+C02983	ex	EC4	RL cyber defense
+C02984	ex	EC4	repression sociology
+C02985	ex	EC4	Hanabi RL theory of mind
+C02986	ex	EC4	nuclear oncology theranostics
+C02987	ex	EC4	pulmonary hypertension therapy
+C02988	ex	EC4	VR participatory design prison
+C02990	ex	EC4	cognitive inverse reasoning
+C02991	ex	EC4	science and technology studies theory
+C02993	ex	EC4	electrochemical sensor niclosamide, no abstract
+C02994	ex	EC4	electrochemical tartrazine sensor
+C02995	ex	EC5	THz biomolecule detection review
+C02996	ex	EC4	MXene electrochemical sensor
+C02997	ex	EC4	nursing ethnography
+C02999	ex	EC4	K-12 education Scratch extension, no abstract
+C03000	ex	EC4	mastic dermatitis mouse model
+C03001	ex	EC4	nickelate crystal chemistry
+C03003	ex	EC4	multi-agent task allocation law enforcement, no abstract
+C03004	ex	EC4	recommender utility simulation
+C03006	ex	EC4	adversarial attacks on RL policies
+C03007	ex	EC4	multi-robot MADRL coordination
+C03008	ex	EC4	surgical manipulator MARL control
+C03010	unsure		dynamic agent accountability in multi-agent production systems, abstract truncated
+C03011	ex	EC4	toenail biomarker review
+C03012	ex	EC4	silver nanoparticle Hg sensor, no abstract
+C03013	ex	EC4	photolysis water chemistry
+C03015	ex	EC4	childhood cancer origins review
+C03016	ex	EC4	sociology of knowledge Israel
+C03017	ex	EC4	groundwater chromium tracing
+C03018	ex	EC1	TLS root store ecosystem measurement
+C03019	ex	EC4	belief revision logic
+C03020	ex	EC4	geological sediment provenance
+C03022	ex	EC4	traffic signal MARL
+C03023	ex	EC4	physical trail audit tool
+C03024	ex	EC1	general AI essay, no run record
+C03026	ex	EC4	transdermal chemotherapy
+C03027	ex	EC4	consumption dynamics model
+C03028	ex	EC4	concrete X-ray imaging
+C03029	ex	EC4	T cell receptor biophysics
+C03030	ex	EC4	CIDP treatment review
+C03031	ex	EC5	antiviral drugs review
+C03032	ex	EC4	wasp foraging biology
+C03034	ex	EC4	Twitter science communication
+C03035	ex	EC4	neural imaging mouse
+C03037	ex	EC4	chemical warfare agent mass spectrometry, no abstract
+C03038	ex	EC4	chromium microextraction analytics
+C03039	ex	EC1	epidemic model uncertainty analysis, no run record
+C03040	ex	EC4	driving internal state HMM
+C03041	ex	EC4	VR steering drift
+C03042	ex	EC1	binary hardening via flow traces, no abstract
+C03043	ex	EC1	ETL unit testing, no execution record
+C03044	ex	EC1	UAV traffic blockchain, no run record
+C03045	ex	EC4	TiO2 nanoparticle imaging contrast
+C03046	ex	EC4	QBism philosophy of physics
+C03047	ex	EC4	economics of algorithm regulation
+C03049	ex	EC4	RL domain adaptation rewards
+C03050	ex	EC4	sensorimotor map neural network
+C03051	ex	EC4	spinal cord injury biology
+C03052	ex	EC4	bisphenol worker exposure, no abstract
+C03053	ex	EC1	interface ontology for intelligent systems, no run record
+C03054	ex	EC4	SEIR genetic algorithm fitting
+C03055	ex	EC4	cloud point extraction analytics
+C03056	ex	EC4	asphaltene adsorbents chemistry
+C03057	ex	EC1	GAN synthetic building profiles, no run record
+C03058	ex	EC4	ontology-guided RL agents
+C03059	ex	EC4	RL tuning genetic algorithms
+C03060	ex	EC4	economics experiment response times
+C03061	ex	EC1	blockchain real estate fraud, no run record
+C03062	ex	EC4	multi-agent optimization belief propagation, no abstract
+C03063	ex	EC4	veterinary vaccines review
+C03064	ex	EC4	mean-field control mathematics
+C03066	ex	EC4	MARL curriculum learning
+C03068	ex	EC4	model-based RL planning
+C03069	ex	EC4	icariin osteoarthritis pharmacology
+C03070	ex	EC4	antibody nanoparticle conjugation
+C03071	ex	EC4	RL video summarization
+C03072	ex	EC5	algal antiviral review
+C03073	ex	EC4	oral virome biology
+C03074	ex	EC4	amyloid imaging probe
+C03075	ex	EC4	web of things hypermedia agents, no abstract
+C03076	ex	EC4	fluorinated surfactant petroleum chemistry
+C03078	ex	EC4	weed management agronomy
+C03079	ex	EC4	meta-RL agent internals
+C03080	ex	EC4	urban geography politics, no abstract
+C03081	ex	EC4	visual place recognition robotics
+C03082	ex	EC4	DRL urban sensing
+C03083	ex	EC4	gender agency agriculture
+C03084	ex	EC1	search engine algorithm audit, outputs not run records
+C03085	ex	EC4	robot navigation RL
+C03086	ex	EC4	marketing racial inequities
+C03087	ex	EC4	classroom image provenance education
+C03088	unsure		ethical audit of AI, no abstract, may concern audit of AI systems
+C03089	ex	EC1	why use AutoML, no run record
+C03090	ex	EC4	voting theory economics
+C03091	ex	EC1	peptide activity prediction model, no run record
+C03092	ex	EC4	zinc COVID symptoms
+C03093	ex	EC4	bacterial zinc import
+C03094	ex	EC5	zinc biology review
+C03095	ex	EC4	food medicine commentary
+C03096	ex	EC4	K-pop linguistics
+C03097	ex	EC6	no title and no abstract
+C03098	ex	EC6	no title and no abstract
+C03099	ex	EC6	no title and no abstract
+C03101	in		provenance collection for PINN hyperparameter evaluation
+C03102	ex	EC4	requirements traceability in ecosystems
+C03103	ex	EC4	cacao supply chain traceability blockchain
+C03104	ex	EC4	5G network observability metrics and logs
+C03105	unsure		process mining of internal processes as audit evidence
+C03106	ex	EC1	blockchain audit of sensor data storage
+C03107	unsure		blockchain audit of personal data processing operations
+C03108	ex	EC4	segregation agent-based simulation model
+C03109	ex	EC4	land use multi-agent simulation
+C03110	ex	EC4	circadian rhythm agent model
+C03111	ex	EC4	river flow multiagent simulation
+C03112	ex	EC6	no title and no abstract
+C03113	ex	EC4	JaCaMo parking price agents
+C03114	ex	EC1	embedded MAS dynamic resources, no run record
+C03115	ex	EC1	societal MAS architecture position
+C03116	ex	EC4	BDI autonomous vehicle control
+C03118	ex	EC4	pedagogical conversational agent
+C03119	ex	EC1	MESA vs SPADE tool comparison
+C03120	ex	EC1	embedded MAS design modelling
+C03121	ex	EC4	UV disinfection robot
+C03122	unsure		data integration model keeping provenance information
+C03124	ex	EC4	game-playing Monte Carlo agent
+C03125	ex	EC4	IoT infrastructure monitoring tool
+C03126	ex	EC1	distributed data mining MAS architecture
+C03127	ex	EC4	reward design in optimization agents
+C03128	ex	EC4	agent-based city planning rewards
+C03129	ex	EC4	container monitoring distributed log, infrastructure
+C03130	ex	EC1	organizational accountability evaluation framework
+C03132	ex	EC4	DEM sand modeling geomechanics
+C03133	ex	EC1	3D reality capture engineering, no abstract
+C03135	ex	EC4	embodied navigation policy learning
+C03136	ex	EC4	3D-printed microreactor chemistry
+C03138	ex	EC5	PSMA PET systematic review
+C03139	ex	EC4	infrastructure monitoring with Thanos metrics and logs
+C03140	ex	EC4	macroeconomic agent-based model
+C03141	ex	EC1	blockchain consent for fitness data
+C03142	ex	EC4	co-creative drawing agent
+C03143	ex	EC4	porcine neuromuscular block study
+C03144	ex	EC4	occupational hygiene model
+C03145	ex	EC4	MARL communication network
+C03146	ex	EC4	battery charging DRL control
+C03147	ex	EC4	vehicle control DRL
+C03148	ex	EC5	molecularly imprinted polymers review
+C03150	ex	EC4	electrochemical sensor chloramphenicol
+C03151	ex	EC4	belief state modeling, no abstract
+C03152	ex	EC4	leather fluorescent tracer chemistry
+C03153	ex	EC4	EV charging station requirements
+C03155	ex	EC4	ad hoc teamwork policy learning
+C03157	ex	EC4	water contamination agent-based model
+C03158	ex	EC4	distributed observer control theory
+C03159	ex	EC4	prodrug photothermal therapy
+C03160	ex	EC1	food knowledge graph, no abstract
+C03161	ex	EC4	mean-field MARL cloud resources
+C03162	ex	EC4	human-AI mental models
+C03163	ex	EC5	shrimp microbiota meta-analysis
+C03164	ex	EC4	urea spectrophotometry chemistry
+C03165	ex	EC4	epidemic multi-agent simulation
+C03166	ex	EC4	LC-MS drug determination
+C03167	ex	EC1	autonomous systems research framework
+C03168	ex	EC4	metabolomics zebrafish imaging
+C03169	ex	EC4	cadmium microextraction, no abstract
+C03170	ex	EC4	antipsychotic education supplement
+C03171	unsure		PROV-DM based IoT data provenance model on blockchain, run scope unclear
+C03173	ex	EC4	phthalate analytical chemistry
+C03174	ex	EC4	chromium removal material
+C03175	ex	EC4	atherosclerosis molecular communication
+C03176	ex	EC4	dust provenance geology
+C03177	unsure		pattern for modeling computational observations, no abstract
+C03178	ex	EC4	PDE10A pharmacology
+C03179	ex	EC5	medicinal chemistry review
+C03181	ex	EC4	clinical cannabidiol trial
+C03182	ex	EC4	electrochemical porphyrin sensor
+C03183	unsure		honest provenance reporting in service-based IoT, scope unclear
+C03184	ex	EC5	ultrasound microscopy review, no abstract
+C03185	ex	EC5	selenium nanoparticle review
+C03186	ex	EC4	UAV pursuit-evasion DRL
+C03188	ex	EC4	SERS sensor melamine
+C03190	ex	EC4	tax compliance policy
+C03191	ex	EC4	price change finance theory
+C03192	ex	EC4	web attack detection with OS-style runtime provenance
+C03193	ex	EC1	fusion HPC coupling vision, no abstract, not record focused
+C03194	ex	EC4	electrochemical sensor indinavir
+C03196	ex	EC4	pesticide metabolism hens
+C03197	ex	EC4	biologically-inspired planning
+C03198	ex	EC4	bacterial strain database
+C03199	ex	EC4	alkaloid GABA pharmacology
+C03200	ex	EC4	active inference RL
+C03201	ex	EC4	active inference robotics
+C03202	ex	EC4	nanoparticle cancer therapy
+C03203	unsure		actual causality and responsibility attribution in multi-agent Dec-POMDP executions
+C03204	ex	EC4	ecotoxicology mysid
+C03205	ex	EC4	clinical case report
+C03206	ex	EC1	graph query compilation
+C03207	ex	EC4	nano drone distributional RL
+C03208	ex	EC4	traffic signal DRL
+C03209	ex	EC4	stem cell exosome review
+C03210	ex	EC4	zinc battery electrolyte
+C03212	ex	EC5	photothermal nanostructures review
+C03213	ex	EC5	cobalt nanomaterials review
+C03214	ex	EC5	aerosol lung imaging review
+C03215	ex	EC4	affordance extraction text games
+C03216	ex	EC5	agent transparency systematic review
+C03217	ex	EC4	pedestrian trajectory modeling
+C03218	ex	EC4	vaccination agent-based model
+C03219	ex	EC4	RL agent state construction
+C03221	ex	EC4	Bayesian group learning theory
+C03222	ex	EC1	AI content management workflows, no abstract
+C03223	ex	EC1	AI audit policy, no system run record
+C03226	ex	EC4	robotic chemical sensing hardware
+C03227	ex	EC4	influenza mouse transcriptomics
+C03228	ex	EC4	americium sorption chemistry
+C03229	ex	EC4	solid-phase extraction chemistry
+C03230	ex	EC1	ML workflows with human expertise, no abstract, not record focused
+C03231	ex	EC1	R package for resistance data, no run record
+C03232	ex	EC4	antibody virology
+C03233	ex	EC4	multiuser privacy assistant
+C03234	ex	EC4	farmer agent-based model
+C03235	ex	EC1	recommendation ensemble model, no abstract
+C03236	ex	EC4	anesthesia recovery test
+C03237	ex	EC4	multi-vehicle pursuit RL
+C03238	ex	EC5	breast cancer drug overview
+C03239	ex	EC4	quantum physics
+C03240	ex	EC4	nitrosamine pharma root causes
+C03241	ex	EC4	financial audit report delay
+C03242	ex	EC4	HIV therapy database study
+C03243	ex	EC5	anti-CD3 literature review
+C03244	ex	EC4	skin anti-glycation in vitro
+C03245	ex	EC4	antimicrobial peptoid micelles
+C03246	ex	EC4	polysaccharide colorectal cancer
+C03247	ex	EC4	carvacrol antibacterial
+C03249	ex	EC4	polyurethane foam wound healing
+C03250	ex	EC5	antimicrobial peptides review
+C03251	ex	EC4	antimicrobial susceptibility testing
+C03252	ex	EC5	nanoparticles leukemia review
+C03253	ex	EC4	UAV trajectory MADRL
+C03254	ex	EC4	aortic aneurysm medicine, no abstract
+C03255	ex	EC4	shipping biosecurity analysis
+C03256	ex	EC4	SPME MXene coating
+C03257	ex	EC4	LIBS titanium detection
+C03258	ex	EC5	probiotics minireview
+C03260	ex	EC4	evolutionary MAS optimization
+C03262	ex	EC1	OMOP data model conversion, no run record
+C03263	ex	EC4	voting rules theory, no abstract
+C03265	ex	EC1	CPPS reconfiguration knowledge modelling
+C03266	ex	EC4	obstacle avoidance benchmark robotics
+C03267	ex	EC1	AI for science governance essay
+C03268	ex	EC1	CRISP-DM entrepreneurship, no abstract
+C03269	ex	EC4	virtuous agents moral simulation
+C03270	ex	EC4	animal nutrition modeling

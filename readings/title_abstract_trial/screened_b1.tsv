@@ -1,0 +1,364 @@
+id	decision	criterion	reason
+C00045	ex	EC6	IETF internet draft, not a study
+C00046	ex	EC6	ML-Schema web document, not a study
+C00047	ex	EC6	software package metadata, not a study
+C00048	ex	EC5	survey
+C00049	ex	EC6	protocol specification
+C00050	ex	EC6	grey source
+C00051	ex	EC6	standard specification
+C00052	ex	EC6	W3C specification
+C00053	ex	EC1	workflow provenance, no agent
+C00054	ex	EC2	ML metadata schema
+C00055	ex	EC6	pull request, not a study
+C00056	ex	EC1	ontology methodology
+C00057	ex	EC2	ML schema ontology
+C00058	ex	EC6	W3C specification
+C00059	ex	EC6	W3C specification
+C00060	ex	EC6	ontology specification
+C00061	ex	EC6	W3C specification
+C00062	ex	EC6	W3C specification
+C00063	ex	EC6	W3C specification
+C00064	ex	EC2	ML lifecycle provenance
+C00065	ex	EC6	W3C specification
+C00066	ex	EC6	registry artifact, not a study
+C00067	ex	EC6	W3C specification
+C00068	ex	EC6	trace artifact, not a study
+C00069	ex	EC3	reasoning model evaluation, no record
+C00070	ex	EC6	W3C specification
+C00071	ex	EC6	community group page
+C00182	ex	EC4	multi-agent UAV planning
+C00272	ex	EC4	other sense of agent/trace/lineage/provenance
+C00274	ex	EC3	ontology or KG used as domain tool, no execution record
+C00418	ex	EC4	other sense of agent/trace/lineage/provenance
+C00422	ex	EC1	data pipeline provenance
+C00502	ex	EC4	multi-agent control or learning, other sense
+C00514	ex	EC4	multi-agent control or learning, other sense
+C00521	ex	EC1	decision ontology
+C00530	ex	EC4	other sense of agent/trace/lineage/provenance
+C00640	ex	EC4	other sense of agent/trace/lineage/provenance
+C00644	ex	EC4	other sense of agent/trace/lineage/provenance
+C00710	ex	EC1	training data influence
+C00740	ex	EC4	other sense of agent/trace/lineage/provenance
+C00792	ex	EC4	other sense of agent/trace/lineage/provenance
+C00882	ex	EC4	other sense of agent/trace/lineage/provenance
+C00887	ex	EC1	astronomy provenance
+C00913	ex	EC4	multi-agent control or learning, other sense
+C01074	ex	EC4	multi-agent control or learning, other sense
+C01075	ex	EC4	multi-agent control or learning, other sense
+C01081	ex	EC3	ontology or KG used as domain tool, no execution record
+C01113	ex	EC3	ontology or KG used as domain tool, no execution record
+C01140	ex	EC4	multi-agent control or learning, other sense
+C01167	ex	EC3	ontology or KG used as domain tool, no execution record
+C01169	ex	EC3	ontology or KG used as domain tool, no execution record
+C01173	ex	EC4	other sense of agent/trace/lineage/provenance
+C01188	ex	EC4	multi-agent control or learning, other sense
+C01197	ex	EC4	multi-agent control or learning, other sense
+C01234	ex	EC1	workflow provenance, no agent
+C01273	ex	EC1	database provenance
+C01274	ex	EC1	provenance graphs, no agent
+C01276	ex	EC1	provenance of HTN planner, not multi-agent AI
+C01277	in		PROV-O tracking of agents in multi-agent analysis
+C01278	ex	EC4	other sense of agent/trace/lineage/provenance
+C01279	ex	EC1	archival provenance, no agent
+C01350	ex	EC3	ontology or KG used as domain tool, no execution record
+C01423	ex	EC3	ontology or KG used as domain tool, no execution record
+C01568	ex	EC3	ontology or KG used as domain tool, no execution record
+C01587	ex	EC3	ontology or KG used as domain tool, no execution record
+C01592	ex	EC1	NLP faithfulness
+C01597	unsure		title only: traceability and accountability in autonomous agents
+C01600	ex	EC3	agents used as tool, no execution record
+C01603	ex	EC4	other sense of agent/trace/lineage/provenance
+C01655	ex	EC4	other sense of agent/trace/lineage/provenance
+C01662	ex	EC2	ML script provenance
+C01688	ex	EC2	ML workflow provenance
+C01774	ex	EC4	other sense of agent/trace/lineage/provenance
+C01792	ex	EC4	multi-agent control or learning, other sense
+C01801	unsure		accountability ontology for AI systems; agent scope unclear
+C01838	ex	EC3	ontology or KG used as domain tool, no execution record
+C01915	ex	EC4	other sense of agent/trace/lineage/provenance
+C02077	ex	EC1	data provenance
+C02081	ex	EC1	economics
+C02175	ex	EC3	agents used as tool, no execution record
+C02189	ex	EC4	other sense of agent/trace/lineage/provenance
+C02231	ex	EC4	other sense of agent/trace/lineage/provenance
+C02239	ex	EC4	other sense of agent/trace/lineage/provenance
+C02298	ex	EC1	ontology tool
+C02348	ex	EC4	other sense of agent/trace/lineage/provenance
+C02392	ex	EC4	multi-agent control or learning, other sense
+C02420	ex	EC3	ontology or KG used as domain tool, no execution record
+C02437	ex	EC4	other sense of agent/trace/lineage/provenance
+C02504	ex	EC4	other sense of agent/trace/lineage/provenance
+C02530	ex	EC4	multi-agent control or learning, other sense
+C02562	ex	EC4	multi-agent control or learning, other sense
+C02566	ex	EC4	multi-agent control or learning, other sense
+C02607	ex	EC4	multi-agent control or learning, other sense
+C02608	ex	EC3	BDI transparency semantics, no record
+C02611	unsure		blame attribution in multi-agent decision making; record use unclear
+C02625	ex	EC3	ontology for teaming, no run record
+C02645	ex	EC4	transparency control model
+C02707	ex	EC2	ML pipelines
+C02725	ex	EC4	multi-agent control or learning, other sense
+C02781	ex	EC1	ontology
+C02782	ex	EC1	ontology
+C02794	unsure		accountability in multiagent organizations; record use unclear
+C02829	ex	EC1	database provenance
+C02836	ex	EC4	multi-agent control or learning, other sense
+C02930	unsure		accountability tooling for AI systems; agent scope unclear
+C02967	ex	EC4	multi-agent control or learning, other sense
+C02992	ex	EC5	survey
+C03137	ex	EC1	business process provenance, no agent
+C03187	ex	EC3	ontology or KG used as domain tool, no execution record
+C03195	unsure		accountability in multi-agent organizations; no abstract
+C03224	ex	EC1	AI risk ontology, no agent
+C03297	in		decision provenance of autonomous agents with W3C PROV
+C03380	ex	EC4	transparency control model
+C03393	ex	EC4	multi-agent control or learning, other sense
+C03432	ex	EC3	supply-chain signing vulnerabilities, no agent run record
+C03521	ex	EC3	ontology or KG used as domain tool, no execution record
+C03553	ex	EC4	multi-agent control or learning, other sense
+C03596	ex	EC3	ontology or KG used as domain tool, no execution record
+C03690	ex	EC2	DL provenance
+C03730	ex	EC1	ontology engineering
+C03739	ex	EC4	multi-agent control or learning, other sense
+C03742	ex	EC5	survey
+C03821	ex	EC3	MAS with ontology for ideas
+C03845	ex	EC4	multi-agent control or learning, other sense
+C03862	ex	EC4	multi-agent control or learning, other sense
+C03943	ex	EC4	other sense of agent/trace/lineage/provenance
+C03946	ex	EC1	workflow provenance, no agent
+C03983	ex	EC1	reproducible builds
+C04005	in		runtime attestation and provenance tracking for AI agents
+C04119	ex	EC3	ontology or KG used as domain tool, no execution record
+C04152	ex	EC2	ML pipeline observability
+C04200	unsure		RAInS accountability KG for AI systems; agent scope unclear
+C04330	in		forensic analysis of prompt injection on LLM agents
+C04360	ex	EC4	multi-agent control or learning, other sense
+C04363	ex	EC4	multi-agent control or learning, other sense
+C04415	ex	EC3	ontology or KG used as domain tool, no execution record
+C04420	ex	EC6	vocabulary specification
+C04434	ex	EC1	SBOM study
+C04457	ex	EC4	other sense of agent/trace/lineage/provenance
+C04471	ex	EC4	other sense of agent/trace/lineage/provenance
+C04475	ex	EC4	multi-agent control or learning, other sense
+C04492	ex	EC4	multi-agent control or learning, other sense
+C04518	ex	EC3	agent framework
+C04604	ex	EC4	multi-agent control or learning, other sense
+C04657	ex	EC3	ontology or KG used as domain tool, no execution record
+C04668	ex	EC6	vocabulary specification
+C04703	ex	EC4	multi-agent control or learning, other sense
+C04720	ex	EC4	multi-agent control or learning, other sense
+C04725	ex	EC6	vocabulary specification
+C04726	ex	EC6	vocabulary specification
+C04731	ex	EC1	evidence ontology, no agent
+C04744	ex	EC1	ontology provenance
+C04800	ex	EC3	ontology or KG used as domain tool, no execution record
+C04809	unsure		LLM agent governance with auditability; mechanism unclear
+C04875	ex	EC3	ontology or KG used as domain tool, no execution record
+C04876	ex	EC4	multi-agent control or learning, other sense
+C04903	ex	EC3	CoT faithfulness
+C04924	ex	EC4	multi-agent control or learning, other sense
+C04950	ex	EC4	multi-agent control or learning, other sense
+C04953	ex	EC1	NLG attribution
+C04968	ex	EC2	ML experiment provenance
+C04973	ex	EC4	multi-agent control or learning, other sense
+C04975	ex	EC3	ontology or KG used as domain tool, no execution record
+C04988	ex	EC4	multi-agent control or learning, other sense
+C04992	ex	EC4	satellite telemetry
+C05001	ex	EC4	multi-agent control or learning, other sense
+C05007	ex	EC4	multi-agent control or learning, other sense
+C05020	ex	EC1	nanopublication provenance
+C05046	ex	EC4	multi-agent control or learning, other sense
+C05049	ex	EC4	multi-agent control or learning, other sense
+C05055	ex	EC4	observability analysis in MAS, other sense
+C05056	ex	EC4	observability analysis in MAS, other sense
+C05073	ex	EC3	ontology or KG used as domain tool, no execution record
+C05081	ex	EC4	multi-agent control or learning, other sense
+C05099	ex	EC4	multi-agent control or learning, other sense
+C05100	ex	EC4	multi-agent control or learning, other sense
+C05126	ex	EC6	white paper, grey source
+C05135	ex	EC1	unrelated
+C05160	ex	EC1	workflow provenance, no agent
+C05180	ex	EC3	agents used for cloud RCA
+C05187	ex	EC3	agents used as tool, no execution record
+C05202	ex	EC3	agent learning
+C05249	ex	EC4	multi-agent control or learning, other sense
+C05272	ex	EC3	prompting
+C05278	ex	EC1	database provenance
+C05299	ex	EC4	multi-agent control or learning, other sense
+C05306	ex	EC4	multi-agent control or learning, other sense
+C05389	ex	EC3	KG reasoning
+C05393	ex	EC1	AI Act analysis, no agent
+C05399	ex	EC3	ontology or KG used as domain tool, no execution record
+C05404	ex	EC1	workflow provenance, no agent
+C05407	ex	EC4	multi-agent control or learning, other sense
+C05425	ex	EC1	training data attribution
+C05429	ex	EC4	transparency in simulation
+C05430	ex	EC3	prompting
+C05462	ex	EC4	multi-agent control or learning, other sense
+C05487	ex	EC4	multi-agent control or learning, other sense
+C05709	ex	EC4	multi-agent control or learning, other sense
+C05741	ex	EC3	architecture taxonomy, no record contribution
+C05778	ex	EC3	ontology or KG used as domain tool, no execution record
+C05786	ex	EC3	captures agent I/O only to predict MAS performance
+C05788	in		AgentOps observability of LLM agents
+C05789	ex	EC3	ontology or KG used as domain tool, no execution record
+C05791	ex	EC3	agent framework
+C05792	ex	EC3	runtime enforcement, no record
+C05798	ex	EC1	AI documentation, no agent
+C05811	ex	EC1	AI Act cataloguing, no agent
+C05856	ex	EC3	ontology or KG used as domain tool, no execution record
+C05871	ex	EC4	multi-agent control or learning, other sense
+C05877	ex	EC3	agents used for log-based threat detection
+C05885	ex	EC3	agent framework, no record contribution
+C05892	ex	EC3	ontology or KG used as domain tool, no execution record
+C05898	ex	EC1	reconstructs lineage of data pipelines, not of an agent run
+C05900	ex	EC3	agents used as tool, no execution record
+C05922	ex	EC3	ontology or KG used as domain tool, no execution record
+C05960	ex	EC4	multi-agent control or learning, other sense
+C05962	ex	EC1	data integration
+C05967	ex	EC4	multi-agent control or learning, other sense
+C05983	ex	EC3	ontology or KG used as domain tool, no execution record
+C06007	ex	EC3	agents used as tool, no execution record
+C06012	unsure		accountability semantics in MAS; no abstract
+C06018	ex	EC3	ontology or KG used as domain tool, no execution record
+C06026	ex	EC3	ontology or KG used as domain tool, no execution record
+C06035	ex	EC1	context attribution
+C06040	ex	EC1	database provenance
+C06041	unsure		traceability for conversational assistants; abstract unclear
+C06055	ex	EC1	dataset metadata
+C06059	ex	EC3	ontology or KG used as domain tool, no execution record
+C06071	ex	EC1	privacy vocabulary
+C06079	ex	EC3	agents used as tool, no execution record
+C06118	ex	EC1	AI Act ontology, no agent
+C06119	ex	EC3	ontology or KG used as domain tool, no execution record
+C06142	ex	EC3	ontology or KG used as domain tool, no execution record
+C06144	ex	EC4	network telemetry
+C06164	ex	EC3	prompt programming
+C06211	ex	EC3	ontology or KG used as domain tool, no execution record
+C06249	ex	EC3	evaluation process model, no record
+C06264	ex	EC3	agents used for RCA
+C06292	in		forensic artifacts of AutoGen multi-agent platform
+C06317	ex	EC3	ontology or KG used as domain tool, no execution record
+C06323	ex	EC4	multi-agent control or learning, other sense
+C06326	ex	EC3	governance essay, no record model
+C06362	ex	EC4	multi-agent control or learning, other sense
+C06385	unsure		instance IDs for AI systems; agent link and record unclear
+C06400	ex	EC3	debate
+C06402	ex	EC4	other sense of agent/trace/lineage/provenance
+C06464	ex	EC3	KPI framework
+C06492	ex	EC3	ontology or KG used as domain tool, no execution record
+C06507	ex	EC4	blockchain food traceability
+C06529	ex	EC4	multi-agent control or learning, other sense
+C06534	ex	EC3	agents used for RCA
+C06539	ex	EC3	agent system
+C06567	ex	EC3	agent framework
+C06585	ex	EC4	multi-agent control or learning, other sense
+C06587	ex	EC4	multi-agent control or learning, other sense
+C06590	ex	EC4	other sense of agent/trace/lineage/provenance
+C06598	ex	EC4	multi-agent control or learning, other sense
+C06599	ex	EC4	multi-agent control or learning, other sense
+C06608	ex	EC3	ontology or KG used as domain tool, no execution record
+C06609	ex	EC4	multi-agent control or learning, other sense
+C06654	ex	EC4	multi-agent control or learning, other sense
+C06656	ex	EC3	ontology or KG used as domain tool, no execution record
+C06659	ex	EC4	multi-agent control or learning, other sense
+C06673	ex	EC3	ontology or KG used as domain tool, no execution record
+C06674	ex	EC4	multi-agent control or learning, other sense
+C06675	ex	EC4	multi-agent control or learning, other sense
+C06676	ex	EC1	domain ontology
+C06698	ex	EC4	multi-agent control or learning, other sense
+C06713	ex	EC4	multi-agent control or learning, other sense
+C06719	ex	EC4	multi-agent control or learning, other sense
+C06728	ex	EC3	ontology or KG used as domain tool, no execution record
+C06737	ex	EC1	unrelated
+C06751	ex	EC1	database provenance
+C06754	ex	EC2	provenance for ML explainability
+C06781	ex	EC6	regulation text
+C06812	ex	EC3	RAG customer service
+C06829	ex	EC1	ontology engineering
+C06837	ex	EC1	text watermarking
+C06860	ex	EC4	multi-agent control or learning, other sense
+C06861	ex	EC4	multi-agent control or learning, other sense
+C06865	ex	EC1	package signing
+C06907	ex	EC3	ontology or KG used as domain tool, no execution record
+C06914	ex	EC3	information flow defence without run record
+C06930	ex	EC4	network telemetry
+C06939	ex	EC2	dataset provenance audit
+C06986	ex	EC3	token attribution
+C07007	ex	EC3	agents used as tool, no execution record
+C07049	ex	EC3	MAS design ontology
+C07050	ex	EC3	agents used as tool, no execution record
+C07051	ex	EC3	LLM and KG roadmap
+C07058	ex	EC1	ontology analysis
+C07060	ex	EC3	ontology or KG used as domain tool, no execution record
+C07064	ex	EC3	ontology or KG used as domain tool, no execution record
+C07079	in		agent visibility: identifiers, real-time monitoring, activity logs
+C07085	in		Watson cognitive observability of LLM agent reasoning traces
+C07090	ex	EC2	model cards
+C07107	ex	EC2	workflow provenance for RTAI, ML lifecycle vision
+C07109	ex	EC1	scientific workflows
+C07112	ex	EC3	ontology or KG used as domain tool, no execution record
+C07465	ex	EC3	ontology or KG used as domain tool, no execution record
+C07476	ex	EC3	ontology or KG used as domain tool, no execution record
+C07493	ex	EC4	multi-agent control or learning, other sense
+C07503	ex	EC3	ontology or KG used as domain tool, no execution record
+C07510	ex	EC4	MARL controls observability pipeline
+C07514	ex	EC3	ontology or KG used as domain tool, no execution record
+C07541	in		provenance-aware KG in multi-agent decision support for traceability
+C07552	ex	EC6	product guide
+C07566	ex	EC4	multi-agent control or learning, other sense
+C07569	in		MCP-based tamper-proof provenance and accountability for agents
+C07573	ex	EC1	PROV-O alignment, no agent
+C07575	ex	EC3	ontology or KG used as domain tool, no execution record
+C07579	ex	EC5	survey
+C07580	ex	EC5	survey
+C07586	ex	EC5	survey
+C07601	ex	EC5	survey
+C07608	ex	EC1	workflow terminology
+C07619	in		A2A/MCP routing with auditability
+C07622	in		failure attribution in multi-agent LLM logs
+C07629	unsure		no abstract; accountability for MAS
+C07640	in		records verifiable interaction provenance of MAS, attributes responsibility
+C07641	in		traces responsibility flows with lifecycle auditing in MAS
+C07644	unsure		monitoring framework for agentic AI; record use unclear
+C07668	unsure		observability and logging of LLM coding agents
+C07672	ex	EC4	multi-agent control or learning, other sense
+C07682	ex	EC3	agent discovery directory
+C07683	ex	EC3	agent protocol
+C07689	ex	EC3	ontology or KG used as domain tool, no execution record
+C07690	ex	EC3	agent used as judge
+C07698	in		builds dependency graph from agent runtime traces for security
+C07706	ex	EC4	financial auditing profession
+C07711	ex	EC3	supply-chain defence agents
+C07748	unsure		agentic AI accountability position; concrete model unclear
+C07760	ex	EC3	ontology or KG used as domain tool, no execution record
+C07763	in		process mining of agent execution for observability
+C07768	ex	EC3	ontology or KG used as domain tool, no execution record
+C07776	ex	EC3	agents used for RCA
+C07798	in		failure attribution in agentic execution traces
+C07806	ex	EC3	agent framework
+C07808	ex	EC3	tool importance attribution
+C07809	in		eBPF observability of AI agents
+C07826	ex	EC3	ontology or KG used as domain tool, no execution record
+C07842	in		provenance-aware multi-agent architecture for reproducible experiments
+C07852	ex	EC5	systematic review
+C07891	ex	EC3	ontology or KG used as domain tool, no execution record
+C07924	in		accountability architectural tactic for LLM multi-agent systems
+C07927	ex	EC3	diagnosis agent, reasoning chain output only
+C07929	ex	EC3	ontology or KG used as domain tool, no execution record
+C07946	ex	EC3	ontology or KG used as domain tool, no execution record
+C07950	ex	EC4	multi-agent control or learning, other sense
+C07954	ex	EC3	ontology or KG used as domain tool, no execution record
+C07955	ex	EC3	ontology or KG used as domain tool, no execution record
+C07956	ex	EC3	ontology or KG used as domain tool, no execution record
+C07957	ex	EC3	agents used as tool, no execution record
+C07962	ex	EC1	AI Act mapping, no agent
+C07995	ex	EC3	ontology or KG used as domain tool, no execution record
+C08022	ex	EC3	vulnerability study, no record
+C08023	ex	EC3	chaos engineering robustness
+C08027	ex	EC3	agent testing guide
+C08031	ex	EC4	multi-agent control or learning, other sense
+C08040	unsure		no abstract; audit of multi-agent LLM messages
+C08042	unsure		audit-safe agentic RAG with provenance tracking; mechanism unclear
+C08045	ex	EC3	forecasting agents
+C08046	unsure		audit trail for tool-use agent runs; ledger certificates

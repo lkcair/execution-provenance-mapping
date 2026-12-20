@@ -1,0 +1,25 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W01210	ex	EC6	abstract-only conference abstract; provenance only planned. Version read: BISS abstract PDF																															
+W01215	ex	EC6	fetch failed: https://philpapers.org/archive/PASCOC.pdf (HTTP 403)																															
+W01225	ex	EC3	position paper on data errors; extended provenance only named as a challenge, no concrete record model. Version read: DEB Mar 2022 issue																															
+W01284	ex	EC6	software record (CRAN package), no paper; no full text																															
+W01301	ex	EC6	fetch failed: https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.19292510.v1 (HTTP 403); no full text																															
+W01326	ex	EC6	abstract-only RIO conference abstract (about 1 page), RO platform overview. Version read: RIO abstract PDF																															
+W01410	ex	EC6	keynote abstract; fetch failed: https://ieeexplore.ieee.org/ielx7/9873849/9873997/09874061.pdf																															
+W01599	ex	EC3	JOSS software note; data-tree keeps input files as provenance, no record model, capture or evaluation contribution. Version read: JOSS PDF																															
+W01621	ex	EC6	no full text (closed legal book chapter); also not a record study																															
+W01631	ex	EC6	fetch failed: https://direct.mit.edu/dint/article-pdf/4/2/320/2012442/dint_a_00134.pdf (HTTP 403)																															
+W01639	ex	EC3	RDM framework design; provenance only a planned component (existing CAESAR store), no own record model or evaluation. Version read: arXiv 2207.06890																															
+W01647	ex	EC3	what-if analysis over ML pipeline plans; provenance only mentioned as a tool, no record contribution. Version read: UvA final published																															
+W01668	ex	EC6	no full text (closed book chapter)																															
+W01889	ex	EC6	product documentation chapter (SAP workflow report), no full text																															
+W01890	ex	EC6	product documentation chapter (SAP workflow report), no full text																															
+W01935	ex	EC3	MLOps framework; MLflow tracking used incidentally, no record contribution. Version read: arXiv 2308.00709																															
+W02014	ex	EC6	keynote abstract (Zenodo record is a talk entry), no full text																															
+W02162	ex	EC6	product documentation chapter (SAP workflow monitoring), no full text																															
+W02163	ex	EC6	product documentation chapter (SAP workflow monitoring), no full text																															
+W02164	ex	EC6	product documentation chapter (SAP workflow monitoring), no full text																															
+W02165	ex	EC3	runtime verification of fairness monitors over event streams; no execution record model or capture. Version read: arXiv 2305.15979																															
+W02198	ex	EC3	architecture overview of AI-ready pipelines; lineage and audit named as properties, no record model and no evaluation. Version read: IJFMR PDF																															
+W02017	in		workflow provenance (Schema.org JSON-LD in CouchDB) for hospital ETL runs	2023	BMC Medical Informatics and Decision Making	journal	other	solution	workflow	model|capture|tool	calls|effect|lineage|failure	versions	capture_library	own_schema	ActiveWorkflow|CDSTAR|CouchDB|Luigi	single	document	none	none	none	reproducibility|observability|debugging	both	none	no	industrial	UMG-MeDIC production, example microbiology ETL workflow	yes	1	1	0.5	1	1	Methods Metadata processing and Templates (CreateAction with object/result/instrument, SoftwareApplication downloadUrl, Annotation Agent); Workflow monitoring and validation; Discussion and Challenges and limitations; Availability of data and materials	Borderline. Version read: BMC journal PDF. Authors say schema will change, OpenLineage not yet adequate, validation shallow, no security hardening.
+W01628	in		notebook workflow provenance model, versioned artifacts, reexecution	2022	IEEE Data Engineering Bulletin	journal	DB	solution	workflow	model|capture|tool	calls|lineage|parallel	versions	native_events	own_schema	Vizier	single	files	rules_on_demand	none	none	reproducibility|observability	online	none	no	example	running notebook example, no measured runs	yes	1	0.5	0	0.5	1	Sec 3 Workflow Provenance Model and Runtime (3.1 scopes and readsets, 3.2 versioning/history, 3.3 static+dynamic provenance scheduler); Sec 4 artifact store	Borderline: invited overview where provenance mainly drives incremental and parallel execution. Version read: DEB Sept 2022 issue. Storage and artifact (vizierdb.info) inferred from text.

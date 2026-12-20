@@ -1,0 +1,368 @@
+id	likely	system	prov	lineage	graph	integrity	reproducibility	audit	note
+C03297	in	agent	yes	no	no	no	no	yes	W3C PROV decision provenance of autonomous agents
+C04330	unclear	agent	no	no	no	no	no	yes	no abstract; forensic analysis of agent injection
+C06292	unclear	agent	no	no	no	no	no	yes	no abstract; forensic artifacts of AutoGen
+C07541	in	agent	no	no	yes	no	no	yes	provenance-aware knowledge graph for multi-agent decisions
+C07619	unclear	agent	no	no	no	no	no	yes	A2A routing service for auditability; abstract cut
+C07924	unclear	agent	no	no	no	no	no	yes	accountability tactic for LLM multi-agent systems
+C08703	in	agent	yes	yes	no	no	no	yes	PROV-based lineage in agent memory stack
+C09821	in	agent	yes	yes	no	no	no	no	PROV model for prompt and completion lineage
+C10429	in	agent	no	yes	no	no	yes	yes	data provenance for agentic workflows
+C11192	in	agent	no	yes	no	no	no	no	dataset of agent traces with provenance links
+C11476	in	agent	yes	no	no	no	no	yes	provenance-aware multiagent accountability
+C11488	in	agent	no	no	no	no	no	yes	audit log completeness for agentic RAG
+C12890	unclear	agent	no	no	no	no	no	no	security trace propagation profiles; record role unclear
+C13398	unclear	agent	no	no	no	no	no	no	behavioral provenance security framework; abstract cut
+C13413	in	agent	no	no	no	no	no	no	no abstract; title states failure attribution
+C13597	unclear	agent	no	no	no	no	no	no	compaction trust drift benchmark; record role unclear
+C13917	in	agent	no	no	no	no	yes	yes	replayable boundary runtime for auditable agent workflows
+C13996	in	agent	no	no	no	no	no	yes	action receipt record of agent actions
+C14021	in	agent	no	no	no	no	no	no	root-cause analysis from executable traces
+C14505	in	agent	no	no	no	no	yes	no	event-sourced replay of agent orchestration
+C15282	in	agent	no	no	no	no	no	yes	audit binding claims to executed tool calls
+C15473	in	agent	no	no	no	no	no	yes	traceability and failure attribution in multi-agent chains
+C15621	in	agent	no	no	no	no	no	no	no abstract; title states failure attribution
+C16510	in	workflow	no	yes	no	no	yes	no	execution lineage and replay for AI Python workflows
+C17775	in	agent	no	no	no	no	yes	no	causal tracing and deterministic replay of agent runs
+C17813	in	agent	no	no	no	no	no	no	failure attribution on agent logs
+C17843	in	agent	no	no	no	no	no	yes	explainable audit trail of agentic workflow executions
+C18190	unclear	agent	yes	no	no	no	no	no	provenance of stored records as security gateway defence
+C18194	unclear	agent	no	no	no	yes	no	no	spectrum agent with tamper-evident decisions; abstract cut
+C18887	in	agent	no	no	no	no	no	yes	no abstract; title states execution traceability and audit
+C19008	in	agent	no	no	no	no	no	yes	MCP gateway trace governance and accountability
+C19040	in	agent	no	no	no	yes	no	yes	cryptographic evidence of multi-agent decision provenance
+C01597	unclear	agent	no	no	no	no	no	yes	no abstract; traceability and accountability of agents
+C00053	in	workflow	yes	no	no	no	no	no	no abstract; runtime provenance capture of workflows
+C01234	unclear	workflow	yes	no	yes	no	no	no	no abstract; heterogeneous provenance graphs
+C01279	out	other	no	no	no	no	no	no	archival provenance of documents
+C02077	unclear	unclear	yes	no	no	no	no	no	no abstract; generic data provenance
+C02829	out	other	yes	no	no	no	no	no	semiring provenance of logic queries
+C04744	out	other	yes	no	no	no	no	no	provenance of web information, not runs
+C04809	unclear	agent	no	no	no	no	no	yes	governance mesh for agents; record role unclear
+C05020	in	workflow	yes	no	no	no	no	no	workflow with nanopublications and UN-PROV provenance
+C05187	out	other	no	no	no	no	no	no	epistemic reasoning about actions, not run record
+C07629	unclear	agent	no	no	no	no	no	yes	no abstract; accountability for multi-agent systems
+C07644	unclear	agent	no	no	no	no	no	no	monitoring metrics of agentic AI; record unclear
+C07668	in	agent	no	no	no	no	no	no	observability and logging of LLM coding agents
+C08406	unclear	agent	yes	no	no	no	no	no	provenance-aware prompt injection defense; abstract cut
+C08452	unclear	workflow	no	yes	yes	no	no	no	uses lineage graphs for root cause diagnosis
+C08684	in	workflow	no	yes	no	no	no	yes	lineage capture methods in Spark applications
+C08889	unclear	ml_pipeline	no	no	no	no	no	no	no abstract; experiment tracking and observability
+C09238	unclear	unclear	no	no	no	no	no	no	no abstract; agent debugger for data applications
+C09381	out	other	no	no	yes	no	no	no	IoT observability, not run records
+C10125	out	other	no	no	no	no	no	no	microservice autoscaling benchmark, not run record
+C10342	unclear	agent	no	no	no	no	no	no	no abstract; ontology for agent memory
+C11107	unclear	agent	no	no	no	no	no	yes	audit evidence governance of agentic systems; abstract cut
+C11335	out	agent	no	no	no	no	no	no	memory sharing method, no run record
+C11373	unclear	agent	no	no	no	no	no	yes	no abstract; auditable agent communication protocol
+C11529	unclear	agent	no	no	yes	no	no	no	observability with knowledge graphs against hallucination
+C11572	unclear	agent	no	yes	no	no	no	no	no abstract; consent lineage and erasure evidence
+C11711	unclear	agent	no	no	no	no	yes	no	observability for agent reliability; abstract thin
+C11962	unclear	agent	no	no	no	no	no	no	no abstract; ontology environments for agents
+C12230	unclear	agent	no	no	no	no	no	yes	no abstract; conceptual model for accountable agents
+C12267	out	other	no	no	no	no	no	yes	regulatory note on accounting AI, no record model
+C12272	out	other	no	no	no	no	no	no	knowledge management theory, not run records
+C12358	unclear	agent	yes	no	no	no	no	no	categorical model of knowledge provenance in agents
+C12378	unclear	agent	no	no	no	no	no	no	MDE observability of agents; abstract is scenario only
+C12381	unclear	agent	no	no	no	no	no	no	no abstract; ontology for LLM agent systems
+C12389	unclear	workflow	yes	yes	no	no	no	yes	PROV-O for engineering workflows; abstract cut
+C12332	unclear	unclear	no	no	no	no	no	yes	audit trail of analysis decisions; not enough
+C05048	unclear	other	no	no	no	no	no	no	CRM observability including agents
+C06734	unclear	agent	no	no	no	no	no	yes	paradata records for AI accountability, archival view
+C07830	unclear	agent	no	no	no	no	no	no	agent microservice architecture with OpenTelemetry
+C08399	in	agent	no	no	no	yes	no	yes	axioms of auditability for agent behavior records
+C08506	unclear	agent	no	no	no	no	no	no	no abstract; policy engine for agents
+C08702	unclear	agent	no	no	no	no	no	yes	no abstract; accountability DSL for agents
+C08964	unclear	agent	no	no	no	no	no	yes	policy-as-code for procure-to-pay; record role unclear
+C08969	unclear	agent	no	no	no	no	no	no	no abstract; policy-as-code governance
+C09686	unclear	agent	no	no	no	no	no	no	no abstract; observability in code generation agents
+C11208	unclear	agent	no	no	no	no	no	no	no abstract; federated observability pattern
+C11215	unclear	agent	no	no	no	no	no	no	no abstract; forensic artifacts of AI services
+C11327	unclear	workflow	no	no	no	no	no	no	process visibility across agents and RPA
+C11400	unclear	agent	no	no	no	no	no	no	no abstract; taxonomy of agent failure modes
+C11438	in	agent	no	no	no	no	no	yes	no abstract; title states monitoring and auditing of agents
+C11447	in	workflow	no	no	no	no	yes	no	traceable simulation runs with input identities and archive
+C11470	unclear	agent	no	no	no	no	no	yes	formal accountability chains for delegation; record unclear
+C11551	unclear	agent	no	no	no	yes	no	yes	no abstract; survey and architecture for action accountability
+C11638	in	agent	no	no	no	yes	no	yes	benchmark of record and receipt continuity under failures
+C11948	in	agent	no	no	no	no	no	yes	no abstract; causal ledger of auditable agent actions
+C12006	in	agent	no	no	no	no	no	yes	read-only audit of what delegated agents did
+C12629	out	other	no	no	no	no	no	yes	internal audit profession, no run record contribution
+C13286	unclear	agent	no	no	no	no	no	yes	accountability debt diagnostic; record role unclear
+C13393	in	agent	no	no	no	no	no	yes	forensic record requirements for AI security operations
+C13602	unclear	agent	no	no	no	no	no	yes	governance audit of agent context; traceability implied
+C13643	in	agent	no	no	no	no	yes	yes	no abstract; auditable reproducible agent decision pipelines
+C13679	in	agent	no	no	no	yes	no	no	signed receipts for agent tool calls
+C13751	in	agent	no	no	no	yes	no	yes	tamper-evident agent action records with identity
+C13857	unclear	agent	no	no	no	no	no	yes	auditable decision object before execution
+C13859	in	agent	no	no	no	no	no	no	evidence system classifying every autonomous run
+C13923	unclear	agent	no	no	no	yes	no	yes	cryptographic delegation tokens; record role unclear
+C13974	unclear	agent	no	no	no	no	no	yes	governance framework for industrial agent workflows
+C14013	unclear	agent	no	no	no	no	no	no	no abstract; runtime enforcement framework
+C14019	unclear	agent	no	no	no	no	no	no	runtime enforcement architecture; record role cut off
+C14340	in	agent	no	no	no	no	no	no	no abstract; OpenTelemetry traces for agentic RAG
+C14462	unclear	agent	no	no	no	no	no	no	AI Act Article 50 patterns for agentic pipelines
+C14528	out	other	no	no	no	no	no	yes	accounting control policy, no run record
+C15512	unclear	agent	no	no	no	no	no	yes	identity governance with audit; record role unclear
+C15324	unclear	agent	no	no	no	no	no	yes	auditable data harmonization by agents; evidence table
+C15635	out	agent	no	no	no	no	no	yes	models agent beliefs, not run records
+C15842	out	agent	no	no	yes	no	no	no	verification of agent accuracy, no record contribution
+C15919	unclear	agent	no	no	no	no	no	no	no abstract; context traceability in RAG coach
+C16200	unclear	agent	no	no	no	no	no	no	no abstract; runtime enforcement for tool agents
+C16319	unclear	agent	no	no	no	no	no	no	governance agents monitoring agent fleets
+C16764	unclear	agent	no	no	no	no	no	yes	runtime proof governance; abstract thin
+C12595	out	other	no	no	no	no	no	yes	mobile money transaction forensics
+C12593	out	other	no	no	no	no	no	yes	data release for a paper, not a record contribution
+C12633	unclear	agent	no	no	no	no	no	yes	benchmark and interceptor for tool agents; record role unclear
+C12728	out	other	no	no	no	no	no	no	cloud infrastructure observability agents
+C12968	out	agent	no	no	no	no	no	no	bias mitigation control layer, no record
+C13065	unclear	agent	yes	yes	no	no	no	no	delegation lineage for authorization; abstract cut
+C13081	out	other	no	no	no	no	no	no	datacenter telemetry anomaly detection
+C13214	unclear	agent	no	no	no	no	no	no	provenance-aware payment authorization
+C17271	unclear	agent	no	no	no	no	no	yes	definitions of recorded purpose for agent actions
+C18903	unclear	workflow	no	no	no	no	yes	no	workflow system for weather; record role unclear
+C18424	unclear	agent	no	no	no	no	no	no	no abstract; telemetry-aware agent runtime
+C18631	unclear	agent	no	no	no	yes	no	yes	chain-of-custody governance for agentic forensics
+C18680	unclear	agent	no	no	no	no	no	no	no abstract; ontological compliance gateway
+C18723	unclear	agent	no	no	no	no	no	yes	evidentiary records for AI incident accountability
+C18774	unclear	agent	no	no	no	no	no	no	no abstract; source-traceable work state for agents
+C19159	in	agent	no	no	no	yes	no	yes	tamper-proof audit infrastructure for agentic governance
+C19016	in	agent	no	no	no	no	no	no	typed validation over recorded traces of agentic workflows
+C19038	in	agent	no	no	no	yes	no	yes	signed policy and tamper-evident evidence chains for agents
+C19155	unclear	workflow	no	no	no	no	no	yes	no abstract; auditability of agentic ETL
+C19200	unclear	agent	no	no	no	no	no	yes	oversight architecture; record role unclear
+C19226	in	agent	no	no	no	no	no	yes	reconstructible action trace record for agents
+C19625	in	agent	no	no	no	no	no	yes	action-level logging and accountability for agents
+C19645	in	agent	no	no	no	no	no	no	no abstract; root cause analysis for agents
+C19705	unclear	agent	no	no	no	yes	no	no	agent evidence binding over X-Road; record role unclear
+C15131	out	workflow	no	no	no	no	no	no	runtime adaptation of GIS workflows, no record contribution
+S0086	unclear	agent	no	no	no	no	no	no	trace-level failure detectors for agent testing
+S0089	unclear	agent	no	no	no	yes	no	yes	no abstract; tamper-proof logs and legal oversight
+S0094	unclear	other	yes	no	no	no	no	no	provenance of human-machine analysis, not clearly runs
+S0103	out	other	no	no	no	no	no	no	no abstract; aircraft recorders
+S0105	out	other	no	no	no	no	no	yes	no abstract; AI used as auditor, not run record
+S0115	out	other	no	no	no	no	no	no	prompt injection detection from telemetry
+S0123	out	agent	no	no	no	no	no	no	application architecture, no record contribution
+S0137	unclear	workflow	no	no	no	no	no	no	no abstract; causal reasoning over process models
+S0158	in	agent	no	no	no	no	no	no	durable intent log of agent effects and recovery
+S0159	in	agent	no	no	no	no	no	yes	plan-level stamps on agent calls for accounting
+S0160	unclear	workflow	no	no	no	no	yes	no	no abstract; reproducible computational research platform
+S0164	out	agent	no	no	no	no	no	no	shared agent introspection logs for accuracy
+C13546	unclear	agent	no	no	no	no	no	yes	conflict signals for agent governance; abstract cut
+C13605	out	agent	no	yes	no	no	no	no	memory storage primitive, not run record
+C13710	unclear	agent	no	no	no	no	no	no	no abstract; semantic observability layer
+C13740	unclear	agent	no	no	no	no	no	no	shared observability substrate for test agents
+C13938	out	other	no	no	no	no	no	no	network operations assistant demo
+C14073	out	agent	no	no	no	no	no	yes	trust score metric, no record model
+C14158	unclear	agent	no	no	no	no	no	yes	no abstract; identity and accountability for agents
+C14307	out	agent	no	no	no	no	no	no	emergent agent communication
+C14353	unclear	agent	no	no	no	no	no	yes	accountability field experiment; record role unclear
+S0166	unclear	agent	no	no	no	no	no	no	chatbot conversation flow failure analytics
+S0167	unclear	unclear	no	no	no	no	no	yes	no abstract; LLM monitoring and compliance
+S0170	unclear	workflow	no	no	no	yes	no	yes	no abstract; blockchain integrity for BPM systems
+S0172	out	agent	no	no	no	no	no	no	formal certification semantics, no record
+S0200	unclear	other	no	no	no	yes	no	yes	no abstract; blockchain audit logging, system unclear
+S0213	in	agent	no	no	no	no	no	yes	contribution tracker and decision log for agents
+S0239	out	other	no	no	no	no	no	no	notification delivery architecture
+S0241	out	agent	no	no	no	no	no	no	data governance vision, no run record
+S0249	in	agent	no	no	no	no	no	no	captures agent trajectories as execution structure
+S0305	unclear	agent	no	no	no	no	no	no	cycle detection on agent trajectories; analysis only
+S0318	in	agent	no	no	no	no	no	no	no abstract; event data of agent systems
+S0319	unclear	agent	no	no	no	no	no	no	process mining of event data from agent systems
+S0337	unclear	agent	no	no	no	no	no	no	gateway information flow control of MCP calls
+S0379	unclear	unclear	no	no	no	no	no	yes	no abstract; observability for auditable public systems
+C14536	out	other	no	no	no	no	no	no	microservice root cause analysis, not agent runs
+C14651	out	other	no	no	no	no	no	no	multi-agent planning theory
+C14850	unclear	agent	no	no	no	no	no	yes	no abstract; audit logs reused as training data
+C15129	in	workflow	yes	yes	no	no	no	no	PROV profile for spatial data supply chain processing
+C15169	unclear	agent	no	no	no	no	no	yes	no abstract; governance maturity evaluation
+C15319	unclear	agent	no	no	no	no	no	no	type system for trace safety of MCP workflows
+S0410	out	other	no	no	no	no	no	no	no abstract; commentary on AI harm blame
+S0414	out	agent	no	no	no	yes	no	no	context routing contract, not run record
+S0419	out	other	no	no	no	yes	no	no	no abstract; cryptographic logging primitive
+S0431	out	other	no	no	no	no	no	no	animated explanations of pipelines, no record
+S0442	in	workflow	no	yes	yes	no	no	no	lineage aggregator at Meta for data flows
+S0443	in	ml_pipeline	no	yes	no	no	no	no	logging transformations in ML preprocessing pipelines
+S0444	out	other	no	no	no	no	no	no	fault localization for MapReduce programs
+S0445	unclear	other	no	no	no	no	no	no	no abstract; data governance in DBOS
+S0447	unclear	ml_pipeline	no	no	no	yes	no	no	no abstract; zero knowledge proofs for AI pipelines
+S0448	unclear	ml_pipeline	no	no	no	no	no	no	empirical study of experiment tracking tools
+S0449	unclear	ml_pipeline	no	no	no	no	no	no	no abstract; debugging data distribution in pipelines
+S0450	unclear	ml_pipeline	no	no	no	no	no	no	no abstract; inspection of preprocessing pipelines
+S0451	unclear	ml_pipeline	no	no	no	no	yes	no	no abstract; materialization for ML training
+S0459	unclear	ml_pipeline	no	yes	yes	no	no	no	data journeys from notebook code; static extraction
+S0461	in	ml_pipeline	no	no	no	no	yes	yes	meta-model for ML experiment tracking
+S0466	in	workflow	yes	no	yes	no	no	no	PROV model in debris processing system
+S0467	unclear	workflow	no	no	no	no	yes	no	repeatable experiment platform; record role unclear
+S0468	unclear	workflow	no	no	no	no	yes	no	experience report on reproducible experimentation
+S0475	unclear	other	no	no	no	no	yes	no	no abstract; incident evidence and replay checks
+S0477	in	workflow	no	no	no	no	yes	no	RO-Crate profile documenting what was executed
+S0478	unclear	other	no	no	no	yes	no	yes	execution proofs for microservices with blockchain
+S0481	in	workflow	no	no	no	no	yes	no	model for scientific workflow execution traces
+S0484	in	ml_pipeline	no	no	no	yes	yes	yes	run evidence chain and manifest for Kubeflow reruns
+S0489	out	agent	no	no	no	no	no	no	formal verification of agents, no run record
+S0491	unclear	ml_pipeline	no	no	no	no	no	no	no abstract; deep learning lifecycle management
+S0492	in	ml_pipeline	no	no	no	no	yes	no	MLflow experiment tracking and registry
+S0494	in	workflow	no	no	no	no	no	no	online capture of workflow execution performance data
+S0497	unclear	ml_pipeline	no	no	no	no	no	no	empirical study of DVC usage, not record contribution
+S0505	out	agent	no	no	no	no	no	no	no abstract; exploit trajectory dataset for reward hacking
+S0508	unclear	agent	no	no	no	no	no	yes	no abstract; briefing on observability and governance
+S0510	unclear	workflow	no	no	no	no	no	no	neurophysiology workflow designs; record role unclear
+S0525	unclear	workflow	no	no	no	no	yes	no	study of automatic workflow reproduction
+S0530	out	agent	no	no	no	no	no	no	statistics on trajectory analysis, not record
+S0531	out	ml_pipeline	no	no	no	no	no	no	uses past runs to repair pipelines
+S0535	in	workflow	no	no	no	no	yes	no	performance metadata management for workflow reproducibility
+S0537	out	other	no	no	no	no	no	no	MPI performance visualization
+S0538	unclear	workflow	no	no	no	no	no	no	workflow-level performance trace analysis tool
+S0539	out	other	no	no	no	no	no	no	HPC anomaly detection method
+S0541	in	workflow	no	no	no	yes	yes	yes	hashing event sequences and checkpoints on blockchain
+S0542	unclear	other	no	no	no	no	yes	no	no abstract; data bindings for claim reproducibility
+S0543	unclear	workflow	no	no	no	no	no	no	no abstract; reuse of simulation records
+S0545	unclear	workflow	no	no	no	no	no	no	no abstract; lab orchestration representation
+S0547	out	other	no	no	no	no	yes	no	research data framework, no run record
+S0553	unclear	workflow	no	no	no	no	yes	no	no abstract; data models for reproducibility platforms
+S0554	in	workflow	no	yes	no	no	yes	no	file system records activity and rebuilds causal workflow
+S0557	unclear	workflow	no	no	no	no	yes	no	retroactive reproducibility tool; recording unclear
+S0559	out	other	no	no	no	no	yes	no	empirical study of notebooks, no record contribution
+S0560	out	ml_pipeline	no	no	no	no	no	yes	federated learning reputation, blockchain only for access
+S0562	out	other	no	no	no	yes	no	yes	blockchain video anomaly detection
+S0563	unclear	ml_pipeline	no	no	no	no	no	no	blockchain model traceability in federated learning
+S0564	unclear	ml_pipeline	no	no	no	yes	no	no	blockchain ledger of federated training results
+S0565	in	workflow	no	yes	no	no	no	no	deducing broken lineage in ETL processes
+S0568	out	ml_pipeline	no	no	no	no	yes	no	ML potentials software package, no record contribution
+S0570	unclear	workflow	no	no	no	no	yes	no	BioCompute pipeline documentation for regulators
+S0573	unclear	workflow	no	no	no	no	no	no	BioCompute objects documenting pipelines
+S0581	unclear	workflow	no	no	no	no	no	no	Airflow workflow management with traceability claim
+S0582	unclear	workflow	no	no	no	no	no	no	no abstract; workflow tool for FAIRness
+S0583	unclear	workflow	no	yes	no	no	no	no	no abstract; data dependency for workflow regeneration
+S0584	in	workflow	no	no	no	no	no	no	provenance traces across ETL phases
+S0586	unclear	workflow	no	no	no	no	yes	no	export of code and environment for reproducibility
+S0587	unclear	workflow	no	no	no	no	yes	no	no abstract; executable research compendia
+S0588	unclear	workflow	no	no	no	no	no	no	no abstract; monitoring of genomic pipelines
+S0593	out	other	no	no	no	no	yes	no	sensor data processing pipeline, no record contribution
+S0595	out	other	no	no	no	no	yes	no	reorders notebook cells, no execution record
+S0596	out	other	no	no	no	no	yes	no	MRI processing software suite
+S0599	out	workflow	no	no	no	no	no	no	MEG analysis pipeline software, logging incidental
+S0603	in	workflow	no	no	no	no	no	no	traces script executions and compares two runs
+S0604	out	other	no	no	no	no	no	no	data diff visualization for exploration
+S0605	out	other	no	no	no	no	no	no	notebook forking interaction
+S0607	out	ml_pipeline	no	no	no	no	no	no	data iteration visualization for ML
+S0613	out	ml_pipeline	no	no	no	no	no	no	empirical study of DVC files in repositories
+S0615	out	workflow	no	no	no	no	yes	no	rewinding choreography execution, no record model
+S0617	unclear	workflow	no	no	no	no	yes	no	no abstract; workflow managers for reproducibility
+S0620	out	ml_pipeline	no	no	no	no	no	no	what-if analysis optimization for ML pipelines
+S0621	unclear	ml_pipeline	no	yes	no	no	no	no	no abstract; data traceability for responsible AI
+S0622	unclear	ml_pipeline	no	no	no	no	no	no	no abstract; querying ML pipeline intermediates
+S0623	unclear	ml_pipeline	no	no	no	no	no	no	no abstract; screening ML pipelines
+S0624	in	ml_pipeline	no	yes	yes	no	no	no	experiment graph of artifacts and operations of ML workloads
+S0626	out	ml_pipeline	no	no	no	no	no	yes	no abstract; certificates for federated learning updates
+S0627	unclear	workflow	no	no	no	yes	yes	no	no abstract; blockchain for reproducible science
+S0631	out	ml_pipeline	no	no	no	no	yes	no	no abstract; federated learning framework package
+S0633	unclear	other	no	no	no	no	no	no	no abstract; artifact traceability in DevOps
+C15760	unclear	agent	no	no	yes	no	no	yes	knowledge graph BDI for traceable decisions; abstract cut
+C16328	unclear	agent	no	no	no	no	no	no	no abstract; trace-based testing oracle for agents
+C16454	unclear	agent	no	no	no	yes	no	yes	no abstract; blockchain audit trails for monitoring agents
+C16474	out	other	no	no	no	no	no	no	AIOps telemetry analysis architecture
+C16622	out	other	no	no	no	no	no	no	observability of agent fleets such as vehicles and grids
+C16623	unclear	agent	no	no	no	no	no	no	book chapter on agentic observability; thin abstract
+S0634	out	ml_pipeline	no	no	no	no	no	no	autonomic management of ML workflows
+S0642	out	other	no	no	no	no	yes	no	reproducibility taxonomy for environmental modelling
+S0644	out	other	no	no	no	no	yes	no	no abstract; Earth system model reproducibility
+S0647	unclear	ml_pipeline	no	no	no	no	yes	no	no abstract; reproducibility of ML platforms
+S0651	unclear	workflow	no	no	no	yes	no	yes	compliance evidence from CI/CD pipelines with attestations
+S0655	out	other	no	no	no	no	no	yes	knowledge graph construction explainability agenda
+S0656	out	ml_pipeline	no	no	no	no	no	no	federated runtime system
+S0664	out	other	no	no	no	no	no	no	no abstract; performance debugging
+S0689	out	workflow	no	no	no	no	no	no	comparison of materials science workflows
+S0701	unclear	workflow	no	no	no	no	yes	no	workflow outcomes in RO-Crate publication
+S0702	out	other	no	no	no	no	yes	no	image metadata for visualization reproducibility
+S0711	out	other	no	no	no	no	yes	no	no abstract; robotics reproducibility
+S0714	out	other	no	no	no	no	no	no	semantic annotation of process mining event logs
+S0722	unclear	agent	no	no	no	no	no	yes	health coach architecture making versions inspectable
+S0729	unclear	workflow	no	no	no	no	yes	no	no abstract; reproducibility in geoscience analysis
+S0731	out	ml_pipeline	no	no	no	no	no	no	static dependency mapping of data sources
+S0733	unclear	ml_pipeline	no	no	no	no	no	yes	recording ethical decisions for post-hoc audit
+S0736	out	other	yes	no	no	no	no	yes	trustworthiness framework for 6G, record role minor
+S0737	out	ml_pipeline	no	no	no	no	yes	no	recovers missing data transformations with LLM
+S0738	out	other	no	no	no	no	no	no	no abstract; transformation algebra
+S0739	out	other	no	no	no	no	no	no	statistical transformation algebra
+S0742	out	workflow	no	no	no	no	no	no	materials science user journey of tools
+S0743	unclear	ml_pipeline	no	no	no	yes	no	no	zero knowledge proofs of training correctness
+S0753	unclear	workflow	no	no	no	no	yes	no	no abstract; reproducible knowledge graph generation
+S0755	out	other	yes	no	no	no	no	yes	provenance of environmental management documents, not runs
+S0756	unclear	workflow	yes	no	no	no	no	no	astronomy provenance standards discussion session
+S0758	out	workflow	no	no	no	no	yes	no	neuroimaging chapter with run records as incidental
+S0760	out	other	no	no	no	no	no	no	programmer activity logs dataset
+S0761	unclear	workflow	no	no	no	no	no	no	no abstract; notebook state checkpointing
+S0762	in	workflow	no	no	no	no	yes	no	compressing cell execution logs of notebooks
+C16665	unclear	agent	no	no	no	no	no	yes	AI agent audit model; abstract cut
+C17019	unclear	agent	yes	no	no	no	no	yes	policy provenance for agent decisions; abstract cut
+C17232	in	agent	yes	no	no	yes	no	no	no abstract; provenance integrity in agentic workflows
+C17302	unclear	agent	no	no	no	no	no	no	no abstract; trace to diagnosis for agent services
+C17695	unclear	agent	no	no	no	no	no	no	no abstract; runtime monitoring of agents
+C17851	unclear	agent	no	no	no	yes	no	no	attestation for agent data integrity, security focus
+C18228	unclear	agent	no	no	no	no	no	no	no abstract; observability taxonomies for agents
+C18422	out	other	no	no	no	no	no	no	optical network telemetry
+C18508	out	other	no	no	no	no	no	yes	trading records, not computational runs
+C18599	unclear	agent	no	no	no	no	no	yes	trust stack for agent coordination; record role unclear
+C18757	out	agent	yes	no	no	yes	no	no	MCP registry supply chain integrity, no run record
+C18836	in	agent	no	no	no	no	no	yes	tool trace verification for report agents
+C19065	unclear	agent	yes	no	no	no	no	yes	traceable multi-agent governance; abstract cut
+C19085	unclear	agent	no	no	yes	no	no	yes	no abstract; risk graph audit of agent tool chains
+C19188	out	agent	no	no	no	no	no	no	critic model homogeneity study
+C19281	unclear	workflow	no	yes	no	no	no	no	agentic data lineage governance architecture
+C19308	out	agent	no	no	no	no	no	no	hallucination verification interface
+C19077	in	agent	yes	no	no	no	no	no	captures agent traces by SDK hooks with step provenance
+C19654	out	other	no	no	no	no	no	no	no abstract; infrastructure observability agents
+C19725	in	workflow	yes	yes	yes	no	no	no	explorer for PROV graphs of workflows
+S0015	in	agent	no	no	no	no	no	no	failure attribution from agent traces by LLM judges
+S0026	in	agent	no	no	no	no	no	no	agent traces loaded into database for failure diagnosis
+S0031	unclear	agent	no	no	no	no	no	no	no abstract; AgentOps observability taxonomy
+S0037	in	agent	no	no	no	no	no	no	step-level failure attribution on agent trajectories
+S0038	out	agent	no	no	no	no	no	no	audit of failed trajectories as input to repair
+S0045	out	other	no	no	no	no	no	no	log anomaly detection in IT systems
+S0051	out	agent	no	no	no	no	no	no	debugging assistant, no record contribution
+S0053	in	agent	no	no	no	no	no	no	tool to visualize and annotate agent trajectories
+C00160	unclear	workflow	yes	no	no	no	no	no	no title; GDPR data provenance for workflows, abstract cut
+C00473	in	workflow	yes	no	no	no	no	no	compares PROV-Wf and ProvONE workflow models
+C00057	unclear	ml_pipeline	no	no	no	no	no	no	no abstract; ontology for ML semantics
+C00064	in	ml_pipeline	yes	no	no	no	no	no	no abstract; provenance data in ML lifecycle
+C00359	in	agent	yes	no	yes	no	no	yes	automated provenance graphs for autonomous system decisions
+C00528	in	workflow	yes	no	no	no	no	no	no abstract; PROV for geoprocessing workflows
+C01344	in	workflow	no	no	no	yes	yes	no	no abstract; provenance tracking with blockchain for workflows
+C01770	in	workflow	yes	no	no	no	no	no	no abstract; querying provenance of cleaning workflows
+C01793	in	workflow	yes	no	no	no	no	no	no abstract; provenance model for scientific workflows
+C01954	in	ml_pipeline	no	no	no	no	no	no	no abstract; ML provenance database
+C02229	in	workflow	no	no	no	no	no	no	event-sourced provenance for experiments and simulations
+C02284	unclear	ml_pipeline	no	no	no	no	no	no	no abstract; fine-grained provenance for data science
+C02719	out	workflow	yes	no	no	no	no	no	uses provenance only to recommend parameters
+C02726	in	workflow	no	no	no	no	no	no	provenance system for quantum circuit executions
+C02809	in	workflow	no	no	no	no	no	no	no abstract; workflow provenance for HPC
+C02864	unclear	workflow	no	no	no	no	no	no	no abstract; software and data provenance for eScience
+C03149	in	workflow	no	no	no	no	no	no	no abstract; querying provenance of scientific workflows
+C04512	in	ml_pipeline	no	yes	no	yes	no	yes	blockchain lineage of AI pipeline decisions
+C05157	in	ml_pipeline	no	yes	no	no	no	yes	provenance tracking for end-to-end ML pipelines
+C03291	in	workflow	no	no	no	no	no	no	no abstract; Singularity record trails and provenance
+C03294	in	workflow	no	no	no	no	yes	no	no abstract; AiiDA workflows and data provenance
+C03296	in	workflow	no	no	no	no	no	no	no abstract; provenance registration for HPC workflows
+C03347	unclear	workflow	no	no	no	no	no	no	no abstract; provenance challenges in workflow systems
+C03625	in	ml_pipeline	yes	no	no	no	no	yes	provenance model recording ML quality evaluations
+C03642	out	other	no	no	no	no	no	no	no abstract; analyst actions, not computational runs
+C03690	in	ml_pipeline	no	no	no	no	no	no	no abstract; provenance capture for Keras training
+C03724	in	workflow	no	yes	no	no	no	no	lineage and observability across data workflows
+C03784	in	ml_pipeline	no	no	no	no	no	no	model provenance in MLOps pipeline
+C03944	in	workflow	no	no	no	no	no	no	no abstract; provenance-based workflow diagnostics
+C03963	in	workflow	no	no	no	no	no	no	provenance capture for workflows on data lakes
+C04142	in	workflow	yes	no	no	no	yes	no	graphical tool for PROV models of workflows
+C04164	in	workflow	no	yes	no	no	yes	no	provenance tracking of invalidated artifacts in workflows
+C04226	unclear	workflow	no	no	no	no	no	no	no abstract; workflow provenance with PREMIS
+C04343	in	workflow	no	no	yes	no	no	no	no abstract; graph micro-provenance for climate workflows
+C04610	in	ml_pipeline	no	yes	no	no	no	no	provenance integration across deep learning lifecycle
+C04753	in	ml_pipeline	no	no	no	no	no	no	no abstract; extracting provenance of ML experiments
+C04946	in	workflow	no	no	no	no	yes	no	workflow run RO-Crate captures provenance across systems
+C04968	in	ml_pipeline	yes	no	no	no	no	no	PROV model extracted from MLflow experiments
+C04969	in	ml_pipeline	no	no	no	no	no	no	no abstract; provenance capture for ML scripts
+C05117	in	ml_pipeline	no	no	no	no	yes	no	provenance capture for physics-informed network training
+C05158	unclear	ml_pipeline	no	no	no	no	no	no	no abstract; provenance-based explanations for ML
+C05475	in	workflow	yes	no	no	no	no	no	no abstract; PROV visualization of workflow executions
+C05705	in	ml_pipeline	no	no	no	no	yes	no	low overhead provenance tracking in ML workflows

@@ -1,0 +1,408 @@
+id	decision	criterion	reason
+SB10000	ex	EC1	energy economics of AI tasks, no run record
+SB10001	ex	EC1	benchmark difficulty measure, no execution record
+SB10002	ex	EC1	game creation agent benchmark
+SB10003	ex	EC1	contract theory for AI services
+SB10004	ex	EC1	test-time compute allocation
+SB10005	ex	EC1	delivery benchmark for agents
+SB10006	unsure		auditable decision record of agent evidence
+SB10007	ex	EC1	code-optimizing agent benchmark
+SB10008	ex	EC1	self-evolving harness theory
+SB10009	ex	EC1	position on autonomy for EO agents
+SB10010	ex	EC1	cybersecurity model training
+SB10011	ex	EC1	delivery benchmark for agents
+SB10012	ex	EC1	leaderboard reliability statistics
+SB10013	ex	EC1	CUA speed benchmark
+SB10014	ex	EC1	enterprise representation complexity
+SB10015	ex	EC1	long-context harness benchmark
+SB10016	ex	EC1	graph anomaly agent benchmark
+SB10017	ex	EC1	model and harness routing
+SB10018	ex	EC1	efficient benchmarking of agent
+SB10019	ex	EC1	resource allocation scaling review
+SB10020	ex	EC3	RL training on trajectories
+SB10021	ex	EC1	self-improving agent variance study
+SB10022	ex	EC3	agent run behavior metrics for evaluation
+SB10023	ex	EC1	verification cost position
+SB10024	ex	EC1	code generation configuration search
+SB10025	ex	EC1	eval set curation pipeline
+SB10026	ex	EC1	benchmark progress curve analysis
+SB10027	unsure		automated transcript audit of agent benchmark runs
+SB10028	unsure		corpus of agent evaluation run records
+SB10029	ex	EC1	parallel GUI agent benchmark
+SB10030	unsure		replication tool with log of fixes and runs
+SB10031	ex	EC1	benchmark saturation case study
+SB10032	ex	EC3	trajectories only as input to evaluation metric
+SB10033	ex	EC1	normative position on agentic web
+SB10034	ex	EC1	agent analysis behavior experiment
+SB10035	ex	EC1	agent team cost benchmark
+SB10036	ex	EC1	best-model identification statistics
+SB10037	ex	EC3	evaluation toolkit, traces only released
+SB10038	ex	EC1	agent market benchmark
+SB10039	ex	EC1	chain of thought theory
+SB10040	ex	EC1	task subset selection for benchmarks
+SB10041	ex	EC1	human uplift study methodology
+SB10042	ex	EC1	general agent leaderboard
+SB10043	ex	EC1	interview study on healthcare agents
+SB10044	ex	EC1	insurance agent benchmark
+SB10045	ex	EC1	labor market agent benchmark
+SB10046	ex	EC1	title shows uncertainty modeling, no record
+SB10047	ex	EC1	supply chain transparency ledger
+SB10048	ex	EC1	TEE security for FM inference
+SB10049	ex	EC1	confidential VM controller attestation
+SB10050	ex	EC1	TEE dataset property proofs
+SB10051	unsure		attested inference and training property cards
+SB10052	ex	EC1	differential privacy prediction bounds
+SB10053	ex	EC1	Hugging Face activity statistics
+SB10054	ex	EC1	media provenance for images
+SB10055	ex	EC1	robustness primer
+SB10056	ex	EC1	confidential VM attestation
+SB10057	ex	EC1	fairness backdoor attack
+SB10058	ex	EC5	survey of TEE vulnerabilities
+SB10059	ex	EC1	SBOM article review
+SB10060	ex	EC2	PTM artifacts and security study
+SB10061	ex	EC5	SoK confidential computing for ML
+SB10062	ex	EC5	TEE attestation review
+SB10063	ex	EC1	software artifact inventory mining
+SB10064	ex	EC1	membership inference attack
+SB10065	ex	EC1	transparency log system title
+SB10066	ex	EC5	watermarking survey
+SB10067	ex	EC5	watermarking systematic review
+SB10068	ex	EC1	TEE mutual attestation
+SB10069	ex	EC1	regulation title, no run record
+SB10070	unsure		neptune.ai experiment tracker title
+SB10071	ex	EC1	private AI service announcement
+SB10072	ex	EC1	transparency system title
+SB10073	ex	EC1	TEE distributed apps title
+SB10074	ex	EC1	private cloud compute announcement
+SB10075	ex	EC1	confidential inferencing deep-dive title
+SB10076	ex	EC1	malicious model backdoor news
+SB10077	ex	EC1	C2PA specification
+SB10078	ex	EC2	AIBOM RFI response
+SB10079	ex	EC1	content authenticity standard
+SB10080	ex	EC1	key transparency messaging
+SB10081	ex	EC1	remote attestation architecture RFC
+SB10082	unsure		W&B ML experiment tracking artifacts title
+SB10083	ex	EC2	AIBOM static metadata
+SB10084	ex	EC1	confidential VM announcement
+SB10085	ex	EC1	confidential ML framework title
+SB10086	ex	EC1	SBOM playbook
+SB10087	ex	EC1	CI for MLOps title, no record focus
+SB10088	ex	EC1	open LLM transparency review
+SB10089	unsure		verifiable execution of interactive TEE workflows
+SB10090	ex	EC1	model delivery in Kubernetes
+SB10091	ex	EC1	library cataloguing AI concept
+SB10092	ex	EC2	AI nutrition labels position
+SB10093	ex	EC1	AV AI safeguarding discussion
+SB10094	ex	EC5	ML for cybersecurity review
+SB10095	unsure		attestation of training and inference properties
+SB10096	ex	EC1	GPU model integrity hashing
+SB10097	ex	EC1	confidential service attestation architecture
+SB10098	ex	EC1	threat modeling for AI
+SB10099	ex	EC4	materials diffusion simulation
+SB10100	ex	EC6	reference fragment, no study
+SB10101	ex	EC1	materials screening, no run record
+SB10102	ex	EC1	structure builder MCP toolkit
+SB10103	ex	EC1	research paper object infrastructure
+SB10104	ex	EC4	materials defect ML
+SB10105	ex	EC1	workflow library, no record
+SB10106	unsure		comparison of traceable materials workflows
+SB10107	ex	EC1	task aggregation for HPC workflows
+SB10108	ex	EC4	battery degradation spectroscopy
+SB10109	ex	EC1	AutoML desktop app title
+SB10110	ex	EC4	piezoelectric materials ML review
+SB10111	ex	EC4	halide synthesis chemistry
+SB10112	ex	EC1	chemistry platform, no run record
+SB10113	ex	EC1	workflow driver title, no record focus
+SB10114	ex	EC4	MOF hydrogen adsorption
+SB10115	ex	EC1	altermagnet screening
+SB10116	ex	EC4	thermodynamics ML perspective
+SB10117	unsure		append-only ledger of discovery loop transactions
+SB10118	ex	EC4	spin defects perspective
+SB10119	ex	EC1	VASP Python plugins
+SB10120	ex	EC1	output parser for DFT code
+SB10121	ex	EC1	agentic simulation platform, no record
+SB10122	ex	EC4	nonadiabatic dynamics ML
+SB10123	unsure		tamper-evident hashed certificates for computation runs
+SB10124	ex	EC5	crystallographic software review
+SB10125	ex	EC1	knowledge preservation perspective
+SB10126	ex	EC1	crystal substructure search
+SB10127	ex	EC1	self-driving labs title, no record focus
+SB10128	ex	EC5	defect simulation ML overview
+SB10129	ex	EC4	topological insulators physics
+SB10130	ex	EC4	quantum defect discovery title
+SB10131	ex	EC4	redox potential ML title
+SB10132	unsure		unified I/O schema across workflow managers
+SB10133	ex	EC4	spin crossover MOF learning
+SB10134	ex	EC4	XPS lithiation simulation
+SB10135	ex	EC1	structure generation code
+SB10136	ex	EC2	materials data quality framework
+SB10137	ex	EC1	closed-loop molecule generation
+SB10138	ex	EC4	catalysis AI roadmap
+SB10139	ex	EC1	AiiDA plugin title, no record focus
+SB10140	ex	EC1	quantum chemistry toolkit
+SB10141	unsure		ontology-aligned workflow descriptions for reproduction
+SB10142	ex	EC4	graphite nucleation MD
+SB10143	ex	EC1	deep-learning DFT package
+SB10144	ex	EC4	zirconium hardening model
+SB10145	ex	EC1	MLIP benchmarking
+SB10146	ex	EC1	HPC REST API redesign
+SB10147	ex	EC1	task aggregation queue time evaluation
+SB10148	ex	EC1	interatomic potential model
+SB10149	ex	EC1	free-energy workflow, no record
+SB10150	ex	EC1	IaC deployment comparison
+SB10151	ex	EC1	materials suite open source use
+SB10152	ex	EC4	MoS2 spectroscopy
+SB10153	ex	EC1	automated exchange parameter package
+SB10154	ex	EC1	CFD dataset generation pipeline
+SB10155	ex	EC4	DFT electrochemistry theory
+SB10156	ex	EC1	magnetic monolayer screening
+SB10157	ex	EC1	qubit coherence screening
+SB10158	ex	EC4	magnon first principles
+SB10159	ex	EC4	nanowire physics
+SB10160	ex	EC1	surface stability workflow title
+SB10161	ex	EC5	2D materials DFT review
+SB10162	ex	EC4	parametric instabilities physics
+SB10163	ex	EC4	DFT doped crystals
+SB10164	ex	EC1	DFT software release
+SB10165	ex	EC5	2D magnet DFT review
+SB10166	unsure		ontologized metadata of automated battery workflow runs
+SB10167	ex	EC4	electrolyte chemistry
+SB10168	ex	EC4	superconductivity physics
+SB10169	ex	EC5	LLM knowledge graph survey
+SB10170	ex	EC1	adsorbate configuration sampling
+SB10171	ex	EC4	superconductor STM
+SB10172	ex	EC4	substituent descriptors chemistry
+SB10173	in		DataLad reproducible record of SLURM jobs
+SB10174	ex	EC4	Pockels tensor physics
+SB10175	ex	EC1	ML electronic structure title
+SB10176	ex	EC5	APT ML review
+SB10177	ex	EC4	muon spectroscopy calculations
+SB10178	ex	EC1	HPC Python executor, no record
+SB10179	ex	EC4	BCZT first principles
+SB10180	ex	EC1	cell optimization program
+SB10181	ex	EC7	duplicate of PET-MAD potential, no record
+SB10182	ex	EC4	superconductor screening
+SB10183	ex	EC1	adsorption automation method
+SB10184	unsure		AiiDA reproducible workflow with stored parameters
+SB10185	ex	EC1	semantic co-simulation platform title
+SB10186	ex	EC1	slip pathway workflow method
+SB10187	ex	EC4	oxide spectroscopy screening
+SB10188	ex	EC4	crystal structure prediction
+SB10189	ex	EC1	workflow store, no run record
+SB10190	ex	EC4	spin Hall screening
+SB10191	ex	EC1	workflow title, no record focus
+SB10192	ex	EC4	elastic constants theory
+SB10193	unsure		ontology for computational and experimental workflows
+SB10194	ex	EC4	crystal polarization theory
+SB10195	unsure		ML workflow vocabulary for asset reuse compliance
+SB10196	ex	EC1	deletion notification protocol
+SB10197	ex	EC1	AiiDA used only for materials prediction
+SB10198	ex	EC4	surface physics title
+SB10199	ex	EC4	photoelectron diffraction theory
+SB10200	ex	EC4	phosphorus nanostructures
+SB10201	ex	EC4	magnon theory
+SB10202	ex	EC1	blockchain storage of materials data
+SB10203	ex	EC4	graphite nucleation DFT
+SB10204	ex	EC4	thermal conductivity physics
+SB10205	ex	EC4	molecular dynamics method
+SB10206	ex	EC1	biochar ML analysis title
+SB10207	ex	EC1	blockchain material data sharing
+SB10208	ex	EC1	photoabsorption workflow tool
+SB10209	ex	EC4	battery defect chemistry
+SB10210	ex	EC4	magnetic energy landscape
+SB10211	ex	EC4	magnetic doping screening
+SB10212	in		interlinked records of simulation workflow in Kadi4Mat
+SB10213	ex	EC1	perovskite design workflow
+SB10214	ex	EC4	Hubbard parameter ML
+SB10215	ex	EC4	DFT Hamiltonian model
+SB10216	ex	EC5	biochar ML review
+SB10217	ex	EC1	HPC service API title
+SB10218	ex	EC1	lab orchestration title, no record focus
+SB10219	ex	EC4	interface materials physics
+SB10220	unsure		workflow engine described as highly observable
+SB10221	ex	EC4	topological insulator modeling
+SB10222	ex	EC1	defect calculation toolkit
+SB10223	ex	EC1	surface facet automation
+SB10224	ex	EC1	LLM catalyst search, no record
+SB10225	ex	EC4	redox flow battery title
+SB10226	ex	EC4	multitask molecular regression
+SB10227	ex	EC1	grid data exchange between chemistry codes
+SB10228	ex	EC1	thermal conductivity workflow
+SB10229	ex	EC4	symmetry classification
+SB10230	ex	EC4	magnetic ground state method
+SB10231	ex	EC4	defect structure ML
+SB10232	ex	EC1	band unfolding package title
+SB10233	ex	EC4	decarbonization makerspace
+SB10234	ex	EC4	particle trajectory change detection
+SB10235	ex	EC4	DFT+U theory
+SB10236	ex	EC4	solvation model
+SB10237	ex	EC1	workflow generation by planning
+SB10238	ex	EC4	catalyst chemistry
+SB10239	ex	EC4	MOF electronic properties
+SB10240	ex	EC4	charge density learning
+SB10241	in		RO-Crate record of workflow run and outcomes
+SB10242	ex	EC1	QMC job scripting package
+SB10243	ex	EC1	autonomous screening system, no record
+SB10244	ex	EC5	high-throughput computation review
+SB10245	ex	EC4	Hubbard correction physics
+SB10246	ex	EC4	spin Hall ratio physics
+SB10247	ex	EC4	magnet experiments
+SB10248	ex	EC4	superconducting heterostructure DFT
+SB10249	ex	EC1	electronic structure package
+SB10250	ex	EC1	automated spectra calculation
+SB10251	ex	EC1	platform tenant brokering title
+SB10252	ex	EC4	stoichiometry statistics
+SB10253	ex	EC1	Python infrastructure for DFT code
+SB10254	ex	EC1	ML simulation material design title
+SB10255	ex	EC4	structure prediction chemistry
+SB10256	ex	EC1	electron-phonon software
+SB10257	ex	EC1	force field reparameterization
+SB10258	ex	EC4	thin film magnetism
+SB10259	ex	EC4	spintronics perspective
+SB10260	ex	EC4	Wannier function method
+SB10261	ex	EC4	materials representation perspective
+SB10262	ex	EC1	COF screening workflow
+SB10263	ex	EC1	data sharing platform title
+SB10264	ex	EC1	simulation workflow framework, no record
+SB10265	ex	EC4	continuum embedding method
+SB10266	ex	EC1	Jupyter teaching case study
+SB10267	unsure		image-embedded parameter documentation for reproducibility
+SB10268	ex	EC4	functional benchmarking physics
+SB10269	ex	EC5	exfiltration defense survey
+SB10270	ex	EC4	kaolinite potentials
+SB10271	ex	EC4	Fermi energy numerics
+SB10272	unsure		workflow system comparison for reproducibility and traceability
+SB10273	ex	EC1	compound construction tool
+SB10274	ex	EC4	skyrmion physics
+SB10275	ex	EC4	graph network spectroscopy
+SB10276	ex	EC4	photoelectron diffraction
+SB10277	ex	EC4	adsorption scaling
+SB10278	ex	EC1	approximation-aware workflow vision, no record
+SB10279	ex	EC4	electrocatalysis title
+SB10280	ex	EC1	workflow framework, no record contribution
+SB10281	ex	EC4	neural potential metallurgy
+SB10282	ex	EC4	Hall effect screening
+SB10283	ex	EC1	HPC extension of processing pipeline
+SB10284	ex	EC4	spin Hall insulators screening
+SB10285	ex	EC4	potential energy surfaces title
+SB10286	ex	EC5	battery theory-experiment review
+SB10287	ex	EC4	skyrmion experiments
+SB10288	ex	EC4	manganite films
+SB10289	ex	EC4	CO2 capture chemistry
+SB10290	ex	EC1	DFT code for Hubbard parameters
+SB10291	ex	EC4	cathode DFT+U+V
+SB10292	ex	EC4	graphene hydrogenation
+SB10293	ex	EC1	classroom equipment management model
+SB10294	ex	EC4	adsorbate binding ML
+SB10295	ex	EC4	solar cell materials
+SB10296	ex	EC4	cathode prediction title
+SB10297	ex	EC1	national data ecosystem viewpoint
+SB10298	ex	EC1	interpretable ML for materials
+SB10299	ex	EC4	cathode structure search
+SB10300	ex	EC1	quantum chemistry interoperability API
+SB10301	ex	EC4	BaTiO3 modeling
+SB10302	ex	EC4	CO2 separation perspective
+SB10303	ex	EC1	spectra analysis GUI tool
+SB10304	ex	EC4	large-scale DFT overview
+SB10305	ex	EC5	ML DFT review
+SB10306	ex	EC4	perovskite roadmap title
+SB10307	ex	EC2	static model categorization schema
+SB10308	ex	EC4	SCF algorithm
+SB10309	ex	EC4	graph network spectroscopy
+SB10310	ex	EC4	on-surface synthesis
+SB10311	ex	EC5	ML MOF review
+SB10312	ex	EC5	ML chemistry review
+SB10313	ex	EC1	vibrational simulation package
+SB10314	ex	EC4	spinel discovery framework
+SB10315	ex	EC1	magnetic parameter package
+SB10316	ex	EC4	bilayer magnetism
+SB10317	ex	EC4	cuprate informatics
+SB10318	ex	EC5	ML electronic structure review
+SB10319	ex	EC4	cellulose additives screening
+SB10320	ex	EC1	perovskite workflow use, no record
+SB10321	unsure		DataLad HPC reproducibility, same as SB10173
+SB10322	ex	EC1	HOMO-LUMO gap prediction
+SB10323	ex	EC1	materials AI infrastructure essay title
+SB10324	ex	EC4	SnS functional effects
+SB10325	ex	EC1	CWL extension for parallelism
+SB10326	ex	EC1	DFT workflow and storage, no record focus
+SB10327	unsure		reproducible description of computational chemistry runs
+SB10328	ex	EC4	graph network spectroscopy title
+SB10329	ex	EC4	magnetocaloric screening title
+SB10330	ex	EC6	garbled title, no study
+SB10331	ex	EC6	author correction notice
+SB10332	ex	EC6	collaborator names correction
+SB10333	ex	EC5	ML deployment case study survey
+SB10334	ex	EC1	deep research agent benchmark
+SB10335	ex	EC1	RL search decision training
+SB10336	ex	EC1	subject DAG reasoning method
+SB10337	unsure		graph abstraction of web agent trajectories
+SB10338	ex	EC1	math reasoning DAG metric
+SB10339	ex	EC1	parallel web agent framework
+SB10340	ex	EC3	agent training methodology
+SB10341	unsure		schema for reasoning trace structure
+SB10342	ex	EC1	web traversal benchmark
+SB10343	ex	EC1	factuality dataset pipeline
+SB10344	ex	EC1	serial position bias
+SB10345	ex	EC1	adapter switching for agents
+SB10346	ex	EC1	research agent search policies
+SB10347	ex	EC1	visualization agent design patterns
+SB10348	ex	EC1	inference-time tree search
+SB10349	ex	EC1	LLM evaluation visual analytics
+SB10350	ex	EC7	duplicate of LLM Comparator, evaluation analytics
+SB10351	ex	EC1	code generation prompting framework
+SB10352	ex	EC1	tree search decoding
+SB10353	ex	EC1	embedding debiasing visualization
+SB10354	ex	EC1	code LLM pretraining
+SB10355	ex	EC1	ViT attention visualization
+SB10356	ex	EC1	adversarial neuron visual analytics
+SB10357	ex	EC1	data slice model validation
+SB10358	ex	EC1	text generation interface
+SB10359	ex	EC1	code model pretraining
+SB10360	ex	EC4	DRL internals visual analytics
+SB10361	ex	EC5	ML4VIS survey
+SB10362	ex	EC6	brief tutorial
+SB10363	ex	EC4	robot control policy visual analytics
+SB10364	ex	EC1	ensemble comparison neural network
+SB10365	ex	EC1	clustering steering
+SB10366	ex	EC1	sequence model steering
+SB10367	ex	EC1	visualization for AI title
+SB10368	ex	EC1	code search scaling title
+SB10369	ex	EC1	token frequency comparison of LLMs
+SB10370	ex	EC1	quantum design tools
+SB10371	ex	EC2	chemical ontology database
+SB10372	ex	EC4	interatomic potentials
+SB10373	ex	EC4	grain boundary physics
+SB10374	ex	EC1	workflow definition format, not run record
+SB10375	ex	EC4	grain boundary segregation
+SB10376	ex	EC4	grain boundary phases
+SB10377	ex	EC1	data standards title
+SB10378	ex	EC1	data challenge atomistic ML title
+SB10379	ex	EC1	knowledge graph from papers
+SB10380	ex	EC1	workflow library title, no record focus
+SB10381	ex	EC5	LLM information extraction survey
+SB10382	unsure		materials core ontology covering experiments and simulations
+SB10383	ex	EC5	semantic web materials overview
+SB10384	ex	EC4	grain boundary phases
+SB10385	ex	EC1	discovery acceleration perspective
+SB10386	ex	EC1	knowledge representation perspective
+SB10387	ex	EC1	free-energy automated workflows
+SB10388	ex	EC4	crystal structure classification
+SB10389	ex	EC2	materials design domain ontology
+SB10390	ex	EC5	ontology engineering overview
+SB10391	ex	EC1	ontology tool for atomic structures
+SB10392	ex	EC1	units ontology organization
+SB10393	ex	EC2	upper ontology for materials
+SB10394	ex	EC1	materials knowledge graph title
+SB10395	ex	EC1	hash function
+SB10396	ex	EC1	CWL reference workflows title, no record
+SB10397	ex	EC1	hash specification
+SB10398	ex	EC4	antenna design
+SB10399	ex	EC1	quantum computing course
+SB10400	ex	EC5	VLA robotics review
+SB10401	ex	EC4	robotics reproducibility title
+SB10402	ex	EC4	robotics experiment execution library
+SB10403	ex	EC4	robot simulation testing scenarios
+SB10404	ex	EC5	driving datasets survey
+SB10405	ex	EC4	robot learning datasets
+SB10406	ex	EC4	robot navigation test scenery

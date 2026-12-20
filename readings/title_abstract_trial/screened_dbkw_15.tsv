@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C06514	ex	EC1	symbolic execution of software, no agent run record
+C06515	ex	EC3	LLM agent business perspectives, no record contribution
+C06516	ex	EC4	paper source tracing citation sense
+C06517	ex	EC1	LLM used for software observability, not agent or workflow runs
+C06518	ex	EC3	smart contract auditing with agents, no run record
+C06519	ex	EC1	microservice dependency graph construction
+C06520	ex	EC5	brief review of LLM agent-based models
+C06521	ex	EC3	issue reproduction agent, no record contribution
+C06523	ex	EC3	space exploration agent, no record contribution
+C06525	ex	EC4	MARL task scheduling
+C06526	ex	EC4	RL training in combat simulations
+C06527	ex	EC4	MARL theory
+C06528	ex	EC4	network anomaly detection on system logs
+C06531	ex	EC4	multimodal hallucination mitigation retracing
+C06532	ex	EC4	nitric oxide nanogenerators
+C06533	ex	EC4	cell lineage tracing in embryos
+C06536	ex	EC4	radiomics prediction
+C06537	ex	EC4	RL training stability
+C06538	ex	EC4	UAV trajectory design MADRL
+C06540	ex	EC4	bacterial turbulence physics
+C06541	ex	EC4	opinion diffusion on graphs
+C06543	ex	EC5	systematic review of AI audits
+C06544	ex	EC4	animal sterilization
+C06545	ex	EC3	robot manipulation multi-agent LLM, no record
+C06548	ex	EC1	OpenTelemetry collector for general telemetry, no agent or workflow runs
+C06549	ex	EC1	commentary on AI impact
+C06550	ex	EC1	ESG in state enterprises
+C06551	ex	EC4	embodied manipulation data generation
+C06553	ex	EC3	code generation multi-agent prompting
+C06555	ex	EC1	general OpenTelemetry book, no agent or workflow runs
+C06557	ex	EC4	multi-UAV RL policy
+C06558	ex	EC4	observability in control-theory sense of latent states
+C06559	ex	EC4	osteocyte exosome tracing
+C06560	ex	EC4	MARL routing sensor networks
+C06561	ex	EC4	melanin cosmetics
+C06562	ex	EC3	agent memory training for documents
+C06563	ex	EC4	inverse RL robot alignment
+C06565	ex	EC3	metabolomics QA agent, no record
+C06566	ex	EC1	scholarly author metadata misattribution
+C06568	ex	EC3	CFD multi-agent framework, no record
+C06569	ex	EC3	QA testing of LLM multi-agent systems, no record focus
+C06570	ex	EC4	antimicrobial screening methods
+C06571	ex	EC3	spacecraft AI assistant using telemetry
+C06572	ex	EC4	RL microbiome modeling
+C06573	ex	EC4	microbial magnetite oxidation
+C06574	ex	EC4	phosphorus isotope tracing in soil
+C06575	ex	EC1	microservice distributed trace sampling, not agent or workflow runs
+C06576	ex	EC4	knowledge tracing in education
+C06577	ex	EC4	bio-economic agent-based model
+C06578	ex	EC4	blame assignment for RL side effects
+C06579	ex	EC4	RL partial observability metric
+C06580	ex	EC3	benchmark of agents on ML tasks, score only
+C06583	ex	EC4	RL channel access
+C06584	ex	EC4	RL control of reaction diffusion
+C06586	ex	EC4	chickenpox outbreak source inference
+C06588	ex	EC4	bat metaheuristic algorithm
+C06589	ex	EC4	Coxiella typing methods
+C06591	ex	EC4	molecular dynamics membranes
+C06592	ex	EC4	boron neutron capture agents
+C06593	ex	EC4	monitored MDP reward theory
+C06594	ex	EC4	rodent anesthesia
+C06595	ex	EC4	higher education culture change
+C06596	ex	EC4	MARL UAV data collection
+C06597	ex	EC4	multi-agent active perception POMDP
+C06600	ex	EC4	MADRL container terminal scheduling
+C06601	ex	EC4	MADRL vehicular communications
+C06603	ex	EC4	MADRL infrastructure maintenance
+C06604	ex	EC4	MADRL data center traffic scheduling
+C06605	ex	EC4	MADRL UAV communication
+C06606	ex	EC4	MADRL connected vehicle control
+C06610	ex	EC4	MARL communication and control
+C06611	ex	EC4	MARL vehicular positioning
+C06612	ex	EC4	MARL massive MIMO energy
+C06613	ex	EC4	MARL network slicing
+C06614	ex	EC4	MARL digital twin migration
+C06615	ex	EC4	MARL voltage control
+C06616	ex	EC1	SOA multi-agent web services, no run record
+C06617	ex	EC4	multi-agent path finding
+C06618	ex	EC4	robot arm trajectory planning
+C06619	ex	EC4	temporal knowledge graph reasoning with MARL
+C06621	ex	EC4	MARL advertising optimization
+C06622	ex	EC4	food recognition with ontology
+C06623	ex	EC4	MARL UAV target search
+C06624	ex	EC4	DRL UAV path planning
+C06625	ex	EC4	MADRL air combat
+C06626	ex	EC4	MARL cooperative search
+C06627	ex	EC4	multiagent rollout POMDP algorithms
+C06628	ex	EC4	MARL ship navigation
+C06629	ex	EC4	RL multi-UAV reconnaissance
+C06630	ex	EC4	nanoparticle synthesis
+C06631	ex	EC4	myopia review
+C06632	ex	EC4	nanogel drug delivery
+C06633	ex	EC1	clinical dashboard, no system run record
+C06634	ex	EC4	dietary agents intestinal barrier
+C06635	ex	EC4	Ayurvedic adverse drug reactions
+C06636	ex	EC3	conversational retrieval agent, no record
+C06637	ex	EC4	game views navigation
+C06638	ex	EC4	DRL UAV urban navigation
+C06639	ex	EC3	LLM agents network formation behavior study
+C06640	ex	EC4	optical networking
+C06642	ex	EC4	glioblastoma nanotheranostics
+C06643	ex	EC4	neurotoxicity animal models
+C06644	ex	EC4	Newton methods for Nash equilibria
+C06645	ex	EC3	LLM agents for phishing, no record
+C06646	ex	EC3	SOC detection agents, no record contribution
+C06647	ex	EC3	LLM prisoner's dilemma behavior
+C06648	ex	EC4	nerve agent antidotes
+C06649	ex	EC4	anti-glioblastoma chromene
+C06650	ex	EC4	pyridine anticancer agents
+C06651	ex	EC4	neutrino event reconstruction
+C06652	ex	EC3	LLM agent social simulator, no record focus
+C06655	ex	EC4	assistance games theory
+C06657	ex	EC3	office automation agent benchmark, score only
+C06658	ex	EC4	risk-sensitive RL human-robot teaming
+C06660	ex	EC1	essay on AI myths
+C06661	ex	EC4	adversarial RL robustness
+C06662	ex	EC4	ranking preferences axioms
+C06664	ex	EC4	cooperation learning theory
+C06665	ex	EC1	root cause in IT metrics via causal model, no workflow or agent run
+C06666	ex	EC4	human beliefs in human-AI collaboration
+C06667	ex	EC4	oncolytic virus glioblastoma
+C06669	ex	EC1	ontology of wheat production process, no executed run record
+C06670	ex	EC1	manufacturing ontology for knowledge sharing
+C06671	ex	EC1	ontology AI mentor for training
+C06672	ex	EC1	robotic cell knowledge representation
+C06677	ex	EC1	dengue classification ontology
+C06678	ex	EC4	cellular IoT coverage data collection
+C06680	ex	EC6	runtime verification keynote
+C06681	ex	EC4	quantum channel Choi rank
+C06682	ex	EC3	embodied agent component analysis, no record
+C06683	ex	EC4	cooperative MDP communication strategies
+C06684	ex	EC4	MADRL microgrid operation
+C06685	ex	EC4	network game pricing theory
+C06686	ex	EC4	Dec-POMDP planning
+C06687	ex	EC4	3D printing microneedle molds
+C06688	ex	EC4	RL microgrid energy dispatch
+C06689	unsure		LLM client and server observability with OpenTelemetry, talk abstract
+C06690	ex	EC4	video streaming bitrate RL
+C06691	ex	EC4	cancer cell necroptosis
+C06692	ex	EC3	computer-use agent benchmark, score only
+C06693	ex	EC1	EU competition law and AI Act
+C06694	ex	EC1	philosophy of responsibility for AI decision support
+C06695	ex	EC4	nuclear transfer in oocytes
+C06696	ex	EC4	protein ensemble generative model
+C06697	ex	EC6	no abstract, book listing without scope
+C06699	ex	EC4	education quality system approach
+C06700	ex	EC3	LLM pentesting agent, no record
+C06701	ex	EC4	pentylenetetrazole review
+C06702	ex	EC4	peptidomimetic inhibitors
+C06703	ex	EC3	LLM navigation agent design
+C06705	ex	EC4	Q-learning for POMDPs
+C06706	ex	EC4	clinical cardiac arrest audit
+C06707	ex	EC4	mobile agents on rings theory
+C06708	ex	EC4	algorithmic delegation economics
+C06709	ex	EC4	MRI phantoms review
+C06710	unsure		interview on observability for LLM applications, no abstract
+C06711	ex	EC4	optical network programmability
+C06712	ex	EC4	phylogenetic tracking of digital evolution
+C06714	ex	EC4	manufacturing quality risk framework
+C06715	ex	EC4	ZnO nanoparticle synthesis
+C06716	ex	EC4	hydroxylapatite coatings
+C06717	ex	EC4	lateral flow immunoassay
+C06718	ex	EC4	lysostaphin nanoparticles
+C06721	ex	EC4	electrochemical immunosensor
+C06722	ex	EC3	LLM city navigation agent design
+C06723	ex	EC4	mass spectrometry robot sampling
+C06724	ex	EC4	argumentation semantics explanation
+C06725	ex	EC3	LLM agent risks overview, no record
+C06726	ex	EC4	RL intrinsic motivation shaping
+C06727	ex	EC4	RL reward shaping
+C06729	ex	EC4	transplant gene expression diagnostics
+C06731	ex	EC4	tumor imaging nanoprobes
+C06732	ex	EC4	battery anode material
+C06733	ex	EC4	polysaccharide iron complex
+C06735	ex	EC4	MDP reward privacy
+C06736	ex	EC4	diabetic kidney disease prevalence
+C06738	ex	EC3	principal-agent RL contracts
+C06739	ex	EC4	MARL credit assignment
+C06740	ex	EC1	cloud network telemetry, not agent or workflow runs
+C06741	ex	EC3	agent experiential context corpus, scripted histories as input
+C06742	ex	EC6	workshop proceedings front matter
+C06743	ex	EC4	diffusion model creativity
+C06744	ex	EC6	no abstract, generic prompt engineering title
+C06746	ex	EC4	fair clustering theory
+C06749	ex	EC4	partially observable RL theory
+C06750	ex	EC4	MARL sampling algorithms
+C06756	ex	EC4	RL curriculum design
+C06758	ex	EC4	septicemia nanozyme detection
+C06759	ex	EC4	cancer stem cell prodrug
+C06760	ex	EC1	symbolic execution test generation
+C06761	ex	EC4	agent misalignment model
+C06763	ex	EC4	quantum MARL robotics
+C06766	ex	EC1	combustion kinetics question answering
+C06767	ex	EC6	runtime verification keynote
+C06768	ex	EC3	RAG optimization training
+C06771	ex	EC4	RL recurrent trace units
+C06772	ex	EC4	real-world data in oncology
+C06773	ex	EC4	claims database patient study
+C06774	ex	EC4	terahertz nanosensors
+C06775	ex	EC4	nanotheranostics review
+C06776	ex	EC5	agriculture AI review
+C06777	ex	EC4	game theory agent simulation
+C06778	ex	EC4	image restoration
+C06779	ex	EC3	TextGrad guideline refinement, no record
+C06780	ex	EC1	regulation of hidden AI authorship
+C06782	ex	EC4	polymer property prediction
+C06783	ex	EC4	RL voltage control
+C06784	ex	EC5	taxonomy and review of RL workflow scheduling
+C06785	ex	EC4	RL task offloading
+C06786	ex	EC4	RL gas source estimation
+C06787	ex	EC4	RL delayed observations
+C06788	ex	EC4	RL latent dynamics theory
+C06789	ex	EC4	RL inventory control
+C06790	ex	EC4	RL robot soccer
+C06791	ex	EC4	RL motion planning ethics
+C06792	ex	EC4	community health workers
+C06793	ex	EC4	carcinogen cancer models
+C06794	ex	EC4	chemical warfare agent detection
+C06796	ex	EC4	meat curing nitrite review
+C06797	ex	EC3	GPT-4 audit judgment study, financial audit sense
+C06798	unsure		reproducibility of automated chemistry lab runs, title only
+C06800	ex	EC3	LLM agents replicating behavioral experiment
+C06801	ex	EC4	cellular nanoparticles
+C06803	ex	EC1	3D design data extension, no run record
+C06804	ex	EC5	survey of LLM in multi-agent systems
+C06805	ex	EC4	osteoarthritis microspheres
+C06806	ex	EC4	supply chain resilience evaluation
+C06807	ex	EC4	multi-robot target tracking
+C06808	ex	EC3	automated quantum chemistry workflow used for ML, no record
+C06809	ex	EC4	resource-rational RL theory
+C06810	ex	EC6	no abstract, generic responsible AI title
+C06811	ex	EC6	retraction notice
+C06813	ex	EC3	automated lab platform data for ML, no record
+C06814	ex	EC4	POMDP decidability
+C06815	ex	EC4	antidiabetic compounds
+C06816	ex	EC6	peer review report, no study
+C06817	ex	EC6	peer review report, no study
+C06818	ex	EC4	student modelling education
+C06819	ex	EC4	pH sensor calibration
+C06821	ex	EC4	motion prediction
+C06822	ex	EC4	seismic bandwidth extension
+C06824	ex	EC5	systematic review of rodent models
+C06826	ex	EC4	Roman brick provenance
+C06830	ex	EC4	POMDP safe planning
+C06831	ex	EC4	salidroside neuroprotection
+C06832	ex	EC4	PISA test motivation
+C06833	ex	EC4	adversarial MARL satellites
+C06834	ex	EC3	uncertainty estimation over agent steps, trajectories as input
+C06835	ex	EC4	RL network defense
+C06838	ex	EC4	RL wargaming agents
+C06839	ex	EC4	driving simulation diffusion
+C06841	ex	EC4	hyperlipidemia plant fraction
+C06843	ex	EC3	computer control agent, no record
+C06844	ex	EC3	LLM emergent communication study
+C06845	ex	EC3	tool invocation policy enforcement, no run record
+C06846	ex	EC4	RL data offloading blockchain
+C06847	ex	EC1	biometric metaverse verification, no run record
+C06848	ex	EC3	ML workflow security strategies, no record contribution
+C06849	ex	EC4	nanocomposite synthesis
+C06850	ex	EC4	selenium compounds neurodegeneration
+C06851	ex	EC4	SERS sensor
+C06852	ex	EC4	bioink hydrogels
+C06853	ex	EC4	distributed MPC control
+C06854	unsure		ontology knowledge graph for auditable regulatory reporting pipelines
+C06855	ex	EC4	RL expert demonstrations
+C06856	ex	EC4	rough set theory
+C06857	ex	EC6	conference session front matter
+C06858	ex	EC4	Shapley credit assignment in MARL training
+C06859	ex	EC1	collector agents linked open data
+C06862	ex	EC4	economic model estimation
+C06863	ex	EC3	ethics of conversational agents
+C06864	ex	EC4	affordances in multi-agent systems
+C06866	ex	EC4	silver nanoparticles review
+C06867	ex	EC4	system log intrusion anomaly detection
+C06868	ex	EC3	simulated patient LLM agents
+C06870	ex	EC4	uranium sampler chemistry
+C06871	ex	EC1	network syslog knowledge graph, no agent or workflow run record
+C06872	ex	EC4	knowledge tracing in education
+C06874	ex	EC4	extracellular vesicle purification
+C06875	ex	EC3	retrieval from group interactions for agent grounding
+C06876	ex	EC5	comparison of penetration testing agents, survey
+C06877	ex	EC4	kidney injury Raman spectroscopy
+C06879	ex	EC5	systematic review of spectral signatures
+C06880	ex	EC4	robot manipulation learning
+C06881	ex	EC4	active inference POMDP
+C06882	ex	EC4	RL memory model
+C06883	ex	EC4	RL safety features
+C06884	ex	EC3	LLM agents for instruction data quality
+C06886	ex	EC4	privacy mechanism theory
+C06887	ex	EC4	stem cell fibrosis therapy
+C06888	ex	EC4	exosomes cardiac regeneration
+C06889	ex	EC4	cell lineage in carcinoma
+C06890	ex	EC4	multi-agent dynamics prediction
+C06891	ex	EC4	value function training in RL
+C06892	ex	EC4	energy market games
+C06893	ex	EC3	chatbot hallucination with knowledge graphs
+C06894	ex	EC3	LLM agents in beauty contest games
+C06895	ex	EC4	strategic classification theory
+C06897	ex	EC4	table tennis animation
+C06899	ex	EC4	alpha-synuclein fibril structure
+C06900	ex	EC4	lead isotope provenance of glaze
+C06901	ex	EC4	adversarial policies against MARL
+C06902	ex	EC4	sulfated alginate review
+C06903	ex	EC3	agent benchmark for repository setup, score only
+C06904	ex	EC4	semantic SLAM
+C06905	ex	EC4	RL robotic assembly
+C06906	ex	EC4	RL UAV flight
+C06908	ex	EC4	mission planning for autonomous agents
+C06909	ex	EC4	InSb nanocrystals
+C06910	ex	EC4	antimicrobial hydrogel films
+C06911	ex	EC4	synthetic biology food
+C06913	ex	EC4	agent-based epidemic model identifiability
+C06915	ex	EC3	LLM debate simulation biases
+C06916	ex	EC5	systematic review of LLMs in patient care
+C06917	ex	EC4	nursing home failures
+C06918	ex	EC1	systems analysis versus ontology concepts
+C06919	ex	EC4	TAAR depression review
+C06920	ex	EC4	adversarial planning
+C06921	ex	EC4	photocatalysis nanocages
+C06923	ex	EC4	vehicular edge offloading
+C06925	ex	EC4	object rearrangement planning
+C06927	ex	EC4	drilling automation taxonomy
+C06928	ex	EC4	MARL communication, no abstract
+C06929	ex	EC1	telecom GenAI vision
+C06931	ex	EC3	agent KG memory environment
+C06932	ex	EC4	stroke trial
+C06933	ex	EC4	RL state variable selection
+C06934	ex	EC4	RL policy testing
+C06935	ex	EC3	testing erroneous planning in LLM agents
+C06936	ex	EC4	climate impact archaeology tracing
+C06937	ex	EC2	AI concept ontology, static terminology
+C06940	ex	EC3	LLM credibility judgment study
+C06941	ex	EC1	laboratory management knowledge graph, no run record
+C06942	ex	EC4	consensus protocol control
+C06943	ex	EC4	tree trait variation
+C06944	ex	EC4	tracing value shifts in fine-tuning, model analysis
+C06945	ex	EC4	dental composites
+C06946	ex	EC4	nanoparticle redox
+C06947	ex	EC1	EU AI Act commentary, no abstract
+C06949	ex	EC1	EU AI Act health care implications, no abstract
+C06951	ex	EC1	taxonomy with specimen DOIs
+C06953	ex	EC1	AI in financial risk management
+C06954	ex	EC4	government accounting survey
+C06955	ex	EC4	earnings management finance
+C06956	ex	EC4	invasive tree review
+C06957	ex	EC5	narrative review Candida auris
+C06958	ex	EC5	survey of agent architectures
+C06959	ex	EC4	POMDP exploration theory
+C06960	ex	EC4	infection biology essay
+C06961	ex	EC1	archival women's series
+C06962	ex	EC3	MAS retrieval prototype
+C06963	ex	EC4	off-switch game theory
+C06964	ex	EC4	health economic modelling
+C06965	ex	EC1	archival records provenance theory
+C06966	ex	EC4	wellbeing economy power
+C06967	ex	EC4	luteolin cadmium toxicity
+C06968	ex	EC3	ML for database migration, title only, no record focus
+C06969	ex	EC1	market trading audit trail, not workflow or agent runs
+C06970	ex	EC3	LLM agent fake news simulation
+C06971	ex	EC1	AI in consultancy essay
+C06972	ex	EC5	review of LLM fine-tuning
+C06974	ex	EC1	AI in war crime investigation
+C06975	ex	EC3	multi-agent driving instructor
+C06977	ex	EC6	no abstract, unrelated title
+C06978	ex	EC4	network behavior detection theory, no abstract
+C06979	ex	EC4	negotiation strategy theory
+C06981	ex	EC4	nano-biomaterial theranostics
+C06982	ex	EC4	extracellular vesicles aging
+C06983	ex	EC4	opinion dynamics driving
+C06984	ex	EC3	LLM task execution in CI/CD, no record focus
+C06985	ex	EC3	machine unlearning threats
+C06987	ex	EC4	swine virus wild boar
+C06988	ex	EC4	system call tracing at OS level, no abstract
+C06989	ex	EC4	task scheduling RL
+C06990	ex	EC3	secure code generation benchmark
+C06992	ex	EC3	research agent benchmark, score only
+C06993	ex	EC1	blockchain semantic modelling
+C06994	ex	EC3	LLM graph query generation
+C06995	ex	EC4	knowledge graph reasoning
+C06996	ex	EC3	nutrition coaching explanation system
+C06998	ex	EC4	laminate heat transfer optimization
+C06999	unsure		reproducibility of ML research via blockchain, title only
+C07000	ex	EC4	tracking trustworthiness during LLM pretraining
+C07001	ex	EC4	triclosan toxicity review
+C07002	ex	EC4	phage toxicology
+C07003	ex	EC1	EU migration IT systems and AI Act
+C07004	ex	EC4	nanozyme assay
+C07006	ex	EC4	pheromone MARL UAV coverage
+C07008	ex	EC4	video LLM temporal grounding
+C07009	ex	EC1	LLM output attribution to training data
+C07010	unsure		OpenTelemetry tracing of transactions across queues and microservices
+C07011	ex	EC4	bacterial resistance tracing
+C07012	ex	EC4	zinc isotope geology
+C07014	ex	EC1	privacy leakage attribution to training data
+C07015	ex	EC4	lymph node tracers
+C07016	ex	EC4	ionic liquid antibacterial
+C07017	ex	EC4	plant extract antibacterial
+C07018	ex	EC4	corporate financial audit trail case
+C07019	ex	EC4	idea genealogies from embeddings
+C07020	ex	EC4	royal genealogy with LLMs

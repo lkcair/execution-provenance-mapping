@@ -1,0 +1,331 @@
+id	decision	criterion	reason
+C00174	unsure		no abstract; PROV-DM provenance model for big data processing supervision may record data-processing runs
+C00240	unsure		no abstract; abstraction of PROV provenance graphs, which may be workflow execution graphs
+C00286	ex	EC4	sediment provenance in geology
+C00306	unsure		no abstract; data provenance framework on PROV and blockchain, unclear whether runs are recorded
+C00397	ex	EC1	IoT message provenance tracking, no workflow, ML pipeline or agent execution
+C00582	ex	EC1	game provenance graphs of gameplay, not a system in scope
+C00613	unsure		no abstract; generic digital provenance techniques, may cover execution provenance
+C00723	ex	EC4	OS host provenance graphs for APT intrusion detection
+C00760	ex	EC4	sediment provenance R package
+C00879	ex	EC3	expert execution traces only as input to imitation learning
+C00930	ex	EC1	tracing contribution of input observations to network-propagation predictions
+C00969	ex	EC1	learning models from hardware/software execution traces, no system in scope
+C01268	ex	EC1	IoT device data provenance model
+C01269	unsure		no abstract; SGX-based trustworthy data provenance capture system, unclear which executions
+C01272	unsure		no abstract; provenance-aware audit trail for SaaS cloud services may record service executions
+C01275	unsure		no abstract; provenance tracking of LHCb data processing software (scientific pipeline)
+C01359	ex	EC6	peer review report of another article
+C01448	ex	EC1	provenance of public source code files
+C01607	ex	EC4	sediment provenance in monsoon studies
+C01621	ex	EC1	interaction provenance of web visualizations, not a workflow, ML pipeline or agent run
+C01681	ex	EC1	ethics of geospatial data provenance, no executed system recorded
+C01727	in		multimodal provenance data from business process executions integrated for analysis
+C01814	ex	EC1	attesting provenance of ontologies on blockchain
+C01873	ex	EC1	provenance of content in decentralized social networks
+C01924	unsure		provenance of simulation experiments used to reuse and execute experiments; record may be a side contribution
+C01986	ex	EC4	provenance of film archive prints
+C02198	ex	EC1	query result provenance
+C02210	ex	EC1	classifying software test execution traces with neural networks
+C02220	ex	EC1	encoding software test cases from execution traces
+C02282	ex	EC1	file fingerprinting for ZIP provenance in forensics
+C02283	ex	EC4	film provenance
+C02304	ex	EC4	film provenance
+C02359	ex	EC4	river sediment provenance
+C02405	ex	EC4	provenance of ROS message data in robotics control
+C02448	ex	EC4	film provenance and attribution
+C02456	ex	EC4	provenance of a film collection
+C02461	ex	EC4	flood-sediment provenance
+C02617	in		methodology for generating, storing, and analyzing provenance of WRF model runs from logs
+C02717	unsure		no abstract; provenance data models and assertions, may model execution provenance
+C02720	ex	EC1	provenance of vaccine history records in mHealth app
+C02934	ex	EC1	sociological study of computer vision model agency, no recorded execution
+C02963	ex	EC4	biochemical review of amygdalin
+C03014	ex	EC5	review of traceability models and tools for trustworthy AI
+C03021	ex	EC6	book chapter on tracking provenance in research software, tutorial
+C03077	ex	EC1	program execution traces for teaching programming
+C03123	unsure		blockchain smart contracts over soil data enriched with retrospective provenance; unclear whether workflow runs are recorded
+C03134	ex	EC1	visualizing symbolic execution traces of programs
+C03211	ex	EC4	host provenance graphs for APT detection
+C03481	unsure		no abstract; R package tracking provenance of data through analysis steps (script pipelines)
+C03627	ex	EC1	SQL query provenance for debugging
+C03672	ex	EC1	fine-grained query provenance for explanations
+C03768	ex	EC1	media forensics image provenance
+C03985	ex	EC1	provenance of enterprise data rights, no executed pipeline evident
+C04047	ex	EC1	general software runtime monitoring of execution traces
+C04165	ex	EC4	geographic provenance of octopus food
+C04201	unsure		no abstract; provenance in seismology data analytics, may cover workflow provenance
+C04213	ex	EC4	cloud infrastructure provenance graphs for security forensics
+C04216	ex	EC1	provenance of software architecture evolution
+C04445	ex	EC4	glacial striae provenance
+C04474	ex	EC4	attack detection from system audit logs
+C04656	unsure		no abstract; distributed provenance tracking over serverless applications, unclear whether security-only
+C04669	ex	EC1	microservice distributed tracing for latency, not a system in scope
+C04692	ex	EC1	provenance of blockchain data with PROV, no executed workflow evident
+C04704	ex	EC1	game provenance graphs
+C04754	ex	EC1	virtual machine execution traces of programs
+C04803	ex	EC4	geochemical provenance
+C04844	ex	EC4	fluvial sediment provenance
+C04877	ex	EC1	SPARQL query provenance
+C05147	ex	EC1	query result provenance for reproduction
+C05150	ex	EC7	SSRN preprint of Prov-Dominoes (C06747, Expert Systems with Applications 2024)
+C05151	ex	EC1	gameplay session provenance and replay
+C05156	unsure		no abstract; provenance in earth-science AI, may cover ML pipeline runs
+C05245	ex	EC1	runtime monitoring of hyperproperties over generic system traces
+C05255	ex	EC4	agri-food supply chain provenance
+C05307	ex	EC4	robot behavior state machine traces
+C05422	ex	EC4	detrital provenance in geology
+C05491	ex	EC4	APT hunting in OS provenance graphs
+C05733	ex	EC2	dataset provenance documentation commentary
+C05805	ex	EC1	data lineage of health and financial records, no workflow or pipeline run modeled
+C05826	unsure		no abstract; Ecore metamodel for W3C PROV, may support execution provenance
+C05995	ex	EC1	auditing training-data provenance in language models
+C06305	in		ProvETL adds provenance capture to ETL pipelines of data warehouses for lineage and auditing
+C06329	ex	EC1	anomaly detection on microservice execution traces
+C06422	unsure		provenance tracking framework for transformations on analytics platforms; unclear whether pipeline runs are modeled
+C06482	ex	EC3	RL execution traces only input to learning reward machines
+C06490	ex	EC1	financial data provenance with Bayesian networks
+C06522	ex	EC1	LLM extraction of provenance from scientific papers, documents only
+C06546	ex	EC4	malware execution traces dataset
+C06554	unsure		no abstract; mapping PROV-O to BFO, may bear on execution provenance models
+C06556	unsure		no abstract; MDE tool to model data provenance in W3C PROV
+C06747	unsure		no abstract; knowledge discovery from provenance data, possibly workflow provenance (venue version of C05150)
+C06752	ex	EC4	detrital garnet provenance in geology
+C06755	ex	EC1	fact-checking RAG output against retrieved context
+C06869	unsure		provenance patterns over social simulation studies including simulation experiment execution; unclear whether runs are recorded
+C07388	in		captures provenance of CSE applications running serverless functions into a database queried at runtime
+C07491	ex	EC4	Windows malware execution traces dataset
+C07987	ex	EC4	provenance in architecture (buildings)
+C08137	ex	EC7	re-presentation of MDE-based graphical PROV modeling tool (C06556)
+C08182	unsure		no abstract; blockchain for generative AI data provenance and model integrity, may record model lifecycle runs
+C08258	ex	EC4	APT forensics over system logs and provenance graphs
+C08408	ex	EC1	cross-chain blockchain provenance tracking
+C08498	ex	EC1	theoretical framework of decentralized science and AI, no recorded execution evident
+C08530	ex	EC1	dialectic documentation of rationale in simulation studies, not execution records
+C08559	ex	EC3	program execution traces only as input to code LLMs
+C08690	ex	EC4	APT detection on OS provenance graphs
+C08711	ex	EC3	execution traces of LLM-generated code only used to score semantic equivalence
+C08765	in		cryptographically verifiable audit trail and provenance layer for AI/ML system computation for regulatory compliance
+C08811	ex	EC1	interpretability of neural network internal computation, no pipeline or agent run record
+C08826	ex	EC4	artistic provenance research
+C08897	ex	EC4	food provenance by isotopes
+C08956	ex	EC2	LLM model lineage fingerprinting from weights
+C08979	ex	EC1	regression test ordering with program execution traces
+C09066	ex	EC4	MARL policy learning over hyperproperties
+C09084	ex	EC4	plasmid provenance in biotechnology
+C09177	ex	EC4	artistic provenance research
+C09317	ex	EC1	provenance of LLM-written scholarly text
+C09372	ex	EC1	compaction of executable model traces in MDE
+C09416	ex	EC4	malware execution trace representations
+C09514	unsure		no abstract; graphical W3C PROV modeling tool (possible extended version of C06556)
+C09631	ex	EC4	provenance-based OS intrusion detection
+C09725	ex	EC1	attribution of AI-synthesis output to participant inputs
+C09737	ex	EC4	compression of provenance graphs for APT detection
+C09803	ex	EC1	blockchain and PUF provenance tracking of devices/goods
+C09833	ex	EC1	provenance of game play traces
+C09836	unsure		no abstract; captures and analyzes provenance of software development processes, unclear whether in scope
+C09841	ex	EC4	counterfeit pamphlet provenance
+C09850	ex	EC4	synthesizing OS provenance graphs for intrusion detection
+C10111	ex	EC1	fault localization using program execution traces
+C10127	ex	EC3	tool-execution traces only used to train an agentic model
+C10176	ex	EC4	limestone provenance
+C10432	ex	EC1	dialectic documentation of rationale in simulation studies, not execution records
+C10433	ex	EC3	program execution traces only as input to code LLMs for repair
+C10486	unsure		no abstract; provenance tracking in clinical data warehouse pipelines for quality management
+C10529	unsure		control-plane governance for AI orchestration with audit and provenance integrity; unclear whether runs are recorded
+C10580	ex	EC1	LLMs inferring provenance from scientific publications, documents only
+C10624	ex	EC3	program execution traces only used to train and evaluate LLMs
+C10644	ex	EC1	tracing provenance of sentences in LLM reasoning distillation
+C11108	ex	EC1	audit procedures for AI-produced evidence, no recorded system execution
+C11111	ex	EC1	AI content watermarks and provenance marks
+C11238	unsure		no abstract; graphical authoring of provenance templates and PROV-N generation, may target execution provenance
+C11266	ex	EC1	domain-independent conceptual systems framework, no recorded execution of a system in scope
+C11322	ex	EC1	identification limits of public trading records, not a system execution record
+C11336	ex	EC2	provenance-aware text dataset for violence detection
+C11337	ex	EC2	provenance-aware materials database for ML screening
+C11338	unsure		provenance-governed evaluation of LLM autonomous engineering runs; unclear whether the record is a contribution
+C11376	ex	EC4	kernel telemetry for OS security provenance
+C11432	ex	EC3	agent consumes live execution traces to evolve software
+C11435	ex	EC3	execution traces only used to optimize MCP agent hijacking attacks
+C11498	ex	EC3	evidence acquisition decisions of a multimodal agent over a frozen trace, no record contribution
+C11553	ex	EC4	provenance-based OS intrusion detection
+C11593	unsure		admission control of agent actions over execution-trace history via a ledger; record may be a side contribution
+C11598	ex	EC6	data deposit of agent traces accompanying another study, no study text
+C11687	ex	EC3	execution traces only input to learning agent access-control policies
+C11852	in		execution-assurance framework for tool-using agents: observability boundary, audit semantics, tamper-evident evidence
+C11945	unsure		audits complete AI-agent execution traces for privacy leakage; entry is a software release of an IEEE Access article
+C12170	ex	EC1	legal doctrine on AI-assisted criminal investigations
+C12227	ex	EC5	review of AI-generated misinformation detection
+C12231	ex	EC5	integrative review of clinical AI decision support
+C12241	ex	EC1	auditing AI-generated statistical claims against reference statistics
+C12327	unsure		reproducible ML framework with provenance-tracked figures and tables; provenance may be a side contribution
+C12413	ex	EC4	attack investigation over system audit logs
+C12449	ex	EC4	APT detection on system provenance graphs
+C12450	ex	EC4	APT detection on system provenance graphs
+C12451	ex	EC4	APT detection via host provenance graphs
+C12606	ex	EC1	evidence contracts for LLM phishing detection output
+C12644	unsure		audit of preserved LLM alpha-mining runs via run counters and metric provenance
+C12652	unsure		paired-execution trace corpus for agent-repair evaluation within an observability boundary; unclear whether the record is the object
+C12814	unsure		R package recording analysis provenance of batch-correction pipelines; provenance may be a side feature
+C12921	unsure		financial AI architecture with provenance knowledge graph for traceability and auditability; unclear whether runs are recorded
+C12977	unsure		no abstract; provenance in ML forecasting for policy, may concern pipeline runs
+C13003	ex	EC1	binding application provenance to TEE attestation, no workflow, ML pipeline or agent run
+C13014	unsure		research platform recording experiments with provenance tracking; unclear whether execution runs are modeled
+C13040	unsure		no abstract; blockchain provenance for AI lifecycle traceability
+C13183	in		process mining of 720 AI-agent execution traces for error analysis and early failure detection
+C13251	in		formal model of recursive agent execution records (causal-temporal event graphs)
+C13263	ex	EC4	alert reduction on OS provenance graphs
+C13283	ex	EC1	program execution traces for COBOL migration test certification
+C13344	unsure		no abstract; verifiability and provenance of hosted LLM services, may concern recorded service executions
+C13380	unsure		typed provenance graph over climate data lifecycle including analytic transformations and models
+C13383	ex	EC1	clinical knowledge representation, no recorded execution
+C13451	unsure		agent defense suite with provenance tracking; unclear whether the agent run is recorded
+C13518	ex	EC4	materials processing audit trail
+C13637	ex	EC3	reasoning traces only used for prompt optimization
+C13712	ex	EC1	benchmark of LLM ontology generation from competency questions
+C13777	unsure		no abstract; provenance tracking for virtual certification, may record simulation workflows
+C13902	ex	EC4	APT defense with host provenance graphs
+C14047	ex	EC3	failure traces only used to drive agent self-correction
+C14081	ex	EC1	academic lineage of software behaviors
+C14207	ex	EC1	Android execution traces for code smell detection
+C14261	ex	EC1	provenance of LLM-generated code to training data
+C14265	ex	EC4	provenance tracking in knowledge-compilation circuit minimization
+C14325	ex	EC1	program execution traces for student debugging
+C14365	unsure		provenance model for AI system execution identity with auditability conditions; unclear whether runs are recorded
+C14441	ex	EC1	evidence objects for ESG reports
+C14445	unsure		agent programming language treating execution traces as typed program elements; record may be a side contribution
+C14526	ex	EC3	agent execution traces only used by a verifier judge for rubric rewards
+C14546	ex	EC3	agent execution traces only used for fine-tuning
+C14612	in		post-hoc framework turning agent execution traces into auditable explanations of what the agent did
+C14617	ex	EC1	tracing provenance of textual information
+C14644	ex	EC1	provenance events from historical correspondence
+C14677	ex	EC1	program execution traces for LLM fault localization
+C14722	ex	EC3	tool-call traces released alongside a retrieval benchmark, object is accuracy
+C14826	ex	EC4	AI cinema and film provenance
+C14854	ex	EC1	provenance from governance text to executable rules, no run record
+C14987	ex	EC1	provenance-aware scientific data discovery
+C14991	ex	EC3	agent execution traces only input to anomaly-detection monitors
+C15076	ex	EC1	provenance of 3D Gaussian splatting models
+C15127	ex	EC1	conceptual computational framework, no recorded execution
+C15156	unsure		reference kit for computational pathology ML with provenance tracking and checkpointing; provenance may be a side feature
+C15434	unsure		taxonomy for analyzing long-running agent execution traces for diagnosis and oversight
+C15529	ex	EC5	survey of LLM fingerprinting and watermarking
+C15625	ex	EC1	provenance-aware document QA
+C15628	unsure		cryptographically verifiable infrastructure for provenance and reproducibility of AI-generated artifacts and trajectories
+C15691	ex	EC3	execution traces only input to a judge for program evolution
+C15720	unsure		external control plane governing consequential agent actions across runtimes; unclear whether runs are recorded
+C15869	ex	EC3	persistent research record only used as agent context
+C15889	ex	EC6	French grey title, no abstract
+C15973	ex	EC1	neural-symbolic generation with provenanced knowledge bases, no run record
+C16002	unsure		no abstract; LLM-driven data lineage analysis for construction monitoring data pipelines
+C16110	ex	EC4	aeolian sediment provenance
+C16187	ex	EC2	perspective on materials databases metadata and provenance
+C16223	ex	EC1	re-executability of docking claims from published papers
+C16398	ex	EC1	governed MBSE model interfaces for AI, no run record
+C16504	ex	EC2	metadata curation of multiphase data
+C16550	ex	EC1	DNN inference activation graphs for adversarial detection, not a pipeline or agent run record
+C16602	ex	EC1	mathematical framework of numerical selectors
+C16610	unsure		LLM grading platform with provenance capture; provenance may be a side feature
+C16766	ex	EC2	AIBOM schema extending CycloneDX
+C16879	ex	EC1	claim-evidence grounding in LLM scholarly QA
+C16958	ex	EC2	curated phage enzyme dataset with provenance tracking
+C17049	ex	EC1	archival authentication of records
+C17066	unsure		no abstract; data lineage in analytical data warehouses for personal data detection (compliance)
+C17163	ex	EC4	provenance graph query system for cyber attack investigation
+C17182	in		provider-agnostic proxy creating immutable audit trails and provenance of LLM interactions
+C17183	ex	EC2	LLM fingerprinting for model provenance
+C17221	ex	EC4	access control by anomaly detection on system provenance graphs
+C17234	ex	EC4	sediment provenance
+C17236	ex	EC1	provenance of transformations in AI compilers, no pipeline run record evident
+C17239	ex	EC1	provenance-aware search in digital libraries
+C17245	in		provenance-first replayable AI architecture design for computational accountability
+C17250	ex	EC1	atomic claim verification of AI output against sources
+C17254	ex	EC4	adversarial graphs against OS provenance-based intrusion detectors
+C17255	ex	EC4	plugins for provenance-graph host intrusion detection
+C17278	ex	EC1	provenance-tracked outputs of a continual learning model, no run record evident
+C17415	unsure		redaction of agent execution traces kept for accountability, with a trace benchmark; record is the object but purpose is skill protection
+C17428	ex	EC1	inferring refinement provenance of training prompts
+C17566	ex	EC1	synthetic media rights and content authenticity
+C17652	ex	EC3	execution traces only analyzed as part of a robot-use agent benchmark
+C17667	unsure		multi-agent framework addressing opaque execution traces for failure localization; record may be a side contribution
+C18198	ex	EC4	system call traces for Android software composition analysis
+C18224	in		forensic triage framework abstracting personal AI agent execution traces hash-linked to sealed raw traces
+C18253	ex	EC1	auditing AI-generated statistical claims against reference statistics
+C18301	ex	EC7	preprint of MAPLE (C18302, journal version)
+C18302	ex	EC1	provenance of calibration data extracted from literature by LLMs
+C18320	ex	EC1	analytic provenance of UI control interactions, not a workflow, ML pipeline or agent run
+C18361	unsure		quality of synthetic tool-calling agent execution-trace datasets relative to real ones
+C18408	ex	EC1	audit trails of e-government information systems for insider threats
+C18414	ex	EC3	symbolic execution traces only used to train LLMs
+C18453	ex	EC1	concept provenance in LLM query simulation
+C18640	unsure		argues operator-side AI audit trails cannot meet EU AI Act Article 12; unclear whether a record architecture is proposed
+C18690	ex	EC1	governance doctrine deposit on attribution chains, no recorded execution
+C18733	ex	EC1	citation density in LLM-written prose
+C18899	ex	EC1	data access agreements for genomic data
+C18932	ex	EC3	Python execution traces only used to train neural debuggers
+C18977	in		LLM-enhanced provenance documentation of data analytics processes for quality assurance and reproducibility
+C19102	ex	EC1	LLM watermarks for content provenance
+C19109	ex	EC5	survey of data provenance in LLMs
+C19121	ex	EC2	language model lineage verification from weights
+C19148	ex	EC3	program execution traces only used to train LLM interpreters
+C19174	ex	EC3	agent execution traces only used to place poisoning payloads
+C19318	ex	EC1	experimental provenance of compiled spectroscopy data
+C19365	unsure		no abstract; provenance-aware verification of LLM reasoning artifacts in conversational data analysis
+C19378	ex	EC3	execution trajectories only used for agent self-improvement
+C19411	ex	EC1	repository of participatory AI initiatives
+C19422	ex	EC4	network firewall rule provenance
+C19552	ex	EC3	agent traces only used for memory-write governance
+C19610	ex	EC2	LLM lineage from weight-space fingerprints
+W00021	unsure		no abstract; provenance of data-cleaning transformations, may record cleaning workflow runs
+W00028	unsure		no abstract; method for collecting provenance data in a hemotherapy center, may record process executions
+W00036	unsure		no abstract; approach for provenance data gathering, may capture workflow runs
+W00148	unsure		no abstract; data provenance and accountability on the web, unclear whether executions are recorded
+W00157	ex	EC4	sedimentary provenance on Earth and Mars
+W00183	ex	EC4	network provenance discrepancy detection
+W00252	ex	EC1	learning storylines from analysts' exploration logs, not a workflow, ML pipeline or agent run record
+W00332	ex	EC1	ML-based provenance in databases
+W00389	ex	EC1	provenance resource extracted from published articles
+W00390	unsure		no abstract; generic title on provenance
+W00433	unsure		no abstract; semantic provenance for eScience data, may cover workflow provenance
+W00464	in		comparison of data provenance instrumentation approaches
+W00473	ex	EC4	geographic provenance of human remains
+W00593	unsure		no abstract; asynchronous provenance capture for research data in a distributed system
+W00597	unsure		no abstract; lineage of data analysis including UDFs, may record analysis pipeline runs
+W00600	unsure		UML2PROV generates provenance templates and runtime capture code for UML-designed applications; unclear whether apps are workflows or pipelines
+W00626	ex	EC1	spread of online information
+W00649	ex	EC1	query result provenance in uncertain knowledge graphs
+W00650	ex	EC1	how-provenance for SPARQL queries
+W00659	ex	EC6	corrigendum
+W00677	ex	EC6	book on data provenance, not a primary study
+W00685	ex	EC4	sediment provenance on Earth and Mars
+W00707	ex	EC4	salmon provenance by otolith reading
+W00711	ex	EC4	product lifecycle provenance with blockchain and IoT
+W00734	unsure		no abstract; privacy-aware extension of the Open Provenance Model
+W00739	ex	EC4	film provenance
+W00747	unsure		no abstract; provenance and ontologies for simulation experiments
+W00852	ex	EC4	sediment provenance
+W00860	ex	EC1	computational approaches to scientific archives
+W00884	unsure		no abstract; blockchain data provenance in scientific data management, may record processing runs
+W00901	unsure		no abstract; provenance policies for data-centric security, unclear whether executions are recorded
+W00902	unsure		no abstract; storage tiering using provenance, may use workflow provenance records
+W00903	ex	EC4	film historiography provenance
+W00905	ex	EC4	provenance in film history collection
+W00933	ex	EC6	French title, literary provenance
+W00966	ex	EC1	provenance of aggregate SQL query results
+W00985	unsure		no abstract; neuroscience experiment system managing data and its provenance
+W00992	ex	EC4	film provenance book chapter
+W00993	ex	EC4	sediment provenance
+W01034	ex	EC1	provenance queries over blockchains
+W01098	ex	EC5	systematic literature review on NWP provenance
+W01121	ex	EC4	provenance of serverless intrusions for attack forensics
+W01122	unsure		TEE-enabled blockchain tracking provenance of computations over shared data; unclear whether workflow runs are in scope
+W01162	unsure		no abstract; provenance for bias analysis in data-driven tools, may record pipeline runs
+W01164	ex	EC6	slides of an invited talk
+W01202	ex	EC4	sediment provenance in planetary exploration
+W01204	unsure		no abstract; complete provenance of application experiments with containers and hardware metadata
+W01217	ex	EC2	RO-Crate packaging as FAIR digital objects, static metadata
+W01226	ex	EC1	detecting training-data use in DNNs
+W01230	unsure		no abstract; generic data provenance chapter
+W01231	unsure		no abstract; data provenance for big data security and accountability
+W01232	ex	EC1	provenance for recursive SQL queries
+W01290	unsure		no abstract; search over lineage vectors, unclear sense of lineage

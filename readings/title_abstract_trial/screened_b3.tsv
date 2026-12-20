@@ -1,0 +1,364 @@
+id	decision	criterion	reason
+C11961	unsure		ontology for agentic systems, abstract missing
+C11962	unsure		ontology-driven environments for MAS, abstract missing
+C11964	ex	EC3	ontology guiding agent analytics, no execution record
+C11967	unsure		AgentOps patterns for observable operations, prior
+C11973	unsure		benchmark auditing agent privacy, check use of traces
+C11983	ex	EC3	audits API backbone identity, not agent run record
+C11985	in		auditable stateful LLM workflow architecture with usage accounting
+C11991	ex	EC3	trace replay for serving benchmarking only
+C11996	in		failure diagnosis from execution trajectories
+C12014	in		tracing spans to temporal action graphs
+C12022	unsure		MAS failure analysis via variation streams, ambiguous
+C12024	in		observing agent behavior during execution
+C12025	in		debugger over agent run trace
+C12029	in		agent telemetry benchmark and toolkit
+C12030	in		OpenTelemetry-style agent tracing conventions
+C12031	in		structured logging framework for agent observability
+C12032	in		causal graph tracing for root cause in MAS
+C12034	ex	EC3	prompt injection attack tracing defence
+C12035	in		agent trajectories as provenance for trust and reuse
+C12036	in		replayable security diagnosis across agent runtimes
+C12053	ex	EC3	BIM querying agent, no record
+C12068	in		audit trail and accountability architecture for agentic workflows
+C12069	unsure		grades tool-call traces for safety, ambiguous record contribution
+C12100	ex	EC3	cloud ops copilot, no agent record contribution
+C12108	ex	EC5	systematic literature review
+C12119	unsure		legal analysis of agents under EU law, compliance angle
+C12143	ex	EC3	economic analysis agent
+C12175	ex	EC1	risk ontologies, no agent system
+C12181	ex	EC3	BI platform with RAG
+C12184	in		observability and compliance governance for multi-agent workflows
+C12210	ex	EC3	construction review agent by title
+C12230	unsure		conceptual model for accountable MAS, abstract missing
+C12244	ex	EC2	AI BOM for model training
+C12249	ex	EC3	dataset of agent-authored PRs, not execution record
+C12253	ex	EC2	AI BOM generation from MLOps
+C12258	unsure		PROV-O extension for AI, software release record
+C12260	ex	EC3	information seeking benchmark
+C12267	unsure		accountability of agentic accounting, conceptual
+C12272	ex	EC1	generative AI knowledge management, no agent system
+C12276	ex	EC1	algorithm identity, no agent system
+C12279	ex	EC4	consumer perception sense of provenance
+C12281	in		provenance graph defence for LLM agents
+C12291	ex	EC1	materials dataset
+C12300	ex	EC3	greenhouse telemetry analytics agent
+C12302	ex	EC3	EHR agent, no record contribution
+C12305	unsure		plant phenotyping agentic framework, in prior corpus
+C12311	ex	EC3	agent does Kubernetes RCA, not agent run record
+C12332	ex	EC1	analysis audit trail, no agent system
+C12337	ex	EC1	LLM-assisted reviews, not agentic
+C12341	ex	EC3	smart contract auditing agent
+C12356	ex	EC3	target recognition ontology
+C12358	unsure		knowledge provenance in MAS, mathematical framework
+C12361	ex	EC1	cloud observability, no agent system
+C12362	ex	EC3	workforce planning agent
+C12378	unsure		MDE observability of MAS, only scenario description visible
+C12381	unsure		ontology for LLM agent systems, abstract missing
+C12382	ex	EC3	competency extraction agent
+C12383	ex	EC3	knowledge graph discovery agent
+C12389	ex	EC1	engineering systems provenance, no agent
+C12397	ex	EC3	RL training review
+C12400	ex	EC4	specification-code traceability sense
+C12408	in		annotation workbench for agent traces
+C12412	in		network traffic dataset for auditing agent behavior
+C12422	ex	EC3	trajectories as training signal
+C12425	ex	EC3	experience memory
+C12433	ex	EC3	ontology learning prompts
+C12452	ex	EC3	agent investigates APT, telemetry as input
+C12462	unsure		AgentOps architecture, abstract missing
+C12473	ex	EC3	proprietary framework text, no record contribution
+C12477	ex	EC1	educational assessment, no agent system
+C12481	ex	EC3	GPU kernel benchmark
+C12484	ex	EC3	debate architecture by title
+C12485	unsure		prompt injection defence in prior corpus
+C12497	ex	EC3	finance reasoning agent
+C12500	ex	EC7	artifact of a provenance-analysis paper
+C12503	ex	EC1	ontology language, no agent
+C12504	in		claim-aware observability for scientific agents
+C12528	in		failure attribution in MAS
+C12529	ex	EC4	RL agents
+C12532	ex	EC3	knowledge graph agent
+C12552	unsure		evidence for coding agent changes, prior
+C12560	ex	EC3	tool optimization from traces
+C12561	unsure		trajectory benchmark for safety diagnosis
+C12568	ex	EC3	task ontology construction
+C12574	ex	EC3	agent memory continuity
+C12580	ex	EC4	attributed provenance of advice
+C12585	unsure		auditable agentic audio framework, ambiguous
+C12593	ex	EC3	audit trail of a study, not agent record contribution
+C12595	ex	EC1	mobile money, no agent
+C12597	unsure		audit trails for LLM accountability, agent scope unclear
+C12598	in		accountability layers and fault origin in multi-agent pipelines
+C12600	ex	EC3	multi-agent DFMEA protocol, reproducibility artifact
+C12601	in		integrity failure of agent audit trails
+C12602	in		tamper-evident record and causal attribution for MAS
+C12605	in		auditable agents, records of actions
+C12607	ex	EC3	wastewater modeling agents
+C12614	unsure		auditable evaluation of AML agents, ambiguous
+C12615	ex	EC3	Kubernetes RCA system, not agent record
+C12616	in		decision traces for auditable LLM agents
+C12617	ex	EC3	agent memory compilation
+C12618	ex	EC3	agent memory storage
+C12620	ex	EC3	agent audits recommender systems
+C12621	ex	EC1	model alignment auditing, no agent system
+C12625	unsure		auditing action settlement and replay in agent environments
+C12626	in		attribution of agent actions for auditing
+C12627	unsure		auditing agent harness safety, ambiguous
+C12628	in		auditing agent decisions beyond logs
+C12633	unsure		auditing tool-using agents, error propagation
+C12634	ex	EC3	evaluation validity of automated evaluators
+C12635	ex	EC3	game evaluation of agents
+C12636	ex	EC4	bipartite network motifs
+C12638	unsure		auditing cascading risks in MAS, ambiguous
+C12641	unsure		auditing emergent cooperation in agent systems
+C12642	ex	EC3	healthcare benchmark
+C12643	unsure		auditing harness tampering in agents
+C12645	ex	EC3	reasoning tree aggregation
+C12646	unsure		provenance sensitivity of action selection
+C12647	ex	EC3	deposit for deliberation comparison tutorial
+C12649	ex	EC3	evaluation evidence for self-improvement
+C12651	in		audit of agent tool traces
+C12653	ex	EC3	data quality rule discovery
+C12654	ex	EC3	infrastructure files, no record study
+C12663	ex	EC6	author response, not a study
+C12672	unsure		authority separation in agentic finance, ambiguous
+C12674	ex	EC3	authorization architecture, no record
+C12677	ex	EC3	authorization propagation, no record
+C12690	ex	EC1	automated logging of software
+C12691	in		automata learned from agent traces for monitoring
+C12693	ex	EC3	benchmark auditing
+C12701	ex	EC3	optimization modeling agents
+C12704	unsure		compliance evidence from audit trails at API gateway, agent scope unclear
+C12705	ex	EC3	metadata standardization agent
+C12708	ex	EC3	textbook auditing agents
+C12715	ex	EC3	query annotation
+C12722	ex	EC3	RCA over distributed systems
+C12728	ex	EC1	agents for cloud observability, not agent runs
+C12754	ex	EC3	knowledge graph construction
+C12773	ex	EC3	conceptual vocabulary of agents
+C12781	ex	EC3	traces as harness optimization input
+C12800	ex	EC3	monitoring technique for misaligned actions
+C12803	unsure		fault injection study and field log of agent system
+C12805	unsure		provenance-aware shared memory for agents
+C12844	ex	EC3	agent memory
+C12846	ex	EC3	planning engine
+C12848	ex	EC3	benchmark auditing
+C12879	ex	EC3	design-time verification
+C12890	in		propagation profiles over agent security traces
+C12896	ex	EC3	trace-level synthesis of reasoning
+C12904	ex	EC3	experiment fidelity auditing
+C12906	ex	EC3	RCA agents study on microservices
+C12908	unsure		auditing communication in LLM MAS, ambiguous
+C12909	unsure		process-level error analysis of coding agents, abstract missing
+C12914	in		tracing cross-layer evidence in agent execution
+C12917	ex	EC5	survey
+C12919	ex	EC3	task progress properties, no record contribution
+C12922	in		GNN failure attribution in MAS
+C12924	ex	EC3	rational AI layer, no record
+C12929	ex	EC3	knowledge graph memory
+C12935	in		position proposing belief state as forensic record
+C12940	ex	EC3	deliberation for KGQA
+C12968	unsure		auditable output control for agentic workflows
+C12991	ex	EC6	podcast episode summary
+C13001	ex	EC4	MAS decision model, control
+C13006	unsure		auditable reproducible bioinformatics agents
+C13021	in		audit record requirements under EU and UK rules
+C13022	unsure		black-box forensics of conversational agents
+C13024	in		failure attribution in LLM MAS
+C13027	ex	EC3	audit sampling certification
+C13031	ex	EC3	blockchain MAS overview
+C13062	ex	EC3	personality dynamics
+C13065	unsure		provenance-aware authorization for MAS delegation
+C13066	unsure		tamper-evident records, agent scope unclear
+C13070	unsure		runtime auditing of LLM MAS, ambiguous
+C13072	ex	EC3	BCI prompt injection audit
+C13076	ex	EC3	search agent security
+C13081	ex	EC1	data center telemetry
+C13082	unsure		dependency graph evidence in MAS repair
+C13105	ex	EC3	clinical follow-up framework
+C13129	ex	EC2	AIBOM standard
+C13139	unsure		policy-driven MAS trust framework, ambiguous
+C13152	ex	EC3	peer review simulation
+C13157	ex	EC3	debate for explainability
+C13158	ex	EC3	criterion revision in agents
+C13161	ex	EC3	verifier signals for QA agents
+C13185	in		failure attribution from trajectories
+C13213	unsure		access control with verifiable provenance for MAS
+C13214	unsure		provenance-aware authorization for agentic payments
+C13224	ex	EC1	medical VLM
+C13225	ex	EC3	resume tailoring RAG
+C13239	in		counterfactual attribution of agent failures by replay
+C13242	in		failure attribution debugging for MAS, abstract missing
+C13254	in		causal attribution of agent failures from logs
+C13256	ex	EC3	information leakage attack
+C13271	ex	EC4	MARL training
+C13287	in		cryptographic provenance protocol for agents
+C13297	ex	EC3	fault taxonomy from issues, no record
+C13301	ex	EC3	RAG for forensics
+C13308	ex	EC3	RCA method
+C13323	in		replay of agent runs for regression testing
+C13332	ex	EC3	neuroscience agent
+C13342	ex	EC3	compliance audit agents
+C13345	ex	EC3	false attribution propagation
+C13347	ex	EC1	documentation generation
+C13369	in		cost-aware tracing of agent trajectories
+C13373	unsure		receipt-based audit of agentic QA
+C13386	ex	EC3	clinical skills
+C13395	unsure		governed agent trajectory drift, ambiguous
+C13397	ex	EC3	agent platform architecture
+C13398	in		behavioral provenance for AI agents in cloud
+C13399	ex	EC3	RCA benchmark
+C13413	in		failure attribution in long-horizon MAS
+C13417	ex	EC7	code release of a failure attribution paper
+C13426	ex	EC1	code knowledge graph
+C13430	ex	EC3	test-suite auditing
+C13438	ex	EC3	regulatory reasoning agents
+C13445	in		hash-linked provenance record of agent behavior history
+C13462	ex	EC4	network telemetry fault analysis
+C13478	ex	EC3	collusion auditing, no record contribution
+C13491	in		provenance loss in agent context compaction
+C13493	ex	EC3	methodology comparison, no record
+C13497	ex	EC3	RAG strategies comparison
+C13520	unsure		workflow-level policy compliance, prior corpus
+C13526	ex	EC3	artifact for HPC telemetry analysis agents
+C13532	ex	EC1	processor ontology, no agent system
+C13541	ex	EC3	confidence-gated escalation
+C13546	unsure		conflict signals as telemetry for agent workflows
+C13569	ex	EC3	scheming monitor
+C13587	unsure		trace-based containment evaluation
+C13589	in		tamper-evident audit trails for agent authorization decisions
+C13591	unsure		recording human stewardship of agent decisions, prior
+C13597	in		provenance of context compaction in agents
+C13605	unsure		provenance-aware memory primitive for agents
+C13606	unsure		observability for shared agent memory
+C13607	ex	EC3	epistemic grounding probing
+C13611	ex	EC3	jailbreak attack
+C13621	ex	EC3	fault diagnosis via automata
+C13624	unsure		IETF draft observation profile for agent handoffs
+C13627	in		observability framework for enterprise AI agents
+C13661	unsure		production telemetry of agent fleet
+C13674	in		forensic reconstruction from agent records
+C13675	in		provenance integrity in agentic workflows
+C13695	ex	EC3	susceptibility to context ranking
+C13699	unsure		counterfactual trace auditing of agent skills
+C13710	unsure		semantic observability layer for MAS, abstract missing
+C13713	ex	EC3	competency question generation
+C13714	ex	EC3	competency question generation
+C13726	ex	EC3	credit assignment evaluation
+C13731	ex	EC1	archaeology ontology
+C13733	in		observability context propagation across agent tool chains
+C13737	ex	EC3	transfer learning agent
+C13740	unsure		observability reference architecture for LLM test automation
+C13752	unsure		provenance-first architecture whitepaper
+C13776	in		provenance and lifecycle layer for agent protocols
+C13781	in		execution trace instrumentation for cybersecurity agents
+C13785	ex	EC4	attack chain provenance in cybersecurity sense
+C13798	ex	EC3	Cypher translation
+C13826	unsure		what agent traces do not record, code release
+C13841	ex	EC3	drug design agents
+C13843	unsure		agent trace analysis for latent order
+C13845	ex	EC3	log-mediated reasoning
+C13847	ex	EC3	program repair
+C13861	ex	EC6	decision letter, not a study
+C13864	unsure		governance model for accountability in multi-agent AI
+C13867	ex	EC6	changelog, product documentation
+C13879	ex	EC3	deception auditing
+C13900	unsure		execution audit of an agent system
+C13905	in		dependency-guided failure attribution
+C13913	ex	EC3	conceptual agent definition
+C13917	in		replayable runtime for auditable agent workflows
+C13926	ex	EC3	preregistration of experiment
+C13937	in		provenance across agent frameworks via Flowcept
+C13938	ex	EC3	network operations assistant
+C13940	ex	EC3	bioinformatics workflow package
+C13941	ex	EC3	smart contract auditing skills
+C13949	unsure		auditable complaint investigation agents
+C13955	ex	EC3	auditing domain agent
+C13959	ex	EC3	network defence agents
+C13964	ex	EC3	thesis on RCA agent
+C13996	in		action receipt record for delegated agent work
+C14002	in		cascade failure attribution for MAS
+C14004	unsure		census of coding agent traces in version control, prior
+C14009	in		anomaly detection on multi-agent traces
+C14014	unsure		provenance DAG for credit assignment in MAS
+C14018	in		deterministic replay for agent systems
+C14021	in		root cause analysis in multi-agent LLM systems from execution records
+C14053	ex	EC3	dialogue generation
+C14055	ex	EC3	diabetes screening MAS by title
+C14069	ex	EC3	coalition simulation
+C14073	unsure		accountability score model for multi-agent research systems
+C14075	ex	EC1	soil digital twin
+C14078	ex	EC3	reasoning traces for learning analytics
+C14083	ex	EC3	novelty audit
+C14092	in		provenance-bearing graphs from agent episodes
+C14096	ex	EC3	attack dossier
+C14097	ex	EC3	agent memory architecture
+C14102	ex	EC4	APT intrusion provenance graphs
+C14105	unsure		accountability in agent deployments, conceptual
+C14117	ex	EC3	benchmark contract audit
+C14126	ex	EC3	fault localization in code
+C14129	ex	EC3	latent communication audit
+C14141	ex	EC3	document VQA
+C14143	ex	EC3	memory audits
+C14144	ex	EC3	multilingual injection measurement
+C14147	ex	EC3	triage bias simulation
+C14154	ex	EC3	verifier contamination
+C14155	ex	EC3	agent triage evaluation
+C14158	unsure		identity and accountability framework, abstract missing
+C14164	ex	EC3	agent memory
+C14171	ex	EC3	injection detector, trajectories as input
+C14176	ex	EC3	drug safety agents
+C14177	ex	EC3	drug QA benchmark
+C14191	ex	EC3	research agent by title
+C14205	unsure		trace-grounded benchmark over MCP servers
+C14208	ex	EC3	scheduling benchmark
+C14213	in		trace-based failure-aware observability
+C14225	ex	EC3	agent memory
+C14234	ex	EC3	search optimization
+C14241	ex	EC3	hardware verification agents
+C14263	in		auditing agent behavior from traces
+C14264	in		failure management from reasoning trace representation
+C14276	unsure		semantic execution runtime, state transfer and recording
+C14290	ex	EC3	agent self-audit narrative
+C14305	ex	EC3	psychometric simulation
+C14307	ex	EC3	communication learning
+C14321	ex	EC3	debugging agent analysis
+C14324	ex	EC3	geoscience search
+C14337	ex	EC1	insurance portal
+C14349	ex	EC3	behavioral firewall
+C14353	unsure		accountability architecture field experiment
+C14354	unsure		clinical agent governance case study, abstract missing
+C14358	ex	EC3	metacognition primitive
+C14364	unsure		trustworthy agentic AI engineering, prior
+C14378	ex	EC3	knowledge graph grounding
+C14390	ex	EC3	agentic RAG access control
+C14394	ex	EC3	whitepaper on ECM
+C14437	in		error propagation modeling for failure attribution
+C14438	in		event-sourced verifiable architecture for agent audits
+C14469	ex	EC3	compliance checking agent, not agent run record
+C14471	ex	EC3	reproducibility of literature by agents
+C14488	ex	EC3	ontology function definitions
+C14491	ex	EC3	RAG traceability
+C14499	ex	EC1	federated aggregation
+C14504	unsure		auditable event-driven coordination of agents
+C14505	in		event-sourced replay for agent orchestration
+C14506	ex	EC6	product documentation (ADK events page)
+C14513	ex	EC3	regression test selection artifact
+C14514	unsure		cryptographic execution evidence for agents
+C14517	unsure		verifiable provenance for agentic AI, abstract missing
+C14522	ex	EC1	knowledge graph validation
+C14523	ex	EC3	VQA agent artifact
+C14531	ex	EC3	trace-driven optimization
+C14534	unsure		claim-level evidence drift monitoring with replay
+C14536	ex	EC3	RCA agents
+C14539	ex	EC3	RCA method
+C14541	ex	EC3	skill evolution
+C14561	in		failure localization by restarting agent runs
+C14575	ex	EC3	trace generation for training
+C14583	in		cross-layer execution provenance for agentic software
+C14587	ex	EC3	trajectory mining for memory
+C14609	ex	EC3	grid recovery agents
+C14622	ex	EC3	KG reasoning
+C14632	ex	EC3	ontology of role design, dataset
+C14646	unsure		provenance-grounded agent memory

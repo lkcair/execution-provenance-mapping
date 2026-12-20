@@ -1,0 +1,368 @@
+id	likely	system	prov	lineage	graph	integrity	reproducibility	audit	note
+W04633	out	other	no	no	no	no	no	yes	figure claim checks, not run record
+W04380	unclear	workflow	no	no	no	no	yes	no	Scipion-EM tomography workflow, provenance only mentioned
+W04694	out	ml_pipeline	no	yes	no	no	no	no	monitoring metrics taxonomy, lineage only outlined
+W04723	unclear	workflow	no	yes	no	no	yes	yes	provenance-audited engineering simulation workflow
+W04767	in	ml_pipeline	no	no	no	yes	no	yes	signed manifests ledger audit of model lifecycle
+W04773	in	workflow	no	no	no	yes	yes	no	experiment workflow manifests hashes provenance of execution
+W04778	in	workflow	no	no	yes	no	yes	no	knowledge graph linking workflows and runtime provenance
+W04814	unclear	agent	no	no	no	no	yes	yes	prompt framework with forensic audit, record unclear
+W04820	out	other	no	no	no	no	no	yes	external observation of institutional systems
+W04831	unclear	workflow	no	no	no	no	no	no	workflow managers compared, provenance tracking one criterion
+W04834	in	workflow	no	yes	no	yes	yes	yes	LLM requirements pipeline with cryptographic provenance tracking
+W05022	in	ml_pipeline	no	yes	no	yes	yes	yes	ML lifecycle framework tracks runs, replay, audit trail
+W05064	in	ml_pipeline	no	yes	no	yes	yes	yes	SHA-256 and Merkle anchoring of ML pipeline runs
+W05067	in	agent	no	no	no	no	no	yes	event-sourced provenance in auditable agentic pipeline
+W05071	unclear	workflow	no	no	no	yes	yes	no	collection workflow records provenance and file integrity
+W05167	in	workflow	no	yes	no	no	yes	yes	libc interposition provenance capture for HPC jobs
+W05186	unclear	workflow	no	yes	no	no	no	yes	governed data pipeline with lineage tracking overhead
+W05190	in	workflow	no	yes	no	yes	no	yes	signed processing record chain for data pipeline
+W05244	out	other	no	no	no	no	no	yes	developer transparency trade-offs, no run record
+W05252	in	workflow	yes	yes	no	no	yes	no	workflow system implements IVOA provenance model
+W05273	in	ml_pipeline	no	yes	no	no	yes	yes	evidence bundles with trace-links from decisions to runs
+W05278	in	agent	no	no	no	no	no	yes	multi-agent pipeline architecture with first-class provenance
+W05296	unclear	agent	no	no	no	no	yes	yes	agentic climate system with explicit provenance of steps
+W05314	in	ml_pipeline	no	yes	no	no	no	no	title only, operation-level lineage for ML pipelines
+W05330	unclear	workflow	no	yes	no	no	no	yes	survey study of RBAC and lineage governance
+W05418	out	other	no	no	no	no	yes	no	record of AI use in publishing, not runs
+W05432	unclear	workflow	no	no	no	no	no	yes	provenance-preserving LLM curation workflow with incident log
+W05441	in	workflow	yes	no	yes	no	no	yes	PROV-O audit run vocabulary with model invocations, SHACL
+W05463	unclear	workflow	no	no	no	no	yes	no	Galaxy FAIR image analysis, provenance tracing mentioned
+W05202	out	agent	no	no	no	no	no	yes	policy briefs on AI Act transparency evidence
+W05489	in	workflow	no	no	no	yes	yes	no	Merkle, run chaining, signatures for measurement runs
+W05501	in	agent	no	no	no	yes	no	yes	MCP queries hash-anchored on blockchain with audit logs
+W05504	in	ml_pipeline	no	no	no	yes	yes	yes	ledger-anchored manifests and inference events for clinical AI
+W05509	in	ml_pipeline	no	yes	no	yes	yes	yes	on-chain training state, CIDs, reproducible artifact lineage
+W05514	out	other	no	no	no	no	no	no	IDE branching for AI code, not run record
+W04005	out	other	no	yes	no	no	no	no	database object lineage links, no executed system
+W04011	out	other	no	yes	no	no	no	no	linked data governance flows, not run records
+W04051	unclear	other	no	no	yes	no	no	no	ontology-based data provenance for digital twin data
+W04056	unclear	workflow	no	no	no	no	yes	no	simulation workflow framework with provenance database
+W04856	in	workflow	no	yes	no	no	no	yes	adaptive provenance capture for big data pipelines
+W05706	unclear	ml_pipeline	no	no	no	no	no	yes	data-quality pipeline binds transformations to JSON provenance
+W05707	unclear	workflow	no	no	no	no	yes	no	EEG analysis platform with traceable provenance via identifiers
+W06434	unclear	workflow	no	no	no	no	no	no	cryo-ET tracking platform logs parameters, provenance mentioned
+W06443	in	workflow	yes	yes	yes	no	no	yes	PROV-based provenance for HPC CFD workflows, semantic graphs
+W06445	out	other	no	no	no	yes	no	no	seismic data file hashes on blockchain, no runs
+W06452	out	other	no	no	no	yes	yes	no	urban twin data hashing with Merkle roots
+W05608	unclear	agent	no	no	no	no	yes	no	agent-operated chemistry workflow workbench, no record focus
+W05613	in	ml_pipeline	no	no	no	no	yes	yes	natively auditable execution records for ML pipelines
+W05693	unclear	ml_pipeline	no	no	no	yes	no	yes	clinical MLOps framework with tamper-evident audit trail
+W05705	in	workflow	no	yes	yes	no	yes	no	property graph lineage and provenance across cloud workflows
+W05800	in	ml_pipeline	no	no	no	yes	no	yes	runtime decision logs and hashed evidence for compliance
+W06479	in	workflow	yes	yes	yes	no	yes	yes	GeoPROV profile, queryable lineage for spatial workflows
+W07214	out	other	no	no	no	no	no	yes	record linkage infrastructure, provenance relations of entities
+W07228	out	other	no	no	no	no	yes	no	laboratory automation perspective, provenance only mentioned
+W06475	unclear	other	no	yes	no	no	no	yes	enterprise data lineage governance framework
+W06485	unclear	workflow	no	no	no	no	yes	no	dataset of workflow run records with provenance tracking
+W06486	out	other	no	no	no	no	no	no	data cube contract gates, small provenance log
+W06488	unclear	workflow	no	no	no	no	no	yes	RO-Crate workflow demonstrator with provenance, deliverable
+W06492	unclear	agent	no	no	no	no	no	no	spec-first durable agent architecture, provenance boundary
+W06500	out	other	no	no	no	no	no	yes	metadata import workflow methodology, field provenance
+W07175	out	other	no	no	no	no	yes	yes	dataset of screening decisions, not run record design
+W07183	out	other	no	no	no	yes	no	no	creative work seal, human involvement record
+W07187	unclear	agent	no	no	no	no	no	yes	monograph on auditable overridable agents with decision replay
+W07213	unclear	agent	no	no	no	no	no	yes	ledger of authorization events for delegated execution
+W07219	out	ml_pipeline	no	no	no	no	no	no	ML identity fingerprint theory, not run record
+W07224	unclear	workflow	no	no	no	no	no	no	dataset generation and provenance workflow, no detail
+W07885	out	other	no	no	no	no	no	no	provenance of human-AI research authorship
+W07889	unclear	workflow	no	no	no	no	no	no	NOMAD lab plugin with automatic provenance tracking
+W07912	unclear	agent	no	no	no	no	no	no	AI geospatial system architecture mentions provenance
+W10026	in	workflow	no	no	no	yes	yes	yes	append-only event log of validation runs with SHA-256
+W07191	unclear	agent	no	no	no	no	no	yes	governance pipeline records instructions, evidence, corrections
+W05883	unclear	ml_pipeline	no	no	no	no	no	no	evidence state machine tracks provenance in generative design
+W05927	in	workflow	no	yes	no	yes	no	no	signed VC chain with input output hashes per pipeline stage
+W05933	out	other	no	no	no	yes	no	yes	Merkle root of CSV batch, data integrity not runs
+W06112	out	other	no	no	no	no	no	no	interview study on data provenance practice
+W06131	out	ml_pipeline	no	yes	no	no	no	yes	credit model with governance artefacts, record not the focus
+W06169	in	ml_pipeline	no	yes	no	yes	yes	yes	blockchain attestation of ML inferences and lineage
+W06211	unclear	ml_pipeline	no	no	no	yes	no	yes	predictions anchored on blockchain for audit trail
+W06215	out	agent	no	no	no	no	no	yes	governance argument on agent authority, no record model
+W06243	out	other	no	no	no	no	no	no	art platform with C2PA metadata
+W06259	in	ml_pipeline	no	no	no	yes	yes	yes	hashed artifacts and logged seeds for verifiable LLM inference
+W06263	unclear	workflow	no	yes	no	no	yes	yes	dependency graph auditing of procedural workflows, not run capture
+W06292	unclear	workflow	no	no	no	no	yes	no	lab data infrastructure with sample provenance
+W06293	unclear	workflow	no	no	no	no	yes	no	preprint twin of lab data infrastructure paper
+W06309	unclear	workflow	no	no	no	no	no	yes	OSDU activity model for interpretation workflow context
+W06352	out	workflow	no	no	no	no	no	yes	molecule generation workflow, auditability as property
+W06573	in	agent	no	no	no	no	no	yes	execution-time evidence objects for agent transactions
+W06751	in	ml_pipeline	no	yes	no	yes	yes	no	content-addressed custody graphs for training runs
+W06560	unclear	agent	no	no	no	no	no	yes	cognitive agent architecture with governance and provenance
+W06541	unclear	ml_pipeline	no	yes	no	no	yes	yes	evidence traceability architecture book for health AI
+W06562	in	workflow	no	yes	no	no	yes	no	metadata persistence of workflow DAG runs, inputs and parameters
+W06634	unclear	workflow	no	no	no	no	yes	no	FAIR data platform embeds provenance tracking in workflows
+W06641	in	ml_pipeline	no	no	no	yes	no	yes	on-chain governed model artifacts with CIDs and manifests
+W06719	unclear	workflow	no	no	no	no	yes	yes	Nextflow genomics pipeline, tracks provenance only mentioned
+W06880	out	other	no	no	no	no	no	yes	human decision governance in media production
+W06852	unclear	ml_pipeline	no	yes	no	no	yes	yes	MLOps framework with model versioning and lineage tracking
+W06643	unclear	workflow	no	no	no	no	yes	no	title only, provenance build pipeline clinical metadata
+W06710	unclear	agent	no	no	no	no	no	no	title only, records conformance for agent systems
+W06784	unclear	other	no	yes	no	no	no	yes	data lineage for regulatory reporting platforms
+W06899	unclear	workflow	no	no	no	no	yes	yes	simulator framework captures run configuration for replay
+W06798	in	workflow	yes	yes	yes	no	yes	yes	PROV metamodel with Neo4j graph for Nextflow runs
+W06824	in	workflow	no	yes	no	yes	yes	yes	text-to-experiment platform with hashed manifests and reruns
+W06929	in	workflow	no	no	no	no	no	no	runtime logs size for HPC workflow provenance overhead
+W06958	in	ml_pipeline	no	no	no	yes	yes	yes	sealed audit trails for AI-assisted research runtime
+W07019	unclear	agent	no	no	no	no	no	yes	generation platform preserving provenance ledgers of outputs
+W07284	unclear	workflow	no	no	no	no	yes	no	FAIR metadata for microscopy analysis workflows, provenance-aware
+W07339	unclear	workflow	no	no	no	no	yes	no	AI-infused Pegasus workflow system, execution datasets
+W06967	unclear	workflow	no	no	no	no	yes	no	geospatial retrieval workflow standardizes provenance, not main aim
+W07231	out	other	no	no	no	no	yes	no	immunology data portal provenance frameworks, repository focus
+W07232	in	ml_pipeline	no	no	no	yes	no	yes	hashed model, inputs, inference records anchored on-chain, MLflow
+W07243	unclear	workflow	no	no	no	no	no	no	AiiDA study dataset with computational provenance, science focus
+W07288	unclear	workflow	no	no	no	no	yes	no	Galaxy protocol, run histories capture provenance
+W07328	unclear	agent	no	no	no	no	no	yes	book on agent assurance with audit records
+W07461	in	ml_pipeline	no	no	no	yes	yes	yes	verifiable execution proofs for collaborative fine-tuning artifacts
+W07486	unclear	workflow	no	yes	no	no	no	no	field-level lineage for ETL validation and repair
+W07487	in	workflow	no	yes	no	no	no	no	temporal lineage graphs from event provenance for poisoning detection
+W07593	unclear	workflow	no	no	no	no	yes	yes	calibration workflow tool with provenance tracking
+W08037	unclear	workflow	no	no	no	no	yes	yes	traceable simulation automation workflow, provenance of labels
+W08000	unclear	other	no	yes	yes	no	yes	no	record linkage graph lineage in directories
+W07958	in	workflow	yes	no	yes	no	yes	no	PROV-O extension for laboratory process executions
+W08072	out	other	no	no	no	no	no	no	LLM evaluation of evidence analysis, provenance incidental
+W08077	out	other	no	no	no	no	no	no	paradata review in heritage reconstruction
+W08081	unclear	agent	no	no	yes	no	no	no	agentic discovery platform with provenance-first OS mention
+W08083	out	other	no	no	no	no	no	yes	RAG injection defence analysis, no record model
+W08089	out	other	no	no	yes	no	no	yes	climate intervention ledger, not execution record
+W08159	unclear	workflow	no	no	no	no	no	no	exploring data science pipelines at several abstraction levels
+W08178	unclear	workflow	no	no	no	no	no	yes	provenance-aware audit in federated analytics control plane
+W08244	out	other	no	no	yes	no	no	no	knowledge graph preservation of creative works
+W08248	out	other	no	no	no	no	no	no	governance of knowledge work context, no run record
+W08302	out	other	no	no	no	yes	yes	no	blockchain provenance of protein data, not runs
+W08316	in	workflow	no	yes	no	no	yes	no	provenance record of calculations used to predict rerun impact
+W08364	out	agent	no	no	no	no	no	no	context exchange contracts between agent modules
+W08375	unclear	workflow	no	no	no	no	yes	no	benchmark platform stores runs and event logs in PostgreSQL
+W08379	unclear	other	no	no	no	yes	no	yes	signed evidence bundles for quantum job runs
+W08447	unclear	workflow	no	no	no	no	no	no	poster idea, research activity identifiers for provenance
+W08448	unclear	agent	no	no	no	no	no	yes	regulated LLM workflow with provenance metadata in responses
+W08466	unclear	workflow	no	no	no	yes	yes	no	data pipeline with SHA-256 raw file provenance tracking
+W08473	out	other	no	yes	no	no	no	yes	financial continuous audit framework, not run records
+W08494	out	other	no	no	no	no	no	no	formal event record boundaries theory
+W08522	unclear	workflow	no	no	no	no	yes	no	Nextflow pipeline release with provenance, little detail
+W08536	unclear	ml_pipeline	no	yes	no	yes	no	yes	data lineage and integrity checks against poisoning
+W08582	out	other	no	no	no	no	yes	no	replication package for LLM security paper
+W08680	out	other	no	no	no	yes	yes	yes	replication package for another paper, run ledger incidental
+W08699	in	workflow	no	yes	no	no	no	no	provenance-aware workflow state transitions with runtime conformance
+W08762	unclear	workflow	no	no	no	no	yes	no	HEP workflow tool, provenance tracking one feature
+W08763	unclear	workflow	no	no	no	no	yes	no	HEP workflow tool, provenance tracking one feature
+W08779	in	workflow	yes	yes	yes	no	yes	no	Workflow Run RO-Crate PROV export of benchmark runs
+W08792	unclear	workflow	no	no	no	no	yes	yes	ledger of fetched files, reproducibility audit tooling
+W08795	in	workflow	yes	yes	yes	no	no	no	PROV-O capture for REANA CWL workflow executions
+W08811	out	other	no	no	no	no	yes	yes	research integrity governance, logging standard proposal
+W08812	out	other	no	no	no	no	no	yes	AIGC pipeline quality evaluation, logging incidental
+W08817	unclear	workflow	no	no	no	yes	yes	yes	evidence workflow package with frozen run, checksums
+W08862	unclear	other	no	no	no	no	yes	yes	benchmark harness tracking execution runs and results
+W08883	unclear	other	no	no	no	no	yes	no	RNG framework with machine-readable provenance logging
+W08914	out	other	no	no	no	yes	yes	yes	evidence bundle for another manuscript, manifest verifier
+W08935	unclear	ml_pipeline	no	yes	no	no	yes	yes	MLflow artifact lineage in generative AI monitoring
+W08959	in	workflow	no	no	no	no	yes	no	provenance-grounded verification of workflow reproduction attempts
+W08973	out	ml_pipeline	no	yes	no	no	no	yes	healthcare AI governance review with lineage mention
+W08977	unclear	ml_pipeline	no	no	no	yes	no	no	on-chain provenance metadata for federated learning
+W09315	out	ml_pipeline	no	no	no	yes	no	no	cryptographic aggregation protocol, gradient traceability
+W09362	out	other	no	no	no	no	no	no	analysis software, HDF5 metadata provenance incidental
+W09381	out	other	no	no	no	no	yes	no	wearable data framework, provenance metadata incidental
+W09389	out	other	no	yes	no	no	no	yes	SaaS automation architecture, lineage incidental
+W09464	out	other	no	yes	no	no	yes	no	orbit propagation platform, lineage via data handling
+W09521	unclear	workflow	no	no	no	no	no	no	SKOS vocabulary for workflow provenance in materials science
+W09531	unclear	other	no	no	no	no	no	yes	chapter on AI audit trails, no concrete model shown
+W07029	unclear	workflow	no	no	no	no	yes	yes	R analysis framework with decision logs and provenance
+W07043	out	other	no	no	yes	no	no	no	genomic data management in graph database
+W09025	out	workflow	no	no	no	no	no	no	semantic orchestration of astronomy services
+W07726	in	ml_pipeline	no	no	no	no	yes	no	executable provenance as reconstruction of MLOps execution state
+W09075	unclear	other	no	no	no	no	no	no	RAG fault injection with instrumented executions, record not focus
+W09062	out	other	no	no	no	no	yes	yes	forecast event framework, provenance for rule events only
+W07850	unclear	workflow	no	no	no	no	yes	no	reproducible simulation workflow with provenance and bundles
+W07879	in	ml_pipeline	no	yes	no	yes	yes	no	content-addressed workflow records link predictions to hashes
+W07741	out	workflow	no	no	no	no	yes	no	MDAO assembly serialization library, not run record
+W08988	unclear	ml_pipeline	no	no	no	yes	no	yes	hashes and predictions stored on blockchain for traceability
+W09066	unclear	workflow	no	no	no	no	yes	no	telescope data pipeline records processing histories
+W09154	out	ml_pipeline	no	no	no	no	no	yes	Open RAN sovereignty survey and framework
+W09007	unclear	ml_pipeline	no	no	no	no	no	no	segmentation pipeline with provenance in run reports
+W09054	unclear	workflow	no	no	yes	no	yes	no	knowledge graph of workflow descriptions, provenance module
+W07791	unclear	other	no	yes	yes	no	no	yes	title only, structural descriptors of lineage graphs for governance
+W09083	out	agent	no	no	no	no	no	no	registered pilot of AI evidence triage workflow
+W09625	out	agent	no	no	no	no	no	yes	conceptual taxonomy of MLLM roles in imaging
+W09652	out	other	no	no	no	no	no	yes	evidence tagging of generated design content
+W09709	in	ml_pipeline	no	no	no	yes	no	yes	Merkle-hashed per-update provenance for federated learning
+W09816	out	workflow	no	no	no	no	yes	no	variant analysis tool, provenance metadata incidental
+W09701	in	ml_pipeline	no	no	no	yes	no	yes	tamper-evident per-round audit log with hashes in federated learning
+W09193	unclear	workflow	no	yes	no	no	no	no	spatio-temporal graph model retaining provenance for land cover workflow
+W09640	unclear	workflow	no	no	no	no	yes	no	simulation service with integrated provenance metadata
+W09675	unclear	workflow	no	yes	no	yes	no	no	anomaly detection on provenance events in data pipelines
+W09762	unclear	workflow	no	no	no	no	yes	no	low-code workflow platform with provenance hooks
+W09696	unclear	workflow	no	yes	no	no	yes	no	containerised workflows let reviewers verify data lineage
+W09725	out	ml_pipeline	no	no	no	no	no	no	tumour segmentation pipeline, provenance metadata in reports
+W09684	unclear	agent	no	yes	no	no	yes	yes	reporting guidelines for agentic catalysis traceability
+W09770	out	other	no	no	no	no	no	no	water systems knowledge integration approach
+W09206	unclear	workflow	no	no	no	no	no	no	archive containing per-run provenance records of pipelines
+W09254	unclear	agent	no	yes	no	yes	yes	yes	agent audit methodology with hash-anchored evidence
+W09257	in	workflow	no	no	no	no	no	no	distributed provenance crates for workflow management systems
+W09583	unclear	other	no	no	no	yes	no	no	write-time verification of provenance and workflow integrity
+W09584	unclear	workflow	no	no	no	no	yes	no	YAML spec for simulation calculations including provenance
+W09607	unclear	ml_pipeline	no	no	no	no	yes	no	model integration framework records provenance and checkpoint identity
+W09646	unclear	ml_pipeline	no	no	no	no	yes	yes	XAI audit workflow with runtime recording and provenance exports
+W09648	in	agent	yes	no	no	no	no	yes	MCP server audit trail exported to W3C PROV
+W09689	in	agent	no	no	no	yes	no	yes	MCP servers with hash-chained audit ledger and replayable traces
+W09694	unclear	agent	no	no	no	no	yes	yes	execution assurance architecture, replay integrity, little detail
+W09771	out	agent	no	no	no	no	no	no	agent extracts data, provenance only in CSV export
+W09781	unclear	workflow	yes	no	no	no	no	no	R workflow with RO-Crate and embedded PROV-O
+W09821	in	workflow	yes	no	no	no	yes	yes	PROV export and QC registry for imaging pipeline reproduction
+W09828	unclear	ml_pipeline	no	yes	no	no	no	yes	conceptual provenance stack for healthcare AI
+W09845	in	workflow	no	no	no	yes	yes	no	provenance-aware job execution with runtime identity and checksums
+W09846	unclear	workflow	no	no	no	yes	no	no	checksummed archive format carrying calculation provenance and run records
+W10000	unclear	ml_pipeline	no	no	no	yes	no	yes	zero trust AI framework with cryptographic provenance evidence
+W10006	in	ml_pipeline	no	no	no	yes	no	yes	zero-knowledge proofs of federated training lifecycle on blockchain
+W09844	unclear	agent	no	no	no	no	yes	no	agent skill with research log and decision cards
+W09860	in	other	no	no	yes	no	yes	no	OWL ontology and SHACL for quantum algorithm execution records
+W09890	unclear	workflow	no	no	no	no	yes	no	Nextflow pipeline listing provenance, little detail
+W09900	in	agent	no	yes	yes	no	yes	no	provenance knowledge graph tracing AI results to scripts
+W09902	unclear	agent	no	no	no	no	no	yes	taxonomy of AI operations in forensics, recording controls
+W09955	unclear	workflow	no	no	no	no	yes	no	example Workflow Run RO-Crate record, not a study
+W09956	unclear	workflow	no	no	no	no	yes	no	example Workflow Run RO-Crate record, not a study
+W09957	unclear	workflow	no	no	yes	no	yes	no	example RO-Crate of one simulation run, not a study
+W09986	unclear	workflow	no	no	no	no	no	no	amplicon workflow tool generating provenance records
+W09999	out	agent	no	no	no	yes	yes	yes	data deposit for another paper, hashed audit tiers
+W10007	unclear	workflow	no	no	no	yes	yes	no	provenance sidecar with source hash, prompt, settings per result
+N0345	unclear	agent	no	no	no	no	yes	no	multi-agent EDA blueprint with observability, record not focus
+W07761	unclear	workflow	no	no	no	no	yes	yes	chemistry triage toolkit preserving evidence provenance
+C00174	in	unclear	yes	no	no	no	no	no	title only, PROV-DM provenance model for big data
+C00306	unclear	unclear	yes	no	no	yes	no	no	title only, blockchain with PROV model for data provenance
+C01272	unclear	other	no	no	no	no	no	yes	title only, provenance-aware audit trail for cloud SaaS
+C01275	in	workflow	no	no	no	no	no	no	title only, provenance tracking in LHCb software
+C02617	in	workflow	no	no	no	no	no	no	provenance extraction from WRF model execution logs
+C02717	unclear	unclear	yes	no	no	no	no	no	title only, provenance data models and assertions
+C03123	unclear	other	no	no	no	yes	no	no	soil data provenance on blockchain smart contracts
+C05156	unclear	ml_pipeline	no	no	no	no	no	no	title only, provenance in earth AI
+C05826	unclear	unclear	yes	no	no	no	no	no	title only, Ecore metamodel for PROV
+C06554	out	other	yes	no	no	no	no	no	PROV-O to BFO mapping, ontology theory
+C06747	in	workflow	no	no	no	no	no	no	knowledge discovery from workflow provenance data
+C07388	in	workflow	no	yes	no	no	no	no	provenance capture for serverless scientific applications, queryable database
+C08182	unclear	ml_pipeline	no	no	no	yes	no	no	title only, blockchain for GenAI provenance and integrity
+C08765	in	ml_pipeline	no	no	no	yes	no	yes	verifiable computation commitments as audit trail for AI
+C09514	unclear	unclear	yes	no	no	no	no	no	title only, graphical PROV modeling tool
+C10486	unclear	other	no	no	no	no	no	no	title only, provenance in clinical data warehouses
+C11238	unclear	unclear	yes	no	no	no	no	no	title only, PROV template authoring tool
+C17066	out	other	no	yes	no	no	no	no	title only, lineage for personal data detection in warehouses
+W00390	out	other	no	no	no	no	no	no	definition entry on provenance
+C13040	unclear	ml_pipeline	no	no	no	yes	no	no	title only, blockchain provenance for AI lifecycle
+C13344	unclear	agent	no	no	no	no	no	no	title only, verifiability and provenance of hosted LLM services
+C13777	unclear	other	no	no	no	no	no	no	title only, cyber resilient provenance for certification
+C16002	unclear	other	no	yes	no	no	no	no	title only, LLM lineage analysis for construction data
+C17245	in	ml_pipeline	no	no	no	no	yes	yes	replayable provenance-first AI architecture for accountability
+C18224	in	agent	no	no	no	yes	no	yes	sealed hash-linked agent traces for forensic triage
+C18640	unclear	agent	no	no	no	no	no	yes	operator-side AI audit trail independence under AI Act Article 12
+C19365	unclear	agent	no	no	no	no	no	no	title only, provenance-aware verification of LLM data analysis
+W00028	unclear	other	no	no	no	no	no	no	title only, collecting provenance in a hemotherapy center
+W00036	unclear	unclear	no	no	no	no	no	no	title only, approach for provenance data gathering
+W00148	out	other	no	no	no	no	no	yes	title only, data provenance on the web
+W00433	unclear	workflow	no	no	no	no	no	no	title only, semantic provenance for eScience
+W00464	unclear	workflow	no	no	no	no	no	no	title only, comparison of provenance instrumentation
+W00884	unclear	workflow	no	no	no	yes	no	no	title only, permissioned blockchain provenance for scientific data
+W00902	unclear	workflow	no	yes	no	no	no	no	title only, provenance used for storage tiering
+W01122	out	other	no	no	no	yes	no	yes	blockchain TEE data sharing, information provenance
+W01204	in	workflow	no	no	no	no	yes	no	title only, complete provenance of HPC container experiments
+W01230	out	other	no	no	no	no	no	no	encyclopedia entry on data provenance
+W01231	out	other	no	no	no	no	no	yes	encyclopedia entry on big data provenance
+W01598	unclear	workflow	no	yes	no	no	no	no	title only, lineage for stream data analysis
+W01832	unclear	ml_pipeline	no	no	no	yes	no	no	blockchain provenance for LLM training data and checkpoints
+W01906	unclear	workflow	no	no	no	no	no	no	title only, data provenance for simulation models
+W02259	unclear	workflow	no	no	no	no	yes	no	replication report on provenance patterns for simulation experiments
+W02470	out	other	no	yes	no	no	no	no	title only, database lineage management
+W03053	unclear	ml_pipeline	no	no	no	no	no	no	title only, provenance used to tune federated learning
+W04150	unclear	ml_pipeline	no	yes	no	no	no	no	title only, provenance lineage versioning documentation system
+W04885	out	other	no	yes	no	no	no	no	title only, data lineage for program management
+W05260	out	other	no	no	no	no	no	no	interpretive provenance in legal intake
+W05805	in	workflow	no	yes	no	no	no	no	row-group lineage with path hashing for lakehouse DAGs
+W05911	out	other	no	no	no	no	no	no	title only, traffic governance with decision provenance
+W07061	unclear	workflow	no	no	no	no	yes	no	data extraction orchestrator recording provenance per job
+W07168	unclear	workflow	no	no	no	no	no	no	title only, decision orchestration and provenance for simulation prep
+W07480	in	workflow	no	yes	no	no	no	no	title only, lineage tracing across serverless functions for leaks
+W07742	unclear	workflow	no	no	no	no	no	no	title only, analytic provenance in process mining
+W07956	unclear	other	no	no	yes	no	no	no	title only, provenance for execution-consistent KG explanations
+W08311	unclear	ml_pipeline	no	no	no	no	no	no	title only, provenance failures in surrogate training
+W08323	unclear	ml_pipeline	no	no	no	no	yes	no	title only, provenance-aware benchmarking of GNN training
+W08487	in	agent	no	no	no	no	yes	yes	title only, reconstructable provenance for LLM clinical transactions
+W09504	out	other	no	no	no	no	no	no	book chapter on data provenance
+W09522	out	other	no	no	no	no	no	no	book chapter on provenance
+W10093	out	other	no	no	no	yes	no	no	data lake object provenance on blockchain
+W10180	unclear	other	no	no	no	no	no	no	provenance-aware execution plans for event processing queries
+W10192	out	other	no	no	no	yes	no	no	access control for provenance via secret sharing
+W10209	out	other	no	yes	yes	no	yes	no	clinical metadata traceability, not run records
+W10221	out	other	no	no	no	no	no	no	title only, provenance needs in reverse engineering
+W10410	out	other	no	no	no	no	no	no	title only, provenance for reverse engineers
+W10525	unclear	unclear	no	no	no	no	no	no	title only, usability of provenance visualization
+W10540	unclear	other	no	no	yes	no	no	no	title only, provenance-based knowledge graphs of SE processes
+W10560	unclear	workflow	no	no	no	no	yes	no	HPC benchmark automation collecting provenance data
+W10929	in	workflow	no	no	no	yes	yes	no	blockchain and provenance for collaborative experiment execution
+W10933	out	other	no	yes	yes	no	no	no	process mining over product development data
+W10996	out	other	no	no	no	no	no	yes	specification and test evidence on smart contracts
+W11184	in	workflow	no	no	no	no	no	no	automated recording of environment, inputs, logs for benchmark runs
+W11321	in	workflow	no	no	no	no	yes	no	HPC provenance from workload manager and kernel capture
+W12459	out	other	no	yes	no	no	no	yes	banking program governance, lineage as one element
+W11354	unclear	workflow	no	yes	no	no	no	no	anomaly alarms from big data lineage
+W11453	out	other	no	no	no	no	no	no	crop tool with provenance of simulation configurations
+W11638	in	workflow	no	yes	no	no	no	no	provenance capture and query in GIService execution engine
+W11747	in	workflow	no	no	no	no	no	no	title only, provenance collection for HPC environments
+W11830	out	other	yes	no	no	no	no	no	anomaly detection on provenance datasets, record used as input
+W11943	in	workflow	no	no	no	no	no	no	provenance of pipeline structure changes for stream debugging
+W12033	out	other	no	yes	no	no	no	no	data debloating using runs, provenance incidental
+W12352	unclear	ml_pipeline	no	no	no	yes	no	yes	IIoT blockchain with GNN provenance modeling, vague
+W12537	in	workflow	no	yes	no	no	no	no	lazy fine-grained provenance by replay for stream processing
+W12647	in	workflow	no	yes	no	no	yes	no	HPC provenance of jobs, programs, files, source code
+W12720	in	ml_pipeline	no	no	no	yes	no	yes	signed inference records on permissioned ledger for audit
+W12737	unclear	ml_pipeline	no	yes	no	no	no	yes	decision-level provenance records in data trust pipeline
+W12781	unclear	other	no	yes	yes	no	no	no	anomaly detection on data lineage graphs
+W13278	in	ml_pipeline	no	no	no	yes	no	yes	hash-verified update logging in blockchain federated learning
+W12936	in	workflow	no	no	no	no	no	no	request-level provenance graph of serverless applications for attacks
+W13009	unclear	agent	no	no	no	yes	no	yes	swarm assurance plane recording compact provenance in ledger
+W13019	out	other	no	no	yes	no	yes	no	hydrological data model with knowledge graph
+W13120	out	workflow	no	no	no	no	no	no	simulation microservice platform, run context minor
+W13213	out	other	no	no	no	yes	no	yes	ERP audit ledger of transactions, not runs
+W13046	out	other	no	no	no	yes	no	no	perspective on cross-domain software quality evidence
+W13069	unclear	agent	no	no	no	no	no	yes	governance architecture with provenance and audit trails, conceptual
+W13178	out	other	no	no	no	no	no	yes	SOC forensic readiness risk framework
+W13182	unclear	other	no	yes	no	yes	yes	no	runtime evidence and provenance closure for crypto conformance
+N0636	unclear	agent	no	no	no	no	no	no	fragment text, no title or abstract
+N0642	unclear	ml_pipeline	no	no	no	yes	no	no	title only, blockchain data provenance quality model for AI
+N0645	unclear	other	no	no	no	no	no	no	provenance storage and query management for big data
+N0646	unclear	ml_pipeline	no	no	no	no	no	no	title only, provenance supporting neural network training
+N0660	out	other	no	yes	no	yes	no	no	title only, blockchain state provenance system
+N0672	unclear	agent	no	no	no	yes	no	yes	multi-agent system with incident records and controls
+N0686	unclear	agent	no	no	no	no	no	no	LLM grading framework with provenance-aware logging
+N0688	in	agent	no	no	no	no	yes	no	semantic provenance tracing for LLM pipeline debugging
+N0664	out	other	no	yes	no	no	no	no	sample and data provenance documentation standard
+N0819	unclear	workflow	no	no	no	no	no	no	fragment, signature mechanism with provenance in DALiuGE
+N0901	unclear	ml_pipeline	no	yes	no	no	no	no	title only, ML model provenance explorer blog
+N0905	unclear	agent	no	no	no	no	no	no	LLM virtual lab, record keeping not stated
+N0947	unclear	ml_pipeline	no	yes	no	no	yes	no	reproducibility report, title only, ML lineage tracing and reuse
+N0930	unclear	workflow	yes	no	no	no	yes	no	PROV-based common model for life sciences process provenance
+N0933	unclear	workflow	no	no	no	no	yes	no	title only, provenance standard for life sciences
+N0927	unclear	other	no	no	no	yes	no	no	title only, blockchain verification of data provenance
+N0963	unclear	workflow	no	yes	no	yes	no	no	title only, verifiable lineage in decentralized DAGs
+N0937	unclear	other	yes	no	no	yes	no	no	specimen and data provenance framework with PROV, pathology
+N0969	out	agent	no	no	yes	no	yes	no	LLM knowledge graph construction, provenance-aware output
+W13338	in	workflow	no	no	no	no	no	no	provenance capture services for scientific scripts in HPC containers
+W13528	out	other	no	yes	no	no	no	no	title only, database lineage management
+W13667	out	agent	no	no	no	no	no	yes	cognitive agent architecture, provenance-aware memory
+W13849	out	agent	no	no	no	no	no	yes	MCP security architecture, audit logs minor
+W13327	out	other	no	yes	no	no	no	no	dissertation on datacenter traces and provenance tracking
+W13834	unclear	other	no	no	no	yes	no	yes	hash-chained execution receipts, grey framework text
+W14179	unclear	unclear	no	no	no	no	no	no	title only, mobile data acquisition provenance review
+W14471	out	other	no	no	no	yes	no	yes	smart contract ethics state machine
+W14476	out	other	no	no	no	no	no	no	title only, RDF construction with provenance
+W14478	out	other	no	no	yes	no	no	no	title only, knowledge provenance graphs settlement
+W14879	unclear	agent	no	no	no	no	no	no	event-sourced agent memory with execution provenance, evaluation focus
+W14874	unclear	agent	no	no	no	no	no	yes	comment on run-level evidence reporting for AI evaluation
+W14886	unclear	agent	no	no	no	yes	yes	yes	tamper-evident execution-time authorization artifacts, conceptual
+W15143	unclear	ml_pipeline	no	no	no	no	no	no	title only, DAG provenance for federated learning
+W15477	out	workflow	no	no	no	no	no	no	browser mutational signature SDK, report provenance
+W15563	unclear	agent	no	no	no	no	no	yes	argument for runtime witness evidence in AI accountability
+W15614	out	agent	no	no	no	no	no	yes	authorization boundary qualification, not a run record
+W15839	unclear	agent	no	no	no	no	no	yes	agent architecture with provenance-carrying state transitions
+W16252	out	other	no	yes	no	no	no	no	title only, data lineage with GNN for banking compliance
+W16365	out	other	no	no	no	yes	yes	yes	audit protocol for LLM experiments, statistics focus
+N0171	out	agent	no	no	no	no	no	no	governed agent memory gates, ledger of observations
+N0260	out	agent	no	no	no	no	no	no	data governance multi-agent design, failure attribution phase
+N0274	out	agent	no	no	no	no	yes	yes	agent porting pipeline lessons, recipes not records
+N0310	out	agent	no	no	no	no	yes	no	microscopy analysis agent, reports selected methods
+N0549	out	agent	no	no	no	no	no	yes	agent verification of dependency updates, audit record minor

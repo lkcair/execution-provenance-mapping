@@ -1,0 +1,331 @@
+id	decision	criterion	reason
+W12100	ex	EC4	tree provenances (forestry) parameters
+W12105	ex	EC4	syscall filtering, OS provenance
+W12110	ex	EC4	tree seed provenance theory
+W12118	unsure		fMRI processing pipeline generator with QC of each step; unclear whether run record is a contribution
+W12122	ex	EC4	5G network attack provenance graphs, not workflow or AI run
+W12125	ex	EC2	supply-chain provenance of model weights, static
+W12127	ex	EC1	anonymity proxy for chatbots, no run record
+W12136	ex	EC4	OS provenance intrusion detection RCA
+W12140	ex	EC4	geochemical sediment provenance
+W12157	ex	EC4	seedling provenances forestry
+W12164	ex	EC1	video retrieval
+W12166	ex	EC4	CHERI pointer provenance hardware
+W12173	ex	EC1	network orchestration platform architecture, no run record
+W12174	ex	EC4	synchrophasor data provenance in power grids
+W12181	ex	EC4	archaeological artefact provenance
+W12184	ex	EC4	IoT intrusion detection forensics
+W12185	ex	EC4	IoT smart home attack provenance
+W12196	ex	EC4	geochemical provenance
+W12203	ex	EC4	art attribution
+W12209	ex	EC4	OS provenance auditing on edge devices
+W12213	ex	EC4	manuscript provenance
+W12216	ex	EC4	food provenance perception
+W12222	ex	EC4	population genetics local adaptation
+W12238	ex	EC4	wood origin chemistry
+W12239	ex	EC4	cell lineage tracking
+W12240	ex	EC4	archaeological amphorae
+W12259	ex	EC1	AI-generated image detection
+W12264	ex	EC1	visualization for agronomy decisions thesis
+W12272	ex	EC4	logistics goods traceability blockchain
+W12273	ex	EC4	archaeology seals
+W12279	ex	EC1	blockchain ECG architecture
+W12280	ex	EC1	blockchain research management IP provenance
+W12283	ex	EC1	cross-border data flows framework
+W12287	ex	EC1	blockchain medical image storage
+W12288	ex	EC4	art provenance tracking
+W12290	ex	EC4	ochre authentication archaeometry
+W12293	ex	EC1	AI-generated text detection
+W12295	unsure		provenance of CMIP6 simulations behind IPCC figures; may be workflow/data provenance
+W12296	ex	EC4	supply chain goods traceability
+W12303	ex	EC1	phishing simulation
+W12307	ex	EC4	archaeological porcelain provenance
+W12322	unsure		CI for HPC reproducibility; unclear whether runs are recorded
+W12323	ex	EC1	EHR statistics
+W12326	ex	EC1	AI art ethics essay
+W12331	ex	EC1	blockchain e-health data sharing
+W12334	ex	EC2	persistent identifiers, static
+W12336	ex	EC1	container image vulnerability scanning, SBOM
+W12344	ex	EC4	OS provenance graph APT detection
+W12345	unsure		GxP data lakehouse, audit and lineage requirements; unclear record contribution
+W12352	unsure		blockchain verification of AI model decisions in IIoT; unclear whether run record
+W12354	ex	EC1	digital heritage archive provenance, not a run
+W12355	ex	EC4	supply chain provenance
+W12356	ex	EC4	nicotine product traceability
+W12357	ex	EC4	food supply chain
+W12360	ex	EC1	PLC binary dataset
+W12371	ex	EC1	code watermarking
+W12380	ex	EC4	food traceability
+W12384	ex	EC1	database query provenance sketches
+W12385	ex	EC1	forensic evidence mapping
+W12387	ex	EC4	CHERI Wasm runtime
+W12389	unsure		semiring data provenance via automatic differentiation along program execution; theoretical, relation to run records unclear
+W12395	unsure		provenance graph of DNN inference runtime behavior; ML run record, may be side contribution
+W12396	ex	EC4	OS attack provenance EDR
+W12397	unsure		data management platform with compliance auditing; unclear record
+W12398	ex	EC1	blockchain forensics
+W12399	ex	EC4	plant provenance discrimination
+W12401	ex	EC4	OS trace graph APT detection
+W12402	ex	EC1	espionage documentation
+W12403	ex	EC1	credit card fraud detection
+W12404	ex	EC4	pine genomics
+W12405	ex	EC4	meteorite provenance
+W12409	ex	EC4	OS-level provenance ransomware detection
+W12411	ex	EC4	cell lineage
+W12413	ex	EC4	museum ritual
+W12418	ex	EC3	deep research agent retrieval, traces not the contribution
+W12419	ex	EC1	core data asset graph learning
+W12432	ex	EC1	digital twin disaster response
+W12436	ex	EC1	ESG supply-chain data provenance, not a run
+W12448	ex	EC2	FAIR data centre, static metadata
+W12452	ex	EC1	digital twin and blockchain waste framework
+W12459	unsure		bank data governance with data lineage; unclear whether runs are recorded
+W12468	ex	EC4	archaeological glass
+W12472	ex	EC1	blockchain graph mining
+W12473	ex	EC4	OS provenance graph APT
+W12474	ex	EC4	title: provenance-graph APT detection, OS-level; no abstract
+W12477	ex	EC4	network PFC anomaly provenance
+W12479	ex	EC1	enterprise security architecture
+W12482	ex	EC1	courtship language study
+W12483	ex	EC4	OS provenance graph APT
+W12490	ex	EC1	blockchain forensics
+W12495	ex	EC1	query provenance sketches
+W12497	ex	EC4	zeolite chemistry
+W12502	ex	EC4	CPU instruction trace provenance for attack detection
+W12503	ex	EC4	OS APT attribution
+W12508	ex	EC1	aviation patents policy
+W12512	ex	EC1	IoT supply chain
+W12513	ex	EC1	AUV data collection
+W12514	ex	EC1	BI migration framework
+W12515	ex	EC1	JS spec visualization
+W12522	unsure		knowledge graph of analysis process for business analytics; may record analysis runs
+W12523	ex	EC4	landscape evolution geology
+W12524	ex	EC4	archaeology
+W12526	ex	EC1	code signing tamper detection
+W12532	ex	EC1	LLM persona benchmarking
+W12537	in		fine-grained provenance capture for stream processing pipelines
+W12539	ex	EC4	pumice provenance
+W12550	ex	EC1	knowledge transfer between models
+W12555	ex	EC4	host security log attack reconstruction
+W12556	ex	EC4	OS provenance intrusion detection
+W12562	ex	EC1	embedded data provenance on blockchain, not a workflow run
+W12564	ex	EC4	nursery forestry
+W12567	ex	EC1	logical provenance in neurosymbolic inference, query-style
+W12589	ex	EC4	OS provenance intrusion detection
+W12590	ex	EC1	image watermarking
+W12592	ex	EC4	OS provenance graph APT
+W12595	unsure		DFT feedback loop with telemetry and provenance for auditable decisions in CI/CD; unclear
+W12596	ex	EC1	art valuation
+W12600	ex	EC1	deepfake provenance C2PA
+W12603	ex	EC1	CVM attestation
+W12604	ex	EC1	blockchain consensus
+W12608	ex	EC4	system-level APT provenance in power system
+W12609	ex	EC4	OS provenance IDS explainability
+W12615	ex	EC4	textile specimens
+W12620	ex	EC4	OS provenance APT reconstruction
+W12622	ex	EC1	smart parking IoT
+W12623	ex	EC1	image tampering detection
+W12624	ex	EC1	payment reconciliation
+W12626	ex	EC4	flint provenance archaeology
+W12630	ex	EC1	title: data provenance in networks via KG reasoning, no run of workflow/AI system; no abstract
+W12632	ex	EC1	trusted data space architecture
+W12633	ex	EC4	OS provenance attack investigation
+W12647	in		provenance capture on HPC for scripts and simulations, reproducibility
+W12648	ex	EC4	network-level security provenance of intrusions
+W12649	ex	EC1	post-quantum secure computation
+W12650	ex	EC1	healthcare IoT security
+W12651	ex	EC1	disaggregated architecture security
+W12652	ex	EC1	LLM fingerprinting
+W12656	ex	EC1	AI radicalization essay
+W12658	ex	EC1	media signing at capture
+W12659	ex	EC4	museum object provenance
+W12664	ex	EC4	title: OS provenance-based IDS comparison; no abstract
+W12677	ex	EC1	cloud data confidentiality
+W12681	ex	EC4	planetary science
+W12682	ex	EC1	systematic review methodology
+W12689	ex	EC4	manuscript notes
+W12691	ex	EC1	synthetic data review in imaging
+W12694	ex	EC1	asset tokenization
+W12696	ex	EC1	NFT IP governance
+W12709	ex	EC1	blockchain allograft management
+W12713	ex	EC4	geology volume
+W12714	ex	EC4	geology volume
+W12715	in		recorded execution provenance of an LLM training run enabling exact replay of unlearning
+W12720	in		audit trail logging every AI inference decision in IoT on a ledger
+W12727	ex	EC4	marble archaeometry
+W12730	ex	EC1	audio watermarking
+W12731	ex	EC4	ceramic provenance
+W12735	ex	EC4	fish provenance tracers
+W12736	ex	EC1	parallel blockchain validation
+W12737	unsure		data trust pipeline with lineage recording for AI; unclear role of run record
+W12739	ex	EC1	wellness tourism design
+W12741	ex	EC4	APT detection on network/provenance data
+W12743	ex	EC4	equipment traceability
+W12746	unsure		LLM literature-digesting pipeline producing records with full provenance; provenance may be side contribution
+W12747	unsure		event knowledge graph of operational records for traceable robotic inspection; unclear whether system run record or robotics
+W12748	unsure		city model extension linking simulation results to engine, settings and conditions that produced them
+W12749	ex	EC2	AI registers, static metadata
+W12751	ex	EC1	mathematical governance framework, no record
+W12752	ex	EC1	production planning
+W12753	ex	EC1	GraphRAG building assessment
+W12755	ex	EC1	formal synthetic biology architecture
+W12758	unsure		typed agent-like architecture with critics and safety governor; unclear whether execution record is a contribution
+W12759	ex	EC5	review and mapping on fraud detection
+W12760	unsure		title: semantic-provenance framework for industrial software; no abstract
+W12763	ex	EC2	FAIR assessment of static models
+W12767	unsure		provenance-based GDPR compliance verification over data flows; unclear whether system runs
+W12771	ex	EC1	transparency measure for educational AI
+W12772	ex	EC3	execution evidence used as evaluation metric of LM outputs
+W12780	ex	EC1	biohydrogen review
+W12781	in		data lineage verification with graph anomaly detection in data pipelines
+W12782	ex	EC1	software supply chain security
+W12783	ex	EC1	hardware/software supply chain provenance
+W12784	ex	EC5	systematic synthesis hospitals
+W12787	ex	EC4	OS provenance APT
+W12789	ex	EC4	OS audit-log provenance threat detection
+W12795	in		evidence and provenance protocol for CI pipeline runs
+W12796	ex	EC1	historical persona framework
+W12798	ex	EC1	supply chain risk prediction
+W12799	ex	EC1	flood IoT blockchain framework
+W12800	ex	EC1	wargaming game design
+W12802	ex	EC1	image model attribution
+W12803	ex	EC1	image model attribution
+W12804	in		federated learning benchmark with recorded execution provenance and logs per run
+W12806	ex	EC1	image provenance detection
+W12808	ex	EC4	archaeometry
+W12810	ex	EC1	semiconductor packaging AI perspective
+W12811	ex	EC1	aircraft fault detection
+W12817	ex	EC1	crop disease detection
+W12818	in		attestation of training and release steps of LLM pipelines with lineage claims
+W12819	in		data-provenance based auditing of clinical ML models
+W12820	ex	EC1	survey scoring audit
+W12824	ex	EC1	police vehicle governance architecture
+W12825	ex	EC1	simulation architecture, no run record contribution
+W12828	ex	EC1	TSDB benchmark
+W12832	ex	EC1	language model architecture
+W12833	ex	EC1	secure MPC kernel
+W12834	ex	EC4	supply chain goods traceability
+W12835	ex	EC1	IoT collusion detection
+W12836	ex	EC5	scoping review blockchain health
+W12837	ex	EC4	supply chain data traceability
+W12838	ex	EC1	IoT energy data blockchain
+W12839	ex	EC4	palm oil traceability
+W12840	ex	EC5	SLR blockchain fund management
+W12841	ex	EC4	supply chain transparency
+W12845	ex	EC1	public sector accounting
+W12848	ex	EC1	carbon price forecasting
+W12849	ex	EC1	LLM serving infrastructure
+W12851	ex	EC4	host-log intrusion detection
+W12852	ex	EC4	cell lineage tracking
+W12855	ex	EC4	OS log provenance for APT detection
+W12856	ex	EC1	3D dataset
+W12857	ex	EC1	synthetic code data
+W12860	unsure		PROV-O provenance and decision traceability across manufacturing knowledge graph systems; unclear whether runs are recorded
+W12861	ex	EC1	why-provenance for graph queries
+W12864	ex	EC1	nursing qualitative study
+W12867	ex	EC3	test prioritization using CI build provenance as input
+W12869	ex	EC1	cloud trust assurance
+W12870	ex	EC1	container image supply chain provenance
+W12871	ex	EC1	procurement planning
+W12872	ex	EC3	robot memory of failures; evidence traces used as input to decision gating
+W12875	ex	EC1	archival GNN
+W12878	ex	EC1	quantum compiler
+W12882	ex	EC1	database query provenance
+W12883	ex	EC1	edge security
+W12884	ex	EC2	robotics dataset standards
+W12887	ex	EC1	drone detection
+W12888	ex	EC4	OS file I/O ransomware detection
+W12892	ex	EC1	geometry reasoning
+W12894	ex	EC1	federated learning attacks
+W12898	ex	EC1	carbon intensity monitoring simulation
+W12901	ex	EC4	manuscript writer identification
+W12902	ex	EC4	paleoclimate
+W12903	ex	EC1	text stance analysis
+W12905	ex	EC1	blockchain federated anomaly detection
+W12911	ex	EC1	audit of coding assistants vs trust signals, no run record
+W12914	ex	EC1	graph watermarking
+W12915	ex	EC1	3D driving world model
+W12916	ex	EC1	drone threat detection
+W12917	ex	EC3	data lineage graphs used as input for asset discovery
+W12918	ex	EC4	archaeometry
+W12920	ex	EC1	plugin benchmark
+W12921	ex	EC1	EEG benchmark
+W12924	ex	EC1	RAG embedding attack defense
+W12927	ex	EC1	abstract theory of provenance-decorated generation
+W12928	ex	EC1	microgrid blockchain
+W12929	ex	EC1	supply-chain risk engine
+W12930	ex	EC1	file storage security
+W12931	ex	EC4	loess geology
+W12932	ex	EC4	fruit traceability
+W12933	ex	EC1	ETL tool strategies
+W12934	unsure		metadata framework with automated lineage harvesting for bank data governance
+W12936	unsure		request-level provenance of serverless application runs for attack investigation
+W12937	ex	EC1	data provenance audit of port statistics
+W12939	ex	EC1	assurance cases graphs
+W12940	ex	EC1	decompilation evaluation
+W12944	ex	EC3	provenance-carrying claims for question discovery, not run record
+W12945	in		provenance of gateway decisions for third-party LLM inference calls
+W12947	ex	EC1	reproducibility audit of archived study documents
+W12948	ex	EC1	multimodal knowledge graph construction
+W12950	ex	EC4	paleoclimate
+W12951	ex	EC1	ACO benchmark
+W12952	ex	EC1	IoT blockchain trust
+W12953	ex	EC4	SOC system provenance threat attribution
+W12956	ex	EC4	zircon geology
+W12958	ex	EC6	expression of concern
+W12959	ex	EC6	expression of concern
+W12960	ex	EC6	expression of concern
+W12961	ex	EC6	expression of concern
+W12965	ex	EC3	failure recovery protocol for LLM translation, no record contribution
+W12966	ex	EC1	hardware KG construction
+W12968	in		federated lineage capture over heterogeneous execution engines
+W12969	ex	EC1	SQL optimization
+W12970	ex	EC4	plant provenance test
+W12976	unsure		persistent feedback artefact model in data preparation systems; unclear record link
+W12977	ex	EC5	systematic literature review
+W12979	ex	EC4	museum amphora
+W12980	unsure		lakehouse with lineage tracking and reproducibility for GenAI tax models; unclear record contribution
+W12983	ex	EC5	systematic evidence map
+W12984	ex	EC1	spectrum governance architecture
+W12985	ex	EC1	architecture design study
+W12986	unsure		generation provenance and review lineage for synthetic speech data pipeline
+W12987	ex	EC1	synthetic media detection
+W12988	ex	EC4	geochemistry
+W12989	ex	EC1	geospatial benchmark
+W12992	ex	EC1	simulation software tool
+W12995	ex	EC1	model generator package
+W12997	ex	EC4	EDR host APT detection
+W12998	ex	EC1	enterprise AI architecture trust survey
+W13001	ex	EC1	supply-chain risk engine
+W13003	ex	EC1	robot coordination
+W13004	ex	EC1	guideline parsing
+W13009	unsure		zero-trust swarm architecture with tamper-evident accountability; unclear record model
+W13013	ex	EC4	Windows EDR OS provenance
+W13017	ex	EC1	robot demonstrations
+W13019	unsure		hydrological data model with provenance for analysis pipelines; process-centric record unclear
+W13021	ex	EC4	OS provenance APT
+W13023	ex	EC1	compiler I/O optimisation
+W13024	ex	EC1	image authentication
+W13025	ex	EC4	container escape detection, OS level
+W13027	ex	EC1	flood prediction
+W13030	unsure		dataset of execution data of all jobs at a computing centre
+W13032	ex	EC1	sentiment analysis
+W13033	unsure		agent framework recording evidence provenance and dependencies for infographic generation
+W13034	ex	EC1	injury classification
+W13037	ex	EC4	dairy traceability
+W13038	ex	EC1	decision model
+W13039	ex	EC1	vehicular security provenance, not workflow or AI run record
+W13042	ex	EC1	governance essay
+W13046	unsure		evidence-driven QA with runtime evidence across domains; unclear
+W13050	unsure		attested build provenance records of a build run; supply-chain borderline
+W13051	ex	EC4	OS provenance APT
+W13052	ex	EC1	speech pipeline error benchmark
+W13055	ex	EC3	auditable RAG retrieval architecture, provenance of evidence not run
+W13056	in		reproducibility layers with traceable executable simulations and checksum-verified results in HPC
+W13057	ex	EC4	painting isotopes
+W13058	ex	EC1	benchmark contamination
+W13060	ex	EC4	conservation genetics
+W13062	ex	EC4	host and network provenance attack staging
+W13065	ex	EC1	firmware update governance ledger
+W13066	ex	EC5	survey
+W13067	ex	EC1	IoT authentication

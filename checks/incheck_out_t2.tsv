@@ -1,0 +1,2 @@
+id	decision	criterion	reason	quote	where
+S0365	ex	EC3	The training-run telemetry (reward, KL, entropy) of RFT runs is only the input to anomaly detectors, classifiers and an LLM remediation step, with no contribution about a record model, capture, integration, storage, query or audit of the run record.	unifies RFT-specific anomaly detection, failure diagnosis, and automatic remediation within a closed-loop pipeline	I. Introduction / III. Dataset Construction

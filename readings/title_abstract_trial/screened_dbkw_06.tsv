@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C02344	ex	EC4	robot planning with human soft data
+C02345	ex	EC4	hierarchical MARL value decomposition
+C02347	ex	EC4	stochastic games solver, no run record
+C02349	ex	EC4	gas sensor nanomaterial
+C02350	ex	EC4	colorimetric biosensor
+C02351	ex	EC4	high frequency trading market study
+C02352	ex	EC4	skill transfer deep networks
+C02354	ex	EC4	shrimp pathogen biology
+C02355	ex	EC4	ceramics from slag
+C02356	ex	EC4	electrochemical drug sensor
+C02357	ex	EC4	miRNA biosensor
+C02360	ex	EC4	hospital effluent review
+C02361	ex	EC4	plasmonic photocatalysis physics
+C02362	ex	EC4	cell fate single-cell biology
+C02363	ex	EC4	COVID travel ban simulation
+C02364	ex	EC4	licorice toxicity case
+C02365	ex	EC4	tropical disease review
+C02366	ex	EC4	media disinformation essay
+C02367	ex	EC4	hematology treatment
+C02368	ex	EC4	mouse COVID plasma model
+C02369	ex	EC4	islet microtissue model
+C02370	ex	EC1	spacecraft static ontology standard
+C02371	ex	EC4	IoT blockchain energy
+C02372	ex	EC1	medical learning multi-agent framework, no run record
+C02373	ex	EC4	nanoparticle imaging
+C02374	ex	EC4	multi-agent pathfinding learning
+C02375	ex	EC4	chemical degradation process
+C02376	ex	EC4	blood brain barrier mice
+C02377	ex	EC4	theory of semantic competence
+C02378	ex	EC4	Pseudomonas amplicon sequencing
+C02379	ex	EC4	nerve agent biomarkers
+C02380	ex	EC4	hospital pathogen spread inference
+C02381	ex	EC4	present bias economics
+C02382	ex	EC4	imaging in pregnancy cancer
+C02383	ex	EC4	feminist ageing workshops
+C02384	ex	EC4	ethical AI rule breaking concept
+C02385	ex	EC4	proteoform electrophoresis
+C02386	ex	EC4	antimicrobial stewardship hospital
+C02387	ex	EC4	protein surface chemistry
+C02388	ex	EC4	multi-agent task allocation
+C02389	ex	EC4	vaccine agent-based simulation
+C02390	ex	EC1	status-function ontology for agents
+C02391	ex	EC4	heme oxygenase cancer biology
+C02393	ex	EC4	cocaine adulterants GC-MS
+C02394	ex	EC4	skin scarring models
+C02395	ex	EC4	SERS substrate pesticide
+C02396	ex	EC4	antiplasmodial mice
+C02397	ex	EC4	social MDP robots
+C02399	ex	EC4	traffic signal MARL
+C02400	ex	EC4	pointing POMDP model
+C02401	ex	EC4	infant social hierarchy
+C02402	ex	EC4	epidemic ABM data assimilation
+C02403	ex	EC4	multi-agent communication learning
+C02404	ex	EC4	social learning cognition
+C02406	ex	EC4	inflation expectations fuzzy
+C02407	ex	EC4	curcumin microspheres
+C02409	ex	EC4	CyberKnife contrast CT
+C02410	ex	EC4	MARL intrinsic motivation
+C02411	ex	EC4	affiliate marketing design
+C02412	ex	EC4	port delays information sharing
+C02413	ex	EC4	contrast agent hydrogel
+C02414	ex	EC4	insecticidal nanoparticles
+C02415	ex	EC4	antimicrobial resistance reservoirs
+C02416	ex	EC4	E. coli resistance
+C02417	ex	EC4	institutional opacity philosophy
+C02419	ex	EC4	MARL pathfinding knowledge compilation
+C02421	ex	EC1	energy domain ontology for MAS vocabulary
+C02422	ex	EC4	IoT gateway agents
+C02423	ex	EC1	software quality multi-agent system
+C02424	ex	EC4	e-health agents review
+C02425	ex	EC4	cancer mitochondria nanotubes
+C02426	ex	EC4	corpus callosum neuroscience
+C02427	ex	EC4	human-machine collective intelligence
+C02428	ex	EC4	emergent communication embodied agents
+C02429	ex	EC4	photodynamic therapy glioblastoma
+C02430	ex	EC4	chloramphenicol sensor
+C02431	ex	EC4	nosocomial transmission model
+C02432	ex	EC1	neural network runtime monitoring, no run record
+C02433	ex	EC4	polyprodrug drug release
+C02434	ex	EC4	labor induction clinical
+C02438	ex	EC1	inventory flow operations
+C02439	ex	EC4	inverse optimal control human motor
+C02440	ex	EC4	Q fever ecology
+C02441	ex	EC4	independent RL comparison
+C02442	ex	EC4	phosphorus chemistry NMR tracing
+C02443	ex	EC4	microextraction cobalt
+C02444	ex	EC4	carbon dots gene delivery
+C02445	ex	EC1	RL variance study
+C02446	ex	EC4	goose astrovirus
+C02436	unsure		pipeline for reproducible simulation, record unclear
+C02447	ex	EC4	vesicle isolation biology
+C02449	ex	EC4	elm disease in Estonia
+C02451	ex	EC4	MOMDP conservation planning
+C02452	ex	EC4	phosphorene gas sensing
+C02453	ex	EC4	virus transmission review
+C02455	ex	EC4	fish disease herbal
+C02457	ex	EC4	SERS mutation detection
+C02458	ex	EC4	COVID antibody review
+C02460	ex	EC1	DL cluster scheduling via MARL
+C02462	ex	EC4	MRSA lateral flow
+C02463	ex	EC4	belief search games
+C02464	ex	EC1	causal models of agent behavior, no execution record
+C02465	ex	EC4	RL policies for autonomous systems
+C02466	ex	EC4	SDE learning from simulations
+C02467	ex	EC4	cobweb market model
+C02468	ex	EC4	reward machine learning
+C02469	ex	EC4	conversational recommender questions
+C02471	ex	EC4	semantic navigation mapping
+C02472	ex	EC4	RL memory intrinsic motivation
+C02473	ex	EC4	market simulator calibration
+C02474	ex	EC4	cognitive radio POMDP
+C02475	ex	EC4	UAV trajectory optimization
+C02476	ex	EC4	LVAD flow analysis
+C02477	ex	EC4	navigation instruction generation
+C02478	ex	EC4	blockchain healthcare assessment
+C02479	ex	EC4	MARL teammate awareness
+C02480	ex	EC4	lipoprotein aortic stenosis
+C02481	ex	EC4	medulloblastoma mouse drug
+C02482	ex	EC4	bluetooth contact tracing
+C02483	ex	EC4	liver disease COVID
+C02484	ex	EC4	multi-agent actor-critic RL
+C02485	ex	EC4	nitrite test paper detection
+C02486	ex	EC4	positivity discourse sociology
+C02487	ex	EC4	safe RL Lyapunov
+C02488	ex	EC4	antifungal bacterial isolate
+C02489	ex	EC4	IoT device detection survey
+C02491	ex	EC1	ML workflow types overview, no record focus
+C02492	ex	EC4	ML statistics textbook chapter
+C02495	ex	EC4	magmatism geology
+C02496	ex	EC4	mercury extraction method
+C02497	ex	EC4	Whittle index maintenance
+C02498	ex	EC4	malaria history
+C02499	ex	EC4	venous pain review
+C02500	ex	EC4	COVID lymphoma management
+C02501	ex	EC4	MRI contrast nanoparticles
+C02502	ex	EC4	many-agent RL
+C02503	ex	EC1	interactive ML workflow toolkit, no record
+C02505	ex	EC4	incarceration mortality
+C02506	ex	EC4	COVID math modeling
+C02507	ex	EC4	KG recommendation multi-agent learning
+C02508	ex	EC1	metadata file rule agents, no run record
+C02509	ex	EC4	meloxicam emulgel
+C02510	ex	EC4	membrane distillation
+C02511	ex	EC4	mercury Alzheimer
+C02512	ex	EC4	dopamine learning mice
+C02513	ex	EC4	traffic signal RL
+C02514	ex	EC4	psychosis metacognition
+C02515	ex	EC4	ROS metal complexes
+C02517	ex	EC4	biosurfactant simulation
+C02450	unsure		RDF and PROV used for agent knowledge lines, run record unclear
+C02518	ex	EC4	vaccine microarray patches
+C02519	ex	EC4	eye microbiome
+C02520	ex	EC4	nanoparticle microfluidics
+C02521	ex	EC4	liposome microfluidics
+C02522	ex	EC4	epidemic dynamics model
+C02523	ex	EC4	waterlogged wood NMR
+C02524	ex	EC4	antibiofilm assays
+C02525	ex	EC4	mmWave robot localization
+C02526	ex	EC4	atherosclerosis micelles
+C02527	ex	EC4	imitation learning offline
+C02528	ex	EC4	MARL communication
+C02529	ex	EC4	perovskite films
+C02531	ex	EC4	game theory ambiguity
+C02532	ex	EC4	immunization estimation model
+C02533	ex	EC4	predictive control learning
+C02534	ex	EC4	quantum control RL
+C02535	ex	EC4	epidemic agent-based model
+C02537	ex	EC4	visual dialogue RL
+C02538	ex	EC4	vaccination contact tracing model
+C02539	ex	EC4	contact tracing app simulation
+C02540	ex	EC4	RL dynamics uncertainty
+C02541	ex	EC4	text-game world model dataset
+C02542	ex	EC4	GNSS distancing contact tracing
+C02543	ex	EC1	MAS formal verification formalism
+C02544	ex	EC4	organizational audit trail sociology
+C02545	ex	EC4	thyroid mice behavior
+C02546	ex	EC4	colitis hyaluronic acid
+C02547	ex	EC4	capillary electrochromatography MOF
+C02548	ex	EC4	aluminum neurotoxicity
+C02549	ex	EC4	PET ACE2 imaging
+C02550	ex	EC4	pesticides in air monitoring
+C02551	ex	EC4	vascular normalization cancer
+C02552	ex	EC1	runtime monitoring theory, no run record
+C02553	ex	EC4	soft robot hydrogels
+C02554	ex	EC4	photovoltaic window optics
+C02555	ex	EC1	moral decision human-agent teams
+C02556	ex	EC4	moral agents philosophy
+C02557	ex	EC4	peritoneal mouse models
+C02558	ex	EC4	self-driving map model
+C02559	ex	EC4	MRI pregnancy review
+C02560	ex	EC4	MADRL MIMO precoding
+C02561	ex	EC4	edge caching MADRL
+C02563	ex	EC4	MARL intention sharing
+C02564	ex	EC4	multi-agent path planning RL
+C02565	ex	EC4	MARL actor-critic attention
+C02567	ex	EC4	MARL review
+C02568	ex	EC1	multi-agent systems overview
+C02569	ex	EC4	EV charging simulation
+C02571	ex	EC4	federated RL incentive
+C02572	ex	EC4	emergent communication model
+C02573	ex	EC4	two-photon nanosystem
+C02574	ex	EC4	soil food webs
+C02575	ex	EC4	painting restoration diagnostics
+C02576	ex	EC4	MARL transfer privacy
+C02577	ex	EC4	stress detection multimodal
+C02578	ex	EC4	leprosy cell biology
+C02579	ex	EC4	nano governance policy
+C02580	ex	EC4	nanomaterials review
+C02581	ex	EC4	curcumin patients
+C02582	ex	EC4	hyperthermia nanoparticles
+C02583	ex	EC4	lead adsorption membrane
+C02584	ex	EC4	berberine antibacterial
+C02585	ex	EC4	bryophyte natural products
+C02586	ex	EC4	multi-agent path optimizer
+C02536	unsure		PROV-DM modeling of marketplace activities, no abstract
+C02587	ex	EC4	geology granitoids
+C02588	ex	EC4	campus epidemic network
+C02589	ex	EC4	commodity market networks
+C02590	ex	EC4	traffic signal MARL
+C02591	ex	EC1	neural predictive monitoring, no run record
+C02592	ex	EC4	probiotics review
+C02593	ex	EC4	niclosamide mice
+C02594	ex	EC4	noradrenaline sensor
+C02595	ex	EC4	nitrosamine contamination
+C02596	ex	EC4	antihistamine use survey
+C02597	ex	EC4	primate infection models
+C02598	ex	EC4	nanogels photodynamic
+C02599	ex	EC4	BBB permeability MRI
+C02600	ex	EC4	heritage hyperspectral imaging
+C02601	ex	EC1	norm negotiation for MAS
+C02602	ex	EC4	schizophrenia targets
+C02603	ex	EC4	silver nanoparticle probe
+C02604	ex	EC4	myelination in vitro
+C02605	ex	EC4	obesity treatment
+C02606	ex	EC4	nutrient immune review
+C02609	ex	EC4	testicular toxicity rats
+C02610	ex	EC4	fungicide residues wine
+C02612	ex	EC1	voting complexity
+C02613	ex	EC1	trust definitions philosophy
+C02615	ex	EC4	building control RL
+C02616	ex	EC4	fiat money economics
+C02618	ex	EC1	timed normative systems monitoring, no run record
+C02620	ex	EC4	iron oxide MRI
+C02621	ex	EC4	bead immunoassay
+C02623	ex	EC1	Markov games learning
+C02624	ex	EC1	fisheries ontology access control
+C02629	ex	EC4	opioid review
+C02630	ex	EC4	Pluto aerosol optics
+C02631	ex	EC4	optical sensing membrane
+C02634	ex	EC4	multi-target tracking control
+C02635	ex	EC4	nanoparticle design review
+C02636	ex	EC3	workflow task clustering by RL, no record contribution
+C02637	ex	EC4	Orca-T clinical trial
+C02638	ex	EC4	ownership essay
+C02639	ex	EC4	cavitation degradation
+C02640	ex	EC4	scabies review
+C02641	ex	EC4	canine pain model
+C02642	ex	EC4	palladium zeolite catalyst
+C02643	ex	EC1	POSG RL bounds
+C02644	ex	EC4	AMR pattern COVID
+C02647	ex	EC4	dialog recommendation RL
+C02648	ex	EC4	participatory budgeting
+C02649	ex	EC4	cooperative bandits
+C02656	ex	EC1	perception system monitoring, no run record
+C02657	ex	EC4	lamproite petrogenesis
+C02658	ex	EC4	volcanic lavas petrogenesis
+C02660	ex	EC1	RL personalization architecture e-health
+C02661	ex	EC4	Andrographis pharmacology
+C02662	ex	EC4	essential oils pharmacology
+C02663	ex	EC4	filtration membrane
+C02664	ex	EC4	fullerene DFT
+C02665	ex	EC4	photoacoustic obesity
+C02666	ex	EC4	liver hydrogels
+C02667	ex	EC4	phytoremediation copper
+C02668	ex	EC4	Anthropocene social thought
+C02670	ex	EC4	superabsorbent materials
+C02671	ex	EC4	SERS warfare agent detection
+C02672	ex	EC1	scalable RL architectures
+C02673	ex	EC4	Poisson ratio laser
+C02628	unsure		operational data feedback for CPS safety, record unclear
+C02674	ex	EC4	RL policy gradients
+C02675	ex	EC4	central bank hearings politics
+C02677	ex	EC4	nanoparticle voltammetry
+C02678	ex	EC4	nanozyme sensing
+C02679	ex	EC4	microscopy aberration correction
+C02681	ex	EC4	herbal T cell COVID
+C02682	ex	EC4	antifungal nanocarriers review
+C02683	ex	EC4	saponin antibiofilm
+C02684	ex	EC4	power political theory
+C02685	ex	EC4	perceptual question answering
+C02687	ex	EC4	halloysite nanotubes
+C02688	ex	EC1	predicate monitoring CPS, no run record
+C02689	ex	EC4	AI playtesting
+C02690	ex	EC4	COVID mobility simulation
+C02691	ex	EC4	trustworthiness experiment
+C02693	ex	EC4	temporal difference learning
+C02694	ex	EC4	embolization surgery
+C02695	ex	EC4	peptide powder processing
+C02696	ex	EC4	hydroxyapatite synthesis
+C02697	ex	EC4	epoxy emulsion
+C02698	ex	EC4	diabetes COVID cohort
+C02699	ex	EC4	pharmaceutical contaminants review
+C02701	ex	EC4	plant metal stress
+C02702	ex	EC4	private distributed optimization
+C02704	ex	EC4	resource allocation mechanism
+C02706	ex	EC4	tablet process simulation
+C02708	ex	EC4	bacterial infections COVID
+C02709	ex	EC4	salmon gill bacteria
+C02710	ex	EC1	CPU profiling tool, not provenance
+C02711	ex	EC4	polysaccharide colon cancer
+C02712	ex	EC4	selenium probiotic mice
+C02713	ex	EC4	nucleic acid endocytosis
+C02714	ex	EC4	OS provenance graph APT detection
+C02716	ex	EC4	RL latent states theory
+C02718	ex	EC4	tree seed provenance forestry
+C02723	ex	EC4	corruption reform review
+C02724	ex	EC4	pyrolysis waste
+C02727	ex	EC4	protein gels
+C02728	ex	EC4	chromosomal instability modeling
+C02729	ex	EC4	SPECT image analysis
+C02730	ex	EC4	mass spectrometry imaging
+C02731	ex	EC4	osteoarthritis rat model
+C02732	ex	EC4	quantum Q-learning
+C02733	ex	EC4	contact tracing model
+C02734	ex	EC4	tree-ring radiocarbon
+C02735	ex	EC4	RL exploration
+C02736	ex	EC4	paper troponin device
+C02737	ex	EC4	mass spectrometry warfare agents
+C02739	ex	EC1	real-time MAS formal model
+C02740	ex	EC4	CAR-T clinical experience
+C02741	ex	EC4	phosphor nanocrystals
+C02742	ex	EC1	KG reasoning agent
+C02743	ex	EC5	POMDP DRL survey
+C02744	ex	EC4	iron gold nanoparticles
+C02745	ex	EC4	gas preconcentrators review
+C02746	ex	EC4	chemical attribution forensics
+C02747	ex	EC4	goal recognition planning
+C02748	ex	EC4	spent pot lining recycling
+C02749	ex	EC1	recommender simulation RL
+C02750	ex	EC4	recurrent RL baselines
+C02692	ex	EC6	special issue preface
+C02705	ex	EC6	workshop proceedings
+C02738	ex	EC3	attack on log anomaly detector, logs only input
+C02721	unsure		PROV editor and visualiser tool, no abstract
+C02722	unsure		purchase-to-pay dataset generator for KG, no abstract
+C02751	ex	EC4	pitaya peel extraction
+C02752	ex	EC4	bee mite resistance
+C02753	ex	EC4	osmium spectroscopy
+C02754	ex	EC4	dialogue reference game
+C02756	ex	EC4	mobile user profiling
+C02757	ex	EC4	network robustness RL
+C02758	ex	EC4	RL puzzle games
+C02759	ex	EC4	RL particle tracing load balancing
+C02760	ex	EC4	microswimmer RL
+C02761	ex	EC4	space imaging RL
+C02763	ex	EC4	Hanabi AI agents
+C02764	ex	EC4	observation cost MDP
+C02765	ex	EC4	RL routing protocol
+C02766	ex	EC4	statin pharmacogenetics
+C02767	ex	EC4	relative position estimation
+C02768	ex	EC1	discrete-event predictability
+C02769	ex	EC4	complement renal disease
+C02770	ex	EC4	contract theory
+C02771	ex	EC4	gadolinium rats
+C02772	ex	EC4	UAV planning RL
+C02773	ex	EC1	epistemic uncertainty data strategies
+C02774	ex	EC1	epistemic planning logic
+C02775	ex	EC4	SERS nanotags
+C02776	ex	EC4	A549 cells
+C02778	ex	EC4	spectroscopy review
+C02779	ex	EC4	climate concept essay
+C02780	ex	EC1	ontology component retrieval
+C02783	ex	EC4	ivermectin review
+C02784	ex	EC4	nanocarriers review
+C02785	ex	EC4	dark web review
+C02786	ex	EC4	TiO2 nanoparticles review
+C02787	ex	EC4	sugarcane nanoparticles review
+C02788	ex	EC4	inorganic nanoparticles review
+C02789	ex	EC4	out-of-domain detection
+C02792	ex	EC4	robot moral responsibility philosophy
+C02793	ex	EC4	volt/var control MADRL
+C02795	ex	EC4	role discovery matrix factorization
+C02796	ex	EC4	STEC bacteria review
+C02797	ex	EC4	vitamin D COVID
+C02798	ex	EC4	construction safety interviews
+C02799	ex	EC4	lead ingot isotope provenance
+C02800	ex	EC4	solar convection
+C02801	ex	EC1	biomedical KG construction system, no run record
+C02802	ex	EC1	blockchain runtime monitoring, no abstract
+C02803	ex	EC1	runtime verification ssh, no run record
+C02804	ex	EC1	runtime verification self-adaptive MAS
+C02805	ex	EC1	replanning with runtime verification
+C02807	ex	EC4	SARS-CoV-2 screening
+C02808	ex	EC4	turbulence wall-model MARL
+C02810	ex	EC4	enzyme inhibitor screening
+C02811	ex	EC4	consensus link failure
+C02812	ex	EC4	odor trail tracking
+C02813	ex	EC4	episodic memory fMRI
+C02777	unsure		data provenance tracing on blockchain, run unclear
+C02791	unsure		RLOps lifecycle for RL in Open RAN, record unclear

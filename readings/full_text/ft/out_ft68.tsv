@@ -1,0 +1,34 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W08935	ex	EC6	no full text (IEEE paywalled, no open copy via Unpaywall or arXiv title search)																															
+W08959	ex	EC6	no full text (IEEE paywalled, no open copy via Unpaywall or arXiv title search)																															
+W08973	ex	EC6	no full text (open link host timed out; no other copy)																															
+W08976	ex	EC6	abstract-only poster record (F1000Research), no paper text																															
+W08977	ex	EC6	no full text (ACM bot check on the open link; not worked around)																															
+W09305	ex	EC6	software record, no paper (figshare supporting dataset)																															
+W09306	ex	EC6	software record, no paper (zenodo data package)																															
+W09310	ex	EC6	software record, no paper (DOE Code record)																															
+W09315	ex	EC6	no full text (IEEE paywalled, no open copy)																															
+W09320	ex	EC6	no full text (zenodo 403, retry later)																															
+W09321	ex	EC6	software record, no paper (zenodo software zip)																															
+W09335	ex	EC6	no full text (ETH thesis; repository file not retrievable without a browser)																															
+W09343	in		meets IC1-IC4 (borderline): reference architecture whose Orchestrated Provenance pattern defines a PROV-O, signed, append-only record of AI pipeline stages; design only, no run evaluated	2026	Global Prosperity	journal	other	solution	ml_pipeline|workflow	model|guideline	calls|check_approval|lineage|accountability	versions	native_events	prov_o	Apache Kafka|AWS Kinesis|CIDOC-CRM|PROV-O	single	stream|triple_store	recursive_query	signature|content_addressing	record	audit|accountability|compliance|reproducibility	post_hoc	none	no	none	none; evaluation protocol with indicative targets (provenance completeness above 99%) proposed for future validation	no	1	0.5	0	1	0	Pattern 5 Orchestrated Provenance (stage name, component version, input and output checksums, reviewer; PROV-O derivation chain; append-only Kafka or Kinesis log; HMAC-signed with HSM key; SPARQL audit queries, multi-hop traversal); Methodology (conceptual, no deployed results); Limitations and Future work	authors: Maksym Diachuk; venue: Global Prosperity 6(2), 2026 (zenodo 10.5281/zenodo.21589261); provenance is one of five patterns; no implementation or evaluation, indicative targets only
+W09344	ex	EC6	software record, no paper (zenodo software zip)																															
+W09348	ex	EC6	no full text (zenodo record deleted, 410); diagrams only																															
+W09349	ex	EC6	no full text (zenodo record deleted, 410)																															
+W09362	ex	EC6	no full text (Wiley bot check; not worked around)																															
+W09378	ex	EC6	no full text (zenodo 403, retry later)																															
+W09379	ex	EC3	software toolbox for groundwater models; metadata file with run settings mentioned in passing, no record model, capture, or use of records contributed																															
+W09381	ex	EC6	no full text (ACM bot check on the open link; not worked around)																															
+W09389	ex	EC6	no full text (IEEE paywalled, no open copy)																															
+W09396	ex	EC6	software record, no paper (zenodo software zip)																															
+W09429	ex	EC6	no full text (zenodo 403, retry later)																															
+W09440	in		meets IC1-IC4 (borderline): Patient File, Audit Log and replay of a human-in-the-loop data-quality workflow; concept paper with prototype demonstration	2026	arXiv	preprint	HCI	solution	workflow	model|tool	calls|check_approval|effect|lineage|accountability	none	native_events	own_schema	none	single	files	none	none	none	audit|reproducibility|accountability	post_hoc	none	no	example	1 demonstration run of a non-public prototype on tabular data; 19 documented steps replayed with no cell, row or column difference	no	1	0.5	0.5	1	0	behaviors, capture, model: Sec IV-A/B (stations, Patient File, Audit Log), IV-K (Documentation, Replay, Final Report, Export); evaluation: Sec IV-K and Fig 10 (replay of 19 steps), Sec V evaluation agenda is future work; limitations: Sec VI-B; storage = export package files (Sec IV-K); no hash or signature described	authors: Lennard Scheurer, Robert Porzel, Vinicius Carrillo Beber, Rainer Malaka; venue: arXiv 2609.20782 (cs.HC), Sep 2026; prototype not public; empirical evaluation deferred; replay only for sufficiently specified interventions
+W09462	ex	EC6	software record, no paper (zenodo video and image only)																															
+W09464	ex	EC6	conference abstract page only (EPSC 2026 abstract, under 2 pages)																															
+W09471	ex	EC6	no full text (zenodo 403, retry later)																															
+W09487	ex	EC6	no full text (university repository bitstream requires login; conference copy 403)																															
+W09514	ex	EC3	read in full: acceptance-decision contract (claims, evidence sufficiency, verdicts, closure) over a given provenance graph; provenance is an input to the verdict logic and the run itself is not captured or modeled; evaluation is conformance vectors and a project-authored challenge set. Borderline																															
+W09521	ex	EC6	no full text (Wiley bot check; not worked around)																															
+W09531	ex	EC6	no full text (paywalled book chapter)																															
+W09538	ex	EC3	read in full: 5-page data-governance framework for finance; lineage as runtime evidence stated in one sentence, no record model, capture, storage or measured evaluation																															
+W09547	ex	EC6	no full text (zenodo 403, retry later)																															

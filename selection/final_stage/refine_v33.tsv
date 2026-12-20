@@ -1,0 +1,37 @@
+id	decision	criterion	reason
+W03800	ex	EC12	catalysis case study that relies on Galaxy's built-in RO-Crate export; tied to one domain and one tool
+W05252	ex	EC12	astronomy workflow system where provenance is one of four design goals; tied to one domain
+W03935	ex	EC12	notebook re-execution through application virtualization; notebook use
+W05277	ex	EC12	bibliometric analysis pipeline; tied to one domain, prescriptive
+S0762	ex	EC12	compression of cell execution logs for one notebook extension; notebook use
+W01558	ex	EC12	reproducible notebook containers; notebook use
+C03291	ex	EC12	record trails for one container tool (Singularity); tied to one tool
+W03010	ex	EC12	persistent user interactions in notebook visualizations; notebook usability
+W01570	ex	EC12	notebook runtime provenance used for cell scheduling; notebook use
+W01240	ex	EC12	data-cleaning provenance tied to OpenRefine; tied to one tool
+W02885	ex	EC12	fairness notifications in JupyterLab; notebook usability, the provenance backend is an enabler
+W14114	ex	EC9	irrigation decision agent; provenance logging is one component of a domain application
+W04625	ex	EC9	agentic architecture for engineering data extraction; the record is one component
+C08086	ex	EC9	biomarker discovery agent; the log is one feature of a domain system
+W03848	ex	EC9	governance framework for AI pipelines; the record is one component
+C13827	ex	EC9	database as reasoning substrate; the trace table is one component of the reasoning system
+C07541	ex	EC9	neurosymbolic HR decision system; provenance of facts is one component
+C07530	ex	EC9	governance and security architecture for LLM knowledge access; the audit log is one component
+C09686	ex	EC9	code-generation agents optimized for cost; observability wrappers are one component
+C19281	ex	EC9	broad governance and predictive platform; the lineage agent is one part
+C17024	ex	EC9	policy reasoning multi-agent framework; the audit-trail agent is one of five
+C08703	ex	EC9	enterprise memory architecture; provenance of memory events is one component
+C13007	ex	EC9	HPC genomics agent workflows; the hash-verified run record is a minor component
+C11243	ex	EC9	clinical agent architecture; the audit trail is one of three mechanisms
+N0686	ex	EC9	exam-grading agent framework; provenance logging is a minor component
+W05022	ex	EC9	MLOps framework for cybersecurity models; provenance is a by-product of MLflow tracking
+N0672	ex	EC9	urban indicator multi-agent system; the governance record is one component of the application
+C13952	ex	EC8	recorded ancestry used as input to pre-execution control (security); the record itself is not the contribution
+C04330	ex	EC8	forensic analysis of prompt-injection attacks; records used for security detection
+W26096	ex	EC8	telemetry contracts used for behavioural anomaly detection; security detection
+W10571	ex	EC8	performance tracing of notebooks; performance profiling
+C13967	ex	EC8	security framework for MCP multi-agent systems; the audit log serves security defence
+C18190	ex	EC8	provenance of data used to detect privilege escalation; security detection
+C17698	ex	EC8	runtime policy enforcement for MCP agents; security defence
+C12482	ex	EC8	endpoint resource mediation for computer-use agents; security defence
+S0484	ex	EC8	benchmarking and bottleneck diagnosis of Kubeflow pipelines; performance profiling

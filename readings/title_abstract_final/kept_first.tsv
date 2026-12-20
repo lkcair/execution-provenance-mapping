@@ -1,0 +1,260 @@
+key	arxiv	doi	year	venue	title
+G4717	2609.37457		2026	arXiv	VeriWeave Govern: Evidence-Gated Deterministic Runtime Governance for Enterprise AI Agents
+G1228		10.1109/icmi68585.2026.11539780	2026	2026 IEEE 5th International Conference on Computing and Machine Intelligence, ICMI 2026	Guardrail-First Architecture for Multi-Agent Systems: Typed Rails as First-Class Connectors
+G5337	2612.05953		2026	arXiv	TraceMetis: Towards Agent Comprehensibility
+G0480		10.3390/computers15100662	2026	Computers	SwarmGov-ZT: Zero-Trust Runtime Governance for Trust-Aware Multi-Agent Cybersecurity Response †
+G2425		10.1016/j.future.2024.107608	2025	Future Generation Computer Systems	Advancing anomaly detection in computational workflows with active learning
+G5424	2612.22175		2026	arXiv	Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls
+G1362		10.1007/978-3-032-08887-1_14	2026	Lecture Notes in Computer Science	Positioning LLM-Enabled Agents as Legal Compliance Aides for Data Pipelines
+G1955		10.1002/btpr.88556	2026	Biotechnology Progress	BioOps: Enabling MLOps for scalable and flexible model-centric process control in biopharmaceutical development
+G6082	2611.29004		2026	arXiv	Consumer-Time Validity in Stateful AI Runtimes: Verifying Recovered State and Deferred Authority
+G0692		10.1117/12.3111869	2026	Proceedings of SPIE - The International Society for Optical Engineering	Multirelationship spatiotemporal modeling for digital ESG governance using smart city data
+G5324	2612.03862		2026	arXiv	Evidence and Trends in AI Monitorability
+G1065		10.1109/cscwd68734.2026.11582797	2026	Proceedings of the International Conference on Computer Supported Cooperative Work in Design, CSCWD	TaxAgent-MA: A Multi-Agent framework for Auditable and Explainable Tax Recommendation Generation
+G2484		10.1016/j.patter.2024.101003	2024	Patterns	psHarmonize: Facilitating reproducible large-scale pre-statistical data harmonization and documentation in R
+G1193		10.1109/ijcnn69854.2026.11729419	2026	Proceedings of the International Joint Conference on Neural Networks	CaseSentinel: Retrieval-Augmented Multi-Agent Reasoning for Responsible Criminal Investigation
+G5725	2606.05567		2026	arXiv	ZERO-APT: A Closed-Loop Adversarial Framework for LLM-Driven Automated Penetration Testing under Intelligent Defense
+G2465		10.1007/978-3-031-78666-2_7	2025	Lecture Notes in Business Information Processing	Applying Process Mining on Scientific Workflows: A Case Study on High Performance Computing Data
+G1575		10.1109/syscon66367.2026.11503513	2026	SysCon 2026 - The 20th Annual IEEE International Systems Conference, Conference Proceedings	Model-Based Systems Engineering Framework for Trustworthy Agent-Native Financial Gateways
+G2009		10.1007/978-3-032-08093-6_3	2025	Lecture Notes in Networks and Systems	Blockchain-Based AI Model Integrity and Verification Framework
+G4306	2611.18571		2026	arXiv	Loop Engineering: Version-Bound, Evidence-Gated Coordination for Production Coding Agents
+G2382			2025	CEUR Workshop Proceedings	COMPASS: A Process Mining-based Methodology for Prompt Optimization of Large Language Model Agents
+G1632		10.1109/icasst68917.2026.11484351	2026	Conference Proceedings - 1st International Conference on Advancing Sustainable Solutions through Technologies, ICASST 2026	Software Automated Model Lifecycle Management
+G1274		10.1109/ichi69079.2026.00234	2026	Proceedings - 2026 IEEE 14th International Conference on Healthcare Informatics, ICHI 2026	Compliance-Aware Discharge Agent for Auditable ICU Discharge Planning: A Pilot Feasibility Study Using Structured eICU Records
+G0807		10.1007/978-3-032-15632-7_16	2026	Communications in Computer and Information Science	Trustworthy AI in Design: Introducing Explainable Agent Systems
+G2152			2025	CIDR 2025 - Proceedings of Conference on Innovative Data Systems Research	Flow with FlorDB: Incremental Context Maintenance for the Machine Learning Lifecycle
+G3795	2605.05739		2026	arXiv	Multi-Dimensional Behavioral Evaluation of Agentic Stock Prediction Systems Using Large Language Model Judges with Closed-Loop Reinforcement Learning Feedback
+G0522		10.1109/mitp.2026.3710900	2026	IT Professional	The Automation Mandate: Bridging the Governance Gap in Agentic Financial Systems
+G1614			2026	CEUR Workshop Proceedings	Natural language querying of RDF-based process models through an MCP interaction using Codex and GraphDB tools
+G1680		10.1109/is71416.2026.11727179	2026	International IEEE Conference proceedings, IS	Towards a Governed Agentic AI Approach for Assessing the Quality and Reuse Readiness of Tabular Health-Related Data
+G1432		10.1109/tai.2026.3731348	2026	IEEE Transactions on Artificial Intelligence	SAGE: A Stabilize-Assess-Govern-Enforce Framework for Deployment-Oriented Evaluation of LLM-Based Autonomous Agents
+G3791	2605.04922		2026	arXiv	Evolving Idea Graphs with Learnable Edits-and-Commits for Multi-Agent Scientific Ideation
+G1621		10.1109/isda70544.2026.11606029	2026	2026 International Conference on Intelligent Systems and Digital Applications, ISDA 2026 - Proceedings	Zero-Trust Autonomy Cryptographically Enforced Safety and Policy Compliance in Clinical AI Agents
+F0972		10.1016/j.knosys.2025.115189	2026	Knowledge-Based Systems	CART: A traceable zero-shot planning framework for large language models with adaptive replanning
+G1396		10.14569/ijacsa.2026.0171033	2026	International Journal of Advanced Computer Science and Applications	Agentic Multimodal Violence Detection and Human-Gated Emergency Dispatch
+G1662		10.1109/escience70237.2026.00134	2026	Proceedings - 2026 IEEE International Conference on eScience, eScience 2026	Portable By Design: Deploying Notebook-based Scientific Workflows across HPC Clusters
+G3188		10.1109/escience55777.2022.00090	2022	Proceedings - 2022 IEEE 18th International Conference on e-Science, eScience 2022	F∗∗∗workflows: when parts of FAIR are missing
+G6110	2612.00941		2026	arXiv	From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage
+G6153	2603.23769		2026	arXiv	Empirical Characterization of Logging Smells in Machine Learning Code
+G1572		10.1016/j.procs.2026.10.212	2026	Procedia Computer Science	AutoTestAI: An Agentic ECU Testing Framework with ISO/IEC 42001 Accountability and AUTOSAR-Integrated Governance
+G2923		10.1007/s10270-022-01008-x	2023	Software and Systems Modeling	Discovering architecture-aware and sound process models of multi-agent systems: a compositional approach
+G3359	2509.00085		2025	arXiv	Private, Verifiable, and Auditable AI Systems
+G1582		10.1016/j.procs.2026.02.052	2026	Procedia Computer Science	A conceptual framework for Zero-Error AI agents using Digital AI Passport approach
+G1668			2026	CEUR Workshop Proceedings	Interpretable Highlights for Experiment Tracking
+G2407		10.1007/978-3-031-80889-0_16	2025	Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)	Responsible MLOps Design Methodology for an Auditing System for AI-Based Clinical Decision Support Systems
+G0194		10.1016/j.fsidi.2026.302242	2026	Forensic Science International: Digital Investigation	AI traces and e-evidence in criminal investigations
+G1563		10.1109/icciaa68481.2026.11543973	2026	2026 2nd International Conference on Computational Intelligence Approaches and Applications, ICCIAA 2026 - Proceedings	AEGIS-Chain: Agentic AI for Auditable Human-in-the-Loop Supply Chain Decision Support
+G1882		10.1109/aic65131.2026.11633545	2026	Proceedings of 2026 1st International Conference on Artificial Intelligence and Computing, AIC 2026	TransparentCube: A Dynamic, Explainable, and Actionable Data Model for AI Governance
+G5955	2612.22966		2026	arXiv	An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification
+G5147	2611.13042		2026	arXiv	Trust, but verify, audit and attribute: a human-in-the-loop framework for checking AI-produced research results
+G5378	2612.14107		2026	arXiv	The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)
+G0027		10.3233/faia261094	2026	Frontiers in Artificial Intelligence and Applications	The smart school model: Integrating intelligent agents and iot for autonomous, ethical and reproducible educational management
+G1473		10.1109/access.2026.3700489	2026	IEEE Access	A Hybrid Reinforcement Learning–Blockchain Architecture for Sequential Decentralised Coordination of Heterogeneous Robots: Proof-of-Concept Validation and Latency Characterisation
+G0538		10.1007/978-3-032-02929-4_17	2026	Lecture Notes in Business Information Processing	Progression: A Lightweight BPMN Engine Simplifying the Execution and Monitoring of Process Models
+G1333		10.1109/icimia69818.2026.11744951	2026	5th International Conference on Innovative Mechanisms for Industry Applications, ICIMIA 2026	Designing Audit-Ready Agentic Underwriting Systems: A Human-in-the-Loop Control Framework for LLM-Orchestrated Decision Workflows in Life Insurance
+G2322		10.1093/bioadv/vbaf252	2025	Bioinformatics Advances	Nextpie: a web-based reporting tool and database for reproducible nextflow pipelines
+G0411		10.1002/aaai.70084	2026	AI Magazine	Enabling trustworthy agentic AI through blockchain technology
+G2012		10.1109/cascon66301.2025.00095	2025	Proceedings - 2025 IEEE International Conference on Collaborative Advances in Software and Computing, CASCON 2025	Deploying AI Models in Resource-Constrained Environments
+G1017		10.1109/vissoft71254.2026.00029	2026	Proceedings - 2026 IEEE Working Conference on Software Visualization, VISSOFT 2026	Toward Visual Exploration of Agent Trajectories
+G5803	2607.29069	10.1145/3828161.3857887	2026	arXiv	Rethinking AI Cloud Infrastructure for Agentic Serving Systems with the Aries Experimentation Framework
+G5059	2610.41401		2026	arXiv	When Safety Checks Become Privacy Risks: A Privacy-Preserving Paradigm for LLM Agent Safety Auditing
+G5014	2610.35992		2026	arXiv	Before the First Edit? Measuring When Coding-Agent Guidance Actually Arrives
+G0821		10.1109/svcc69905.2026.11642241	2026	2026 Silicon Valley Cybersecurity Conference, SVCC 2026	DAP-L: A Database-Agnostic, Identity-Preserving Streaming Protocol for LLM Agents
+G1836		10.1145/3750720.3757293	2025	54th International Conference on Parallel Processing, ICPP 2025 - Workshops Proceedings	An LLM-enabled Workflow for Understanding and Evolving HPC Scheduling Practices
+G1498			2026	CEUR Workshop Proceedings	From Enterprise Knowledge Graphs to Policy-Compliant Agents: Governing Data, Models, and Autonomous Curation
+G1212		10.1007/s10796-026-10815-2	2026	Information Systems Frontiers	From Explainability to Actionability: a Tiered Adaptable Multi-Agent Framework with Agent Reasoning Tools for Collaborative Failure Recovery
+G4902	2610.19864		2026	arXiv	Euler: Towards Human-Centered Multi-Agent Mathematical Discovery
+G5315	2612.01515		2026	arXiv	qibocal-mcp: connecting LLM agents to an open-source calibration framework for superconducting qubits
+G3155		10.1007/978-3-030-67670-4_39	2021	Lecture Notes in Computer Science	GAMA: A General Automated Machine Learning Assistant
+G5231	2611.28341		2026	arXiv	When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents
+G1710		10.1109/rev-ai70456.2026.11622243	2026	2026 International Conference on Revolutionary Artificial Intelligence and Future Applications, Rev-AI 2026	SHEM - An Agentic Smart Home Executive Manager
+G0181		10.3390/app16199699	2026	Applied Sciences (Switzerland)	A Hybrid BDI + RAG Multi-Agent Architecture: Plan-Based Reasoning over Multimodal Retrieval
+G3176		10.14529/js200106	2020	Supercomputing Frontiers and Innovations	Building a vision for reproducibility in the cyberinfrastructure ecosystem: Leveraging community efforts
+G1361		10.1007/978-981-95-7425-4_44	2026	Lecture Notes in Electrical Engineering	Cancer Diagnostics in the Age of Agentic AI: Diagnosing the Diagnosticians
+G0659		10.1117/12.3096507	2026	Proceedings of SPIE - The International Society for Optical Engineering	An LLM-driven agent prototype for automated urban expansion simulation
+G3064		10.2514/6.2021-4094	2021	Accelerating Space Commerce, Exploration, and New Discovery conference, ASCEND 2021	A visual analytical system for mission modeling and execution (Work in progress)
+G5182	2611.20873		2026	arXiv	Re-Reading Is Not Free: Token Traces and Cache-Aware Energy Estimation for LLM Agents in Software Engineering
+G2177		10.1016/j.procs.2025.09.468	2025	Procedia Computer Science	The Log Analysis Environment to Supoort Classroom Using CoursewareHub
+G5281	2611.38092		2026	arXiv	Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks
+G2241		10.1109/apcit65661.2025.11411661	2025	2025 2nd Asia Pacific Conference on Innovation in Technology, APCIT 2025	Explainability-as-a-Service: Modular XAI Layers for Regulated ML Pipelines
+G2272		10.1109/ised67359.2025.11405134	2025	ISED 2025 - 13th International Conference on Intelligent Systems and Embedded Design, Proceedings	Explainable, Verifiable Agentic AI with Provably Reduced Failure Modes Using Quantum Verification Subroutines
+G5102	2611.06563		2026	arXiv	EPISTEME: Trustworthy Coding Agents Through Tool Call Intent
+G0238		10.1145/3816046.3816293	2026	CUI 2026 - Proceedings of the 2026 Conference on Conversational User Interfaces	STELLA: An Open-Source Platform for Auditable Voice-First Conversational Health Coaching Agents
+G4311	2607.22448		2026	arXiv	Where Facts Go Missing: A Layerwise Taxonomy and Per-Layer Attribution of Information Omission in Air-Gapped LLMAgent Pipelines
+G6099	2611.36738		2026	arXiv	Reliable Agentic Data Systems: Challenges, Principles, and a Research Agenda
+G2038		10.1016/j.procs.2025.10.187	2025	Procedia Computer Science	Governance-as-Code: Managing Agentic AI with a Distributed Dual Proxy Gateway
+G5368	2612.12383		2026	arXiv	Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution
+G4034	2606.12385		2026	arXiv	Which Models Are Our Models Built On? Auditing Invisible Dependencies in Modern LLMs
+G5304	2611.40820		2026	arXiv	One Policy, Four Interception Points: Differential Testing of Agent Governance
+G6083	2611.29829		2026	arXiv	Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency Transaction Monitoring
+G1478		10.4018/979-8-3373-4202-3.ch010	2026	AI-Based Data Mobility and Intelligent Modeling for Smart Cities	Automated Machine Learning Model Management: Integrating Monitoring, ML Observability, and Continuous Feedback for Enhanced Performance
+G3092			2022	CEUR Workshop Proceedings	Exploiting Probabilistic Trace Expressions for Decentralized Runtime Verification with Gaps
+G6238	2607.10586		2026	arXiv	Ichnos+: Estimating the Carbon Footprint of Scientific Workflows Using Fitted Power Models
+G3187		10.1007/978-3-030-98581-3_1	2022	Lecture Notes in Business Information Processing	Rethinking the Input for Process Mining: Insights from the XES Survey and Workshop
+G0355		10.1038/s41598-026-61030-7	2026	Scientific Reports	Multi-camera vision-based structural health monitoring of historic masonry minarets with LLM/VLM-assisted damage interpretation
+G2562		10.1109/icaea60387.2023.10414445	2023	2023 7th Iranian Conference on Advances in Enterprise Architecture, ICAEA 2023	Unlocking the Power of Data in Telecom: Building an Effective MLOps Infrastructure for Model Deployment
+G1600		10.1109/cloudsummit68932.2026.00010	2026	Proceedings - 2026 IEEE Cloud Summit, Cloud-Summit 2026	Cloud-Native Reference Architecture for Agentic Commerce: AI Shopping Agents in Payment-Enabled Platforms
+G1468		10.1109/iccids69108.2026.11407682	2026	ICCIDS 2026 - 9th International Conference on Computational Intelligence in Data Science	MAC: A Multi-Agent Hybrid Architecture for Causally-Grounded, Auditable, and Strategic Advice for SMEs
+G0672		10.1117/12.3110630	2026	Proceedings of SPIE - The International Society for Optical Engineering	A framework for automating standard operating procedures in government services based on large language models
+G5314	2612.01151		2026	arXiv	The Refusal Loop: When Enforcement Undermines Authorization in LLM Agent
+G2580		10.1145/3617694.3623239	2023	ACM International Conference Proceeding Series	FeedbackLogs: Recording and Incorporating Stakeholder Feedback into Machine Learning Pipelines
+G1171		10.1109/imns67862.2026.11655305	2026	2026 International Conference on Intelligent Multimedia, Networking, and Security, IMNS 2026	COALITION-VAST: Auditable Multi-Agent Alignment under Byzantine Governance
+G2267		10.1109/flta67013.2025.11336572	2025	2025 3rd International Conference on Federated Learning Technologies and Applications, FLTA 2025	A Platform to Integrate Data Governance in Federated Learning
+G0192		10.1145/3820002.3828582	2026	Proceedings of the 4th ACM Conference on Reproducibility and Replicability, ACM REP 2026	CodeR3: A GenAI-Powered Scientific Workflow Repair and Revival Ecosystem
+G1995		10.1109/icca66035.2025.11430968	2025	International Conference on Computer and Applications, ICCA 2025 - Proceedings	Multi-Context Protocol (MCP) Hosts provide secure and real-time integration of AI tools
+G5340	2612.06559		2026	arXiv	Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments
+G2118		10.1007/978-3-031-82225-4_3	2025	Lecture Notes in Business Information Processing	EVErPREP: Towards an Event Knowledge Graph Enhanced Workflow Model for Event Log Preparation
+G0657		10.1109/iscc70364.2026.11740066	2026	Proceedings - IEEE Symposium on Computers and Communications	Trustworthy AI for Traceable High-Risk Decisions via the Deterministic Reasoning Framework
+G2291		10.1007/978-981-96-0573-6_10	2025	Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)	Model Lake : A New Alternative for Machine Learning Models Management and Governance
+G2905		10.1145/3644815.3644963	2024	Proceedings - 2024 IEEE/ACM 3rd International Conference on AI Engineering - Software Engineering for AI, CAIN 2024	An exploratory study of dataset and model management in open source machine learning applications
+G5311	2612.02513		2026	arXiv	Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries
+G1340		10.1007/978-3-032-20851-4_4	2026	Studies in Big Data	Blockchain in AIV with Multiple Agents AI Architecture
+G3432	2511.15715		2025	arXiv	Graph-Memoized Reasoning: Foundations Structured Workflow Reuse in Intelligent Systems
+G4543	2609.00652		2026	arXiv	Self-Reports Are Not Verification: Environment-Grounded Auditing of LLM Operators in Evolutionary Search
+G5603	2603.05027		2026	arXiv	S5-SHB Agent: Society 5.0 enabled Multi-model Agentic Blockchain Framework for Smart Home
+G4043	2606.14239		2026	arXiv	SelfEvoSkill: Paired Execution Audits for Skill Revision without External Outcome Supervision
+G2430		10.1109/iscon65210.2025.11340987	2025	2025 7th International Conference on Information Systems and Computer Networks, ISCON 2025	Visibility into Agentic AI for Required System Theory and Increasing Harms in Algorithmic System
+G0674		10.1109/ichi69079.2026.00109	2026	Proceedings - 2026 IEEE 14th International Conference on Healthcare Informatics, ICHI 2026	EXAIM: Explainable AI Middleware for Real-Time Multi-Agent Clinical Decision Support
+G4112	2606.23768		2026	arXiv	Cryptographic certificates of validity for trustworthy AI
+G3877	2605.17998		2026	arXiv	Verify-Gated Completion as Admission Control in a Governed Multi-Agent Runtime: A Bounded Architecture Case Study
+G6103	2611.38363		2026	arXiv	VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research
+G5435	2612.23541		2026	arXiv	Automated Auditing: Expanding Independent Oversight of Frontier AI Companies
+G4668	2609.25443		2026	arXiv	ZeroGate: Trust-Preserving Fast Paths for Governed AI Agent Runtimes
+G0544		10.1109/icces70397.2026.11762404	2026	Proceedings - 11th International Conference on Communication and Electronics Systems, ICCES 2026	AgentGuard: A Framework-Agnostic Runtime Governance Architecture for Autonomous AI Agents
+G2758		10.1109/e-science62913.2024.10678728	2024	Proceedings - 2024 IEEE 20th International Conference on e-Science, e-Science 2024	I/O of Scientific Workflows Monitored in Detail
+G2714		10.1145/3643691.3648584	2024	Proceedings - 2024 IEEE/ACM International Workshop on Responsible AI Engineering, RAIE 2024	Towards Trustworthy AI Engineering - A Case Study on integrating an AI audit catalog into MLOps processes
+G3189		10.1109/tkde.2019.2922183	2020	IEEE Transactions on Knowledge and Data Engineering	Scientific Workflow Protocol Discovery from Public Event Logs in Clouds
+G3067		10.1109/bigdata52589.2021.9671478	2021	Proceedings - 2021 IEEE International Conference on Big Data, Big Data 2021	Proposing an Interactive Audit Pipeline for Visual Privacy Research
+G2454		10.1109/worldsuas66815.2025.11199098	2025	2025 World Skills Conference on Universal Data Analytics and Sciences, WorldSUAS 2025	Cloud Governance Models for Machine Learning Lifecycle Management in Regulated Industries
+G0488		10.3390/technologies14100648	2026	Technologies	A Human-Centered Web Technology for Reproducible Statistical and Machine-Learning Analysis of Heterogeneous Data
+G1671		10.14569/ijacsa.2026.01710125	2026	International Journal of Advanced Computer Science and Applications	A Blockchain-Governed Clinical Decision Support Framework with Federated Learning and Explainability
+G5103	2611.06674		2026	arXiv	AgentTrustCI: Build-Time Policy, Grounding, and Trajectory Tests for Java LLM Agents
+G5297	2611.40368		2026	arXiv	Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness
+G5414	2612.21020		2026	arXiv	Lost Between Agents: How Do Task Instructions Drift Across LLM Agents?
+G2032		10.1145/3757347.3759139	2025	Proceedings of the 18th ACM International Systems and Storage Conference, SYSTOR 2025	LATTICE: Efficient In-Memory DNN Model Versioning
+G5376	2612.13980		2026	arXiv	Who Said That? Identity and Intent in Coding-Agent Handoffs
+G1684		10.1109/ais69919.2026.11621162	2026	2026 2nd International Conference on Artificial Intelligence Systems, AIS 2026	A Unified Cloud-Native Artificial Intelligence Platform for End-to-End Insurance Risk, Pricing, and Claims Analytics
+G3111		10.1007/978-3-030-71472-7_5	2021	Communications in Computer and Information Science	Multi-perspective Process Mining with Embedding Configurations into DB-Based Event Logs
+G5031	2610.37332		2026	arXiv	Hidden in Plain Sight: an Empirical Study about The Instruction Stacks of Coding Agents
+G2929		10.3390/app13020782	2023	Applied Sciences (Switzerland)	Blockchain Secured Dynamic Machine Learning Pipeline for Manufacturing
+G0935			2026	VDI-Berichte	Legal requirements at one click! Reliably generating traceable requirements from legal documents
+G0574		10.3389/frai.2026.1755696	2026	Frontiers in Artificial Intelligence	The Agentic AI Framework (AAIF): a policy-enforced architecture for accountable and high-performance intrusion detection
+G0253		10.1016/j.jii.2026.101236	2026	Journal of Industrial Information Integration	Industrial Model Context Protocol (I-MCP): LLM-enabled conversational robotics for next-generation manufacturing systems
+G3984	2606.02875		2026	arXiv	Handoff Debt: The Rediscovery Cost When Coding Agents Take Over Interrupted Tasks
+G1161		10.1080/24751839.2026.2623688	2026	Journal of Information and Telecommunication	An auditable no-code platform for building and evaluating hybrid conversational agents
+G2276		10.1109/wi-iat67162.2025.00124	2025	Proceedings - 2025 IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology, WI-IAT 2025	Ethical Proof-Carrying Causal Answers on CLadder
+G6198	2509.13499		2025	arXiv	Reproducible workflow for online AI in digital health
+G2974		10.1109/pdsw56643.2022.00006	2022	Proceedings of PDSW 2022: 7th International Parallel Data Systems Workshop, Held in conjunction with SC 2022: The International Conference for High Performance Computing, Networking, Storage and Analysis	Drishti: Guiding End-Users in the I/O Optimization Journey
+G2110		10.3233/atde250010	2025	Advances in Transdisciplinary Engineering	A Framework for Adopting Machine Learning in the Clinical Domain
+G0310		10.1016/j.softx.2026.103195	2026	SoftwareX	HiveWatch: Framework-agnostic observability for federated learning
+G2527		10.3390/fi16090319	2024	Future Internet	Workflow Trace Profiling and Execution Time Analysis in Quantitative Verification
+G6205	2511.00079		2025	arXiv	flowengineR: A Modular and Extensible Framework for Fair and Reproducible Workflow Design in R
+G4285	2607.17100		2026	arXiv	Auto Research for Materials: Auditable AI-Scientist Workflows with Held-Out Transfer
+G1355		10.1109/access.2026.3749353	2026	IEEE Access	Reliability and Generation Effort in LLM-Mediated Scientific Computing: Specification-to-Simulation Drift
+G1979		10.1109/i2itcon65200.2025.11210544	2025	2025 International Conference on Information, Implementation, and Innovation in Technology, I2ITCON 2025	Governai: Policy-Driven Model Governance for Dynamic and Multi-Tenant AI Systems
+G5312	2612.00693		2026	arXiv	Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench
+G6150	2410.02230		2024	arXiv	Mitigating Downstream Model Risks via Model Provenance
+G0684		10.1109/amlds69611.2026.11724316	2026	2026 2nd International Conference on Advanced Machine Learning and Data Science, AMLDS 2026	A Framework for Assessing AI Agent Decisions and Outcomes in AutoML Pipelines
+G5353	2612.09438		2026	arXiv	Forensic Localization in LLM Multi-Agent Systems
+G2917			2023	CEUR Workshop Proceedings	User-Friendly Data Extraction and Event Log Building for Process Mining
+G0429		10.1016/j.is.2026.102715	2026	Information Systems	Domain experts in the loop: Leveraging generative artificial intelligence for interactive data validation in process mining
+G2642		10.1007/978-3-031-10507-4_4	2022	Principles and Practice of Blockchains	Blockchain project workflow execution for trustless operation
+G5205	2611.23700		2026	arXiv	Auditable Clinical Support with Decision Agents
+G5269	2611.34380		2026	arXiv	AgentLens: Graph-guided Security Auditing for LLM-based Agents
+G4672	2609.25956		2026	arXiv	Governed AI-Agent Coordination for Dementia Care: Architecture, Safety Contracts, and Evidence-Derived Workflow Verification
+G2289			2025	CEUR Workshop Proceedings	MLOps-Driven Automation of Regulatory Documentation for AI-Based Medical Software
+G3421	2510.23487		2025	arXiv	Are Agents Probabilistic Automata? A Trace-Based, Memory-Constrained Theory of Agentic AI
+G4696	2609.30725		2026	arXiv	Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents
+G3666	2603.28013		2026	arXiv	Kill-Chain Canaries: Stage-Level Tracking of Prompt Injection Across Attack Surfaces and Five Production LLMs
+G0652		10.1109/icigp68997.2026.11619842	2026	2026 The 9th International Conference on Image and Graphics Processing, ICIGP 2026	An LLM-Based Multi-Agent Workflow for Text-to-Image Visual Design in Intelligent Media
+G6247	2612.15549		2026	arXiv	Forge-LLM: A Self-Remediating Harness for Log Data Preparation
+G6117	2612.06134		2026	arXiv	StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery
+G6256	2610.25374		2026	arXiv	Mining the Self-Rewriting System: A Vision for Data Mining on AI-Native Infrastructure
+G0512		10.1145/3816713.3818808	2026	IAIT 2026 - 14th International Conference on Advances in Information Technology	Deterministic Blackboard Pipelines with Specialized LLM Knowledge Sources: A Generalizable Architecture for Intelligent Multi-Stage Reasoning
+G3236		10.1145/3394277.3401854	2020	Proceedings of the Platform for Advanced Scientific Computing Conference, PASC 2020	K-Dispatch: A Workflow Management System for the Automated Execution of Biomedical Ultrasound Simulations on Remote Computing Resources
+G2037		10.1145/3708359.3712119	2025	International Conference on Intelligent User Interfaces, Proceedings IUI	A Framework for Efficient Development and Debugging of Role-Playing Agents with Large Language Models
+G1740		10.1002/9781394389629.ch5	2026	Cyber Shields Using Artificial Intelligence: Advances in Security, Cryptography and Blockchain	ARKANA: Extracting Knowledge Using Deep Learning for Intrusion Detection From Data Streams
+G4727	2609.34017		2026	arXiv	Maat: Independent Deterministic Contract-Based Governance for Multi-Agent LLM Workflows
+G0046		10.1145/3770855.3816477	2026	Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining	Systematic Diagnosis and Benchmarking of Memory Systems in Autonomous AI Research Agents: A Low-Resource Framework
+G0458		10.1016/j.softx.2026.103097	2026	SoftwareX	OpenTangYuan: A policy-controlled local runtime for agent-driven research support and office workflows
+G6097	2611.36401		2026	arXiv	Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models
+G5632	2604.07929		2026	arXiv	Same Outcomes, Different Journeys: A Trace-Level Framework for Comparing Human and GUI-Agent Behavior in Production Search Systems
+G1957		10.1109/ichi69079.2026.00156	2026	Proceedings - 2026 IEEE 14th International Conference on Healthcare Informatics, ICHI 2026	HMITL: Manager-Governed LLM Iteration with Guardrails and Rollback for Reproducible Healthcare Machine Learning Pipelines
+G0676		10.1109/esci68015.2026.11493212	2026	2026 International Conference on Emerging Smart Computing and Informatics, ESCI 2026	TRACE: A Practical Framework for Implementing Compliance-Ready Multi-Agent AI Automation in Financial Services
+G5422	2612.22059		2026	arXiv	A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase
+G1554		10.1109/segah69272.2026.11653322	2026	SeGAH 2026 - 2026 IEEE 14th Conference on Serious Games and Applications for Health	A Modular Low-Code Architecture for Trustworthy Conversational Agents with Governance and Clinical System Integration
+G1841		10.1109/icbc67748.2026.11575556	2026	2026 IEEE International Conference on Blockchain and Cryptocurrency, ICBC 2026	ZADKIEL: Zero-Knowledge Agentic Defense Kernel for Integrity Enforcement Logic
+G5374	2612.13505		2026	arXiv	Open-ended and auditable chemical discovery with AI agents
+G3530	2602.02170		2026	arXiv	Self-Evolving Coordination Protocol in Multi-Agent AI Systems: An Exploratory Systems Feasibility Study
+G6187	2411.12456		2024	arXiv	Ichnos: A Carbon Footprint Estimator for Scientific Workflows
+G0718		10.65109/unmn9067	2026	Proceedings of the International Joint Conference on Autonomous Agents and Multiagent Systems, AAMAS	From Thought to Action: An Interactive Platform for Inspecting Strategic Reasoning in LLMs
+G4106	2606.22953		2026	arXiv	Plans Fade Fast: Why Context Management Is Load-Bearing for LLM Agents
+G0145		10.13196/j.cims.2026.bpm09	2026	Jisuanji Jicheng Zhizao Xitong/Computer Integrated Manufacturing Systems, CIMS	Inductive process mining optimization method based on multi-agent collaboration; [基于多智能体协作的归纳式流程挖掘优化方法]
+G5922	2609.23215		2026	arXiv	Triggers and Diagnostics for LLM-Based Interpretability Failures in Active Inference Agents
+G3992	2606.04223		2026	arXiv	Consensus is Strategically Insufficient: Reasoning-Trace Disagreement as a Knowledge-Representation Signal
+G1335			2026	CEUR Workshop Proceedings	Agent Harnesses for GPU Kernel Optimization: A Taxonomy of Failure Modes and Design Implications
+G3100		10.1109/icalt55010.2022.00054	2022	Proceedings - 2022 International Conference on Advanced Learning Technologies, ICALT 2022	Juxl: JupyterLab xAPI Logging Interface
+G0455		10.1145/3793653.3793800	2026	Proceedings - 2026 IEEE/ACM 5th International Conference on AI Engineering - Software Engineering for AI, CAIN 2026	The Inauditable Lie: Achieving Verifiable and Compliant AI Systems by Design
+G3185		10.1093/gigascience/giaa068	2020	GigaScience	Watchdog 2.0: New developments for reusability, reproducibility, and workflow execution
+G1187		10.14778/3827998.3828117	2026	Proceedings of the VLDB Endowment	DA-Studio: An Agentic System for End-to-End Data Analysis
+G0271		10.1039/d6dd00418k	2026	Digital Discovery	A unified AI-agent-assisted platform for coupled experimental and simulation-based workflows in self-driving laboratories
+G1183			2026	Proceedings of Machine Learning Research	Position: Invisible Tokens, Visible Bills: The Urgent Need to Audit Hidden Operations in Opaque LLM Services
+G6062	2611.21019		2026	arXiv	MemDoctor: Stage-wise Error Attribution and Repair for MLLM Agent Memory
+G2721		10.2196/81701	2025	JMIR Medical Informatics	Scalable Big Data Platform With End-to-End Traceability for Health Data Monitoring in Older Adults: Development and Performance Evaluation
+G0719		10.1109/seai70065.2026.11751192	2026	2026 6th International Conference on Software Engineering and Artificial Intelligence, SEAI 2026	Inductive Miner for ToolLLaMA: Semantic Process Comparison of Chain-of-Thought and Depth-First Search Traces
+G3603	2603.04902		2026	arXiv	AgentSCOPE: Evaluating Contextual Privacy Across Agentic Workflows
+G6184	2410.00596		2024	arXiv	Dynamic and Scalable Data Preparation for Object-Centric Process Mining
+G5981	2612.23032		2026	arXiv	Self-Evolving LLM Counseling Agents with Auditable Human-in-the-Loop Control
+G2623		10.1109/ipdps57955.2024.00049	2024	Proceedings - 2024 IEEE International Parallel and Distributed Processing Symposium, IPDPS 2024	To Store or Not to Store: a graph theoretical approach for Dataset Versioning
+G1252		10.1109/idsta70607.2026.11772048	2026	2026 7th International Conference on Intelligent Data Science Technologies and Applications, IDSTA 2026	Carbon-Aware Multi-Agent Inference Routing for Real-Time AI Systems
+G1553		10.1109/iccsic69301.2026.11521689	2026	Proceedings of the IEEE International Conference on Complex Systems and Intelligent Computing, ICCSIC 2026	Towards an Agentic and Explainable Runtime Architecture for PV Forecast Delivery
+G2089		10.1109/fllm67465.2025.11391007	2025	2025 3rd International Conference on Foundation and Large Language Models, FLLM 2025	AI Augmented CI/CD Pipelines: From Code Commit to Production with Autonomous Decisions
+G3235		10.3997/2214-4609.202021066	2020	1st Geoscience and Engineering in Energy Transition Conference, GET 2020	A hosted cloud platform for collaborative management of integrated geothermal subsurface models and data
+G5336	2612.05939		2026	arXiv	ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning
+G5569	2601.09771		2026	arXiv	PCN-Rec: Agentic Proof-Carrying Negotiation for Reliable Governance-Constrained Recommendation
+G6158	2608.09069		2026	arXiv	Telemetry and Concealment in Self-Adapting Generative AI: Logging Architecture, Adversarial Model Hiding, and the Limits of Detection
+G3809	2605.07728		2026	arXiv	SARC: A Governance-by-Architecture Framework for Agentic AI Systems
+G5198	2611.23362		2026	arXiv	TRACE-MAS: Diagnosing and Repairing Collaboration Failures in Multi-Agent Systems
+G0231		10.3390/ai7090347	2026	AI (Switzerland)	Accountable Autonomy: A Governance Framework for Agentic AI in Telecommunication Networks
+G1005		10.1109/jsyst.2026.3742619	2026	IEEE Systems Journal	Explainable Runtime Monitoring in Multiagent Clinical Decision Support for Endocrinology
+G0722		10.1016/j.fsidi.2026.302130	2026	Forensic Science International: Digital Investigation	With or without logs: Memory forensic reconstruction of Model Context Protocol (MCP) activity in agentic LLM systems
+G5142	2611.11571		2026	arXiv	Treating the Model as an Untrusted Component: Deterministic Policy Enforcement, Human Approval and Taint Tracking Against Prompt Injection in Tool-Using Agents, with Validation on Open-Weights Models
+G5153	2611.14581		2026	arXiv	When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench
+G5436	2612.23640		2026	arXiv	Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach
+G1264		10.1109/etfi68128.2026.11484093	2026	2026 International Conference on Emerging Technologies and Future Innovations, ETFI 2026	Proposed Multi Model Agentic AI Architecture of Decision Support System for Corporate Leaders
+G4502	2608.24022		2026	arXiv	What Guides the Agent? Adjudicating Unauthorized Behavior via Localizing Behavior-Guiding Instructions
+G2938		10.1007/978-3-031-34560-9_12	2023	Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)	Extracting Event Data from Document-Driven Enterprise Systems
+G5196	2612.11767		2026	arXiv	Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents
+G0543		10.22712/susb.20260014	2026	International Journal of Sustainable Building Technology and Urban Development	Agentic AI for sustainable development: Trust protocol for carbon emissions decomposition and retrospective analysis
+G3057		10.1109/edocw49879.2020.00017	2020	Proceedings - IEEE International Enterprise Distributed Object Computing Workshop, EDOCW	Adapting Workflow Management Systems to BFT Blockchains - The YAWL Example
+G4173	2607.00751		2026	arXiv	FactGate: A Task-Scoped Data Gateway for AI Agents with Cumulative Exposure Accounting
+G1009		10.1109/acdsa67686.2026.11468150	2026	International Conference on Artificial Intelligence, Computer, Data Sciences, and Applications, ACDSA 2026	Securing Multi-Agent Networks Against Shadow AI: An Explainable and Quantum-Resilient Framework
+G1648		10.1109/cscn71666.2026.11772020	2026	2026 IEEE Conference on Standards for Communications and Networking, CSCN 2026	From Policy Delivery to Policy Authorization: Standardization Interfaces for AI Governance in Autonomous 6G Networks
+G3170		10.1109/icsa-c54293.2022.00047	2022	2022 IEEE 19th International Conference on Software Architecture Companion, ICSA-C 2022	K2E: Building MLOps Environments for Governing Data and Models Catalogues while Tracking Versions
+G2851		10.1007/978-3-031-62645-6_4	2024	Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)	JustAct: Actions Universally Justified by Partial Dynamic Policies
+G4676	2609.27234		2026	arXiv	Discover, Falsify, Revise: Auditing Input-Use Claims from Source Code to Predictive Contribution in Agent-Discovered Cell Models
+G6094	2611.35039		2026	arXiv	From Assistant to Agent: Understanding Failures in LLM-Based Systems for Penetration Testing
+G0561		10.1098/rsta.2024.0607	2026	Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences	Reproducible workflow for online artificial intelligence in digital health
+G5089	2611.03939		2026	arXiv	From Benchmarks to Behaviors: A Framework for Auditing AI Agents
+G0497		10.1016/j.mtcomm.2026.116528	2026	Materials Today Communications	An auditable multi-agent forum for scientific workflows with a computational MOF case study
+G0166		10.3390/fi18100532	2026	Future Internet	Can We Trust Autonomous Agents? A Formal Framework for Verifiable Agent Economies
+G4723	2612.17454		2026	arXiv	NetMAT: Memory-Governed Multi-Agent Framework for Agentic Networks
+G0485		10.1007/s41060-026-01334-z	2026	International Journal of Data Science and Analytics	On the impact of low-quality activity labels on data-driven process analytics
+G1392		10.1007/978-3-032-29586-6_18	2026	Lecture Notes in Computer Science	Virtual MiniMe: A Blueprint for In-Situ Preference Representation in Multi-Agent Systems
+G6057	2611.16493		2026	arXiv	ReA-Bench: Benchmarking Responsible Agent Auditing
+G1413		10.1109/ichcai70183.2026.11607607	2026	International Conference on Human Centric Artificial Intelligence, ICHCAI 2026 - 1st International Conference	Toward Human-Centered Explanations for Agentic AI: Taxonomy, Mapping, and Evaluation
+G0874		10.1145/3765611.3813756	2026	ACM Sustainability Week Companion 2026 - Proceedings of the 2026 ACM Sustainability Week	Best Practices for Computational Building Systems Research: Introducing the ABLE Workflow
+G1112		10.1109/southeastcon63549.2026.11476519	2026	Conference Proceedings - IEEE SOUTHEASTCON	Customer Financial Fraud Detection and Risk Profiling Using a Cloud-Native Swarm of AI Agents on AWS
+G5574	2602.00117		2026	arXiv	IC-EO: Interpretable Code-based assistant for Earth Observation
+G1859		10.4467/26581264arc.26.006.23513	2026	Archeion	AI Lifecycle Records and Paradata: Reconceptualizing Documentation Requirements for Transparency and Accountability; [Dokumentacja w całym cyklu życia AI i paradane: Rekonceptualizacja wymogów dokumentacyjnych na rzecz przejrzystości i rozliczalności]
+G0675		10.1109/iccpct70290.2026.11654768	2026	Proceedings of the International Conference on Circuit, Power and Computing Technologies, ICCPCT 2026	MCSafe-GSN-HOL: A Formal Assurance Framework for Machine-Checkable Safety Cases of Deployed LLM Agents
+G5150	2611.13287		2026	arXiv	Project Progress Desk: Know Where All Your Claude Code and Codex Projects Stand at a Glance
+G5197	2611.22973		2026	arXiv	VITAL: A Framework for Validating Agentic AI in Pharmaceutical Drug Development and Clinical Trial Operations
+G6251	2609.24470		2026	arXiv	Spatial Action Review: A Visual Analytics Dashboard for Auditing Language-to-Action Hand-offs in Electron Microscopy
+G5970	2612.22990		2026	arXiv	When Fabricated Risk Histories Alter LLM Trading Decisions
+G0741			2026	Proceedings of the Annual Meeting of the Association for Computational Linguistics	From Tasks to Teams: A Risk-First Evaluation Framework for Multi-Agent LLM Systems in Finance
+G1320		10.1007/978-3-032-31048-4_15	2026	Lecture Notes in Computer Science	GenHAPI: Conversational Orchestration over MCP to Unlock Complex Legacy Workflows
+G0250		10.1016/j.atech.2026.102734	2026	Smart Agricultural Technology	S-MADSS: An agentic framework for evidence-grounded, compliance-oriented decision support in Atlantic salmon farming
+G6030	2611.04100		2026	arXiv	The Agent Board: Kanban for Machines; Durable Coordination for Agents That Outlive the Conversation
+G0019		10.1145/3828675	2026	Proceedings of the ACM on Programming Languages	RunbookFX: Type- and Effect-Safe LLM Synthesis for Executable Incident Diagnosis and Mitigation
+G6178	2303.11748		2023	arXiv	Database Technology Evolution

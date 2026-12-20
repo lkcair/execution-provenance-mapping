@@ -1,0 +1,9 @@
+id	facet	value	verdict	quote	where	note
+W07312	integration	joint_query	BORDERLINE	captures them in a unified, queryable form	line 37	no joint query example shown
+W07312	contribution	integration	CORRECT	a multi-source parsing strategy for column-level lineage extraction	line 53	integration across platforms is a main contribution
+W08895	behaviors	routing	WRONG	(no routing passage)	whole text	vendor white paper
+W08895	integrity_scope	run	BORDERLINE	shared cryptographic evidence chain that runs across all three agents	line 43	chain across agents, run scope unclear
+W08895	integrity_scope	chain_of_runs	WRONG	shared cryptographic evidence chain that runs across all three agents	line 43	across agents, not across runs
+W09655	explanation_as_provenance	yes	BORDERLINE	A single Traceprop query answers	line 19	attribution computed by query, not written back
+W09881	behaviors	parallel	BORDERLINE	formal grammar with support for parallel execution	line 56	syntax supports parallelism; recorded branches not shown
+W09881	integrity_scope	run	BORDERLINE	(no run digest passage)	whole text	not shown

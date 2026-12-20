@@ -1,0 +1,408 @@
+id	decision	criterion	reason
+SB09000	ex	EC1	LLM simulated users for chatbot evaluation, no run record
+SB09001	ex	EC1	IR experiment platform, no abstract, title shows no run provenance
+SB09002	ex	EC1	bias in LLM peer reviews, no execution record
+SB09003	ex	EC1	AI co-authorship argument, no recorded execution
+SB09004	ex	EC1	legal authorship theory for human-AI creation
+SB09005	ex	EC1	experiments on AI disclosure and trust
+SB09006	ex	EC1	ownership of AI-generated artwork, legal
+SB09007	ex	EC1	copyright authorship of AI-assisted works
+SB09008	ex	EC1	authorship and AI tools commentary
+SB09009	ex	EC1	survey of researcher opinions on AI
+SB09010	ex	EC5	bibliometric review of publisher GAI guidance
+SB09011	ex	EC1	essay on human-AI collaboration metaphor
+SB09012	ex	EC1	ChatGPT in scientific writing opinion
+SB09013	ex	EC1	editorial on ChatGPT as author
+SB09014	ex	EC3	AI co-scientist agent system, no record contribution in title
+SB09015	ex	EC1	Louisiana law on AI creators
+SB09016	ex	EC1	cybernetic governance framework, no run record
+SB09017	ex	EC1	polymer dataset from LLM text mining
+SB09018	ex	EC1	chart data extraction benchmark, no run record
+SB09019	ex	EC3	LLM information extraction framework, no run record
+SB09020	ex	EC1	geoscience literature data extraction platform, no run record
+SB09021	ex	EC1	mantle mineral thermodynamics model
+SB09022	ex	EC1	geophysics toolkit, no run record
+SB09023	ex	EC1	AI-assisted data extraction from papers
+SB09024	ex	EC1	Gibbs energy minimizer library
+SB09025	ex	EC1	chart question answering benchmark
+SB09026	ex	EC1	review of Earth AI, no abstract
+SB09027	ex	EC4	mineral discovery, unrelated
+SB09028	ex	EC1	geoscience data program and knowledge graph
+SB09029	ex	EC5	survey of chart mining
+SB09030	ex	EC1	literature knowledge extraction with LLM
+SB09031	ex	EC1	federated learning dataset fingerprints, not run record
+SB09032	ex	EC3	federated learning SDK for LLMs, no provenance
+SB09033	ex	EC1	gradient inversion privacy defense
+SB09034	ex	EC3	decentralized FL platform, no run record contribution
+SB09035	ex	EC3	FL SDK design, no provenance contribution
+SB09036	ex	EC1	client clustering in federated learning
+SB09037	ex	EC1	gradient leakage attack on dropout
+SB09038	ex	EC1	federated transfer learning prediction
+SB09039	ex	EC3	FL platform, no run record contribution
+SB09040	ex	EC3	medical AI benchmarking platform, scores only
+SB09041	ex	EC1	gradient leakage defense module
+SB09042	ex	EC3	FL benchmark suite, performance only
+SB09043	ex	EC3	FL library, no run record contribution
+SB09044	ex	EC3	FL framework scalability, no provenance
+SB09045	ex	EC1	personalized FL algorithm
+SB09046	ex	EC1	non-IID FL experimental comparison
+SB09047	ex	EC1	FL imbalance rebalancing algorithm
+SB09048	ex	EC1	text privacy encryption for FL
+SB09049	ex	EC1	image encryption for private training
+SB09050	ex	EC3	FL research framework, no run record
+SB09051	ex	EC3	FL library and benchmark, no run record
+SB09052	ex	EC1	FL for credit risk, no abstract
+SB09053	ex	EC1	ABAC access control modeling
+SB09054	ex	EC3	FL library, no abstract
+SB09055	ex	EC5	process model from literature review of FL
+SB09056	ex	EC3	quantum task runtime scheduling, no record
+SB09057	ex	EC3	quantum workflow scheduler, no record
+SB09058	ex	EC3	quantum-HPC middleware scheduling, no record
+SB09059	ex	EC3	Kubernetes quantum workflow orchestration, observability only mentioned
+SB09060	ex	EC3	quantum supercomputer reference architecture
+SB09061	ex	EC3	quantum circuit cutting library
+SB09062	ex	EC1	QAOA vehicle routing
+SB09063	unsure		hybrid quantum-HPC runtime with observability and monitoring stack
+SB09064	ex	EC3	quantum resource scheduling via Slurm plugin
+SB09065	ex	EC3	Slurm scheduling of hybrid quantum workflows
+SB09066	ex	EC3	quantum co-execution scheduling environment
+SB09067	ex	EC3	HPC-quantum software stack, no record
+SB09068	ex	EC3	quantum cloud orchestrator scheduling
+SB09069	ex	EC3	hybrid quantum HPC workload orchestration
+SB09070	ex	EC3	quantum middleware architecture, no record
+SB09071	ex	EC3	quantum-HPC middleware concept
+SB09072	ex	EC1	quantum optimization for energy communities
+SB09073	ex	EC3	quantum hybrid solver framework docs
+SB09074	ex	EC1	plant metabolite knowledge graph
+SB09075	ex	EC1	metabolomics repository identifiers and metadata
+SB09076	ex	EC5	narrative review of annotation tools
+SB09077	ex	EC1	metabolomics search protocol
+SB09078	ex	EC1	ontology lookup service
+SB09079	ex	EC1	metabolite identification confidence
+SB09080	ex	EC1	persistent URIs guide
+SB09081	ex	EC5	review of metabolomics analysis steps
+SB09082	ex	EC1	mass spectra SPARQL search
+SB09083	ex	EC1	natural products knowledge graph
+SB09084	ex	EC4	soil metabolome ecology
+SB09085	ex	EC1	reverse metabolomics discovery strategy
+SB09086	ex	EC2	metabolomics data repository, static metadata
+SB09087	ex	EC5	survey of life science knowledge graphs
+SB09088	ex	EC5	review of spectral libraries
+SB09089	ex	EC1	tips for reusing metabolomics data
+SB09090	ex	EC2	natural products structure-organism data initiative
+SB09091	ex	EC1	clinical proteomics knowledge graph
+SB09092	ex	EC4	metabolome in plant ecology editorial
+SB09093	ex	EC5	review of natural products in drug discovery
+SB09094	ex	EC1	metabolite class prediction network
+SB09095	ex	EC2	experimental metadata API, no abstract
+SB09096	ex	EC2	metabolomics metadata capture for reanalysis
+SB09097	ex	EC1	LLM data cleaning system
+SB09098	ex	EC1	LLM table profiling
+SB09099	ex	EC5	survey of LLM table processing
+SB09100	ex	EC2	FAIR data maturity comments, no abstract
+SB09101	ex	EC2	RO-Crate metadata specification, no abstract
+SB09102	ex	EC2	DCAT vocabulary for catalogs
+SB09103	ex	EC1	data error correction method
+SB09104	ex	EC1	token attribution graphs for LLM explanation, no run record
+SB09105	ex	EC1	database update provenance in SQL
+SB09106	ex	EC1	privacy tutorial for data markets
+SB09107	ex	EC1	database query provenance system
+SB09108	ex	EC1	why-provenance explanations for stream query results
+SB09109	ex	EC1	flow computation in interaction networks
+SB09110	ex	EC3	HPC system architecture description
+SB09111	ex	EC1	interpretable tree ensembles
+SB09112	ex	EC5	overview of interpretable ML methods
+SB09113	ex	EC5	requirements engineering for ML review
+SB09114	ex	EC1	non-functional requirements for ML systems
+SB09115	unsure		data provenance for responsible AI systems, ML data processing
+SB09116	ex	EC3	ML verification guidelines, no run record
+SB09117	ex	EC5	mapping study of RE for ML
+SB09118	ex	EC2	JSON-LD specification
+SB09119	ex	EC1	counterfactual explanation library
+SB09120	in		end-to-end tracing observability for HPC scientific pipelines
+SB09121	unsure		uniform resource metrics from tasks across workflow systems
+SB09122	ex	EC1	geophysical inversion code
+SB09123	ex	EC1	seismic inversion rock physics
+SB09124	ex	EC4	higher education quality assurance
+SB09125	ex	EC1	deep-time geologic knowledge base
+SB09126	ex	EC1	IoT attack detection architecture
+SB09127	ex	EC1	potential field inversion constraints
+SB09128	ex	EC1	gravity data processing library
+SB09129	ex	EC1	gravity inversion memory prediction
+SB09130	ex	EC1	gravity inversion dataset, no abstract
+SB09131	ex	EC1	reproducibility stamp statistics for papers
+SB09132	ex	EC1	containers for reproducibility, no abstract, no run record shown
+SB09133	ex	EC1	reproducibility challenge program, no abstract
+SB09134	ex	EC1	PyTorch introduction chapter
+SB09135	ex	EC1	map-making Python package
+SB09136	ex	EC3	cost-efficiency of AI data pipelines, no record
+SB09137	ex	EC1	audio classification system
+SB09138	ex	EC3	agent skill compiler, no run record
+SB09139	ex	EC3	skill trust schema for agent runtimes, not run record
+SB09140	ex	EC3	conceptual taxonomy of uncertainty propagation
+SB09141	ex	EC3	reasoning skill retrieval for LLMs
+SB09142	ex	EC3	skill graph orchestration for agents
+SB09143	ex	EC3	benchmark of agent skill usage, scores
+SB09144	ex	EC3	web agent skill repair
+SB09145	ex	EC3	agent skill orchestration and benchmark
+SB09146	ex	EC3	computer-use agent skill base
+SB09147	ex	EC3	skill induction for web agents
+SB09148	ex	EC3	skill credential leakage study, no abstract
+SB09149	ex	EC3	malicious skills study, no abstract
+SB09150	ex	EC6	product documentation on skills
+SB09151	ex	EC2	architecture description standard
+SB09152	ex	EC3	expert corpus to agent skill tool, logs only incidental
+SB09153	ex	EC2	embedding model release, no abstract
+SB09154	ex	EC2	embedding model documentation
+SB09155	ex	EC2	model system card
+SB09156	ex	EC3	instruction following benchmark for reasoning models
+SB09157	ex	EC3	LLM judge agreement with experts
+SB09158	ex	EC3	human preference LLM evaluation platform
+SB09159	ex	EC3	multimodal assistant agent, no record contribution
+SB09160	ex	EC1	formal reward hacking definition
+SB09161	ex	EC1	performance debugging of software, no abstract, not workflow or agent
+SB09162	ex	EC1	backdoor patching of LLMs
+SB09163	ex	EC1	attribution of poisoned texts in RAG database
+SB09164	ex	EC1	traceback of poisoned RAG texts
+SB09165	ex	EC5	survey of multi-agent coordination
+SB09166	unsure		post-hoc audit attributing poisoning to data owners in training pipeline
+SB09167	ex	EC3	LLM judge and reward model analysis
+SB09168	unsure		forensic traceback of malicious clients in federated training
+SB09169	ex	EC3	AI software development agent framework
+SB09170	ex	EC3	LLM as human evaluation alternative
+SB09171	ex	EC3	LLM translation quality metric
+SB09172	ex	EC1	backdoor trigger forensics on models
+SB09173	ex	EC1	training-set attack target identification by influence
+SB09174	ex	EC1	traceback of poisoned training samples, data attribution
+SB09175	ex	EC3	LLM agent insider threat detection, no abstract
+SB09176	ex	EC3	spreadsheet agent, no abstract
+SB09177	ex	EC3	LLM agent competition simulation
+SB09178	ex	EC3	LLM agents for macroeconomic simulation
+SB09179	ex	EC1	AI in social science commentary
+SB09180	ex	EC1	statistics book on fat tails
+SB09181	ex	EC3	science ecosystem software framework, no abstract
+SB09182	ex	EC3	prover-verifier selective prediction
+SB09183	ex	EC3	agents as POSIX processes runtime, no record
+SB09184	ex	EC1	AI debate protocol theory
+SB09185	ex	EC3	self-improving scaffolding program
+SB09186	ex	EC1	prover-verifier game learning
+SB09187	ex	EC1	hardware security formal modelling
+SB09188	ex	EC2	manifest contracts with evidence levels, no abstract
+SB09189	ex	EC1	Lean 4 prover system
+SB09190	ex	EC3	long-term memory benchmark for LLMs
+SB09191	ex	EC4	dental journal feedback item
+SB09192	ex	EC3	agent testing framework, bugs not records
+SB09193	ex	EC4	ergonomics of shopping app payment
+SB09194	ex	EC5	survey of agentic AI
+SB09195	ex	EC3	data video multi-agent system, no record
+SB09196	ex	EC1	visual overview of patient event sequences
+SB09197	ex	EC5	survey of human-AI collaboration, no abstract
+SB09198	ex	EC3	persona agents simulate A/B tests
+SB09199	ex	EC1	UI design retrieval tool
+SB09200	unsure		tool to analyze action logs and reasoning traces of simulated user agents
+SB09201	ex	EC1	ECG diagnosis model
+SB09202	ex	EC1	improv training assistant
+SB09203	ex	EC1	LLM explanations on smartwatches
+SB09204	ex	EC1	font design optimization
+SB09205	ex	EC3	LLM pipeline generation assistant
+SB09206	ex	EC3	human-LLM annotation verification
+SB09207	ex	EC3	research question co-creation agent user study
+SB09208	ex	EC1	AI bias and human fairness experiment
+SB09209	ex	EC1	explanation updates user study
+SB09210	ex	EC1	XAI effects user study
+SB09211	ex	EC1	XAI perception user study
+SB09212	ex	EC1	XAI helpfulness user study
+SB09213	ex	EC1	interpretability stakeholder framework
+SB09214	unsure		Langtrace LLM tracing tool, title only
+SB09215	ex	EC6	agent framework repository, product page
+SB09216	ex	EC3	LLM pipeline generation agent, no abstract
+SB09217	ex	EC3	multi-agent design collaboration, no abstract
+SB09218	ex	EC1	graph visualization of LLM rationales user study
+SB09219	ex	EC3	network management multi-agent framework, no record contribution
+SB09220	ex	EC3	SFT and RL fine-tuning method
+SB09221	ex	EC3	SFT and RL hybrid training
+SB09222	ex	EC3	LLM serving cache
+SB09223	ex	EC3	prompt optimization for LM programs
+SB09224	ex	EC3	LLM fine-tuning framework
+SB09225	ex	EC3	table QA agent method
+SB09226	ex	EC1	context window extension method
+SB09227	ex	EC3	instruction tuning data from GPT-4
+SB09228	ex	EC1	rotary position embedding
+SB09229	ex	EC3	multi-hop QA dataset
+SB09230	ex	EC3	LLM serving distillation, no abstract
+SB09231	ex	EC3	LLM inference routing architecture
+SB09232	ex	EC3	visual agent RL training
+SB09233	ex	EC3	GRPO exploration method
+SB09234	ex	EC1	compiler infrastructure
+SB09235	ex	EC1	novice ChatGPT use survey
+SB09236	ex	EC1	chatbot conversation dataset, not agent runs
+SB09237	ex	EC1	Copilot productivity perception study
+SB09238	ex	EC1	beginners prompting code LLMs study
+SB09239	ex	EC1	classroom programming assistant study
+SB09240	ex	EC1	user intent taxonomy for LLM chat
+SB09241	ex	EC1	novice use of code generators
+SB09242	ex	EC3	grammar prompting method
+SB09243	ex	EC1	design of notebook code assistants
+SB09244	ex	EC1	user behavior with Copilot suggestions
+SB09245	ex	EC5	systematic review of metacognition in programming
+SB09246	ex	EC1	student programming process log format, not workflow or agent
+SB09247	ex	EC3	probes on LLM activations
+SB09248	ex	EC3	code graph LLM for repository tasks
+SB09249	ex	EC3	issue resolving multi-agent method
+SB09250	ex	EC3	tool use prompting framework
+SB09251	ex	EC1	program repair efficiency study
+SB09252	ex	EC6	blog post on SWE-bench
+SB09253	ex	EC6	blog post on SWE agents
+SB09254	ex	EC6	GitHub tools repository
+SB09255	unsure		failure taxonomy over 1100 coding agent runs
+SB09256	unsure		empirical study of Copilot agent session trajectories
+SB09257	ex	EC3	trajectory study used to build reasoning scaffold
+SB09258	ex	EC3	token cost study of coding agent trajectories
+SB09259	ex	EC3	compiler review agent tool
+SB09260	ex	EC1	code reasoning evaluation of LLMs
+SB09261	in		graph framework diagnosing agent trajectories
+SB09262	ex	EC3	multi-agent code translation, trajectory analysis side
+SB09263	ex	EC1	LLM code reasoning evaluation
+SB09264	ex	EC3	RAG error taxonomy and auto-evaluation
+SB09265	ex	EC1	conformal summarization
+SB09266	ex	EC1	hierarchical conformal classification
+SB09267	ex	EC1	prompt uncertainty Bayesian inference
+SB09268	ex	EC1	conformal prediction fairness study
+SB09269	ex	EC1	conformal sets human decisions
+SB09270	ex	EC1	conformal prediction algorithm
+SB09271	ex	EC3	LLM role-player summarization evaluation
+SB09272	ex	EC1	conformal prediction tutorial
+SB09273	ex	EC1	adaptive conformal inference
+SB09274	ex	EC1	image classifier conformal sets
+SB09275	ex	EC1	conformal classification scores
+SB09276	ex	EC1	conformal uncertainty for generative models
+SB09277	ex	EC3	reward model from multi-agent artifacts
+SB09278	ex	EC3	multi-agent vs single-agent performance comparison
+SB09279	ex	EC3	automatic multi-agent node generation
+SB09280	ex	EC3	sub-agent creation orchestration
+SB09281	ex	EC3	multi-agent scaling theory
+SB09282	ex	EC3	agent memory via multi-agent collaboration
+SB09283	ex	EC3	multi-agent orchestration RL and benchmark
+SB09284	ex	EC3	multi-agent topology generation model
+SB09285	ex	EC3	latency-aware multi-agent orchestration learning
+SB09286	ex	EC3	process reward for reasoning RL
+SB09287	ex	EC3	orchestrator training with RL
+SB09288	ex	EC3	automatic multi-agent design
+SB09289	ex	EC3	LLM trained to build multi-agent systems
+SB09290	ex	EC5	survey of large model and agent safety
+SB09291	ex	EC3	VLM self-correction training
+SB09292	ex	EC1	NLI universal classifier
+SB09293	ex	EC3	agent reasoning benchmark
+SB09294	unsure		coding agent reliability methodology with observability and operated case records
+SB09295	ex	EC3	bug study of coding tool issues, not run records
+SB09296	ex	EC3	tool-use benchmark scores
+SB09297	ex	EC1	static study of MCP server code
+SB09298	ex	EC3	agent intent stress testing
+SB09299	ex	EC3	repository knowledge graph for software repair
+SB09300	ex	EC3	NL to Bash translation dataset
+SB09301	ex	EC3	multi-hop tool use benchmark
+SB09302	ex	EC3	LLM script generation for SRE
+SB09303	ex	EC5	critical survey of LLM self-correction
+SB09304	ex	EC3	code self-refinement training
+SB09305	ex	EC1	chatbot responsibility gap essay
+SB09306	ex	EC3	LLM agent prompting for computer tasks
+SB09307	ex	EC4	robot planning with language feedback
+SB09308	ex	EC1	hallucination detection from latent dynamics
+SB09309	ex	EC1	hallucination detection fine-tuning
+SB09310	ex	EC3	open search reasoning agent
+SB09311	ex	EC1	hallucination benchmark
+SB09312	ex	EC1	fine-grained hallucination detection
+SB09313	ex	EC1	hallucination detection by consistency
+SB09314	ex	EC3	instruction tuning data design
+SB09315	ex	EC3	AI pentester honeypot evaluation
+SB09316	ex	EC1	hallucination detector failures in legal text
+SB09317	unsure		cross-stage consistency tracking to detect error cascades in agentic RAG pipelines
+SB09318	ex	EC3	typed action contracts architecture, no record contribution
+SB09319	ex	EC1	theory of hallucination mechanisms
+SB09320	ex	EC3	multi-agent test oracle synthesis
+SB09321	ex	EC3	agent architecture benchmark scores
+SB09322	unsure		process evaluation for agentic systems, no abstract
+SB09323	unsure		failure injection benchmark with cascade attribution for multi-agent pipelines
+SB09324	ex	EC1	institutions versus intelligence, no abstract
+SB09325	ex	EC6	model release announcement
+SB09326	ex	EC1	book chapter titled Systems, no abstract
+SB09327	ex	EC1	cost of AI commentary
+SB09328	ex	EC5	survey of agentic inference energy
+SB09329	ex	EC1	HPC energy measurement experience
+SB09330	ex	EC3	CPU bottleneck characterization of agent serving
+SB09331	unsure		energy measurement during Nextflow workflow execution
+SB09332	ex	EC1	inference energy benchmark
+SB09333	ex	EC1	CPU GPU transfer energy modelling
+SB09334	ex	EC1	deep learning energy index
+SB09335	ex	EC1	ML power benchmark
+SB09336	ex	EC1	AI carbon emissions essay
+SB09337	ex	EC1	LLM power management
+SB09338	ex	EC1	HPC benchmark energy case study
+SB09339	ex	EC1	carbon impact of generative inference
+SB09340	ex	EC1	power use of simulation codes
+SB09341	ex	EC1	carbon estimate for large model training
+SB09342	ex	EC1	energy cost report, no abstract
+SB09343	ex	EC1	power measurement methods comparison
+SB09344	ex	EC6	technical report, no abstract
+SB09345	ex	EC6	legal report on energy requirements, no abstract
+SB09346	ex	EC1	energy metrology agent, not AI runs
+SB09347	unsure		per-process energy attribution observability for agentic workloads
+SB09348	ex	EC1	AI productivity field experiment
+SB09349	ex	EC1	correlated LLM errors
+SB09350	ex	EC1	LLM judge prompt injection
+SB09351	ex	EC3	LLM evaluator bias
+SB09352	ex	EC3	agent accessibility protocol spec, no abstract
+SB09353	ex	EC3	compromised agent detection spec, no abstract
+SB09354	ex	EC3	agent welfare feedback spec, no abstract
+SB09355	ex	EC3	code comprehension with citations, no abstract
+SB09356	ex	EC2	verifiable credentials data model
+SB09357	ex	EC3	LLM program search for discovery
+SB09358	ex	EC6	regulatory circular letter
+SB09359	ex	EC6	municipal rule on hiring tools
+SB09360	ex	EC3	code LLM evaluation dataset
+SB09361	ex	EC1	hidden workers labor report, no abstract
+SB09362	ex	EC3	AI evaluation lifecycle framework, no run record
+SB09363	ex	EC1	oversight versus control concepts review
+SB09364	ex	EC1	position on evaluation science
+SB09365	ex	EC5	meta-review of AI benchmarks
+SB09366	ex	EC5	survey of LLM uncertainty
+SB09367	ex	EC1	measurement standard for GenAI evaluation
+SB09368	ex	EC5	survey of LLM uncertainty estimation
+SB09369	ex	EC3	multi-step reasoning benchmark
+SB09370	ex	EC1	interactive evaluation of interaction harms
+SB09371	ex	EC1	LLM confidence calibration
+SB09372	ex	EC1	LLM confidence calibration
+SB09373	ex	EC5	scoping study of RAI tool evaluation
+SB09374	ex	EC1	black-box LLM uncertainty
+SB09375	ex	EC1	commentary on human-algorithm studies
+SB09376	ex	EC5	survey of deep learning uncertainty
+SB09377	ex	EC1	dynamic benchmarking platform
+SB09378	ex	EC1	underspecification of ML models
+SB09379	ex	EC6	company blog on coding agents
+SB09380	ex	EC1	DoD test and evaluation for ML, no abstract
+SB09381	ex	EC3	instruction following benchmark scored from agent runs
+SB09382	ex	EC3	repository understanding method
+SB09383	unsure		policy compliance verification of LLM proposed action trace
+SB09384	ex	EC4	cyber deception experimentation framework
+SB09385	ex	EC1	threat report knowledge graph
+SB09386	ex	EC3	web-enabled LLM agents misuse
+SB09387	ex	EC1	incident response playbook study
+SB09388	ex	EC3	LLM automated attack system
+SB09389	ex	EC4	SOC rule management interviews
+SB09390	ex	EC3	defenses against LLM agents, no abstract
+SB09391	ex	EC3	logs as input to vulnerability repair
+SB09392	ex	EC4	network alert measurement in SOC
+SB09393	ex	EC3	LLM guided protocol fuzzing
+SB09394	ex	EC4	SOC analyst alarm study
+SB09395	ex	EC4	ransomware advisory
+SB09396	ex	EC4	attack knowledge base design
+SB09397	ex	EC4	SOC telemetry anonymization methodology
+SB09398	ex	EC3	test-time compute scaling for software engineering
+SB09399	ex	EC3	test generation benchmark
+SB09400	ex	EC3	context engineering for code assistants
+SB09401	ex	EC6	security advisory
+SB09402	ex	EC6	benchmark announcement
+SB09403	ex	EC6	agent framework repository
+SB09404	ex	EC6	security list, no abstract
+SB09405	ex	EC2	JSON canonicalization standard
+SB09406	unsure		YAML operational contract for LLM systems with OpenTelemetry observability and auditability

@@ -1,0 +1,115 @@
+id	facet	value	verdict	quote	where	note
+C15456	behaviors	accountability	CORRECT	(allow, deny, or human_required) are recorded in the events table as permission_gate	Abstract; Sec 4.3	role and decision stored per gate event
+C15456	behaviors	check_approval	CORRECT	(allow, deny, or human_required) are recorded in the events table as permission_gate	Abstract; Sec 4.3	allow/deny/human_required outcome recorded
+C15456	behaviors	effect	BORDERLINE	in a queryable store before the operation executes	Sec 4	record holds the authorization decision, not the effect of the executed operation
+C15655	behaviors	check_approval	CORRECT	human approval → privileged tool call → verification	Sec 7 example	approval observations and policy checks are evidence records
+C15655	behaviors	effect	CORRECT	credential use, external access, artifact changes	Sec 3 evidence record	evidence record lists external access and artifact changes
+C15655	behaviors	handoff	BORDERLINE	actor, delegated principal, permitted tool or counterparty,	Sec 5	delegation appears as monitored expectation and evidence, not a modeled handoff event
+C16569	behaviors	accountability	BORDERLINE	carries a certificate witnessing permissibility	Sec 1	authorization evidence in trace but no explicit attribution of actor
+C16569	behaviors	check_approval	CORRECT	No Certificate, No Execution	Title; Sec 1	certificate checked under policy before execution
+C16569	behaviors	effect	BORDERLINE	database queries, memory writes, data flows, logs, computations, and execution calls	Sec 1	position paper, trace described conceptually
+C16569	behaviors	memory	BORDERLINE	database queries, memory writes, data flows, logs, computations, and execution calls	Sec 1	memory writes listed as trace content; proof memory is future agenda
+C16594	behaviors	accountability	CORRECT	bound to authorization tokens issued for the agent’s use.	Sec 4	receipts tied to owner authorization token and signer
+C16594	behaviors	effect	CORRECT	The service performs the requested action (or refuses, if its own authorization policy denies)	Sec 5	receipts attest actions such as tools/call
+C16630	behaviors	accountability	BORDERLINE	Audit attribution may reference component involvement, but control is enforced at the platform gate.	Sec 7	component identity recorded, responsibility not attributed to a party
+C16630	behaviors	check_approval	CORRECT	and triggers a violation interlock (Section 12)	Sec 1; Sec 12	gate and interlock outcomes in audit packets
+C16630	behaviors	effect	CORRECT	An external side effect is any externally observable state change	Def 7.3	side effects logged as exposure records
+C16630	behaviors	memory	BORDERLINE	including memory writes, cache/index	Sec 7	memory writes appear as side effects to account for, not as memory reads/writes record
+C16683	behaviors	check_approval	CORRECT	Native verdicts and diagnostics are retained for audit.	Sec 4	monitor verdicts and reactions recorded
+C16683	behaviors	effect	BORDERLINE	Agentic AI systems combine model decisions, mutable state, tool calls, and delegation to external	Abstract	canonical events are tool and protocol calls; outcomes not clearly recorded
+C16683	behaviors	handoff	CORRECT	Wrapped discovery, outgoing message, task request, subscription, cancellation	Sec 6 A2A adapter table	A2A task requests become canonical events
+C16747	behaviors	accountability	BORDERLINE	authentication, authorization, rate limiting, audit emission, and write governance	Sec 3	audit emission specified, attribution fields not examined in depth
+C16747	behaviors	check_approval	CORRECT	make every decision auditable	Sec 1	authorization and policy decisions audited
+C16747	behaviors	effect	BORDERLINE	Draft-first writes. Write actions MUST default to creating drafts	Sec 4	writes governed and audited, the effect record itself not shown
+C16909	behaviors	accountability	CORRECT	because a named person approved its exact terms	Sec 1	signer, person approval and delegation chain recorded
+C16909	behaviors	check_approval	CORRECT	real signer runs (real pytest suites, HTTP fetches, file writes and human approvals),	Sec 1	approval records in log
+C16909	behaviors	effect	CORRECT	real signer runs (real pytest suites, HTTP fetches, file writes and human approvals),	Sec 1	file writes and fetches attested
+C16909	behaviors	handoff	CORRECT	pcm_delegate issues a narrowing child	Sec 8	delegation links recorded and verified
+C17191	behaviors	accountability	CORRECT	whether each step was authorized under a contract	Abstract; Sec 3	signed records bind authorization to step
+C17191	behaviors	check_approval	CORRECT	whether each step was authorized under a contract	Abstract; Sec 3	approved and denied actions recorded
+C17191	behaviors	effect	CORRECT	{none, mutation, external}, and 𝜎 a signature over	Sec 3	effect class on each event
+C17318	behaviors	accountability	CORRECT	an agent requested and which human approved it.	Sec 1	records which human approved what
+C17318	behaviors	check_approval	CORRECT	an agent requested and which human approved it.	Sec 1	approval records with signature and hash chain
+C17318	behaviors	effect	BORDERLINE	action requests (human-in-the-loop)	Sec 2	action requests and decisions recorded, effects less clear
+C17630	behaviors	accountability	CORRECT	Definition 4.5 (Sole Committer). There exists a unique Committer role κ responsible for trans-	Sec 4	action record attributes actions to agent and principal
+C17630	behaviors	check_approval	CORRECT	check envelope authorization. [INV-4]	Sec 5	authorization checked before commit
+C17630	behaviors	effect	CORRECT	AI agents are executing an expanding range of actions on behalf of humans: sending emails,	Sec 1	action record covers external actions
+C17666	behaviors	effect	CORRECT	environment records describing external state changes	Sec 3.1	rollout record includes external state changes
+C17666	behaviors	handoff	CORRECT	recursive-agent and hierarchical analyses of delegation, abandoned branches	Sec 3.1	dependency edges and delegated responsibilities recorded
+C17688	behaviors	accountability	WRONG	so each verdict reflects the deployed pipeline	Sec 4	verdicts on messages and tool calls, no actor attribution in record
+C17688	behaviors	check_approval	CORRECT	rejects non-compliant actions	Abstract; Sec 4	predicate verdicts per event
+C17688	behaviors	effect	BORDERLINE	The call e4 = ToolCall(lookup_customer, . . . )	Sec 4	tool call events only
+C17822	behaviors	check_approval	CORRECT	a data provenance graph and a customizable human-in-the-loop validation	Sec 1; Sec 2	validation steps tied to graph versions
+C17822	behaviors	effect	CORRECT	by a data provenance graph that tracks and versions all dataset updates.	Abstract	dataset modifications recorded as versioned nodes
+C18360	behaviors	accountability	CORRECT	CommunityRecord, attributed to the Members that published them.	Sec 3	every artifact attributed to a member
+C18360	behaviors	handoff	WRONG	Artifacts published by Members at a specific time	Sec 3	no transfer of work modeled
+C18360	behaviors	memory	WRONG	Artifacts published by Members at a specific time	Sec 3	no agent memory reads or writes recorded
+C18443	behaviors	effect	CORRECT	One execution of the agent is represented as a trace, T . The trace begins with a snapshot of the initial database state.	Sec 4	mock database snapshots before and after
+C18490	behaviors	accountability	CORRECT	Layer 5 binds every event to a cryptographically verified device identity.	Abstract	device identity per event, Ed25519 attestation
+C18490	behaviors	effect	CORRECT	(1) eBPF observes what the agent did	Abstract	kernel level observation of file and process actions
+C18696	behaviors	accountability	WRONG	Zero semantic access, cryptographic audit, structural detection, passive only.	Table 2	structural telemetry only, no attribution
+C18696	behaviors	loop_retry	BORDERLINE	An agent stuck in a loop calls the same tool	Sec 4	loop is a regime derived from the tool call sequence
+C18750	behaviors	accountability	CORRECT	formal agent identity model with five properties (registered identity, delegation	Sec 1	identity and delegation chains in telemetry
+C19018	behaviors	check_approval	CORRECT	All events and contract verdicts are recorded in a trace ledger as	Sec 3	contract verdicts in trace
+C19018	behaviors	handoff	CORRECT	low-level events (tool calls, delegations, memory	Sec 4	delegation events in trace
+C19018	behaviors	memory	CORRECT	external tool invocation, memory read/write opera-	Sec 3	memory read/write events in trace
+C19031	behaviors	accountability	BORDERLINE	authority separation: the record’s verdict is advisory about warrant, not a grant of authority	Sec 4	policy_version and verdict in record, no actor attribution
+C19031	behaviors	check_approval	CORRECT	No durable state change without a TRACE record carrying a verdict.	Sec 4	verdict per commitment
+C19031	behaviors	memory	CORRECT	no durable state change without a TRACE record	Sec 1	memory admission recorded with verdict
+C19045	behaviors	memory	WRONG	Mem0 [9] introduces structured memory man-	Related work	memory only in related work, not recorded
+C19056	behaviors	check_approval	CORRECT	The Risk Reviewer checks	Sec 3	reviewer flags stored per iteration
+C19056	behaviors	handoff	BORDERLINE	inspect agent-level revisions	Sec 3	agent outputs per iteration, handoff not explicit
+C19056	behaviors	loop_retry	CORRECT	flagged by the Risk Reviewer and replaced in later iterations	Sec 4	iteration-level records
+C19058	behaviors	loop_retry	BORDERLINE	the agents enter a cyclical negotiation loop caused	Sec 5 case	loop is a failure category found in traces, iterations not recorded as such
+C19070	behaviors	accountability	CORRECT	the checkout by tkbox apply was decided by the signer	Sec 4	signed decisions per call
+C19070	behaviors	check_approval	CORRECT	the checkout by tkbox apply was decided by the signer	Sec 4	signed allow/deny per door
+C19070	behaviors	effect	CORRECT	4. Changes that come back as decided writes (section 4.7):	Sec 4	decided writes recorded
+C19071	behaviors	accountability	CORRECT	Every action, by every agent and sub-agent, in order, with its arguments, the rule that decided it before	Sec 2 Q1	who approved recorded
+C19071	behaviors	check_approval	CORRECT	allow, deny, or hold for a	Abstract	decision per call
+C19071	behaviors	effect	CORRECT	Every action, by every agent and sub-agent, in order, with its arguments, the rule that decided it before	Sec 2 Q1	actions such as email, repo edits recorded
+C19342	behaviors	check_approval	BORDERLINE	Formal workflow validation also prevented silent scripting workarounds.	Results	validation done by Galaxy, outcome not described as part of the record
+C19391	behaviors	check_approval	CORRECT	a deterministic verdict that can block a pending invocation	Sec 1	verdict and violating invocation localized in trace
+C19441	behaviors	check_approval	CORRECT	approval, consent, or finalization events	Sec 3	approval events in observation traces
+C19441	behaviors	effect	CORRECT	cover model calls, tool calls and observations, outbound messages, memory operations, retrieval events, delegation	Sec 5 audit	audit trail covers tool calls and outbound messages
+C19441	behaviors	handoff	CORRECT	cover model calls, tool calls and observations, outbound messages, memory operations, retrieval events, delegation	Sec 5 audit	delegation and peer messages traced
+C19534	behaviors	accountability	BORDERLINE	activity, authorization, outcome evidence, and provenance [10]	Sec 2	grants and receipts, actor attribution not central
+C19534	behaviors	check_approval	CORRECT	Grant visible; intervening revocation omitted	Sec 3	authorization checks and grants analyzed as evidence
+C19534	behaviors	effect	CORRECT	at most one committed external effect	Abstract	receipts and committed effects are the evidence
+C19608	behaviors	accountability	BORDERLINE	verify each load-bearing record’s signature	Sec 5	signed audit opinions attributed to principals, agent action attribution less direct
+N0923	behaviors	accountability	CORRECT	and who or what is responsible	Sec 4	PROV agents and wasAttributedTo
+N0924	behaviors	accountability	CORRECT	or relation using the attributes prov:type and prov:role.	Sec 2.4	Agent class with roles
+N0925	behaviors	accountability	BORDERLINE	AGENTS (0/1), CONFIGURATION (0/1), DESCRIPTIONS (0/1/2)	Sec 3	agent info optional in provenance
+N0926	behaviors	accountability	CORRECT	who did it, and how.	Sec 2	audit log records actor
+N0965	behaviors	effect	BORDERLINE	external to the notebook be annotated to describe their side effects.	Sec 5	only variable writes traced, external effects annotated by user
+N0967	behaviors	accountability	BORDERLINE	We capture the necessary information about the user, source data,	Sec 1	user stored with each KG generation
+N0978	behaviors	accountability	CORRECT	role_inferred string Inferred role (peer, coordinator,	Sec 6 schema	identity and role fields in compliance record
+N0979	behaviors	accountability	BORDERLINE	emits a signed per-call attestation   the Governance Anchor	Abstract	signed attestation per call, actor identity not the focus
+W13838	behaviors	accountability	CORRECT	clear attribution of failure.	Abstract	DLT audit trail with role-scoped agents
+W13838	behaviors	effect	BORDERLINE	recording at most a hold or release attestation on the DAG ledger	Sec 4	release attestation recorded, effect itself not
+W13890	behaviors	accountability	BORDERLINE	Model identity is recorded on every conversational turn and every	Sec 4	model identity recorded, responsible party not
+W13942	behaviors	accountability	WRONG	evidence integrity fails at the attribution layer even though the receipt itself remains intact	Sec 4	attribution here means claim to receipt matching, not actor responsibility
+W13983	behaviors	accountability	BORDERLINE	capturing the selected model, decision timing, and governance metadata	Abstract	FHIR Provenance emitted, responsible agent not described
+W14046	behaviors	effect	BORDERLINE	ReplayLog and ReplayLogHash provide a cryptographic causal trace of execution	Abstract	applied deltas logged, external effects not shown
+W14050	behaviors	accountability	CORRECT	user_id (string, OPTIONAL): Pseudonymized user identifier.	Sec 11; audit record schema	identity and attestation fields
+W14339	behaviors	accountability	NOTEXT	NA	NA	txt holds only the abstract, PDF is image-only
+W14381	behaviors	accountability	CORRECT	Mandate/policy binding, delegation chain, exact	Table 1	receipt properties include authorization and responsible party
+W14381	behaviors	effect	CORRECT	a valid execution acknowledgment	Sec 4	receipts carry execution and settlement
+W14388	behaviors	accountability	BORDERLINE	an identity-and-authorisation layer that includes only the governance	Sec 5	signed per-inference certificate, actor not central
+W14439	behaviors	effect	WRONG	stores results with provenance	Abstract	lifecycle spec with data provenance, no external effects recorded
+W14519	behaviors	accountability	CORRECT	The daemon validates the presented capability κ: signature, subject match, expiry, revocation	Sec 5	capability subject and issuer, audit namespace
+W14519	behaviors	effect	BORDERLINE	Reserved namespaces include intent.*, memory.*, identity.*, tool.*, agent.*, audit.*,	Sec 5	settlement and commit mentioned, record of effects not detailed
+W14777	behaviors	effect	CORRECT	should not merely produce answers but produce eect-audited executions.	Sec 1	traces include effects and rollback metadata
+W14817	behaviors	accountability	BORDERLINE	A structured, immutable record of	Sec 5	decision provenance, actor not detailed
+W14817	behaviors	effect	CORRECT	from originating prompt to operational outcome for regulatory audit.	Sec 5	provenance record includes outcome
+W14936	behaviors	accountability	CORRECT	an optional hash-bound human authorization receipt	Abstract	human authorization receipt in record
+W14936	behaviors	effect	CORRECT	immutable single-use tokens coupled to atomic commit	Abstract	commit recorded
+W14943	behaviors	accountability	CORRECT	"agent_id": "string",	Sec 3	agent_id in action record
+W14943	behaviors	effect	CORRECT	An Action is a structured request representing an effectful operation an agent intends to execute	Sec 2.1	action record with result report
+W15017	behaviors	accountability	CORRECT	distributed responsibility and an accountability horizon that limits what any one participant can see.	Sec 3	forensic records and responsibilities across parties
+W15017	behaviors	effect	CORRECT	the same model can query a database, edit a record, invoke an API, or send a message.	Sec 1	action evidence for external operations
+W15043	behaviors	effect	WRONG	preventing an unauthorized side effect;	Sec 3	stated as design goal, no effect record
+W15064	behaviors	accountability	BORDERLINE	keep present operational legitimacy connected to an attributable historical chain	Sec 3	ledger of events, actors not specified
+W15064	behaviors	effect	CORRECT	unauthorized network/write effects occurred in the control and zero through the gate	Abstract	ledger of admitted actions
+W15140	behaviors	accountability	CORRECT	the responsible actors are identifiable,	Sec 5	authorization capsule in event record
+W15268	behaviors	accountability	CORRECT	routes it to the delegating authority	Sec 9	delegated authority and Historian records
+W15351	behaviors	effect	CORRECT	100-action simulation blocks 20/20	Abstract	proposed and executed actions linked to evidence

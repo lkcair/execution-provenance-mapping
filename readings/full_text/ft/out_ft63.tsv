@@ -1,0 +1,41 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W06396	ex	EC6	no full text (zenodo 403, retry later)																															
+W06524	ex	EC6	no full text (zenodo 403, retry later)																															
+W06535	ex	EC6	no full text (zenodo 403, retry later)																															
+W06546	ex	EC6	no full text (zenodo 403, retry later)																															
+W06563	ex	EC6	no full text (zenodo 403, retry later)																															
+W06573	ex	EC6	no full text (zenodo 403, retry later)																															
+W06646	ex	EC6	no full text (zenodo 403, retry later)																															
+W06686	ex	EC6	no full text (zenodo 403, retry later)																															
+W06751	ex	EC6	no full text (zenodo 403, retry later)																															
+W06764	ex	EC6	no full text (zenodo 403, retry later)																															
+W06780	ex	EC6	no full text (zenodo 403, retry later)																															
+W06794	ex	EC6	no full text (zenodo 403, retry later)																															
+W06872	ex	EC6	no full text (zenodo 403, retry later)																															
+W06387	ex	EC6	software record, no paper																															
+W06394	ex	EC6	software record, no paper																															
+W06568	ex	EC6	software record, no paper																															
+W06560	ex	EC6	no full text (zenodo 410 gone, retry later)																															
+W06826	ex	EC6	no full text (zenodo 403, retry later)																															
+W06839	ex	EC6	no full text (zenodo 403, retry later)																															
+W06541	ex	EC6	no full text (host unreachable)																															
+W06562	ex	EC6	no full text (publisher bot check)																															
+W06634	ex	EC6	no full text (publisher bot check)																															
+W06641	ex	EC6	no full text (publisher access denied)																															
+W06719	ex	EC6	no full text (bioRxiv bot check)																															
+W06880	ex	EC6	no full text (publisher bot check)																															
+W06852	ex	EC6	no full text (paywalled, no OA copy)																															
+W06601	ex	EC6	no full text (thesis, no link)																															
+W06643	ex	EC6	no full text (no abstract or OA copy found)																															
+W06676	ex	EC6	no full text (OSF data deposit, no paper text)																															
+W06710	ex	EC6	no full text (SSRN, no OA copy)																															
+W06784	ex	EC6	no full text (no OA copy)																															
+W06899	ex	EC6	no full text (paywalled, no OA copy)																															
+W06798	ex	EC6	no full text (HAL bot check)																															
+W06824	ex	EC6	no full text (ChemRxiv bot check)																															
+W06582	in		LLM-driven CRM workflows with prompt lineage record, append-only execution-trace audit log and gateway capture; deployment study	2026	International Journal of Computational and Experimental Science and Engineering	journal	SE	solution	agent	model|capture|audit_attribution	calls|check_approval|lineage|accountability	versions	gateway	own_schema	Salesforce CRM	single	document	none	none	none	audit|accountability|compliance|observability	both	none	no	case_study	one enterprise customer-service deployment, agents randomized to treatment/control; counts not reported	no	1	0.5	0.5	1	0	Sec 3.1 prompt lineage record fields (system prompt, passages, parameters, history, model version, timestamp; append-only store); 3.3 audit log of execution trace (tier, confidence, rationale, override; tamper-evident append-only); 3.4 gateway; 4.2 compliance audit; 4.3 limits	authors: Aditya Pothukuchi; venue: IJCESEN 12(1) 2026. Record schema only described in prose; no numbers for the compliance audit; data on request. Limits: single organization, short period, self-selection; future multi-site, cross-platform, EU AI Act alignment. Tamper-evidence claimed without mechanism (integrity none).
+W06656	in		Workflow engine whose runtime records execution and artifact provenance (Sec 5.4-5.5); provenance is one of several contributions	2026	arXiv	preprint	SE	experience	workflow	model|capture|tool	calls|parallel|lineage|failure	versions	native_events	own_schema	FAST-HEP Flow|Dask|HTCondor|Slurm|Curator	single	files	none	content_addressing	record	reproducibility|debugging	post_hoc	none	no	example	Z-to-mumu and NASA exoplanet examples, nine datasets; production use claimed, no measurements	yes	1	0.5	0.5	0.5	1	Abstract; Sec 3.5 (automatic provenance per artifact); Sec 5.4 run_summary.yaml vs plan.yaml; Sec 5.5 execution.json, manifest.json, per-artifact records with hash, local-only environment, lineage at partition granularity; Sec 6-7 lessons and future work	authors: Luke Kreczko; venue: arXiv 2608.18745 (Univ. Bristol). Limits stated: provenance recorded for local execution only; distributed needs per-worker provenance; input lineage only at partition granularity; provenance to move to Curator. No quantitative evaluation. Hash detects accidental modification only (not tamper-proof). Code availability inferred from open FAST-HEP packages, not verified in text.
+W06778	in		Run-level provenance chain for simulation and post-processing workflow: executable state, input, runtime log, environment stored in NeXus/HDF5 and propagated into figure metadata	2026	arXiv	preprint	other	solution	workflow	model|capture|guideline	calls|lineage	versions	capture_library|logs_post_hoc	ontology_other	Git|GitLab CI|NeXus|HDF5|monstr	single	files	none	none	none	reproducibility	post_hoc	none	no	example	one simulation framework (monstr), no measurements	no	1	0.5	0.5	0	0	Abstract; Sec I; Sec II A (build records Git commit and local diff), II C-D (input, runtime log, CPU/MPI metadata in NeXus/HDF5), II E (figure metadata holds PID of dataset and analysis version), II F publication; III conclusion	authors: Uehlein, Held, Seibel, Jonda, Rethfeld, Weber; venue: arXiv 2604.25944 (RPTU Kaiserslautern-Landau). Demonstration on one framework only, no explicit limitations section, no code link found in text. Borderline scope: data provenance chain rather than a workflow engine.
+W06807	in		Modular ML/LLM pipeline (TSR, HTR, IE, KG) with PROV-O provenance graph linking each triple to row, cell, text span and image coordinates; borderline (data lineage to source evidence)	2026	HHAI 2026 (Frontiers in AI and Applications)	conference	SW	solution	ml_pipeline	model|capture|audit_attribution	calls|lineage|failure	names_only	declared	prov_o	Transkribus|Loghi|LORE|OntoGPT|Ollama|Groq	single	triple_store	none	none	none	debugging|failure_attribution|audit	post_hoc	attribution	no	experiment	5 images in-depth, 91 images/3000 triples end-to-end, 1 case study; 3 table-reconstruction variants + baselines	yes	1	1	1	1	1	Abstract; Sec 1 requirements; Sec 3.1-3.3 (PageXML anchor, row/cell/span named graphs, provenance graph with prov:wasDerivedFrom, SHACL); Sec 3.3.1 SHACL + coverage stats; Sec 4.1-4.2 Tables 1-2 (cell provenance coverage 13-25%); Sec 5 limitations; repository footnote 10	authors: Shoilee, de Boer, van Ossenbruggen, Legene; venue: HHAI 2026 (FAIA 10.3233/faia260519), arXiv 2605.08222. Borderline: provenance is of extracted data to source evidence and intermediate stage outputs, no run configuration record. Limits stated: cell provenance for only 23% of properties, no CER measured, custom mapping, named-graph duplication. Failure attribution is by stage-wise metrics, not from the provenance record.
+W06841	ex	EC3	Lifecycle governance methodology for law-enforcement AI; provenance and traceability appear as checklist items and gate evidence, with no record model, capture, storage or audit-use contribution (read full text via Europe PMC)																															
+W06879	ex	EC3	Experiments-as-code orchestration (Cloudmesh, SmartSim); provenance is only environment capture and immutable artifacts with no record model, schema, storage or query contribution																															

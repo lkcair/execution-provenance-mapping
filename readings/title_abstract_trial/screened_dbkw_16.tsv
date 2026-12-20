@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C07021	ex	EC4	bacterial phylogenetic tracing
+C07023	ex	EC4	artificial life evolution models on hardware
+C07024	ex	EC4	liposome tracking in mice
+C07025	ex	EC4	incunabula book history
+C07026	ex	EC3	LLM agent-based trading simulation, no run record
+C07027	ex	EC4	DRL robot navigation
+C07028	ex	EC4	UAV trajectory design with MARL
+C07029	ex	EC4	robot path planning
+C07030	ex	EC4	pedestrian trajectory prediction
+C07031	ex	EC4	plant biosynthesis regulation
+C07032	ex	EC4	UAV fault-tolerant control
+C07033	ex	EC1	ontology for motivational interviewing dialogue
+C07034	ex	EC4	senolytic agent in mice
+C07035	ex	EC4	OS provenance graphs for APT detection
+C07036	ex	EC4	mechanism design agents
+C07037	ex	EC4	linguistic traces of empathy in LMs
+C07038	ex	EC6	recsys tutorial
+C07039	unsure		tool-agent execution fidelity evaluation, record unclear
+C07040	ex	EC4	chromatography of oligonucleotides
+C07041	ex	EC4	digital twin MARL networking
+C07042	ex	EC4	MARL task migration
+C07043	ex	EC4	UAV detection dataset
+C07044	ex	EC4	aptasensor chemistry
+C07045	ex	EC4	psychology of awareness
+C07046	ex	EC5	mastitis review
+C07048	ex	EC5	LLM memorization survey
+C07052	ex	EC4	logging statement generation for code, not run records
+C07053	ex	EC1	training data influence, no run record
+C07054	ex	EC4	LLM planning interpretability
+C07055	ex	EC4	hydrosols chemistry
+C07056	ex	EC4	dengue phylogenetics
+C07057	ex	EC3	LLM notebook bug fixing, no record contribution
+C07059	ex	EC1	ontological commitment in foundation models
+C07062	ex	EC1	crowdsourcing with AI, no run record
+C07063	ex	EC6	Colab how-to
+C07065	ex	EC1	LLMs with structured data
+C07066	ex	EC1	EU AI Act debiasing data
+C07067	ex	EC4	RL game benchmarking
+C07068	ex	EC4	agricultural extension survey
+C07069	ex	EC4	precision farming
+C07070	ex	EC4	RTL hardware verification with LLMs
+C07071	ex	EC4	V2X perception fusion
+C07072	ex	EC4	MARL sparse training
+C07073	ex	EC1	AGI varieties essay
+C07074	ex	EC4	MARL communication
+C07075	ex	EC4	Verilog coding agents, waveform tracing of circuits
+C07076	ex	EC4	robot navigation diffusion policy
+C07078	ex	EC4	THz video streaming
+C07080	ex	EC4	vision-language navigation learning
+C07081	ex	EC4	UAV navigation RL
+C07082	ex	EC4	UAV navigation RL duplicate
+C07083	ex	EC4	human-agent cooperation RL study
+C07084	ex	EC3	backdoor attacks on LLM agents, no record
+C07087	ex	EC3	LLM agent exploration method
+C07088	ex	EC1	EU AI Act prohibited practices
+C07089	unsure		observability overview, no abstract
+C07091	ex	EC4	gender bias in ChatGPT letters
+C07092	ex	EC4	late antique architecture
+C07093	ex	EC3	LLM iterated interaction evaluation
+C07094	ex	EC3	unlearning with RAG
+C07095	ex	EC4	POMDP epistemic experience formalization
+C07097	ex	EC1	EU AI Act transparency requirements
+C07098	ex	EC1	EU AI Act high-risk requirements
+C07099	ex	EC3	LLM multi-agent dialogue control
+C07100	ex	EC4	manganese brain MRI
+C07101	ex	EC4	bovine TB genome epidemiology
+C07102	ex	EC3	GPT-4 playing Doom
+C07104	ex	EC4	POMDP RL architecture
+C07105	ex	EC6	withdrawn paper, supply chain
+C07106	ex	EC3	agent benchmark of tasks, not records
+C07110	ex	EC1	generic title, no content
+C07111	ex	EC4	microvascular imaging
+C07113	unsure		drug discovery data ecosystem transparency, abstract cut
+C07114	ex	EC6	no title or abstract
+C07115	ex	EC6	no title or abstract
+C07116	ex	EC6	no title or abstract
+C07117	ex	EC6	no title or abstract
+C07118	ex	EC6	no title or abstract
+C07119	ex	EC6	no title or abstract
+C07120	ex	EC6	no title or abstract
+C07121	ex	EC6	no title or abstract in record
+C07122	ex	EC6	no title or abstract in record
+C07123	ex	EC6	no title or abstract in record
+C07124	ex	EC6	no title or abstract in record
+C07125	ex	EC6	no title or abstract in record
+C07126	ex	EC6	no title or abstract in record
+C07127	ex	EC6	no title or abstract in record
+C07128	ex	EC6	no title or abstract in record
+C07129	ex	EC6	no title or abstract in record
+C07130	ex	EC6	no title or abstract in record
+C07131	ex	EC6	no title or abstract in record
+C07132	ex	EC6	no title or abstract in record
+C07133	ex	EC6	no title or abstract in record
+C07134	ex	EC6	no title or abstract in record
+C07135	ex	EC6	no title or abstract in record
+C07136	ex	EC6	no title or abstract in record
+C07137	ex	EC6	no title or abstract in record
+C07138	ex	EC6	no title or abstract in record
+C07139	ex	EC6	no title or abstract in record
+C07140	ex	EC6	no title or abstract in record
+C07141	ex	EC6	no title or abstract in record
+C07142	ex	EC6	no title or abstract in record
+C07143	ex	EC6	no title or abstract in record
+C07145	ex	EC6	no title or abstract in record
+C07146	ex	EC6	no title or abstract in record
+C07147	ex	EC6	no title or abstract in record
+C07148	ex	EC6	no title or abstract in record
+C07149	ex	EC6	no title or abstract in record
+C07150	ex	EC6	no title or abstract in record
+C07151	ex	EC6	no title or abstract in record
+C07152	ex	EC6	no title or abstract in record
+C07153	ex	EC6	no title or abstract in record
+C07154	ex	EC6	no title or abstract in record
+C07155	ex	EC6	no title or abstract in record
+C07156	ex	EC6	no title or abstract in record
+C07157	ex	EC6	no title or abstract in record
+C07158	ex	EC6	no title or abstract in record
+C07159	ex	EC6	no title or abstract in record
+C07160	ex	EC6	no title or abstract in record
+C07162	ex	EC6	no title or abstract in record
+C07163	ex	EC6	no title or abstract in record
+C07164	ex	EC6	no title or abstract in record
+C07165	ex	EC6	no title or abstract in record
+C07166	ex	EC6	no title or abstract in record
+C07167	ex	EC6	no title or abstract in record
+C07168	ex	EC6	no title or abstract in record
+C07169	ex	EC6	no title or abstract in record
+C07170	ex	EC6	no title or abstract in record
+C07171	ex	EC6	no title or abstract in record
+C07172	ex	EC6	no title or abstract in record
+C07173	ex	EC6	no title or abstract in record
+C07174	ex	EC6	no title or abstract in record
+C07175	ex	EC6	no title or abstract in record
+C07176	ex	EC6	no title or abstract in record
+C07177	ex	EC6	no title or abstract in record
+C07178	ex	EC6	no title or abstract in record
+C07179	ex	EC6	no title or abstract in record
+C07180	ex	EC6	no title or abstract in record
+C07181	ex	EC6	no title or abstract in record
+C07182	ex	EC6	no title or abstract in record
+C07183	ex	EC6	no title or abstract in record
+C07185	ex	EC6	no title or abstract in record
+C07186	ex	EC6	no title or abstract in record
+C07187	ex	EC6	no title or abstract in record
+C07188	ex	EC6	no title or abstract in record
+C07189	ex	EC6	no title or abstract in record
+C07190	ex	EC6	no title or abstract in record
+C07191	ex	EC6	no title or abstract in record
+C07192	ex	EC6	no title or abstract in record
+C07193	ex	EC6	no title or abstract in record
+C07194	ex	EC6	no title or abstract in record
+C07195	ex	EC6	no title or abstract in record
+C07197	ex	EC6	no title or abstract in record
+C07198	ex	EC6	no title or abstract in record
+C07199	ex	EC6	no title or abstract in record
+C07200	ex	EC6	no title or abstract in record
+C07201	ex	EC6	no title or abstract in record
+C07202	ex	EC6	no title or abstract in record
+C07203	ex	EC6	no title or abstract in record
+C07204	ex	EC6	no title or abstract in record
+C07205	ex	EC6	no title or abstract in record
+C07206	ex	EC6	no title or abstract in record
+C07207	ex	EC6	no title or abstract in record
+C07208	ex	EC6	no title or abstract in record
+C07209	ex	EC6	no title or abstract in record
+C07210	ex	EC6	no title or abstract in record
+C07211	ex	EC6	no title or abstract in record
+C07212	ex	EC6	no title or abstract in record
+C07213	ex	EC6	no title or abstract in record
+C07214	ex	EC6	no title or abstract in record
+C07216	ex	EC6	no title or abstract in record
+C07217	ex	EC6	no title or abstract in record
+C07218	ex	EC6	no title or abstract in record
+C07219	ex	EC6	no title or abstract in record
+C07220	ex	EC6	no title or abstract in record
+C07222	ex	EC6	no title or abstract in record
+C07223	ex	EC6	no title or abstract in record
+C07224	ex	EC6	no title or abstract in record
+C07225	ex	EC6	no title or abstract in record
+C07226	ex	EC6	no title or abstract in record
+C07227	ex	EC6	no title or abstract in record
+C07228	ex	EC6	no title or abstract in record
+C07229	ex	EC6	no title or abstract in record
+C07230	ex	EC6	no title or abstract in record
+C07231	ex	EC6	no title or abstract in record
+C07232	ex	EC6	no title or abstract in record
+C07233	ex	EC6	no title or abstract in record
+C07234	ex	EC6	no title or abstract in record
+C07235	ex	EC6	no title or abstract in record
+C07236	ex	EC6	no title or abstract in record
+C07237	ex	EC6	no title or abstract in record
+C07238	ex	EC6	no title or abstract in record
+C07239	ex	EC6	no title or abstract in record
+C07240	ex	EC6	no title or abstract in record
+C07241	ex	EC6	no title or abstract in record
+C07242	ex	EC6	no title or abstract in record
+C07243	ex	EC6	no title or abstract in record
+C07244	ex	EC6	no title or abstract in record
+C07245	ex	EC6	no title or abstract in record
+C07246	ex	EC6	no title or abstract in record
+C07248	ex	EC6	no title or abstract in record
+C07249	ex	EC6	no title or abstract in record
+C07250	ex	EC6	no title or abstract in record
+C07251	ex	EC6	no title or abstract in record
+C07252	ex	EC6	no title or abstract in record
+C07253	ex	EC6	no title or abstract in record
+C07255	ex	EC6	no title or abstract in record
+C07256	ex	EC6	no title or abstract in record
+C07257	ex	EC6	no title or abstract in record
+C07258	ex	EC6	no title or abstract in record
+C07259	ex	EC6	no title or abstract in record
+C07260	ex	EC6	no title or abstract in record
+C07261	ex	EC6	no title or abstract in record
+C07262	ex	EC6	no title or abstract in record
+C07263	ex	EC6	no title or abstract in record
+C07264	ex	EC6	no title or abstract in record
+C07265	ex	EC6	no title or abstract in record
+C07266	ex	EC6	no title or abstract in record
+C07267	ex	EC6	no title or abstract in record
+C07268	ex	EC6	no title or abstract in record
+C07270	ex	EC6	no title or abstract in record
+C07272	ex	EC6	no title or abstract in record
+C07273	ex	EC6	no title or abstract in record
+C07274	ex	EC6	no title or abstract in record
+C07275	ex	EC6	no title or abstract in record
+C07276	ex	EC6	no title or abstract in record
+C07277	ex	EC6	no title or abstract in record
+C07279	ex	EC6	no title or abstract in record
+C07280	ex	EC6	no title or abstract in record
+C07281	ex	EC6	no title or abstract in record
+C07282	ex	EC6	no title or abstract in record
+C07283	ex	EC6	no title or abstract in record
+C07284	ex	EC6	no title or abstract in record
+C07285	ex	EC6	no title or abstract in record
+C07286	ex	EC6	no title or abstract in record
+C07287	ex	EC6	no title or abstract in record
+C07288	ex	EC6	no title or abstract in record
+C07289	ex	EC6	no title or abstract in record
+C07292	ex	EC6	no title or abstract in record
+C07293	ex	EC6	no title or abstract in record
+C07294	ex	EC6	no title or abstract in record
+C07295	ex	EC6	no title or abstract in record
+C07296	ex	EC6	no title or abstract in record
+C07297	ex	EC6	no title or abstract in record
+C07298	ex	EC6	no title or abstract in record
+C07299	ex	EC6	no title or abstract in record
+C07300	ex	EC6	no title or abstract in record
+C07301	ex	EC6	no title or abstract in record
+C07302	ex	EC6	no title or abstract in record
+C07303	ex	EC6	no title or abstract in record
+C07304	ex	EC6	no title or abstract in record
+C07305	ex	EC6	no title or abstract in record
+C07306	ex	EC6	no title or abstract in record
+C07308	ex	EC6	no title or abstract in record
+C07309	ex	EC6	no title or abstract in record
+C07310	ex	EC6	no title or abstract in record
+C07311	ex	EC6	no title or abstract in record
+C07312	ex	EC6	no title or abstract in record
+C07313	ex	EC6	no title or abstract in record
+C07314	ex	EC6	no title or abstract in record
+C07315	ex	EC6	no title or abstract in record
+C07316	ex	EC6	no title or abstract in record
+C07317	ex	EC6	no title or abstract in record
+C07318	ex	EC6	no title or abstract in record
+C07319	ex	EC6	no title or abstract in record
+C07320	ex	EC6	no title or abstract in record
+C07321	ex	EC6	no title or abstract in record
+C07323	ex	EC6	no title or abstract in record
+C07324	ex	EC6	no title or abstract in record
+C07325	ex	EC6	no title or abstract in record
+C07326	ex	EC6	no title or abstract in record
+C07327	ex	EC6	no title or abstract in record
+C07328	ex	EC6	no title or abstract in record
+C07329	ex	EC6	no title or abstract in record
+C07330	ex	EC6	no title or abstract in record
+C07331	ex	EC6	no title or abstract in record
+C07332	ex	EC6	no title or abstract in record
+C07333	ex	EC6	no title or abstract in record
+C07334	ex	EC6	no title or abstract in record
+C07336	ex	EC6	no title or abstract in record
+C07337	ex	EC6	no title or abstract in record
+C07338	ex	EC6	no title or abstract in record
+C07339	ex	EC6	no title or abstract in record
+C07340	ex	EC6	no title or abstract in record
+C07341	ex	EC6	no title or abstract in record
+C07342	ex	EC6	no title or abstract in record
+C07343	ex	EC6	no title or abstract in record
+C07374	ex	EC6	no title or abstract in record
+C07375	ex	EC6	no title or abstract in record
+C07437	ex	EC6	no title or abstract in record
+C07438	ex	EC6	no title or abstract in record
+C07439	ex	EC6	no title or abstract in record
+C07441	ex	EC6	no title or abstract in record
+C07442	ex	EC6	no title or abstract in record
+C07443	ex	EC6	no title or abstract in record
+C07444	ex	EC6	no title or abstract in record
+C07445	ex	EC6	no title or abstract in record
+C07446	ex	EC6	no title or abstract in record
+C07290	ex	EC4	developer accountability in code review
+C07291	ex	EC4	testing competitive RL agents
+C07344	in		provenance traces of deep learning workflows
+C07345	unsure		provenance-based data governance in systems of systems
+C07346	in		provenance capture framework for smart city dataflows
+C07347	ex	EC1	cattle movement app
+C07348	ex	EC1	blockchain agri-product traceability
+C07349	unsure		microservice observability with logs and traces, abstract cut
+C07350	ex	EC3	video analytics pipeline adaptation using metrics
+C07352	ex	EC1	blockchain state auditing
+C07353	ex	EC1	smart contract vulnerability audit
+C07354	ex	EC3	HPC weather model performance analysis
+C07355	unsure		audit of IT change records, abstract cut
+C07356	ex	EC3	multiagent CRM automation, no record
+C07357	ex	EC3	multiagent question generation
+C07358	ex	EC3	multiagent short-answer grading
+C07359	ex	EC3	multiagent design for legal experts
+C07360	ex	EC4	multiagent patient triage hardware
+C07362	ex	EC4	large-scale discrete event simulator
+C07363	ex	EC3	medical RAG multiagent system
+C07364	ex	EC3	RAG multiagent knowledge management
+C07365	ex	EC5	mapping study on MAS testing
+C07366	ex	EC5	systematic review MAS and LLMs
+C07367	ex	EC3	JaCaMo VSCode extension
+C07368	ex	EC4	dam water control agents
+C07369	ex	EC4	COVID agent-based simulation
+C07370	ex	EC3	LLM agent negotiation RPG simulation
+C07371	ex	EC4	elder care agent simulation
+C07373	ex	EC4	RFID inventory agents
+C07376	ex	EC4	animal feeding agents
+C07377	ex	EC4	timed automata to BDI translation
+C07378	ex	EC4	game agent parameter tuning
+C07379	ex	EC6	teaching experience report
+C07380	ex	EC4	educational game
+C07381	ex	EC4	cloud resource prediction agents
+C07382	ex	EC4	case-based logistics adaptation
+C07383	ex	EC3	conversational university agent prototype
+C07384	ex	EC4	agent simulation of storage network
+C07385	ex	EC5	review of knowledge transfer among agents
+C07386	ex	EC3	LLM health assistant with RAG
+C07387	unsure		interaction provenance integrated with workflow provenance, abstract cut
+C07389	unsure		PROV and FHIR provenance architecture for mHealth, abstract cut
+C07390	ex	EC3	reflective multi-agent LLM answer aggregation
+C07391	ex	EC4	UAV route multiagent
+C07392	ex	EC4	MAS regulation adaptation
+C07393	ex	EC3	Scrum multiagent n8n assistant
+C07394	ex	EC6	GAMA simulation tutorial
+C07395	ex	EC4	metaversity MAS model
+C07396	ex	EC3	text-to-SQL agent method
+C07398	ex	EC4	anticipatory planning agents
+C07399	ex	EC3	developer assistant multi-agent tool
+C07400	ex	EC4	Web environment description comparison
+C07401	ex	EC4	CPS model-driven development
+C07402	ex	EC3	learning analytics agent evaluation
+C07403	ex	EC4	BDI bus information system
+C07404	ex	EC5	systematic review knowledge transfer
+C07405	ex	EC4	MAS building blocks social decisions
+C07406	ex	EC3	test case generation agent
+C07407	ex	EC3	chatbot multiagent BI platform
+C07408	ex	EC4	MAS campus organizational model
+C07409	ex	EC3	software engineering multi-agent assistant
+C07410	ex	EC3	LLM multiagent response moderation
+C07411	ex	EC3	test case rewriting multi-agent
+C07412	ex	EC3	orchestrator LLM agent architecture
+C07413	ex	EC4	BDI agents with blockchain NFT parking
+C07414	ex	EC4	robot mission management module
+C07415	ex	EC3	API test generation agent
+C07416	ex	EC3	legal case agent, no run record
+C07417	ex	EC3	multi-agent refactoring evaluation
+C07418	ex	EC3	text-to-SQL in-context learning
+C07419	ex	EC5	review of RL knowledge transfer
+C07420	ex	EC4	Jason agent on ROS UAV
+C07421	ex	EC4	water demand agent forecasting
+C07423	ex	EC4	agent-based policy simulation
+C07424	ex	EC3	LLM routing agents for retrieval
+C07425	ex	EC3	academic data chatbot
+C07426	ex	EC3	web testing agents
+C07427	ex	EC3	agentic smart contract vulnerability detection
+C07428	ex	EC3	test case update approach for agile
+C07429	ex	EC1	earmark lifecycle tracking system
+C07430	ex	EC1	audit trail fraud ranking of employees, not system runs
+C07431	ex	EC6	AI ethics game teaching report
+C07432	ex	EC4	multi-robot planning evaluation
+C07433	ex	EC3	LLM clarifying questions for code generation
+C07434	ex	EC5	LLM multi-agent in SE overview
+C07435	ex	EC4	drone misconfiguration detection
+C07436	ex	EC6	journal editorial
+C07440	ex	EC1	metamodel co-evolution versioning
+C07447	ex	EC4	ethics interviews on human-like AI
+C07448	ex	EC4	human-agent teaching architecture
+C07449	ex	EC4	Alzheimer review
+C07450	ex	EC3	prompt injection attacks on coding editors
+C07451	ex	EC1	agentic workflows in law, ethics counsel
+C07452	ex	EC6	architecture white paper on Zenodo
+C07453	ex	EC4	listening essay
+C07454	ex	EC4	crip time essay
+C07455	ex	EC1	EU AI Act analysis
+C07456	ex	EC6	conference proceedings front matter
+C07457	ex	EC6	conference proceedings front matter
+C07458	ex	EC4	biblical reference, not computing
+C07459	ex	EC3	surgical intake mobile AI assistant
+C07460	ex	EC4	listening essay

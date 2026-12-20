@@ -1,0 +1,396 @@
+id	decision	criterion	reason
+SA05001	ex	EC3	benchmark of information-state reliability in MAS; no execution record model or audit
+SA05002	ex	EC3	trajectories only used for behavior taxonomy in evaluation study
+SA05003	ex	EC1	taxonomy from incident reports, not recorded runs
+SA05004	ex	EC3	agent architecture with gating; trajectories only analyzed for accuracy
+SA05005	ex	EC1	multi-agent framework for government auditing; no record of agent execution
+SA05006	ex	EC4	title only: MARL policy optimization
+SA05007	ex	EC3	ablation of MLE harnesses; no record contribution
+SA05008	ex	EC3	harness evolution from execution feedback; traces only input
+SA05010	ex	EC3	activation analysis of agent inertia; no record contribution
+SA05011	ex	EC3	orchestration learning with trajectories as training signal
+SA05012	ex	EC3	decentralized MAS architecture; failure detection but no record model
+SA05013	ex	EC3	plan evaluation experiments on agents
+SA05014	ex	EC3	latent compression for MAS efficiency
+SA05016	ex	EC3	token cost corpus for web agents; runtime contract not a record model
+SA05018	ex	EC3	behavioral study of cooperation
+SA05019	ex	EC3	hallucination detection signals, no run record
+SA05020	ex	EC3	congruence typology; no execution record
+SA05021	ex	EC6	tutorial on risk taxonomy
+SA05022	ex	EC3	self-organisation measurement from agent interactions; no record model
+SA05023	ex	EC3	verification routing for QA
+SA05024	ex	EC3	communication risk estimation
+SA05025	unsure		episodes record task conditions, tool state, proof trace, outcome for exact replay; record may be side contribution
+SA05026	ex	EC3	accuracy loss at pipeline interfaces; no record
+SA05027	ex	EC3	benchmark measuring collaboration via dependency checkers, not record
+SA05028	ex	EC4	MARL/preference learning for LLM collaboration
+SA05029	ex	EC3	financial agent simulation study
+SA05030	ex	EC3	oversight control formulation; no record
+SA05031	ex	EC3	evaluation of security agents; no record contribution
+SA05032	ex	EC3	serving stack confound in tool-call evaluation; no record model
+SA05033	ex	EC3	inference-time verification using trace and replay as evaluation device
+SA05034	ex	EC3	long-horizon agent architecture; no record model
+SA05035	ex	EC3	theory of finding loss in decomposition; traces only analyzed
+SA05036	ex	EC3	communication bus; shared memory not execution record contribution
+SA05037	ex	EC3	experiment on authority in agent teams
+SA05038	ex	EC1	position on requirement gaps; no recorded execution
+SA05039	ex	EC5	survey of LLM agents
+SA05040	ex	EC2	correctness of skill artifacts; static, lineage views of code
+SA05041	ex	EC3	context compression drift
+SA05042	ex	EC3	bias detection pipeline
+SA05043	ex	EC3	team replacement experiment
+SA05044	ex	EC3	uncertainty quantification over responses; no record
+SA05045	ex	EC3	simulation study of collective risk
+SA05046	ex	EC3	topology design learning
+SA05047	ex	EC3	game-theoretic analysis of reflection
+SA05048	ex	EC3	skill distillation from repositories
+SA05049	ex	EC5	survey
+SA05050	ex	EC3	degradation study from trajectories, no record contribution
+SA05051	unsure		append-only transcript as recovery record for cross-process plugin agents; record may be a side contribution
+SA05052	ex	EC3	judge and selection study on candidate pools
+SA05053	ex	EC5	review of agricultural agents
+SA05054	unsure		represents MAS execution as communication graph and propagates uncertainty per step; may be failure-localization over runs
+SA05055	ex	EC3	trustworthiness index for generated tests
+SA05056	ex	EC1	PHI de-identification benchmark
+SA05057	ex	EC3	latent communication
+SA05059	ex	EC3	diagnosis agent architecture
+SA05060	ex	EC3	executable feedback for coding agents
+SA05061	ex	EC3	agentic microarchitecture search
+SA05063	ex	EC1	sociological commentary
+SA05065	unsure		failure taxonomy derived from failed executions of multi-agent planner; check whether failure attribution over traces is a contribution
+SA05066	ex	EC3	attacks on agentic CF; no record
+SA05067	ex	EC3	workflow optimization using quality signals
+SA05068	ex	EC3	benchmark framework SAS vs MAS metrics
+SA05069	ex	EC1	user simulators comparison
+SA05070	ex	EC3	orchestration cost-accuracy evaluation
+SA05071	ex	EC3	recorded steps only as classifier training data for stopping
+SA05072	ex	EC1	title only: multimodal RAG for regulatory review, no record focus
+SA05073	ex	EC3	Minecraft benchmark
+SA05074	ex	EC3	reliability memory for peer routing
+SA05075	ex	EC3	simulated orchestration benchmark
+SA05076	ex	EC3	hierarchical MLE agent training
+SA05077	ex	EC3	coalition routing theory
+SA05078	ex	EC3	benchmark of migration script review, execution only for labels
+SA05079	ex	EC3	selection diagnostic over candidate pools
+SA05080	ex	EC3	offline memory for inference reuse
+SA05081	ex	EC3	peer conformity study
+SA05082	ex	EC3	reviewer critique uptake study
+SA05083	ex	EC3	context budget protocol
+SA05084	ex	EC3	agentic image model with memory
+SA05085	ex	EC6	horizon-scanning challenges paper, no concrete record model
+SA05086	ex	EC3	refactoring methodology with QA regression
+SA05087	ex	EC3	benchmark of access settings; trajectory reader only for success analysis
+SA05088	ex	EC3	coordination configuration study
+SA05089	ex	EC6	panel report
+SA05090	ex	EC1	GitHub issues of frameworks, no run record
+SA05091	ex	EC3	analytics agent framework
+SA05092	ex	EC3	benchmark of subagent management score
+SA05093	unsure		HMAC manifest binding session, specialist and payload digest for agent state transfer; integrity record may be a contribution
+SA05094	ex	EC4	robot world model video evaluation
+SA05095	ex	EC4	SysML model fault localization
+SA05096	unsure		agents assemble reproducible analysis pipelines with every method and parameter reported as traceable record; provenance may be a contribution
+SA05097	ex	EC3	context drift protocol
+SA05098	ex	EC3	abstention fine-tuning
+SA05099	ex	EC3	protocol taxonomy
+SA05100	ex	EC3	mobile agent paradigm comparison
+SA05101	ex	EC3	formal concurrency anomalies, no execution record
+SA05102	ex	EC3	security scaling experiment
+SA05103	ex	EC1	specification method position
+SA05104	ex	EC3	prompting benchmark
+SA05105	ex	EC1	position on concurrency control
+SA05106	ex	EC3	accuracy and cost comparison
+SA05107	ex	EC3	agent economy
+SA05108	ex	EC4	MARL conservation planning
+SA05109	ex	EC3	orchestration runtime; traces only motivation
+SA05110	ex	EC3	task partitioning
+SA05111	ex	EC5	survey
+SA05112	ex	EC3	KV cache serving system
+SA05113	ex	EC3	code complexity study
+SA05114	ex	EC3	scenario generation
+SA05115	ex	EC3	hybrid MAS design study
+SA05116	ex	EC1	theoretical reliability argument
+SA05117	ex	EC3	feedback generation evaluation
+SA05118	unsure		benchmark runs record execution traces and usage and analyze failure behavior of 5194 trajectories; check whether trace dataset is a contribution
+SA05119	ex	EC3	traffic simulation agent framework
+SA05120	ex	EC3	framework benchmarking by metrics
+SA05121	ex	EC3	coding benchmark
+SA05122	ex	EC3	position on harness scaling, no concrete record model
+SA05123	ex	EC3	decentralized memory
+SA05124	ex	EC1	judge benchmark generator
+SA05125	unsure		architecture with runtime attribution contract routing errors to skill patches; check whether run records are a contribution
+SA05127	ex	EC3	readiness maturity framework; observability only a scored dimension
+SA05130	ex	EC1	conceptual trust position, no record model
+SA05132	ex	EC4	RL training system dataflow
+SA05133	ex	EC1	clinical diagnosis detection
+SA05134	ex	EC3	sycophancy mechanism study
+SA05135	ex	EC3	fault tolerance framework via credibility voting
+SA05136	ex	EC3	PBT benchmark
+SA05137	ex	EC3	Moodle grading architecture, logs only evaluation data
+SA05138	ex	EC1	VLM failure mode search
+SA05139	ex	EC3	clinical agent benchmark
+SA05140	ex	EC1	social theory position
+SA05141	ex	EC3	coordination benchmark with role separation
+SA05142	ex	EC3	shared coordination graph for efficiency
+SA05143	ex	EC3	engineering problem agent
+SA05144	ex	EC3	capability ladder benchmark
+SA05145	ex	EC5	title: systematic survey
+SA05146	ex	EC4	fine-tuning trust region
+SA05147	ex	EC3	persona orchestration
+SA05148	ex	EC3	prompting vs orchestration comparison
+SA05149	ex	EC1	context learning benchmark
+SA05150	ex	EC1	product mapping RL
+SA05151	ex	EC3	trait inference for coordination
+SA05152	ex	EC1	theory position on ecosystems
+SA05153	ex	EC3	failure handbook for mobile agents, no record model
+SA05154	unsure		MAS blueprint and SDK with observability, traceability and reproducibility for EDA workflows; record may be a side contribution
+SA05155	ex	EC1	safety manifesto
+SA05157	ex	EC3	research agent with file state bus
+SA05158	ex	EC3	interactive transparency UI, no record model
+SA05159	ex	EC1	usability moderator trial
+SA05160	ex	EC4	RL for recommendation agents
+SA05162	ex	EC3	dialogue risk detection
+SA05163	unsure		agent OS with 217 event types and HMAC content attribution; check whether execution event record is a contribution
+SA05164	ex	EC3	interruption learning
+SA05165	ex	EC3	code generation compilation paradigm, auditability only claimed
+SA05166	ex	EC3	statistical analysis of interaction events, no record contribution
+SA05167	ex	EC3	role consistency regularizer
+SA05168	ex	EC3	behavioral comparison
+SA05169	ex	EC3	budget comparison
+SA05170	ex	EC3	meta-reasoning performance
+SA05171	ex	EC3	uncertainty metric
+SA05172	ex	EC3	medical reasoning collective
+SA05173	ex	EC5	evolution overview, no record model
+SA05174	ex	EC3	context governance framework
+SA05175	ex	EC3	uncertainty from disagreement
+SA05176	ex	EC3	data agent benchmark with failure analysis only
+SA05177	ex	EC3	declarative agent harness files
+SA05178	ex	EC3	deadlock prevention
+SA05179	ex	EC1	text-to-SQL RL
+SA05180	ex	EC1	scientist-AI loop for tools
+SA05181	ex	EC3	budget-aware search
+SA05182	ex	EC3	routing optimization
+SA05183	ex	EC1	conceptual distributed systems analogy
+SA05184	ex	EC1	multimodal modality gap
+SA05185	ex	EC1	authorization revocation theory
+SA05186	ex	EC3	memory from self-play
+SA05187	ex	EC5	threat taxonomy survey
+SA05188	ex	EC3	debate algorithm
+SA05189	ex	EC3	orchestration framework
+SA05190	ex	EC3	consensus capability study
+SA05191	ex	EC3	payment MAS architecture
+SA05192	ex	EC3	collaboration benchmark
+SA05193	ex	EC1	position on templates
+SA05194	ex	EC4	MARL training
+SA05195	ex	EC3	workspace delegation protocol, no record model
+SA05196	ex	EC1	architecture proposal, no record
+SA05197	ex	EC3	ranking agent framework
+SA05198	ex	EC1	estimation practice
+SA05199	ex	EC3	latent communication
+SA05201	ex	EC3	uncertainty-driven optimization
+SA05202	ex	EC3	safe design search
+SA05203	ex	EC1	paradigm position
+SA05204	ex	EC3	social benchmark
+SA05205	ex	EC3	latent memory
+SA05206	ex	EC3	search tree node bookkeeping for model selection, not provenance
+SA05207	ex	EC3	diffusion agent
+SA05208	unsure		causality analysis of intermediate outputs of multi-agent code generation by intervention; may be failure attribution over runs
+SA05209	ex	EC3	debate history compression
+SA05210	ex	EC3	latent memory
+SA05211	ex	EC1	audit of single LLM reasoning chains, not a recorded agent system
+SA05212	ex	EC3	consensus reliability
+SA05213	ex	EC3	architecture comparison
+SA05214	ex	EC3	deep research framework with supervisor, no record model
+SA05215	ex	EC3	declarative agent architecture, reproducibility claimed only
+SA05216	ex	EC3	deliberation protocol with live telemetry for broker
+SA05217	ex	EC1	qualitative analysis landscape
+SA05218	ex	EC3	genomics agent framework
+SA05219	ex	EC3	debate benchmark
+SA05220	ex	EC3	limitation generation
+SA05221	ex	EC1	static code smells
+SA05222	ex	EC1	AI-driven research for systems
+SA05223	ex	EC3	workflow performance prediction
+SA05224	ex	EC3	energy measurement of agent frameworks
+SA05225	ex	EC3	scaling study
+SA05226	ex	EC3	execution logs only as optimization signal
+SA05227	ex	EC3	position with empirical capability tests
+SA05228	ex	EC5	taxonomy of harms
+SA05229	ex	EC1	conceptual risk taxonomy
+SA05230	ex	EC1	developer discussion study
+SA05231	ex	EC3	election simulation
+SA05232	ex	EC3	latent collaboration
+SA05233	ex	EC3	trajectories as training data for CUA model
+SA05234	ex	EC3	creative workflow tool
+SA05235	ex	EC1	position on IS research
+SA05236	ex	EC1	eco-art agent system
+SA05237	ex	EC1	service observability for business insight, not agent or workflow run record
+SA05238	ex	EC3	fuzzing agents
+SA05239	ex	EC3	failure behavior study of agent conversations
+SA05240	ex	EC5	literature study of designs
+SA05241	ex	EC4	theoretical dynamics of transformers
+SA05242	ex	EC1	radiology error detection
+SA05243	ex	EC3	rubric benchmark
+SA05244	ex	EC6	poster on reference architecture, no record contribution
+SA05245	ex	EC3	adversarial benchmark
+SA05246	ex	EC3	OPE optimization benchmark
+SA05247	unsure		counterfactual analysis on agentic workflows to identify error-prone nodes; may be attribution over runs
+SA05248	ex	EC5	review
+SA05249	ex	EC3	enterprise agent experience report, auditability only a requirement
+SA05250	ex	EC3	reward feedback training
+SA05251	ex	EC3	self-play RL
+SA05252	ex	EC3	evaluator training
+SA05253	ex	EC3	protocol methodology, MAST used only as measure
+SA05254	ex	EC3	structural engineering MAS
+SA05255	ex	EC4	MARL training
+SA05256	ex	EC3	persona steering
+SA05257	ex	EC3	human-centric evaluation of agent designs
+SA05258	ex	EC3	interaction protocol without record model
+SA05259	ex	EC3	debate bias
+SA05260	ex	EC1	AI-driven systems research
+SA05261	ex	EC3	debate controller
+SA05262	ex	EC3	task complexity theory
+SA05263	ex	EC1	plan verification via model checking
+SA05264	ex	EC3	visualization agents
+SA05265	ex	EC3	SE framework vision
+SA05266	ex	EC1	qualitative research automation
+SA05267	ex	EC3	self-generating MAS
+SA05268	ex	EC3	build benchmark
+SA05269	ex	EC1	hallucination localization
+SA05270	ex	EC3	hallucination mitigation
+SA05271	ex	EC3	survey generation
+SA05272	ex	EC3	verifier study
+SA05273	ex	EC1	detection rule evaluation
+SA05274	ex	EC3	penetration testing agent evaluation
+SA05275	ex	EC3	analytics runtime
+SA05276	ex	EC4	training SLM agents
+SA05277	ex	EC3	input reformulation, manual error analysis only
+SA05278	ex	EC4	network operations monitoring data
+SA05279	ex	EC3	debate vs vote
+SA05280	ex	EC3	self-monitoring and rollback framework, no record model
+SA05281	ex	EC5	review
+SA05282	ex	EC3	endoscopy agent
+SA05283	ex	EC1	networked LLM accuracy optimization
+SA05284	ex	EC3	radiology MAS
+SA05285	ex	EC5	survey
+SA05286	ex	EC5	viewpoint
+SA05287	ex	EC3	workflow adherence framework
+SA05288	ex	EC3	interactive deep research system
+SA05289	ex	EC3	failure taxonomy from perturbation experiments, not run records
+SA05290	ex	EC3	agent framework
+SA05291	ex	EC4	driving simulation
+SA05292	ex	EC3	malicious agent detection by probing
+SA05293	ex	EC3	privacy benchmark
+SA05294	ex	EC1	clinical NLP rule development
+SA05295	ex	EC3	MAS architecture
+SA05296	ex	EC3	spreadsheet agent ablations
+SA05297	ex	EC3	workflow generation model
+SA05298	ex	EC2	static benchmark of DRG tables
+SA05299	ex	EC3	data pipeline benchmark scored by accuracy
+SA05300	ex	EC4	MARL optimization
+SA05301	ex	EC1	vulnerability position
+SA05302	ex	EC1	position on AI scientists
+SA05303	ex	EC3	outsourcing cost framework
+SA05304	ex	EC1	hallucination detection
+SA05305	ex	EC5	systematic review
+SA05306	ex	EC3	debate scaling study
+SA05307	ex	EC1	security challenges position
+SA05308	ex	EC3	long context agents
+SA05309	ex	EC5	survey
+SA05310	ex	EC3	orchestrator RL
+SA05311	ex	EC3	medical reasoning framework
+SA05312	ex	EC1	black-box identification by LLM
+SA05313	ex	EC3	skill evolution
+SA05314	ex	EC5	survey
+SA05315	ex	EC3	task offloading workflow
+SA05316	ex	EC3	judge training
+SA05317	ex	EC3	IP leakage attack
+SA05318	ex	EC1	user model from computer use
+SA05319	ex	EC3	Minecraft collaboration benchmark
+SA05320	ex	EC5	review
+SA05321	ex	EC3	clinical MAS comparison
+SA05322	ex	EC5	bibliometric history
+SA05323	ex	EC5	survey
+SA05324	unsure		saga pattern with persistent memory, log schema generation and checkpointing for multi-agent plans; execution log for recovery may be a contribution
+SA05325	ex	EC3	collaboration benchmark
+SA05326	ex	EC3	disagreement study with trace analysis
+SA05327	ex	EC3	red teaming system
+SA05328	ex	EC5	survey
+SA05329	ex	EC3	information governance by RL
+SA05330	ex	EC5	survey
+SA05331	ex	EC3	tool integration agent
+SA05332	ex	EC3	title only: least-privilege context engineering, no record focus
+SA05334	ex	EC3	topology defense
+SA05335	ex	EC3	team formation game theory
+SA05336	ex	EC3	title only: message-format effects in agent relays, no record focus
+SA05337	ex	EC3	stage-level information fidelity metric over handoffs, not a record model
+SA05338	ex	EC6	no usable title or abstract content
+SA05339	ex	EC1	static threat knowledge base
+SA05340	ex	EC5	survey
+SA05341	ex	EC3	title only: benchmark of agents for asset operations
+SA05342	ex	EC1	title only: Stack Overflow developer challenges
+SA05343	ex	EC4	title only: on-policy RL for collaborative LLMs
+SA05344	ex	EC3	zero-knowledge proofs between agents, no execution record
+SA05345	unsure		cryptographic evidence binding agent request, execution context and policy; accountability evidence may count
+SA05346	unsure		title only: cryptographically verifiable authorization for agents; same line of work as SA05345
+SA05347	ex	EC5	review
+SA05348	ex	EC1	model technical report
+SA05349	ex	EC5	survey
+SA05350	ex	EC1	representation probing
+SA05351	ex	EC1	representation engineering
+SA05352	ex	EC1	activation patching methodology
+SA05353	ex	EC1	activation steering
+SA05354	ex	EC1	inference-time intervention
+SA05355	ex	EC1	internal state truthfulness
+SA05356	ex	EC1	latent knowledge discovery
+SA05357	ex	EC1	model editing
+SA05358	ex	EC5	critical review of probing
+SA05359	ex	EC6	no usable title or abstract
+SA05360	ex	EC1	malware detection
+SA05361	ex	EC1	long-context bias
+SA05362	ex	EC1	prompt format sensitivity
+SA05363	ex	EC6	title only: agent framework product (Strands Agents)
+SA05364	ex	EC3	environment generation benchmark
+SA05365	ex	EC3	social bot training
+SA05366	ex	EC4	RLVR training
+SA05367	ex	EC3	trajectories as RL training data
+SA05368	ex	EC1	code benchmark generation
+SA05369	ex	EC4	self-evolving RL
+SA05370	ex	EC4	self-play RL
+SA05371	ex	EC3	title only: AI agent lab application
+SA05372	ex	EC1	position on MCP risks
+SA05373	ex	EC3	integrity attacks on monitors
+SA05374	ex	EC3	self-generated training tasks
+SA05375	ex	EC3	misinformation defense with dataset of tasks, no record model
+SA05376	ex	EC3	codebase of MAS methods
+SA05377	ex	EC1	game benchmark
+SA05378	ex	EC4	MARL training
+SA05379	unsure		builds multi-agent utterance graph and detects anomalies with GNN; graph of agent run may count under security defences
+SA05380	ex	EC3	social simulation
+SA05381	ex	EC3	topological safety study
+SA05382	ex	EC4	RLHF training system
+SA05383	ex	EC1	prompt tuning
+SA05384	ex	EC3	attack study
+SA05385	ex	EC3	scaling collaboration
+SA05386	ex	EC3	mixture of agents
+SA05387	ex	EC1	benchmark
+SA05388	ex	EC3	jailbreak defense
+SA05389	ex	EC1	model training
+SA05390	ex	EC3	safety framework
+SA05391	ex	EC1	fine-tuning method
+SA05392	ex	EC1	benchmark
+SA05393	ex	EC3	debate framework
+SA05394	ex	EC1	contrastive learning
+SA05395	ex	EC5	title: survey
+SA05396	ex	EC6	product announcement
+SA05397	ex	EC3	title only: framework for large-scale agent cooperation
+SA05398	ex	EC3	runtime handoff validation against contract, no execution record model
+SA05399	ex	EC3	cheating detection by features
+SA05400	ex	EC3	memory security study
+SA05401	ex	EC3	MCP security scanner using runtime probes
+SA05402	ex	EC3	attack on access control
+SA05403	ex	EC3	memory poisoning study
+SA05404	ex	EC3	red teaming
+SA05405	ex	EC1	plugin vulnerability study
+SA05406	ex	EC3	access control enforcement
+SA05407	ex	EC3	attack analysis
+SA05408	ex	EC6	guidance document
+SA05409	unsure		ledger records each check result of an agent and refuses unjustified conclusions; evidence ledger of run may be a contribution

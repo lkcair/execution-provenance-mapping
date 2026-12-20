@@ -1,0 +1,2 @@
+id	facet	value	verdict	quote	where	note
+S0083	behaviors	routing	WRONG	Future systems may need multiscale provenance as workflows involve multiple agents operating in parallel, delegating tasks	Sec 8 Future work	Single agent; Atlas shows decisions among research options (chosen vs ruled out), not routing among candidate agents. Multi-agent is stated as future work.

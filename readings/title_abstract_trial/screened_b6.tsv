@@ -1,0 +1,451 @@
+id	decision	criterion	reason
+C00053	in		
+C00054	unsure		title only; ML model metadata schema, unclear if runs recorded
+C00056	ex	EC1	ontology design methodology, no executed system
+C00057	unsure		title only; ML experiment schema/ontology may record runs
+C00064	in		
+C00160	unsure		GDPR provenance for system workflows, abstract truncated
+C00161	in		
+C00184	ex	EC4	art provenance
+C00271	ex	EC1	agent organisation overview, no execution record
+C00332	ex	EC4	gem provenance
+C00357	ex	EC4	food origin
+C00359	in		
+C00422	in		
+C00424	ex	EC4	medical commentary
+C00473	in		
+C00528	unsure		title only; PROV for geoprocessing workflows
+C00544	ex	EC4	medical commentary
+C00547	unsure		industrial data provenance analysis, may be review
+C00551	ex	EC1	manufacturing platform data provenance, no run record
+C00590	ex	EC1	provenance of land polygons data
+C00627	unsure		graph provenance model for AI assets, unclear if runs recorded
+C00887	in		
+C00929	ex	EC4	biology
+C00936	ex	EC4	plant provenance
+C00938	ex	EC4	food supply chain
+C01130	ex	EC4	viral lineage
+C01201	ex	EC4	medical
+C01228	ex	EC4	chemistry
+C01274	unsure		provenance graph kernel; unclear whether graphs of workflow runs
+C01276	unsure		provenance of planner run dependencies
+C01344	unsure		title only; workflow provenance tracking
+C01410	unsure		workflow with provenance side aspect
+C01441	ex	EC1	health record blockchain traceability, no executed system
+C01550	ex	EC4	art
+C01595	unsure		title only; provenance in workflow engine
+C01625	ex	EC4	biomedical
+C01662	in		
+C01688	in		
+C01689	ex	EC4	chemistry
+C01726	in		
+C01770	unsure		title only; provenance querying of data cleaning workflows
+C01793	unsure		title only; provenance model for scientific workflows
+C01815	ex	EC4	plant pathology
+C01893	ex	EC4	medical
+C01896	ex	EC4	OS provenance graph intrusion detection
+C01946	unsure		title only; provenance library for bioinformatics workflows
+C01954	unsure		title only; ML provenance DB
+C02131	ex	EC1	conceptual responsibility in MAS, no execution record
+C02229	unsure		event-sourced provenance for experiment and computational workflows
+C02284	unsure		title only; fine-grained provenance for data science
+C02340	ex	EC4	moral blame psychology
+C02358	ex	EC4	stained glass materials
+C02398	ex	EC4	medical
+C02490	unsure		title only; ML pipeline provenance
+C02622	in		
+C02652	ex	EC6	peer review report
+C02653	ex	EC6	peer review report
+C02654	ex	EC6	peer review report
+C02686	ex	EC1	RL agent for text games, no record
+C02700	unsure		title only; provenance against ML poisoning
+C02715	ex	EC1	provenance of software development process, not an executed system
+C02719	unsure		uses workflow provenance for recommendation, may be input only
+C02726	in		
+C02755	ex	EC4	immunology
+C02809	unsure		title only; workflow provenance architecture HPC
+C02864	unsure		title only; software and data provenance for eScience workflows
+C02924	ex	EC3	game execution traces only used to train model
+C03002	unsure		title only; provenance-enabled ML platform
+C03009	in		
+C03065	ex	EC4	viral lineage
+C03131	ex	EC4	literary
+C03137	in		
+C03149	unsure		title only; provenance query composition for workflows
+C03154	ex	EC4	manuscript provenance
+C03220	unsure		agentic RAG with provenance verification, record unclear
+C03261	ex	EC4	geochemistry
+C03264	ex	EC4	OS provenance graphs for intrusion detection
+C03273	unsure		title only; provenance and ML for statistics
+C03291	unsure		title only; Singularity record trails and provenance
+C03294	unsure		title only; AiiDA workflows provenance
+C03296	unsure		title only; provenance registration for HPC workflows
+C03334	in		
+C03347	unsure		title only; provenance in workflow systems
+C03444	ex	EC4	geology
+C03577	ex	EC4	OS provenance graphs for intrusion detection
+C03578	ex	EC4	OS provenance graphs for intrusion detection
+C03606	ex	EC4	milk origin
+C03623	ex	EC1	RL history compression, no record
+C03625	in		
+C03641	ex	EC4	chemistry
+C03642	unsure		title only; analytical provenance of analyst workflow
+C03690	unsure		title only; Keras-Prov
+C03701	ex	EC4	economics
+C03702	ex	EC4	plant ecology
+C03704	unsure		workflow provenance used as input for service recommendation
+C03724	in		
+C03736	unsure		DBOS ML with workflow provenance as one feature
+C03784	in		
+C03881	ex	EC4	biomedical
+C03933	in		
+C03944	unsure		title only; provenance-based workflow diagnostics
+C03946	in		
+C03949	ex	EC4	geochemical provenance
+C03951	ex	EC4	sediment provenance
+C03963	in		
+C04074	ex	EC4	archaeology
+C04075	ex	EC4	microbial geography
+C04094	ex	EC4	book provenance
+C04142	in		
+C04164	in		
+C04223	ex	EC4	genomics
+C04226	unsure		title only; workflow provenance with PREMIS
+C04343	unsure		title only; micro-provenance for climate workflows
+C04352	ex	EC4	archaeology
+C04359	ex	EC4	sediment provenance
+C04388	ex	EC3	LLM agent method, no record contribution
+C04409	ex	EC3	agent training
+C04462	unsure		MCP platform architecture with observability
+C04500	unsure		blockchain big data provenance, record unclear
+C04512	unsure		blockchain lineage for AI decision pipelines
+C04522	ex	EC5	scoping review
+C04538	ex	EC3	benchmark evaluation of ChatGPT
+C04564	ex	EC1	RL theory
+C04610	in		
+C04686	ex	EC4	concrete
+C04731	ex	EC1	evidence ontology for findings, no run recorded
+C04752	ex	EC4	epidemic text extraction
+C04753	unsure		title only; provenance of ML experiment pipeline artifacts
+C04762	ex	EC1	federated agent framework, no record
+C04881	ex	EC4	OS provenance graph intrusion detection
+C04946	in		
+C04968	in		
+C04969	unsure		title only; provenance capture for ML scripts
+C04970	ex	EC3	GUI agent benchmark
+C04971	unsure		MLOps toolkit with provenance tracking as one feature
+C05098	ex	EC3	RAG answer provenance
+C05117	in		
+C05154	unsure		title only; provenance system for simulation workflows
+C05155	unsure		title only; provenance for QCD workflows
+C05157	in		
+C05158	unsure		title only; provenance-based explanations for ML
+C05159	in		
+C05160	unsure		title only; workflow provenance capture edge-to-cloud
+C05197	in		
+C05278	ex	EC1	semiring provenance in description logics
+C05320	in		
+C05340	unsure		audited agent actions for safe testing
+C05367	ex	EC4	drug origin
+C05404	in		
+C05413	ex	EC4	cell lineage
+C05475	unsure		title only; W3C PROV of workflow executions
+C05481	ex	EC3	agent benchmark environment
+C05496	ex	EC4	plant pathology
+C05691	ex	EC1	GenAI knowledge management framework
+C05705	in		
+C05722	unsure		title only; provenance-aware big data workflow management
+C05732	unsure		title only; multi-level provenance for AI workflows
+C05744	ex	EC4	social work
+C05751	unsure		OS-level provenance traces for workflow diagnostics, scope unclear
+C05773	ex	EC1	design pattern catalogue, no record
+C05780	ex	EC3	agent benchmark
+C05783	unsure		explainable governed multi-agent architecture, record unclear
+C05806	ex	EC1	e-commerce data provenance, no run record
+C05831	in		
+C05836	ex	EC4	phylogeny tracking in digital evolution
+C05838	ex	EC3	agent benchmark and training
+C05847	unsure		provenance used for cloud dimensioning, may be input only
+C05883	ex	EC3	agent training
+C05897	unsure		LLM research platform with traceability, record unclear
+C05898	in		
+C05936	in		
+C05940	ex	EC1	AIOps agents position, no record
+C05954	ex	EC1	data synthesis, no record
+C05958	in		
+C05982	ex	EC4	malware execution traces
+C06033	ex	EC1	LLM control, no record
+C06091	ex	EC4	network provenance graph anomaly detection
+C06106	in		
+C06125	ex	EC4	OS audit provenance graph detection
+C06132	ex	EC4	geochemistry
+C06160	ex	EC4	plant pathology
+C06163	ex	EC1	LLM agent for drug repurposing, no record
+C06185	ex	EC1	LLM game deception
+C06192	ex	EC1	table QA agents
+C06209	unsure		title only; provenance tracking in workflow management systems
+C06224	ex	EC4	viral lineage
+C06246	ex	EC3	memory benchmark
+C06261	ex	EC4	gem origin
+C06262	ex	EC4	gem origin
+C06274	ex	EC1	RAG knowledge structure
+C06307	ex	EC1	theory of LLM agents
+C06310	unsure		game provenance graphs of gameplay, unclear whether in scope
+C06349	unsure		chapter on data provenance in cloud ML, scope unclear
+C06355	ex	EC3	agent memory
+C06388	ex	EC1	image provenance
+C06395	unsure		data lake versioning and lineage tracking of pipelines
+C06442	ex	EC1	LLM instruction following
+C06456	ex	EC1	KG-RAG
+C06504	ex	EC1	RAG framework
+C06513	ex	EC1	LLM analytics agent
+C06530	ex	EC1	forecasting review
+C06535	ex	EC4	geochemistry
+C06542	ex	EC1	sociology of GenAI
+C06564	unsure		LLM rewriting of ML pipelines for compliance management, record unclear
+C06581	ex	EC3	agent benchmark
+C06582	unsure		MLOps platform with provenance tracking as one feature
+C06653	ex	EC4	OS provenance forensics
+C06679	ex	EC1	code LLM training
+C06730	ex	EC1	LLM training
+C06745	ex	EC1	chatbot prompt engineering
+C06748	unsure		title only; PROV-IO provenance for HPC data
+C06753	ex	EC4	geochemistry
+C06754	unsure		provenance for ML explanation, scope unclear
+C06762	ex	EC1	quantum agent HCI
+C06764	ex	EC1	LLM reasoning method
+C06765	ex	EC1	query history defence for ML attacks, not execution record of a pipeline
+C06770	ex	EC1	medical chatbot
+C06802	ex	EC4	OS provenance graph attack detection
+C06820	ex	EC4	epidemiology
+C06828	ex	EC1	LLM verification pipeline
+C06840	ex	EC1	LLM discovery agents
+C06842	in		
+C06873	unsure		title only; provenance-supported smart contract workflow
+C06878	ex	EC4	biology
+C06912	ex	EC1	social simulation
+C06922	in		
+C06924	ex	EC1	MARL offloading
+C06926	unsure		evidence profiles linking selection to later execution for traceable ML
+C06938	ex	EC3	web agent benchmark
+C06950	unsure		FAIRSCAPE provenance and computation metadata for AI-ready data
+C06952	ex	EC1	LLM behavior study
+C06973	ex	EC2	training data provenance opacity, no run record
+C06991	ex	EC1	invoice agent
+C06997	ex	EC1	medical LLM
+C07005	ex	EC3	execution traces used as feedback for optimization
+C07061	ex	EC1	user simulation
+C07086	ex	EC1	essay
+C07107	unsure		title only; workflow provenance for responsible AI
+C07108	in		
+C07473	ex	EC1	bug study of frameworks, no run record
+C07480	ex	EC1	agent system for reporting
+C07484	ex	EC1	MCP security framework without record
+C07486	ex	EC1	conceptual MAS
+C07494	ex	EC1	AI assistant blueprint
+C07506	ex	EC1	agent communication security
+C07507	ex	EC1	agent memory
+C07511	ex	EC1	financial agents
+C07522	ex	EC1	medical agent tool
+C07526	ex	EC1	self-evolving MAS framework
+C07533	unsure		multi-agent licensing with traceability, record unclear
+C07536	in		
+C07540	ex	EC3	agent benchmark
+C07551	ex	EC1	practical guide, no record contribution
+C07567	ex	EC4	digital evolution lineage
+C07570	ex	EC1	clinical RAG agent
+C07574	ex	EC1	ADHD semantic framework
+C07581	ex	EC5	survey
+C07594	ex	EC5	survey
+C07595	ex	EC5	survey
+C07596	ex	EC5	survey
+C07610	ex	EC1	web firewall dataset
+C07611	ex	EC1	tutorial on biases, no record
+C07612	ex	EC1	drilling data assistant
+C07616	ex	EC1	workforce QA agent
+C07618	ex	EC3	memory defence, no record
+C07621	ex	EC1	network architecture position
+C07635	ex	EC4	APT provenance graph of OS
+C07651	ex	EC1	feature generation agents
+C07654	ex	EC1	label correction
+C07655	ex	EC3	RAG reference tracking
+C07656	ex	EC1	adoption study
+C07657	ex	EC1	smart contract vulnerability agents
+C07667	ex	EC4	multi-agent pathfinding
+C07669	ex	EC4	fish provenance
+C07674	unsure		agent-environment failure taxonomy over runs
+C07677	ex	EC1	HCI design
+C07679	ex	EC1	behavioral watermarking, no run record
+C07692	ex	EC1	market simulation
+C07702	unsure		agent registry with verifiable reproducibility, record unclear
+C07704	ex	EC1	conceptual essay
+C07757	unsure		title only; agentic pipelines for reproducible software
+C07761	ex	EC3	pipeline logs used as input for triage agents
+C07764	ex	EC1	program repair agent
+C07765	ex	EC1	testing RAG
+C07772	ex	EC1	earnings call agent
+C07787	ex	EC1	healthcare agents
+C07789	ex	EC1	safety evaluation
+C07793	ex	EC1	MILP modelling agent
+C07795	ex	EC1	coordination method
+C07796	ex	EC1	orchestration protocol
+C07840	ex	EC1	overview
+C07871	ex	EC2	model card documentation
+C07876	unsure		agent-built links between text and data, record unclear
+C07889	unsure		privacy audit and provenance tracking over ML lifecycle
+C07893	ex	EC1	storytelling system
+C07897	ex	EC1	planning case study
+C07900	ex	EC1	payment security
+C07907	ex	EC2	artifact registry supply chain
+C07913	ex	EC3	AIOps benchmark
+C07916	ex	EC1	biography generation agents
+C07920	ex	EC1	agent inference method
+C07922	ex	EC1	trading system
+C07928	ex	EC1	social simulation
+C07932	unsure		temporal expression language monitoring agent behavior traces
+C07936	ex	EC1	testing practices study
+C07942	ex	EC1	research assistant
+C07945	ex	EC1	tax simulation
+C07952	ex	EC1	table annotation
+C07959	ex	EC1	IoT traffic interpretation
+C07980	ex	EC4	OS provenance graph threat hunting
+C07981	ex	EC1	sensor anomaly system
+C07988	ex	EC1	architecture chapter
+C07990	ex	EC1	agent deception study
+C07992	ex	EC1	anomaly detection agent
+C07996	ex	EC1	remediation agents
+C08008	ex	EC1	genomic database misuse detection
+C08018	in		
+C08026	ex	EC3	agent benchmark
+C08066	ex	EC1	context learning
+C08067	ex	EC1	web data collection agents
+C08076	ex	EC1	ontology generation
+C08084	ex	EC3	skill discovery training data
+C08086	unsure		LLM biomarker agent mentioning data provenance, record unclear
+C08091	ex	EC1	HEP analysis agent
+C08092	ex	EC1	MD simulation agent
+C08098	ex	EC1	systematic review automation
+C08101	unsure		agentic data pipelines for lakehouses, record unclear
+C08105	ex	EC1	issue resolver
+C08122	ex	EC1	social deduction
+C08124	unsure		diagnosing coordination failures in agent team simulation
+C08125	ex	EC3	behavior used for inference of values
+C08131	ex	EC3	agent benchmark
+C08195	ex	EC1	agentic science infrastructure
+C08199	ex	EC1	cell annotation resource
+C08205	unsure		transparent and compliant multi-agent energy planning, record unclear
+C08208	ex	EC3	agent benchmark
+C08209	ex	EC3	agent evaluation platform
+C08218	ex	EC1	embodied agent
+C08222	ex	EC1	build agent
+C08238	ex	EC1	game theory scenarios
+C08246	ex	EC1	exoplanet classifier interface
+C08250	ex	EC1	skill evolution
+C08257	ex	EC1	causal LLM agents
+C08261	unsure		provenance-tracked dataset from computational pipeline
+C08280	ex	EC1	clinical agents
+C08284	ex	EC1	MARL planning
+C08288	in		
+C08289	ex	EC1	verification of reasoning
+C08299	ex	EC1	coordination pattern
+C08303	ex	EC1	diagnostic agent framework
+C08308	ex	EC3	agent training framework
+C08312	ex	EC1	collaboration method
+C08332	ex	EC1	clinical NLI agents
+C08334	ex	EC4	compiler provenance of binaries
+C08343	ex	EC1	digital library editorial
+C08345	ex	EC1	satellite agents
+C08354	ex	EC4	geochemistry
+C08365	ex	EC1	dashboard generation
+C08390	ex	EC1	alert triage agents
+C08398	ex	EC1	creative generation
+C08401	ex	EC3	benchmark
+C08414	ex	EC4	OS provenance graph threat detection
+C08417	unsure		provenance-enforced scientific agent, record unclear
+C08419	ex	EC1	clinical multi-agent
+C08430	ex	EC1	deepfake cybersecurity
+C08467	ex	EC4	archaeology
+C08470	ex	EC4	APT detection
+C08493	ex	EC1	backdoor attack
+C08521	ex	EC1	media provenance
+C08524	ex	EC1	education agent
+C08529	unsure		diagnostics of failures in multi-agent systems, record unclear
+C08532	ex	EC1	document extraction
+C08543	ex	EC3	distillation
+C08555	ex	EC1	RAG method
+C08557	in		
+C08564	ex	EC1	dataset license lifecycle, no execution record
+C08567	ex	EC1	legal agents
+C08572	ex	EC1	game agents
+C08577	ex	EC3	benchmark framework
+C08578	ex	EC3	red-teaming benchmark
+C08580	ex	EC1	materials agent
+C08590	ex	EC1	audit opinion prediction
+C08591	ex	EC1	chatbot
+C08637	ex	EC1	planning method
+C08658	ex	EC1	bug fixing agent
+C08661	unsure		blockchain provenance for AI training pipelines
+C08664	in		
+C08665	ex	EC1	ontologies for materials knowledge
+C08666	ex	EC3	system logs as input to CTI extraction
+C08670	ex	EC1	security policy agents
+C08680	ex	EC1	clinical agent framework
+C08683	ex	EC1	data engineering agents
+C08685	in		
+C08715	ex	EC1	epistemology
+C08737	ex	EC3	evaluation framework
+C08739	ex	EC3	judge-based faithfulness evaluation
+C08761	unsure		title only; provenance for AI-driven workflow management
+C08766	ex	EC1	KGQA agent
+C08778	in		
+C08781	unsure		failure analysis of agent runs with benchmark, record role unclear
+C08784	ex	EC1	fault diagnosis agents
+C08799	ex	EC3	interaction data synthesis for training
+C08803	ex	EC1	planning method
+C08805	unsure		LLM pipeline with full provenance capture
+C08833	ex	EC3	benchmark
+C08846	unsure		LLM workflow fabric with recorded lineage and per-workflow provenance
+C08854	unsure		title only; lineage and model provenance in exascale workflows
+C08867	ex	EC1	position on research automation
+C08874	ex	EC1	coordination framework
+C08881	ex	EC1	music attribution
+C08886	ex	EC5	survey
+C08892	ex	EC1	mobility generation
+C08896	ex	EC1	threat analysis
+C08900	ex	EC1	overview
+C08919	unsure		governance-first negotiation agents with auditability
+C08921	unsure		title only; provenance-driven quantum-classical workflows
+C08930	ex	EC1	MARL
+C08948	ex	EC1	simulation agent
+C08950	ex	EC4	archaeology
+C08966	unsure		governed gateway with audit trails for Text-to-SQL agents
+C08981	unsure		game provenance graphs of sessions, scope unclear
+C08983	ex	EC1	policy enforcement framework
+C08984	ex	EC4	OS provenance intrusion detection
+C09005	unsure		decision alignment architecture with audit agents, record unclear
+C09008	ex	EC1	safety verification
+C09014	ex	EC1	RL skills
+C09025	ex	EC1	planning
+C09033	unsure		analysis of 900 agent execution traces for failure modes
+C09043	ex	EC1	talk
+C09053	ex	EC1	anomaly agents
+C09060	ex	EC1	transaction integrity
+C09064	ex	EC1	gene agent
+C09065	ex	EC1	reasoning
+C09067	unsure		title only; hybrid provenance for scientific workflows
+C09069	unsure		traceability and auditability framework for AI compliance, record unclear
+C09071	ex	EC1	persona memory
+C09105	ex	EC1	IR perspective
+C09107	ex	EC1	indicator generation
+C09108	ex	EC1	conceptual liability analysis
+C09128	in		
+C09140	in		
+C09144	ex	EC1	tutoring system
+C09156	ex	EC5	review
+C09175	in		
+C09183	ex	EC1	introductory chapter
+C09200	ex	EC3	agent adaptation
+C09231	ex	EC1	drug target agent
+C09247	ex	EC1	reproduction agents
+C09251	ex	EC5	review
+C09252	ex	EC5	systematic review

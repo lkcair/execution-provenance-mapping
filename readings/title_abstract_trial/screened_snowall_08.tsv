@@ -1,0 +1,411 @@
+id	decision	criterion	reason
+SA08000	ex	EC1	human-AI guidance study, no execution record
+SA08001	ex	EC5	survey of deep research agents
+SA08002	ex	EC3	agent benchmark of task success, no record contribution
+SA08003	ex	EC3	agent benchmark of task success, no record contribution
+SA08004	ex	EC4	neuroscience, not a computational system
+SA08005	ex	EC3	automated science agent, no record model
+SA08006	ex	EC1	SQL exploration system over linked data, no run record
+SA08007	ex	EC5	survey of adversarial attacks, no abstract
+SA08008	ex	EC3	position on CoT monitoring, no record model or capture
+SA08009	ex	EC1	counterfactual explanations method, no execution record
+SA08010	ex	EC5	review of multimodal XAI
+SA08011	ex	EC4	robot federated learning architecture
+SA08012	ex	EC4	OS provenance-based intrusion detectors, no abstract
+SA08013	ex	EC1	interfaces for human verification of CoT, no execution record
+SA08014	unsure		agent evaluation harness releasing 2.5B tokens of agent logs with log inspection to uncover behaviors
+SA08015	ex	EC1	UI agent with user choice pauses, no record
+SA08016	ex	EC1	human-in-the-loop agent UI, no record contribution
+SA08017	ex	EC3	web agent benchmark and judge, no record contribution
+SA08018	ex	EC1	user trust study of plan-then-execute agents
+SA08019	ex	EC1	human-agent web navigation framework, no record model
+SA08020	ex	EC1	CoT faithfulness metric, no execution record
+SA08021	ex	EC1	self-explanation faithfulness, no execution record
+SA08022	ex	EC3	web agent grounding, no record contribution
+SA08023	ex	EC1	human learning from AI advice study
+SA08024	ex	EC1	human-AI team explanation study
+SA08025	ex	EC6	product page without abstract, not a study
+SA08026	ex	EC6	product announcement without abstract
+SA08027	ex	EC5	survey of web agents
+SA08028	ex	EC6	software repository, not a study
+SA08029	ex	EC6	W3C specification on identifiers, not agent execution study
+SA08030	unsure		smart-contract settlement binding agent actions to typed receipts and evidence, record role unclear
+SA08031	ex	EC3	usage statistics of Codex, logs only as input to usage analysis
+SA08032	ex	EC3	agent benchmark with unsafe behavior patterns, no record contribution
+SA08033	ex	EC3	trajectories used to train agent model
+SA08034	ex	EC6	news article
+SA08035	ex	EC6	news article
+SA08036	ex	EC6	no abstract, not identifiable as a study
+SA08037	ex	EC6	news article
+SA08038	ex	EC6	news report
+SA08039	ex	EC6	news article
+SA08040	ex	EC6	news or blog item without abstract
+SA08041	ex	EC6	news item without abstract
+SA08042	ex	EC6	news item without abstract
+SA08043	ex	EC6	contract document, not a study
+SA08044	ex	EC6	news item without abstract
+SA08045	ex	EC6	company page, not a study
+SA08046	ex	EC5	review of LLM offensive security benchmarking practices
+SA08047	ex	EC3	CTF multi-agent system, no record contribution
+SA08048	ex	EC3	cybersecurity agent benchmark, no record contribution
+SA08049	ex	EC3	interactive coding benchmark environment, no record contribution
+SA08050	ex	EC3	vulnerability capability evaluation, no record contribution
+SA08051	unsure		trajectory-level behavioral drift measurement for agents under runtime enforcement, record role unclear
+SA08052	ex	EC3	agent benchmark, no record contribution
+SA08053	ex	EC1	long-context benchmark, no executed system record
+SA08054	ex	EC3	software engineering agent benchmark, trajectories only clustered as side analysis
+SA08055	ex	EC1	question benchmark, no execution record
+SA08056	ex	EC1	long-context database operations benchmark
+SA08057	ex	EC1	long-context benchmark
+SA08058	ex	EC6	no abstract, benchmark evaluation set
+SA08059	ex	EC3	security attack on approval binding, no record contribution
+SA08060	unsure		checkpoint and rollback execution model of agents with unrecorded external effects, record role unclear
+SA08061	unsure		append-only transition log and evidence-preserving repair for LLM-generated workflows
+SA08062	unsure		log-based recovery for agent frameworks, log role needs full text
+SA08063	in		runtime action interception with tamper-evident receipts for forensic reconstruction of agent actions
+SA08064	ex	EC1	serverless shared log for application state, not an execution record
+SA08065	ex	EC1	no abstract, serverless workflow fault tolerance title, not a record contribution
+SA08066	ex	EC1	interpretability features, no execution record
+SA08067	ex	EC3	interactive LLM agent simulation exploration, no record contribution
+SA08068	ex	EC3	CoT controllability evaluation, no record contribution
+SA08069	ex	EC1	QA benchmark
+SA08070	ex	EC3	no abstract, CoT monitoring of reasoning models, no record contribution
+SA08071	ex	EC1	interactive knowledge graph reasoning interface, no execution record
+SA08072	unsure		diagnosis of reasoning traces with error propagation and root cause, trace scope unclear
+SA08073	ex	EC3	NL2VIS reasoning dataset and interface, no record contribution
+SA08074	ex	EC5	review of agents and benchmarks
+SA08075	ex	EC3	no abstract, reasoning path visualization, not an execution record
+SA08076	in		audit of agent final reports against their own transcripts for overclaiming
+SA08077	unsure		autonomous research agent with file-based inspectable state and review gates across 74 sessions
+SA08078	ex	EC1	video caption reward design
+SA08079	ex	EC3	visual tool chaining benchmark, no record contribution
+SA08080	ex	EC3	agentic RAG benchmark with annotated chains, no record contribution
+SA08081	ex	EC1	video segmentation model
+SA08082	ex	EC3	multimodal reasoning agent and benchmark, no record contribution
+SA08083	ex	EC3	image reasoning benchmark, no record contribution
+SA08084	ex	EC1	continual segmentation model
+SA08085	ex	EC3	reasoning chain length inference method
+SA08086	ex	EC3	reasoning length study, no record contribution
+SA08087	ex	EC3	CoT quality benchmark, no record contribution
+SA08088	ex	EC1	multimodal reasoning benchmark
+SA08089	ex	EC3	overthinking efficiency study, no record contribution
+SA08090	ex	EC1	RAG citation faithfulness, citation attribution
+SA08091	ex	EC1	multimodal benchmark
+SA08092	ex	EC5	survey of hallucination
+SA08093	ex	EC1	vision-language benchmark critique
+SA08094	ex	EC1	LLM self-bias study
+SA08095	ex	EC1	vision foundation model
+SA08096	ex	EC1	decoding method for hallucination
+SA08097	ex	EC1	multimodal benchmark
+SA08098	ex	EC1	hallucination correction method
+SA08099	ex	EC1	hallucination taxonomy and dataset
+SA08100	ex	EC1	verification prompting method
+SA08101	ex	EC1	vision-language model
+SA08102	ex	EC1	CoT faithfulness via interventions, no execution record
+SA08103	ex	EC1	instruction tuning of multimodal model
+SA08104	ex	EC1	visual reasoning via program generation, no record contribution
+SA08105	ex	EC1	faithful CoT reasoning framework
+SA08106	ex	EC3	trajectory-based evaluation of decision judgment, no record model
+SA08107	ex	EC3	agent harness for long-context reasoning, evidence traceability is a side mechanism
+SA08108	ex	EC1	multimodal embedding training
+SA08109	ex	EC1	retrieval benchmark
+SA08110	ex	EC1	image re-ranking method
+SA08111	ex	EC3	tool-use evaluation benchmark, no record contribution
+SA08112	ex	EC3	shared memory governance layer, no execution record contribution
+SA08113	ex	EC3	agent memory governance framework, no execution record
+SA08114	ex	EC3	multi-agent attack study, no record contribution
+SA08115	ex	EC1	static SQL parse column lineage, no executed run recorded
+SA08116	ex	EC1	database access control synthesis and audit, no executed system run
+SA08117	ex	EC2	no abstract, agent memory product documentation
+SA08118	ex	EC6	no abstract, specification document
+SA08119	ex	EC6	no abstract, software contributors entry
+SA08120	ex	EC6	no abstract, database benchmark specification
+SA08121	ex	EC3	protocol security threat modeling, no record contribution
+SA08122	ex	EC3	agent identity and credentials, no execution record
+SA08123	ex	EC3	agent identity and authorization specification, no execution record
+SA08124	ex	EC3	delegation token protocol for authorization, no record or audit method
+SA08125	ex	EC1	access control extension, no executed system record
+SA08126	ex	EC6	OAuth specification, not agent execution study
+SA08127	ex	EC6	OAuth specification, not agent execution study
+SA08128	ex	EC6	no abstract, W3C specification
+SA08129	ex	EC5	survey of prompt injection
+SA08130	ex	EC6	protocol specification, no abstract
+SA08131	ex	EC6	author biography fragment, not a study
+SA08132	ex	EC6	OAuth specification document
+SA08133	ex	EC3	misalignment stress test, no record contribution
+SA08134	ex	EC1	audit of model hidden objectives, not execution records
+SA08135	ex	EC3	reward tampering training study, no record contribution
+SA08136	ex	EC3	feedback loop reward hacking study, no record contribution
+SA08137	ex	EC1	goal misgeneralization, no execution record
+SA08138	ex	EC6	product documentation page without abstract
+SA08139	ex	EC6	product documentation without abstract
+SA08140	ex	EC6	product engineering blog without abstract
+SA08141	unsure		no abstract, title concerns automated review of agent actions
+SA08142	ex	EC6	no abstract, blog on evaluation cheating, not identifiable as record study
+SA08143	ex	EC3	cyber range capability evaluation, no record contribution
+SA08144	ex	EC3	agent reliability metrics, no record contribution
+SA08145	ex	EC3	web agent safety benchmark, no record contribution
+SA08146	ex	EC3	no abstract, agent benchmark
+SA08147	ex	EC6	no abstract, unidentifiable
+SA08148	ex	EC3	transcripts used as input to predict capabilities
+SA08149	ex	EC3	memory benchmark critique, no record contribution
+SA08150	ex	EC3	enterprise evaluation system, no record contribution
+SA08151	unsure		evaluation environment records every assistant action with environment state as retained evidence for grading
+SA08152	ex	EC1	position on AI-augmented research fairness
+SA08153	unsure		benchmark construction framework with agent trace inspection to diagnose behavior of scientific coding agents
+SA08154	ex	EC5	position on causal methods for LLM development, no record model
+SA08155	ex	EC1	stream processing on shared logs, not execution provenance
+SA08156	ex	EC1	shared log abstraction, not execution provenance
+SA08157	ex	EC1	LLM program execution runtime, efficiency
+SA08158	ex	EC1	replicated state machine protocols
+SA08159	ex	EC1	no abstract, shared log latency
+SA08160	ex	EC1	no abstract, replicated log consensus
+SA08161	unsure		agent runtime snapshots, rollback and fork of state with recorded compensating actions, record role unclear
+SA08162	in		assurance architecture retaining state for recovery, accountability and audit of agentic service runs
+SA08163	ex	EC3	agent security evaluation consuming trajectories, no record contribution
+SA08164	ex	EC3	no abstract, agent evasion benchmark
+SA08165	ex	EC3	agent benchmark, no record contribution
+SA08166	ex	EC1	dataset annotation quality survey
+SA08167	ex	EC1	deployment framework for multi-agent apps, no record
+SA08168	ex	EC1	inference hardware benchmark
+SA08169	ex	EC3	tool-calling benchmark, no record contribution
+SA08170	ex	EC1	prompting method
+SA08171	ex	EC1	decoding acceleration
+SA08172	ex	EC1	decoding acceleration
+SA08173	ex	EC1	LLM capability benchmark
+SA08174	ex	EC6	no abstract, protocol project page
+SA08175	ex	EC3	architecture patterns for structured-data agents, no record model
+SA08176	ex	EC3	agent evaluation by trajectory branching, no record contribution
+SA08177	ex	EC3	distilling multi-agent trajectories into a model
+SA08178	ex	EC1	AI history lecture
+SA08179	ex	EC6	no abstract, signature standard
+SA08180	ex	EC3	memory poisoning attack, no record contribution
+SA08181	ex	EC1	retrieval augmentation method
+SA08182	ex	EC1	graph RAG method
+SA08183	ex	EC3	memory sharing among agents, no execution record
+SA08184	ex	EC1	passage retrieval model
+SA08185	ex	EC1	retrieval-augmented pretraining
+SA08186	unsure		tracks memory IDs through prompt exposure to verify retrieval admissibility, audit scope unclear
+SA08187	ex	EC3	agentic optimization for molecular prediction, traceability only a side remark
+SA08188	unsure		agent memory with transitive lineage across derivation for authorization continuity
+SA08189	ex	EC1	emotion recognition model
+SA08190	ex	EC3	preference distillation using failure traces as training input
+SA08191	ex	EC3	benchmark variability audit, no record contribution
+SA08192	ex	EC5	scoping review
+SA08193	ex	EC1	LLM serving architecture
+SA08194	ex	EC1	LLM decoding efficiency
+SA08195	ex	EC1	microservice trace root cause, system outside scope
+SA08196	ex	EC1	LLM inference scheduler
+SA08197	ex	EC1	LLM inference splitting
+SA08198	ex	EC1	LLM fault localization in code
+SA08199	ex	EC1	LLM program repair
+SA08200	ex	EC1	no abstract, root cause of software failures in telemetry, not agent or workflow runs
+SA08201	ex	EC3	memory poisoning attack and defense, no record contribution
+SA08202	ex	EC5	survey of jailbreaks
+SA08203	ex	EC5	survey of conversation safety
+SA08204	ex	EC1	jailbreak fuzzing
+SA08205	ex	EC1	pretrained language model
+SA08206	ex	EC6	no abstract, model technical report
+SA08207	ex	EC3	memory poisoning benchmark, no record contribution
+SA08208	ex	EC3	memory attack severity, no record contribution
+SA08209	ex	EC4	robot policy memory audit, robotics control
+SA08210	ex	EC3	memory write screening, no record model
+SA08211	ex	EC3	memory attack evaluation, no record contribution
+SA08212	ex	EC1	RAG retrieval defenses
+SA08213	ex	EC1	software supply chain framework adoption
+SA08214	ex	EC6	data format specification
+SA08215	ex	EC5	survey of RAG protection
+SA08216	unsure		dependency-tethered memory recording versions each agent verdict derives from, lineage role needs full text
+SA08217	ex	EC3	memory poisoning attack, no record contribution
+SA08218	ex	EC1	compositional reasoning prompting
+SA08219	ex	EC3	memory attack, no record contribution
+SA08220	ex	EC3	memory authorization benchmark, no record contribution
+SA08221	ex	EC1	gaze assistant interpretation study
+SA08222	ex	EC5	overview of redactable blockchains
+SA08223	in		ML lifecycle provenance and lineage with runtime pipeline monitoring and transparency logs
+SA08224	unsure		zkSNARK attestations of model evaluation runs, record of ML evaluation execution
+SA08225	ex	EC6	no abstract, unidentifiable
+SA08226	ex	EC1	conference reproducibility program report, no run record
+SA08227	ex	EC6	no abstract, database system
+SA08228	ex	EC6	no abstract, W3C specification
+SA08229	ex	EC6	no abstract, signing specification
+SA08230	ex	EC6	no abstract, identity specification
+SA08231	ex	EC3	finance agent benchmark, no record contribution
+SA08232	ex	EC1	financial claim verification
+SA08233	ex	EC1	financial retrieval benchmark
+SA08234	ex	EC3	deep research agent benchmark, no record contribution
+SA08235	ex	EC3	search sandbox for deep research, reproducible search API, no record contribution
+SA08236	ex	EC3	finance agent benchmark with rubric derivation, no record contribution
+SA08237	ex	EC1	financial statement verification benchmark
+SA08238	ex	EC1	financial hallucination verification
+SA08239	ex	EC3	tool-calling trajectory benchmark, no record contribution
+SA08240	unsure		finance LLM and agent evaluation suite with governance and AgentOps framework, observability role unclear
+SA08241	ex	EC1	financial QA benchmark
+SA08242	ex	EC3	reranking framework, decision traces only a side property
+SA08243	ex	EC1	financial auditing benchmark over documents, not execution audit
+SA08244	ex	EC1	hallucination evaluation dataset
+SA08245	ex	EC3	reasoning benchmark, no record contribution
+SA08246	ex	EC1	LLM agent for XBRL analysis, no record contribution
+SA08247	ex	EC1	claim verification benchmark
+SA08248	ex	EC1	QA dataset generation
+SA08249	ex	EC1	fact-checking dataset
+SA08250	ex	EC1	financial QA dataset
+SA08251	ex	EC1	hallucination study
+SA08252	ex	EC1	financial QA benchmark
+SA08253	ex	EC1	financial QA dataset
+SA08254	ex	EC1	summarization consistency
+SA08255	ex	EC1	financial QA dataset
+SA08256	ex	EC1	legal commentary on SEC enforcement
+SA08257	ex	EC1	financial QA dataset
+SA08258	ex	EC1	summarization factuality metrics
+SA08259	ex	EC6	no abstract, conference proceedings front matter
+SA08260	ex	EC6	no abstract, dataset page
+SA08261	ex	EC6	no abstract, change log
+SA08262	ex	EC6	no abstract, specification
+SA08263	ex	EC6	corporate filing, not a study
+SA08264	ex	EC3	tool learning safety benchmark, no record contribution
+SA08265	ex	EC1	backdoor training study
+SA08266	ex	EC5	survey of SIEM systems
+SA08267	ex	EC4	no abstract, OS endpoint provenance analysis
+SA08268	ex	EC1	file copying in open source, software supply chain
+SA08269	ex	EC3	security analysis of self-evolving agents, no record contribution
+SA08270	ex	EC3	safety risk study of agent experience, no record contribution
+SA08271	ex	EC1	code completion study
+SA08272	ex	EC1	theoretical human-algorithm model
+SA08273	ex	EC1	citation interface for AI answers
+SA08274	ex	EC3	plan helpfulness user study, no record contribution
+SA08275	ex	EC5	position on overreliance
+SA08276	ex	EC1	position on human-agent systems, no record model
+SA08277	ex	EC1	evaluation validity framework
+SA08278	ex	EC1	position on GUI agent evaluation, no record model
+SA08279	ex	EC1	position on autonomy
+SA08280	ex	EC1	position on GenAI evaluation measurement
+SA08281	ex	EC1	societal risk essay
+SA08282	ex	EC1	perspective on thought partners
+SA08283	ex	EC1	interactive task decomposition for data analysis, user study
+SA08284	ex	EC3	web agent benchmark, no record contribution
+SA08285	ex	EC1	user trust experiment
+SA08286	ex	EC1	multimodal web understanding benchmark
+SA08287	ex	EC5	design space survey of LLM chains
+SA08288	ex	EC1	conceptual interactive alignment
+SA08289	ex	EC1	declarative prompt engineering vision
+SA08290	ex	EC1	uncertainty highlighting user study
+SA08291	ex	EC5	HCI literature review
+SA08292	ex	EC5	XAI chapter and survey
+SA08293	ex	EC5	literature review on uncertainty
+SA08294	ex	EC1	crowdsourcing detection method
+SA08295	ex	EC6	no abstract, user study of agents, no record contribution
+SA08296	ex	EC6	product announcement without abstract
+SA08297	ex	EC6	product page without abstract
+SA08298	ex	EC3	on-device multi-agent framework with trajectory dataset used for fine-tuning
+SA08299	ex	EC1	multi-agent generation by evolution
+SA08300	ex	EC6	software repository page
+SA08301	ex	EC6	software library page
+SA08302	ex	EC1	RL training method
+SA08303	ex	EC3	memory benchmark and RL training for agents, no record contribution
+SA08304	ex	EC3	agent defense evaluation, no record contribution
+SA08305	ex	EC3	agent security benchmark, no record contribution
+SA08306	ex	EC3	MCP attack benchmark, no record contribution
+SA08307	ex	EC3	MCP security benchmark, no record contribution
+SA08308	ex	EC1	instruction-data separation measure
+SA08309	ex	EC1	prompting framework for multi-agent planning
+SA08310	ex	EC1	structured output benchmark
+SA08311	ex	EC1	conversational literature assistant
+SA08312	ex	EC6	no abstract, framework page
+SA08313	ex	EC6	no abstract, framework page
+SA08314	ex	EC3	tool-call repair policy, history used as policy state
+SA08315	ex	EC3	negotiation agents simulation, reasoning analysis only
+SA08316	ex	EC3	trading agents framework, no record contribution
+SA08317	ex	EC5	systematic review of embodied multi-agent systems
+SA08318	ex	EC1	LLM serving workload traces for performance, not execution provenance
+SA08319	ex	EC6	no abstract, product page
+SA08320	ex	EC6	no abstract, software library page
+SA08321	ex	EC3	multi-user agent governance harness enforcing permissions, no record contribution
+SA08322	ex	EC5	survey of fine-tuning security
+SA08323	ex	EC1	meta model for generating DevOps pipelines, no run record
+SA08324	ex	EC1	guardrail system for enterprise LLM use
+SA08325	ex	EC4	embedded multi-agent platform, no record contribution
+SA08326	ex	EC3	no abstract, prompt injection attack on embodied agents
+SA08327	ex	EC1	jailbreak method
+SA08328	ex	EC5	research agenda for GenAI in software engineering
+SA08329	ex	EC4	cyber defense RL agents robustness
+SA08330	ex	EC6	no abstract, textbook
+SA08331	ex	EC3	catalog of agent budget-overrun incidents and a type-system mitigation, no run record model
+SA08332	ex	EC1	tool-call caching
+SA08333	in		AiiDA workflow infrastructure recording full data provenance in a queryable database
+SA08334	ex	EC1	automata learning library
+SA08335	ex	EC3	automata learning from traces as training input
+SA08336	ex	EC3	agent evaluators used for fine-tuning and guidance
+SA08337	ex	EC6	no abstract, tutorial
+SA08338	ex	EC6	product documentation page without abstract
+SA08339	ex	EC6	incident database entry, not a study
+SA08340	ex	EC6	product documentation without abstract
+SA08341	ex	EC6	specification page without abstract
+SA08342	ex	EC3	workflow generation method, no record contribution
+SA08343	ex	EC3	self-evolving agents using trajectories for distillation
+SA08344	ex	EC3	self-evolving agent framework and benchmark
+SA08345	ex	EC1	federated learning privacy algorithm
+SA08346	ex	EC1	RAG defense
+SA08347	ex	EC3	experience sharing algorithm for agents
+SA08348	ex	EC1	output verification method
+SA08349	ex	EC3	long-term memory mechanism
+SA08350	ex	EC5	survey of trustworthy federated learning
+SA08351	ex	EC5	survey of federated learning security
+SA08352	ex	EC1	ontology learning benchmark
+SA08353	ex	EC1	ontology learning challenge overview
+SA08354	ex	EC1	ontology benchmark for LLMs
+SA08355	ex	EC1	ontology generation by LLMs
+SA08356	ex	EC1	ontology learning study
+SA08357	ex	EC6	no abstract, unidentifiable
+SA08358	ex	EC2	model card
+SA08359	ex	EC3	reasoning model robustness study, no record contribution
+SA08360	ex	EC3	process reward model training, no record contribution
+SA08361	ex	EC3	process reward model training, no record contribution
+SA08362	ex	EC3	process reward model benchmark, no record contribution
+SA08363	ex	EC1	RAG inference scaling
+SA08364	ex	EC1	LLM judge panel
+SA08365	ex	EC1	confidence calibration
+SA08366	ex	EC1	prompting method
+SA08367	ex	EC1	calibration study
+SA08368	ex	EC3	no abstract, CoT monitorability evaluation, no record contribution
+SA08369	ex	EC6	product announcement without abstract
+SA08370	ex	EC3	position on attributing multi-agent gains to design factors, not run records
+SA08371	ex	EC3	self-correction prompting method
+SA08372	ex	EC3	process reward model training
+SA08373	ex	EC5	survey of agentic LLMs
+SA08374	ex	EC3	agent reward model training
+SA08375	ex	EC5	survey of self-feedback
+SA08376	ex	EC5	survey of multi-step reasoning
+SA08377	ex	EC1	CoT verification prompting
+SA08378	ex	EC6	legal text of regulation, not a study
+SA08379	ex	EC3	workflow optimization with cost, no record contribution
+SA08380	ex	EC1	repeated sampling scaling
+SA08381	ex	EC6	no abstract, unidentifiable
+SA08382	ex	EC1	code repair fault localization study
+SA08383	ex	EC5	SoK on agentic skills
+SA08384	ex	EC1	program synthesis for agent adaptation
+SA08385	ex	EC1	robustness certification for multi-agent consensus
+SA08386	ex	EC1	personalization dataset
+SA08387	ex	EC5	survey of out-of-distribution detection
+SA08388	ex	EC1	philosophical responsibility gap
+SA08389	ex	EC5	survey of LLM safeguards
+SA08390	ex	EC1	ethics of AI assistants
+SA08391	ex	EC1	bias study
+SA08392	ex	EC1	offline RL accountability via example corpus, no execution record
+SA08393	ex	EC5	overview of GenAI misuse
+SA08394	ex	EC1	language model release
+SA08395	ex	EC1	conceptual accountability in algorithmic supply chains, no record model
+SA08396	ex	EC1	fairness algorithm
+SA08397	ex	EC1	autonomous vehicle trust study
+SA08398	ex	EC1	red teaming dataset
+SA08399	ex	EC1	conformal prediction method
+SA08400	ex	EC5	taxonomy of language model risks
+SA08401	ex	EC1	semi-supervised learning method
+SA08402	ex	EC5	review of trustworthy AI
+SA08403	ex	EC5	survey of trustworthy AI
+SA08404	ex	EC1	neural network interpretability
+SA08405	ex	EC1	clinical AI accountability analysis, no record model
+SA08406	ex	EC5	systematic review of algorithmic accountability
+SA08407	ex	EC1	legal analysis of AI contracting
+SA08408	ex	EC1	annotator disagreement
+SA08409	ex	EC1	annotator disagreement

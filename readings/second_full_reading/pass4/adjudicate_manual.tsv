@@ -1,0 +1,16 @@
+id	decision	criterion	reason
+F1733	keep		adjudicated 16/12: models each computation of an ETL pipeline as HL7 FHIR RDF Provenance, validated with ShEx and queried with SPARQL; a record model and query beyond one tool
+F2610	keep		adjudicated 16/12: checks recorded BDI agent execution traces against acceptance criteria and classifies faults, conformance auditing from the record (as G5103)
+F2896	keep		adjudicated 16/12: the smallsets package captures snapshots at each step of R and Python preprocessing runs and explains the run as a timeline
+F3076	keep		adjudicated 16/12: the tracing layer captures function workflow invocations with their reads and writes into queryable tables, with its own overhead and provenance-query evaluation
+F4445	ex	EC12	adjudicated 16/12: the queryable run archive is built for one evolutionary quantum circuit search tool and its genome lineage
+R0047	ex	EC12	adjudicated 16/12: a property graph schema for high-throughput bioprocess experiments whose workflow capture is a callback log of one Airflow and Neo4j setup
+R0060	ex	EC9	adjudicated 16/12: the state lineage is one feature of a checkpointing runtime for DNN models (quality 1.5)
+R0052	ex	EC9	adjudicated 16/12: the run record is one feature of an ML experimentation tool whose contribution is code-free hyperparameter search (quality 2.5)
+R0062	ex	EC9	adjudicated 16/12: position paper in which the per-component trace is an open question, not a design (quality 1)
+F2403	ex	EC9	adjudicated 16/12: the ledger of robot task records is one part of a trust-scoring framework (quality 2)
+R0056	ex	EC9	adjudicated 16/12: the masked training record is one part of a privacy-preserving federated learning protocol evaluated on accuracy and robustness (quality 2.5)
+F3178	ex	IC1	adjudicated 16/12: the record is of one cognitive robot agent with no language model; IC1 admits LLM agents and multi-agent AI systems
+R0063	ex	IC1	adjudicated 16/12: explains one BDI agent with no language model; IC1 admits LLM agents and multi-agent AI systems
+R0076	ex	IC1	adjudicated 16/12: explains one BDI agent with no language model; IC1 admits LLM agents and multi-agent AI systems
+R0077	ex	IC1	adjudicated 16/12: records the decisions of one SARL agent with no language model; IC1 admits LLM agents and multi-agent AI systems

@@ -1,0 +1,2 @@
+id	facet	value	verdict	quote	where	note
+H0036	reasoning	rules_on_demand	CORRECT	Walk back. From each symptom the engine follows dependencies backwards. If an upstream step was flagged as a suspect, the earliest such step is the root cause.	Sec. 3.1 Rule engine (Link, Walk back); Algorithm 1	Tracedown evaluates eleven rule detectors, a value-match dependency link rule, and a backward walk over the OTel span record of each failed run at diagnosis time; nothing is precomputed or stored as a closure or index.

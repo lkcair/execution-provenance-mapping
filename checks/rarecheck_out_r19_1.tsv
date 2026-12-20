@@ -1,0 +1,7 @@
+id	facet	value	verdict	quote	where	note
+W00224	storage	triple_store	CORRECT	provenance metadata as Linked Data ... accessible through a SPARQL endpoint	Sec 4	coordinator check 16/12
+W00224	model	prov_o	CORRECT	graph with 555 triples leveraging the PROV-O ontology	Sec 5	coordinator check 16/12
+W00884	behaviors	accountability	CORRECT	transactions can be traced to a legal identity ... non-repudiation	Sec 4	coordinator check 16/12
+W00884	integrity	signature	CORRECT	this data hash is cryptographically bound together with the metadata by the signature of the processing party	Sec 4	coordinator check 16/12
+W00884	integrity	hash_chain	CORRECT	verifying the signatures or hash-values in the blockchain	Sec 6 threats	coordinator check 16/12
+W00884	integration	several	CORRECT	three organizations contribute workflow steps	Sec 5 case study	coordinator check 16/12

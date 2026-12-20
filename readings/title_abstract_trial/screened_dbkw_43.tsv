@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+W06604	ex	EC1	chest radiograph classifier, no run record
+W06606	ex	EC1	survey of fairness perceptions of practitioners
+W06607	ex	EC1	hardware simulation framework for LLM inference
+W06608	ex	EC1	no abstract, SDLC selection by ML evaluation
+W06609	ex	EC1	data-usage graph of datasets and publications
+W06610	ex	EC1	reproducible package of a convolution method
+W06626	ex	EC3	AI translation quality comparison, ledger incidental
+W06627	ex	EC2	released segmentation model and inference code
+W06629	ex	EC1	no abstract, blockchain data sharing review
+W06630	ex	EC1	bioimage data management infrastructure, FAIR metadata
+W06631	ex	EC1	formal proof audit protocol, not system runs
+W06633	unsure		no abstract, evidence-chain for LLM compliance pipeline failures
+W06638	ex	EC1	IP licensing evidence archive, no run record
+W06639	ex	EC2	data management plan taxonomy, static classification
+W06642	ex	EC4	recommender feature selection algorithm
+W06644	ex	EC1	annotation tool for workflows in papers
+W06652	ex	EC1	distillation model identity measurement
+W06654	ex	EC1	crop simulation repository, no provenance contribution
+W06658	ex	EC1	no abstract, intent alignment protocol for dialogue
+W06659	ex	EC1	no abstract, publication ethics and source custody
+W06660	ex	EC1	no abstract, synthetic media review
+W06663	ex	EC4	radar micro-Doppler feature study
+W06664	ex	EC3	rate-matching control for event streaming, no provenance
+W06667	in		ledger audit records of federated learning rounds
+W06668	ex	EC1	no abstract, blockchain federated learning healthcare framework
+W06669	ex	EC1	no abstract, multi-agent quant research architecture
+W06674	ex	EC1	fetal brain analysis dataset outputs
+W06677	ex	EC1	language model architecture
+W06696	ex	EC1	Pareto set multitask optimization
+W06702	ex	EC1	blockchain evidence for financial litigation, not run records
+W06708	ex	EC1	conceptual lenses for consequential claims
+W06711	unsure		no abstract, forensic auditability in federated learning
+W06712	unsure		no abstract, ledger auditing for federated learning
+W06714	ex	EC1	insect flight tracking package
+W06727	ex	EC1	no abstract, XR forensic reporting set
+W06729	ex	EC1	IP expropriation audit, not system runs
+W06730	ex	EC1	IP expropriation audit, not system runs
+W06733	ex	EC1	LiDAR processing script, no provenance contribution
+W06734	ex	EC1	no abstract, formal analysis of CAS providers
+W06737	ex	EC1	Coq proofs of network identity
+W06738	ex	EC1	qualification methodology for nuclear safety logic
+W06742	ex	EC4	formation water salinity, fluid provenance in geology
+W06745	ex	EC1	foundation models monograph for finance
+W06746	ex	EC1	no abstract, electrochemical sensing
+W06750	ex	EC1	collision efficiency dataset, no run record contribution
+W06755	ex	EC1	metrological traceability for product passport
+W06757	ex	EC1	diagnostic of intellectual systems
+W06761	ex	EC5	systematic literature review on PLC code generation
+W06767	unsure		agent payment telemetry and evidence of agent transactions
+W06770	ex	EC1	FAIR implementation in ocean data hub
+W06771	ex	EC5	review of multiscale materials modeling
+W06775	ex	EC1	no abstract, Sinographic scripts
+W06779	ex	EC1	copyright tracing markers for distilled datasets
+W06787	ex	EC1	AutoML framework, no record contribution
+W06788	ex	EC5	no abstract, CAD/CAE interoperability review
+W06789	ex	EC5	review of descriptor discovery pipelines
+W06790	ex	EC1	no abstract, heritage digital twins
+W06795	ex	EC1	microwave engineering education with ML
+W06797	ex	EC1	human-AI coevolution essay
+W06801	ex	EC1	landscape evolution model workflow, no provenance
+W06806	ex	EC1	no abstract, site planning layout representation
+W06808	ex	EC5	narrative review of agricultural advisory digitalization
+W06809	ex	EC1	no abstract, venture decision-support toolchain
+W06810	ex	EC1	review corpus evidence architecture, photopolymers
+W06814	ex	EC1	patent disclosure on effect verification, no run record model
+W06816	ex	EC1	talk on KBase lakehouse and AI co-scientist
+W06818	ex	EC1	no abstract, regulatory governance of adaptive models
+W06820	ex	EC5	review of natural-product drug discovery
+W06821	ex	EC1	no abstract, AI Act governance in cardiovascular research
+W06827	ex	EC1	agrivoltaics siting assessment
+W06831	ex	EC1	no abstract, microfluidic devices with AI
+W06832	ex	EC1	generative aerial media overview
+W06836	ex	EC1	plant pangenome graph reference packages
+W06846	ex	EC1	research outputs platforms infrastructure
+W06847	ex	EC1	metadata quality queries for FAIR objects
+W06853	ex	EC5	no abstract, survey of agentic recommenders
+W06856	unsure		no abstract, reproducibility case study of DRL pipeline
+W06857	ex	EC1	critical care prediction dissertation
+W06858	ex	EC1	no abstract, Shariah compliance technology
+W06859	ex	EC1	FAIR documentation of 3D heritage models
+W06860	ex	EC1	global forest biomass mapping product
+W06861	ex	EC1	archaeology linked data sustainability
+W06864	ex	EC1	geospatial metadata quality framework
+W06866	ex	EC1	no abstract, knowledge assets to agent assets
+W06870	ex	EC1	no abstract, digital learning experiment
+W06873	ex	EC1	no abstract, MATLAB live scripts teaching
+W06874	ex	EC1	UAV defect inspection digital twin
+W06881	ex	EC1	latent geometry theory of model failures
+W06888	ex	EC2	fuel design code, data and checkpoints deposit
+W06891	ex	EC1	no abstract, geological modelling workflow
+W06892	unsure		MD framework records settings, versions, environment per phase
+W06893	ex	EC1	one-bit estimation theory
+W06896	ex	EC1	theory simulator environment
+W06898	ex	EC1	fusion methodology framework
+W06902	ex	EC1	no abstract, IoT security outlook
+W06904	ex	EC1	no abstract, AI and blockchain outlook
+W06910	unsure		no abstract, auditable ML with tamper-resilient ledger
+W06911	ex	EC1	archaeology evidence companion volume
+W06912	ex	EC1	metadata crosswalk workflow for heritage data
+W06913	ex	EC1	SAT solver
+W06915	ex	EC1	sea ice gap-filling product
+W06916	ex	EC1	sensor drift ML benchmark results
+W06922	ex	EC1	archive release of data infrastructure, no run record model
+W06925	ex	EC3	GenAI code generation reliability study, not record contribution
+W06926	ex	EC2	metadata index of in situ images
+W06931	ex	EC1	segmentation loss framework
+W06935	ex	EC1	AI visual language study in media
+W06939	ex	EC1	GenAI travel planning book
+W06944	ex	EC5	scoping review protocol on dental AI
+W06945	ex	EC1	molecular discovery monograph
+W06946	ex	EC1	textile design monograph abstract, off topic
+W06950	ex	EC1	gene coupling prior model
+W06959	ex	EC1	no abstract, federated single-cell framework
+W06961	ex	EC1	no abstract, genomic pipelines and data types
+W06972	ex	EC1	matrix geometry theory
+W06974	ex	EC1	bat echolocation code and data
+W06978	ex	EC2	geochemical benchmark dataset
+W06980	ex	EC1	no abstract, geospatial agentic services framework
+W06981	ex	EC5	systematic review of crime GeoAI
+W06986	ex	EC1	variant annotation pipeline, no provenance contribution
+W06987	in		dataset of GitHub Actions workflow execution records
+W06988	ex	EC1	IoT intrusion detection replication package
+W06995	ex	EC1	trade exposure replication data
+W06996	ex	EC1	coastal oxygen dataset
+W06998	ex	EC1	ocean model comparison record
+W06999	ex	EC1	ocean risk assessment record
+W07002	ex	EC1	analysis notebook for fertilizer transport
+W07003	ex	EC1	glucose data ingestion tool
+W07009	unsure		no abstract, verifiable foundation for autonomous discovery
+W07010	ex	EC1	GNSS foundation model
+W07025	ex	EC1	no abstract, academic forgery taxonomy
+W07027	ex	EC1	lung screening access compendium
+W07030	ex	EC1	tutorial data archive for plate reconstruction
+W07034	ex	EC1	citation corpus and value assessment
+W07035	ex	EC1	verification bundle of aggregate results
+W07038	ex	EC1	microbiome data science challenge essay
+W07046	ex	EC1	hyperspectral unmixing network
+W07051	ex	EC1	AI greed theory and detection protocol
+W07052	ex	EC1	no abstract, LLM environmental reporting framework
+W07055	ex	EC1	Snakemake workflow software archive, no provenance contribution
+W07063	ex	EC1	editorial on food sector digital transformation
+W07065	ex	EC1	courseware repository for chip design education
+W07070	ex	EC4	salmon microbiome source tracking
+W07075	ex	EC1	malicious fine-tuned model propagation
+W07076	ex	EC1	genomic indexing software archive
+W07079	ex	EC1	potato root imaging dataset
+W07080	ex	EC5	narrative review of hadith computation
+W07081	ex	EC1	wearable sensor running data
+W07084	ex	EC1	hard instance generation for solvers
+W07085	ex	EC1	no abstract, type system for agent delegation
+W07086	ex	EC1	music production dataset
+W07088	ex	EC1	macroeconomic ratio analysis
+W07089	ex	EC1	aircraft humidity observation database
+W07091	ex	EC1	harmonized census geospatial dataset
+W07092	ex	EC1	harmonized census geospatial dataset
+W07093	ex	EC1	harmonized census geospatial dataset
+W07094	ex	EC1	harmonized census geospatial dataset
+W07102	ex	EC1	galaxy arm astrophysics analysis
+W07103	ex	EC1	galaxy arm astrophysics analysis
+W07104	ex	EC1	hazelnut X-ray classification benchmark
+W07105	ex	EC1	reproducibility package for insurance modelling
+W07106	ex	EC2	methylation matrices subset dataset
+W07110	ex	EC1	no abstract, boiling heat transfer ML
+W07115	ex	EC1	no abstract, herald and librarian AI problems
+W07120	ex	EC1	fraud detection graph network
+W07124	ex	EC1	Android malware ensemble
+W07128	ex	EC1	orbit trajectory kernels dataset
+W07129	ex	EC1	computing book for climate and space
+W07130	ex	EC1	zeta zero numerics
+W07132	ex	EC1	no abstract, underwater tracking RL
+W07134	ex	EC1	ab initio data generation for kinetic models
+W07135	ex	EC1	Li-ion conductor screening
+W07139	ex	EC1	settlement integrity architecture, no run record model
+W07142	ex	EC1	no abstract, Sinographic scripts
+W07143	ex	EC1	no abstract, Sinographic scripts
+W07144	ex	EC1	no abstract, Sinographic scripts
+W07147	ex	EC1	building typology dataset
+W07150	ex	EC1	frozen engine for spectral test
+W07153	ex	EC1	frozen engine for rewire test
+W07155	ex	EC1	tactile protocol freeze
+W07157	ex	EC1	earthquake forecasting testbed
+W07158	ex	EC1	building typology dataset
+W07162	ex	EC1	welding heat flow analytics
+W07163	ex	EC1	BOD kinetic model selection
+W07164	ex	EC1	conceptual audit of AI-written disclosures, no run record
+W07170	ex	EC1	scraped enforcement notices dataset
+W07185	ex	EC1	human-in-the-loop monograph, no run record model
+W07192	ex	EC1	cyber anomaly detection fusion
+W07194	ex	EC1	no abstract, quantum-classical analytics pipelines
+W07197	unsure		scientific workflows for reproducible decision support, provenance mentioned
+W07199	ex	EC1	radionuclide sediment study
+W07200	ex	EC2	hydrogen embrittlement literature dataset
+W07204	ex	EC1	RISC-V chip design
+W07206	ex	EC1	dispersion model output with run manifest
+W07209	ex	EC1	quantum device phase data
+W07215	ex	EC1	citation intent dataset
+W07220	ex	EC1	materials composition study
+W07223	ex	EC1	identifier harmonization for gene mapping
+W07225	unsure		provenance-aware translation with per-cell certainty
+W07230	ex	EC1	no abstract, image integrity verification
+W07233	ex	EC1	augmentation and calibration in melanoma classification
+W07236	ex	EC1	no abstract, dental scanning workflow
+W07238	ex	EC1	no abstract, AI implications for information systems
+W07239	ex	EC1	no abstract, GPU sharing for cloud workflow cost
+W07242	ex	EC1	metatheory monograph, no system runs
+W07244	ex	EC1	drug repurposing computational materials
+W07247	ex	EC1	road project records replication materials
+W07249	ex	EC1	rehabilitation classification pipelines
+W07250	ex	EC1	no abstract, index behaviors
+W07252	ex	EC1	insider-trading detection dataset
+W07253	ex	EC1	histopathology image dataset
+W07255	ex	EC4	placer gold geology, provenance of sediment
+W07261	ex	EC1	no abstract, IFC building optimisation workflow
+W07262	ex	EC1	sealed solar cycle forecast
+W07266	ex	EC1	decision theory manuscript, no run record
+W07267	ex	EC1	error enclosure numerics package
+W07270	ex	EC4	provenance of a word in training data
+W07272	ex	EC4	GPU ray tracing defensive publication
+W07273	ex	EC1	no abstract, research opportunities
+W07278	ex	EC1	no abstract, institutional requirements for agent runtimes
+W07280	ex	EC5	review of neutron activation analysis
+W07282	ex	EC1	food integrity PhD analytical methods
+W07283	ex	EC1	IFC interoperability architecture
+W07289	ex	EC1	biodiversity data integration project
+W07290	ex	EC1	startup assessment analytics
+W07295	ex	EC5	narrative review of sepsis cardiomyopathy
+W07304	ex	EC1	no abstract, virus metadata standards
+W07306	ex	EC1	urban forestry systems design
+W07307	ex	EC5	narrative review of homoeopathic practice
+W07308	ex	EC1	historical sources in geomorphology
+W07313	ex	EC1	data management techniques overview
+W07319	ex	EC1	no abstract, cold-chain blockchain monitoring
+W07321	ex	EC1	polymer brush design framework
+W07323	ex	EC5	review of IoT physical security
+W07325	ex	EC5	digital evidence literature review
+W07326	ex	EC3	federated learning fault localization from model parameters
+W07330	ex	EC1	ADHD biomarker classification
+W07338	ex	EC1	speaker embedding study
+W07342	ex	EC5	systematic review of optical monitoring AI
+W07343	ex	EC1	blasting fragmentation modelling data
+W07345	ex	EC1	no abstract, on-chain off-chain data collaboration
+W07349	ex	EC1	RF measurement dataset
+W07350	ex	EC1	RF measurement dataset
+W07351	ex	EC1	RF measurement dataset
+W07352	ex	EC1	RF measurement dataset
+W07353	ex	EC1	RF measurement dataset
+W07360	ex	EC1	forensic custody statement of files
+W07362	ex	EC1	strontium isoscape modelling
+W07363	ex	EC1	isotope residual analysis pipeline, no run record
+W07364	ex	EC1	urban water vapor isotope code
+W07375	ex	EC1	dialogue on typed inference and ontology governance
+W07377	ex	EC1	ageing physics reproducibility package
+W07379	ex	EC1	neuroimaging feature extractor tool, no record model
+W07381	ex	EC4	basin geology unconformity
+W07382	ex	EC2	frozen telescope data reproducibility dataset
+W07385	ex	EC1	satellite uncertainty framework
+W07386	unsure		release with runner receipts, replay, and evidence workflows
+W07387	ex	EC1	verification capacity allocation toolkit
+W07393	unsure		AI evidence trace across ML lifecycle in pipeline integrity
+W07394	ex	EC1	legal theory essay
+W07397	ex	EC1	formal proof supplement
+W07404	ex	EC1	neural network variable screening
+W07405	ex	EC1	book on knowledge graph and LLM systems
+W07408	ex	EC1	no abstract, geoscience knowledge graphs
+W07413	ex	EC1	materials screening data and code
+W07414	ex	EC1	ionospheric analysis dataset
+W07419	ex	EC1	point cloud accelerator hardware
+W07420	ex	EC1	music licensing economics
+W07421	ex	EC1	materials database label disagreement audit
+W07424	ex	EC1	laboratory notebook scans for ergonomic study
+W07426	ex	EC1	no abstract, language design
+W07428	ex	EC1	LLM prostate MRI reporting regulation discussion
+W07429	ex	EC5	narrative review of cardiovascular LLMs
+W07433	ex	EC1	no abstract, LLMs in geoscience
+W07438	ex	EC1	Lassa genomic surveillance data
+W07439	ex	EC1	database parameter tuning
+W07440	ex	EC1	Roman milestone inscriptions dataset
+W07441	ex	EC1	reranker token compression
+W07443	ex	EC1	physics research handoff package
+W07445	ex	EC1	no abstract, metabolomics origin discrimination
+W07447	ex	EC1	UAV telemetry benchmark feature audit, not workflow runs
+W07449	ex	EC1	no abstract, almond disease classification
+W07458	ex	EC1	no abstract, COVID radiograph training
+W07460	ex	EC1	no abstract, data fabric governance compliance
+W07463	ex	EC1	release notes of physics simulation workflow
+W07465	ex	EC1	reproduction materials for classifier audit
+W07474	ex	EC5	systematic literature review of ML-enabled EDA
+W07477	ex	EC1	reflective memory system claim, no run record model
+W07478	ex	EC1	physics reproduction code and data
+W07481	ex	EC1	vehicle detection and tracking
+W07482	ex	EC1	AI in museums chapter
+W07488	ex	EC1	quantum simulation thesis
+W07490	ex	EC1	drug design workflow
+W07494	ex	EC1	allelopathy prediction dataset
+W07495	ex	EC4	no abstract, lithium ore origin traceability
+W07500	ex	EC1	no abstract, traffic simulation platform
+W07501	ex	EC1	no abstract, digital heritage archive
+W07526	ex	EC6	podcast episode on evaluation frameworks
+W07529	ex	EC1	no abstract, LLM feature engineering
+W07530	ex	EC5	no abstract, review of edge intelligence
+W07531	ex	EC1	vulnerability dataset of LLM-generated code
+W07533	ex	EC1	theoretical framework handbook
+W07535	ex	EC1	microbiome analysis code archive
+W07538	ex	EC1	derived-data audit packet for building study
+W07548	ex	EC1	retinal imaging ML letter
+W07549	ex	EC5	systematic review protocol on decline curves
+W07550	ex	EC1	no abstract, pipeline leak classification
+W07551	ex	EC1	transcriptomic pathogen classifier
+W07553	ex	EC1	building footprint classifier
+W07554	ex	EC1	training dynamics research of neural nets
+W07557	ex	EC1	no abstract, ML for gasification
+W07562	ex	EC1	materials discovery with potentials
+W07566	ex	EC5	systematic review of edge ML for IoT
+W07568	ex	EC1	photovoltaic power prediction
+W07570	ex	EC5	review of ML validation pipelines
+W07571	ex	EC1	LLM code generation benchmark and survey
+W07576	ex	EC5	review of privacy vulnerability detection
+W07579	ex	EC1	practitioner survey on ML CI/CD
+W07581	ex	EC1	topological materials classifier
+W07582	ex	EC4	timber isotope provenance
+W07583	ex	EC1	ML methods for CI/CD stages, no run record
+W07584	ex	EC4	particle track reconstruction
+W07586	ex	EC1	dessert image recognition
+W07589	ex	EC1	matter fabrication research framework
+W07592	ex	EC1	convergent primitives essay
+W07598	ex	EC1	mammography model reproducibility package
+W07600	ex	EC1	urban reference data completion
+W07602	ex	EC1	hydrology reproducibility package
+W07607	ex	EC1	LaTeX template project
+W07608	ex	EC1	geophysics modelling reproducibility dataset
+W07609	ex	EC1	map imagery dataset software release
+W07612	ex	EC5	narrative review of forensic accounting
+W07619	ex	EC1	biology analysis workflows scripts
+W07621	ex	EC1	no abstract, instrumented estimating work for labels
+W07627	ex	EC1	deforestation case dataset
+W07639	ex	EC1	software environment baseline release
+W07641	ex	EC1	Raman data format software release
+W07644	ex	EC1	simulator artifact provenance for physics request
+W07647	ex	EC1	augmentation for character classification
+W07652	ex	EC1	spectroscopy analysis application
+W07657	ex	EC1	geometric ML library
+W07658	unsure		attested evidence chain detecting model substitution at agent endpoint
+W07660	ex	EC1	psychometric assessment study
+W07661	ex	EC1	visual ambiguity reproducibility package
+W07663	ex	EC1	protein lattice simulation archive
+W07674	ex	EC1	education quality meta-framework
+W07680	unsure		metadata-driven data lineage governance framework
+W07687	ex	EC1	digital twin telemetry assurance for cyber range
+W07688	ex	EC1	meteorology archive
+W07689	ex	EC1	no abstract, early warning architecture
+W07691	ex	EC1	art minting user interface
+W07694	ex	EC1	profile of evaluation consultant, not a study
+W07695	ex	EC5	systematic review of microplastics
+W07697	ex	EC1	antimicrobial resistance prediction thesis
+W07699	ex	EC1	no abstract, microservices for MLOps and XAI
+W07707	ex	EC1	mining vision dataset and checkpoints
+W07708	ex	EC1	mass spectrometry toolkit
+W07711	unsure		PROV-based minimal provenance standard for data processing history
+W07713	ex	EC1	neuromorphic encoding
+W07714	ex	EC1	radio astronomy foreground mitigation
+W07716	ex	EC1	clinical forecasting framework
+W07717	ex	EC1	clinical forecasting framework
+W07719	ex	EC1	mixed-reality quantum monograph
+W07720	ex	EC1	ML methods for geoscience data enrichment
+W07723	ex	EC1	knowledge taxonomy hypergraph dataset
+W07724	ex	EC1	conceptual MLOps role clarity framework
+W07725	ex	EC1	overview of ETL in MLOps
+W07729	ex	EC1	no abstract, MLOps LLMOps RAGOps overview
+W07730	ex	EC1	no abstract, MLOps policy primer
+W07731	ex	EC1	mouse brain MRI dataset
+W07733	ex	EC1	plastic valorization computational design
+W07734	ex	EC1	no abstract, soil eDNA biodiversity
+W07747	ex	EC1	cultural heritage network dissertation
+W07749	ex	EC1	no abstract, product lifecycle software automation tools
+W07752	ex	EC1	nanopore analysis tool release
+W07754	ex	EC1	groundwater risk forecasting code
+W07755	ex	EC1	agent-generated molecular software case study
+W07758	ex	EC1	no abstract, molecular data analysis
+W07763	ex	EC1	water quality trend data and code
+W07764	ex	EC1	salinity map dataset
+W07765	ex	EC1	geomorphometry framework, no run record model
+W07769	ex	EC1	no abstract, ocean data integration framework
+W07771	ex	EC4	OS audit log provenance graph attack investigation
+W07772	ex	EC2	trained segmentation model weights
+W07773	ex	EC1	earthquake catalogue web app
+W07782	ex	EC1	no abstract, limestone element analysis
+W07784	ex	EC1	no abstract, sewer pipe ML
+W07786	ex	EC4	object tracking in video
+W07788	ex	EC1	proteomics analysis code
+W07790	ex	EC1	geotechnical image dataset
+W07792	ex	EC1	earth observation data package
+W07793	ex	EC1	heritage deterioration records workflow
+W07794	ex	EC1	no abstract, alloy property prediction
+W07799	ex	EC1	no abstract, RAG reference implementation in secure settings
+W07802	ex	EC1	no abstract, prostate cancer multimodal AI
+W07803	ex	EC1	no abstract, biosensing for obesity
+W07808	ex	EC1	no abstract, plastic evidence source attribution
+W07811	ex	EC1	neuron morphology dataset
+W07814	ex	EC4	no abstract, multiple object tracking
+W07815	ex	EC1	network clustering analysis package

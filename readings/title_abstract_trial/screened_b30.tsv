@@ -1,0 +1,112 @@
+id	decision	criterion	reason
+N0812	ex	EC1	watermarking of EO data copies, no executed system
+N0813	unsure		QIIME 2 plugin workflow with automatic provenance capture; abstract truncated on provenance role
+N0814	unsure		FAIR scientific workflows; unclear whether run provenance is recorded
+N0815	unsure		ontology describing analysis process of electrophysiology; may model executed analysis provenance
+N0816	unsure		training-run proofs and audit commitments for fine-tuning; record of ML run unclear as audit contribution
+N0817	in		TableVault records execution events and lineage in AI-augmented data workflows
+N0818	ex	EC1	SQL query lineage compression
+N0819	unsure		title only; DALiuGE workflow provenance collection
+N0820	ex	EC5	survey, IR with LLMs
+N0821	ex	EC5	survey-style exploration of blockchain data control, data provenance only
+N0822	unsure		provenance graphs of containerized applications for reproducibility of scientific computing
+N0823	ex	EC4	OS-level provenance for container escape detection
+N0824	unsure		replay of containerized workflow versions with checkpoints; reproducibility of runs, record role unclear
+N0825	ex	EC4	kernel audit logs for container security
+N0826	ex	EC4	security provenance tracking of microservices at OS level
+N0827	unsure		title only; provenance for container runtimes at TaPP
+N0828	ex	EC6	product documentation of OpenLineage community
+N0829	ex	EC6	product documentation of OpenLineage standard
+N0830	ex	EC1	CI/CD threat modelling, no execution record
+N0831	in		nbsafety traces notebook cell execution to manage lineage
+N0832	ex	EC1	software supply chain, reproducible builds
+N0833	ex	EC4	aerospace supply chain traceability of physical goods
+N0834	ex	EC1	biological database errors, no executed system
+N0835	unsure		title only; provenance-aware trace dataset from venue emulator
+N0836	ex	EC3	source provenance used as filtering signal for data curation, no record contribution
+N0837	in		hash-chain audit trail of LLM update runs
+N0838	unsure		audit-ready data pipelines with traceability; lineage role unclear from abstract
+N0839	unsure		title only; provenance modelling in omics functional enrichment analysis
+N0840	ex	EC1	document knowledge graph construction, no run record
+N0841	unsure		provenance management for KG platforms, may cover KG construction pipelines
+N0842	ex	EC1	LLM evaluation for KG construction, no record
+N0843	ex	EC1	Datalog query provenance
+N0844	ex	EC1	database query lineage capture
+N0845	ex	EC1	stream query provenance for inconsistency
+N0846	unsure		tamper-resistant archival of fine-grained provenance for reproducible analyses; mostly query provenance
+N0847	ex	EC1	Datalog debugging provenance
+N0848	ex	EC5	survey of scientific workflow provenance
+N0849	ex	EC3	skill programs for agents, no record contribution
+N0850	ex	EC3	RL skill curation, no record contribution
+N0851	ex	EC3	RL skill library training
+N0852	ex	EC3	hidden-state probe evaluation, no run record
+N0853	in		cycle detection over LangGraph agent trajectories for observability
+N0854	ex	EC3	agent search method, no record
+N0855	ex	EC3	memory poisoning attack
+N0856	ex	EC3	memory poisoning defence
+N0857	ex	EC4	MARL debugging tool, no execution record
+N0858	ex	EC3	compiles agent runs into programs, no record contribution
+N0859	unsure		provenance and auditability indicators from human-AI conversation logs
+N0860	in		post-deployment debugging of agentic workflows from execution traces
+N0861	ex	EC3	agent architecture
+N0862	ex	EC3	trajectory reduction for cost, not record
+N0863	ex	EC3	agent steering method
+N0864	ex	EC3	executable control argument, no record model
+N0865	unsure		plan compliance analysis over agent trajectories, may be audit over runs
+N0866	ex	EC3	sampling policy for black-box agents
+N0867	ex	EC3	MAS generation with skills
+N0868	ex	EC3	uncertainty quantification for MAS
+N0869	ex	EC3	benchmark of command path failures, no record model
+N0870	ex	EC3	tool-use benchmark
+N0871	ex	EC3	tool-use benchmark
+N0872	ex	EC3	tool-use benchmark
+N0873	ex	EC3	tool hallucination mitigation
+N0874	ex	EC1	blockchain chain of custody of physical goods
+N0875	ex	EC3	reward framework for search agents
+N0876	ex	EC3	hallucination benchmark
+N0877	ex	EC3	LLM pipeline for bug synthesis
+N0878	ex	EC3	energy measurement of agent tasks, no record contribution
+N0879	ex	EC1	citation verification of reports, output attribution to sources
+N0880	unsure		graph of claims, evidence and decisions across agent release artifacts
+N0881	unsure		incident response integrated in agent execution loop, record role unclear
+N0882	ex	EC3	benchmark of agents on archives
+N0883	ex	EC3	reasoning effort economics
+N0884	ex	EC3	behavior maps from action likelihoods
+N0885	ex	EC3	BBO benchmark
+N0886	ex	EC3	agent behavior as code
+N0887	ex	EC3	persona benchmark
+N0888	ex	EC3	harness-model benchmark scores
+N0889	ex	EC3	test-time compute benchmark
+N0890	ex	EC3	runtime policies from failures, no record contribution
+N0891	ex	EC3	benchmark compression using trajectories as input
+N0892	ex	EC3	verbal RL benchmark
+N0893	ex	EC3	benchmark scored by judges
+N0894	unsure		deterministic auditable activity records of screen capture for agent memory and replay
+N0895	ex	EC3	coding benchmark
+N0896	unsure		trace collection and replay from agentic applications for serving benchmarks
+N0897	ex	EC3	agent assessment interface
+N0898	ex	EC3	failure taxonomy of agent behavior, no record model
+N0899	unsure		attribution-based explanation over agentic trajectories
+N0900	ex	EC1	media provenance user study
+N0901	unsure		title only; ML model provenance lineage explorer
+N0902	ex	EC1	content authenticity of media
+N0903	ex	EC1	cryptographic media provenance
+N0904	ex	EC3	data poisoning attack on MAS
+N0905	unsure		multi-agent virtual lab with lifecycle management; provenance role unclear
+N0906	unsure		management of multi-stage simulation workflows, possibly with provenance
+N0907	ex	EC1	preprocessing of network forensic datasets, no executed system record
+N0908	unsure		experiment orchestration framework with provenance capability
+N0909	ex	EC2	static materials categorization ontology
+N0910	ex	EC3	agent for DFT calculations, no record contribution
+N0911	unsure		simulation study using aiida-gromacs for provenance capture of set-up workflow
+N0912	ex	EC2	static study metadata ontology
+N0913	ex	EC3	browsing benchmark
+N0914	unsure		Epistemic Ledger tracks per-turn evidence and claims of agent runs
+N0915	ex	EC3	trajectory compression for search agents
+N0916	ex	EC3	RL training for search agents
+N0917	ex	EC3	reward normalization
+N0918	ex	EC6	policy commentary, not a primary study
+N0919	ex	EC3	AI4AI agent method
+N0920	ex	EC3	position on LLM judges in optimization loops
+N0921	ex	EC3	process verification study, trajectories as input
+N0922	ex	EC3	context manager, event log only an implementation part

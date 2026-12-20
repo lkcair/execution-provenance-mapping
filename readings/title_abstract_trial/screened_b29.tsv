@@ -1,0 +1,331 @@
+id	decision	criterion	reason
+W13068	unsure		provenance-tracking runtime recording program execution dependencies; script scope unclear
+W13069	unsure		LLM decision architecture with provenance and audit trail layer; record may be side
+W13070	ex	EC5	survey
+W13071	unsure		RO-Crate metadata with execution and provenance stage for research workflows
+W13072	ex	EC1	EHR interoperability boundary; no execution record
+W13074	ex	EC1	data provenance in searchable encryption
+W13075	ex	EC1	DNN access control
+W13076	ex	EC1	rule versioning of config; no run record
+W13078	ex	EC1	irrigation model
+W13083	ex	EC1	meta-learning for LNP; provenance of data only
+W13084	ex	EC1	column metadata provenance
+W13085	ex	EC1	3D asset metadata embedding
+W13086	ex	EC4	OS provenance-graph APT detection
+W13088	ex	EC1	satellite testbed, not in scope system
+W13089	ex	EC1	graph theory
+W13090	ex	EC1	MD dataset, simulation descriptors
+W13091	ex	EC1	GNN pharmacovigilance
+W13092	ex	EC1	taint analysis of JS/Python runtimes, not workflow/agent run record
+W13094	ex	EC1	tokenized stock measurement
+W13095	ex	EC4	OS audit-log provenance graph attack tracing
+W13099	ex	EC4	geological stone provenance
+W13103	ex	EC4	OS provenance graph evasion
+W13106	ex	EC4	nuclear material provenance
+W13108	ex	EC4	OS execution origin access control
+W13109	ex	EC1	compiler control-flow trace coverage, no workflow or agent
+W13112	ex	EC3	prompt injection impossibility theory
+W13115	ex	EC1	navigation object memory
+W13116	ex	EC4	OS provenance graph ransomware
+W13118	ex	EC1	Kubernetes events, not workflow/agent/ML run
+W13119	ex	EC1	QRNG mining
+W13120	unsure		simulation platform with immutable run context preserving provenance; record may be side
+W13126	ex	EC4	tree provenance trial
+W13127	ex	EC5	narrative review
+W13128	ex	EC1	robot manipulation gate
+W13133	ex	EC4	art provenance
+W13135	unsure		run provenance for simulation regression tests; poster length unclear
+W13136	ex	EC4	OS provenance graph intrusion detection
+W13137	ex	EC1	evidence source grouping in QA
+W13140	ex	EC4	CHERI capability provenance
+W13141	unsure		agent privacy defense tracing provenance of planned data flows; record role unclear
+W13142	ex	EC1	pesticide risk model
+W13144	ex	EC1	KG reasoner explanation traces, not a workflow/agent run record
+W13146	ex	EC1	evidence provenance for belief updating
+W13147	ex	EC1	GPR inversion
+W13148	ex	EC1	O-RAN intent chain, not in scope system
+W13149	ex	EC1	tuple-level database provenance
+W13150	ex	EC4	OS/ICS provenance dataset for intrusion detection
+W13152	ex	EC1	infrastructure provisioning
+W13155	ex	EC4	isotopic provenance
+W13156	unsure		chain-of-custody provenance records for container orchestration; workload scope unclear
+W13158	unsure		auditable planner traces with provenance for repeated simulation runs
+W13160	ex	EC1	face swap provenance
+W13161	ex	EC1	UAV sensing
+W13167	ex	EC4	title: provenance-based intrusion detection (OS)
+W13168	ex	EC4	archaeological provenance
+W13169	ex	EC1	ECG learning
+W13170	ex	EC1	GNN evaluation
+W13172	ex	EC3	IO500 submission results analysis, not provenance model
+W13173	ex	EC1	blockchain trust reputation
+W13174	ex	EC4	attack provenance from system logs and network traffic
+W13178	unsure		forensic readiness with audit trails for AI-enabled SOC; record may be side
+W13179	unsure		RL experiment platform with experiment lineage tracking; lineage may be side
+W13180	ex	EC3	VLA evaluation protocol, rollout outcomes as input
+W13182	unsure		runtime evidence with provenance closure of executions for conformance
+W13183	ex	EC1	bug corpus
+W13184	ex	EC1	diffusion inference acceleration
+W13185	ex	EC1	dialogue answer reuse
+W13191	ex	EC5	scoping review
+W13193	ex	EC1	data sharing network
+W13194	ex	EC5	scoping review
+W13195	ex	EC5	survey
+W13198	unsure		LLM pipeline with provenance-labeled stores and trace case studies
+W13200	ex	EC1	communication plans compiler
+W13202	ex	EC2	repository metadata knowledge graph
+W13203	unsure		tracing privacy-leaking data flows across entity transactions with GNN attribution
+W13204	ex	EC1	wind turbine diagnosis
+W13211	ex	EC3	dialog memory KG
+W13213	unsure		tamper-evident audit ledger for ERP transactions with ML services
+W13216	ex	EC1	source reliability reranking
+W13219	ex	EC1	QA benchmark construction
+W13222	ex	EC1	SQL rewriting benchmark
+W13224	ex	EC1	statistics position paper
+W13227	ex	EC1	supply chain orchestration
+W13228	ex	EC4	edible coatings
+W13229	unsure		provenance-aware pipeline reconciling task telemetry with reports
+W13230	ex	EC1	container build survey, no run records
+W13231	ex	EC5	survey of binary toolchain provenance
+W13232	ex	EC1	blockchain data provenance, no system run in scope
+W13233	ex	EC1	WSN routing implementation
+W13234	ex	EC1	video generation
+W13235	ex	EC1	data asset registration
+W13236	ex	EC1	governance note
+W13237	ex	EC1	deepfake legal evidence
+W13241	ex	EC1	VLA token skipping
+W13242	ex	EC1	IT governance conceptual
+W13243	ex	EC5	survey
+W13244	ex	EC1	watermark benchmark
+W13250	ex	EC4	homicide statistics provenance
+W13251	ex	EC4	historical body provenance
+W13255	unsure		multi-agent brainstorming system tracking idea lineage; record may be side
+W13256	ex	EC5	survey of image watermarking
+W13260	ex	EC1	VLA latency; robot action logging side
+W13261	in		provenance contract for quantum program execution across providers
+W13263	unsure		protocol DSL for AI-executed lab experiments with provenance; record role unclear
+W13264	ex	EC3	text watermark carrying model state, no run record
+W13265	ex	EC1	acoustic classification
+W13266	ex	EC1	RAG evidence provenance
+W13267	ex	EC1	IoT carbon compliance
+W13269	unsure		dataset with cross-representation provenance of a motion transformation pipeline
+W13270	unsure		provenance-aware state, tamper-evident logs, deterministic replay for robot runs
+W13272	ex	EC4	asteroid provenance
+W13273	ex	EC1	digital twin concept
+W13274	ex	EC4	ice core dust provenance
+W13275	ex	EC1	autoformalization uncertainty
+W13276	ex	EC1	music
+W13277	unsure		audit of LLM-generated verification plan runs; instrument-validation incident, record role unclear
+W13278	unsure		blockchain audit logging of federated learning updates
+W13280	ex	EC1	data trading framework, provenance of data assets
+W13282	ex	EC1	visual content typology
+W13283	ex	EC1	synthetic UAV dataset
+W13287	unsure		provenance-preserving figure-to-IPD processing pipeline; run record role unclear
+W13289	ex	EC4	OS endpoint audit provenance graphs
+W13291	ex	EC1	build/supply chain source provenance
+W13292	ex	EC1	medical imaging benchmark, input provenance
+W13293	ex	EC5	review
+W13297	ex	EC4	seed provenance
+W13300	ex	EC1	parser memory safety
+W13301	ex	EC3	evaluator profiles for RTL generation, no run record contribution
+W13302	ex	EC1	position on science
+W13303	ex	EC4	OS provenance-based intrusion detection evaluation
+W13308	ex	EC1	dialogue knowledge selection
+W13310	ex	EC1	logic engine
+W13311	ex	EC4	cloud security provenance graphs for intrusion detection
+N0615	ex	EC4	OS provenance APT detection
+N0616	ex	EC3	prompt injection defense by input marking
+N0617	unsure		title: formalized execution trace for meta-agents; no abstract
+N0618	ex	EC1	memory archive records, not an execution record
+N0619	ex	EC3	prompt injection defense training
+N0620	in		epistemic event graph compiled from agent execution records
+N0621	unsure		agent harness with separate execution record; record is a design element, role unclear
+N0622	ex	EC4	OS kernel audit logging
+N0623	ex	EC4	OS whole-system provenance intrusion detection
+N0624	ex	EC4	OS audit data collection
+N0625	ex	EC4	OS process provenance APT detection
+N0626	in		agent runtime execution record used to decide safe checkpoint/fork/restore/merge
+N0627	ex	EC3	traces as input to failure prediction
+N0628	ex	EC1	fault injection for distributed systems
+N0629	ex	EC2	survey of model release practices, static metadata and lineage views
+N0630	ex	EC4	OS provenance ML detector evasion
+N0631	ex	EC4	endpoint detection provenance
+N0632	ex	EC4	OS provenance intrusion detection
+N0633	ex	EC1	image watermark
+N0634	ex	EC1	code watermark
+N0635	ex	EC1	LM watermark
+N0636	unsure		fragment on failure attribution from agent execution traces; no abstract
+N0637	in		provenance tracking in data science scripts for ML models
+N0638	unsure		responsibility contracts as execution semantics for data pipelines; vision, record role unclear
+N0639	ex	EC1	database object lineage ontology, no execution record
+N0640	ex	EC5	survey
+N0641	in		MCP server and on-chain anchoring of provenance for AI-assisted code generation state stream
+N0642	unsure		title: blockchain data provenance in AI quality model; no abstract
+N0643	unsure		verifiable AI pipeline lifecycle framework; record vs proof role unclear
+N0644	ex	EC1	digital forensic evidence provenance
+N0645	unsure		provenance storage and management at scale; workflow scope unclear
+N0646	unsure		provenance for PINN training; no abstract
+N0647	in		provenance-aware auditing of NN training via weight snapshots
+N0648	in		ontology and tool capturing retrospective provenance of data preprocessing runs
+N0649	unsure		PROV Python library; no abstract, tool for provenance records
+N0650	unsure		XAI service collecting provenance from operational pipelines
+N0651	unsure		neuron provenance for attributing FL global model predictions to clients
+N0652	in		W3C PROV based distributed provenance model for a research pipeline incl. ML training
+N0653	ex	EC1	content provenance standard C2PA
+N0654	unsure		verifiable provenance of LLM training datasets; record role unclear
+N0655	ex	EC1	file sharing data provenance
+N0656	ex	EC1	open data provenance on blockchain
+N0657	unsure		provenance in operational modelling workflows; no abstract
+N0658	in		provenance records for quantum executions, retained fields
+N0659	in		metadata and provenance schema for quantum circuit experiment runs
+N0660	unsure		title: fine-grained data provenance for blockchains; no abstract
+N0661	in		runtime dataflow provenance capture and query for HPC scientific applications
+N0662	unsure		title: provenance for hyperparameter analysis in DNN training; no abstract
+N0663	ex	EC5	review
+N0664	unsure		provenance standard for data and specimen in life sciences incl. data processing steps
+N0665	in		provenance capture from R scripts and tools over it
+N0666	in		lineage-based inspection of ML preprocessing pipelines
+N0667	unsure		title: observed vs possible provenance; no abstract
+N0668	ex	EC1	static analysis of ETL specifications before execution
+N0669	ex	EC1	position on schema change in pipelines, no record contribution
+N0670	unsure		title: why+provenance for data-centric AI; no abstract
+N0671	in		operation-level provenance graph of computations for audit
+N0672	unsure		multi-agent LLM system with defect register and execution report fabrication; record role unclear
+N0673	ex	EC3	provenance of stored records used as input to incremental learning
+N0674	ex	EC2	static metadata ontology
+N0675	ex	EC1	KG QA benchmark
+N0676	ex	EC3	LLM agent evaluation of failure modes, no record contribution
+N0677	ex	EC3	agentic discovery engine
+N0678	ex	EC5	review
+N0679	unsure		autonomous research harness with assurance mechanisms over claims; record role unclear
+N0680	ex	EC5	review
+N0681	ex	EC3	trajectories distilled into agent memory
+N0682	ex	EC3	LLM causal inference framework, no record contribution
+N0683	ex	EC5	survey
+N0684	ex	EC3	trajectory data generation for training
+N0685	ex	EC3	agentic application, no record contribution
+N0686	unsure		LLM grading framework with provenance-aware logging; record may be side
+N0687	in		record-level provenance propagated through ML data processing pipelines
+N0688	in		distributed observability with semantic provenance tracing for LLM pipelines
+N0689	ex	EC3	workflow traces used as input to carbon estimation
+N0690	ex	EC3	attention-based localization of injected instructions
+N0691	ex	EC3	persistent state contamination study, no record contribution
+N0692	ex	EC3	tool-selection failure attention analysis
+N0693	unsure		provenance tracking architecture on blockchain for federated scientific data
+N0694	in		fine-grained lineage tracing in ML systems
+N0695	in		governance control plane with lineage validation and audit trails for ML pipelines
+N0696	unsure		LLM transparency framework including audit logging and reasoning traces; record role unclear
+N0697	unsure		chapter on PROV for computational modelling reproducibility
+N0698	in		PROV ontology and query tool for simulation study provenance
+N0699	ex	EC3	authorization delegation design, replayed traces as input
+N0700	ex	EC1	contract risk model
+N0701	ex	EC3	trajectories for distillation
+N0702	ex	EC3	oversight agent design, no record contribution
+N0703	unsure		LLM big data framework with lineage and reproducible audit trails; record may be side
+N0704	ex	EC3	safe tool use specification, no record contribution
+N0705	ex	EC3	planning benchmark score
+N0706	ex	EC3	leakage evaluation of agents
+N0707	ex	EC3	tool failure benchmark score
+N0708	unsure		classification of agent run losses from ledger events across 8199 runs
+N0709	unsure		trajectory-wise diagnostic evaluation locating execution failures in production agents
+N0710	ex	EC3	personal agent evaluation protocol
+N0711	unsure		multi-agent builder with debugging; record/trace role unclear
+N0712	ex	EC3	self-healing framework, no record contribution
+N0713	ex	EC3	trajectories for tuning
+N0714	ex	EC3	agentic RL framework
+N0715	in		gateway with session grants and audit records for A2A agent collaboration
+N0716	unsure		position paper on multi-agent SOC system surviving audit; record role unclear
+N0717	in		agent gateway with tamper-evident audit trail
+N0718	ex	EC3	graph reasoning
+N0719	ex	EC3	protein design
+N0720	ex	EC3	CFD agent framework
+N0721	ex	EC3	kernel optimization agent loop case study
+N0722	unsure		formal model of agent workflow and trajectories with localization of execution failures
+N0723	ex	EC3	reward hacking benchmark score
+N0724	ex	EC3	reward hacking benchmark score
+N0725	ex	EC3	inference-time reviewer agent
+N0726	ex	EC3	commit reconstruction benchmark
+N0727	ex	EC3	agent benchmark score
+N0728	ex	EC3	trajectory safety classifier
+N0729	ex	EC3	trajectories for training
+N0730	ex	EC3	RL training
+N0731	ex	EC3	self-improving training loop
+N0732	ex	EC3	coding agent for 3D
+N0733	ex	EC3	training framework
+N0734	ex	EC3	incident response benchmark score
+N0735	ex	EC3	OR benchmark score
+N0736	ex	EC3	assistant benchmark score
+N0737	ex	EC3	training and benchmark framework
+N0738	ex	EC3	benchmark score
+N0739	ex	EC3	clinical benchmark score
+N0740	ex	EC3	LLM judging conversation coherence
+N0741	unsure		OpenLineage, lineage standard for pipelines; title only
+N0742	ex	EC3	benchmark
+N0743	ex	EC3	tool interface intervention benchmark
+N0744	ex	EC3	memory agent training
+N0745	ex	EC3	behavioral consistency as uncertainty signal
+N0746	ex	EC3	multi-agent system for DB tasks
+N0747	ex	EC3	trajectory reduction for cost
+N0748	ex	EC3	MAS design
+N0749	ex	EC3	reasoning trace analysis of social pressure effect
+N0750	in		process-verification framework auditing passing agent trajectories and localizing exploitable surfaces
+N0751	ex	EC3	reward model benchmark
+N0752	ex	EC3	data synthesis from trajectories
+N0753	ex	EC1	malware sandbox threat intelligence
+N0754	ex	EC2	dataset compliance provenance, static
+N0755	ex	EC3	pentest agent harness
+N0756	ex	EC3	security testing of agent frameworks
+N0757	ex	EC3	LLM judge over trajectories as input
+N0758	ex	EC3	memory benchmark
+N0759	ex	EC3	memory benchmark
+N0760	ex	EC3	memory management study
+N0761	ex	EC3	threat mining with agents, no run record
+N0762	ex	EC3	debate framework
+N0763	ex	EC3	theory of multi-agent search
+N0764	ex	EC3	emotion simulation
+N0765	ex	EC3	agent authentication, no record contribution
+N0766	ex	EC3	benchmark score
+N0767	ex	EC4	genomic model
+N0768	ex	EC3	RL alignment
+N0769	ex	EC1	spectrum-based fault localization on program tests
+N0770	ex	EC3	benchmark score
+N0771	ex	EC3	retrieval layer
+N0772	ex	EC3	AI scientist framework
+N0773	ex	EC3	RL with sandbox
+N0774	ex	EC5	survey
+N0775	ex	EC3	prompt injection benchmark
+N0776	ex	EC5	survey
+N0777	unsure		LLM+script workflow migration into auditable typed stages; record role unclear
+N0778	ex	EC3	benchmark
+N0779	unsure		agentic decision architecture claiming traceability and governance layer; record role unclear
+N0780	ex	EC3	failure alert classifier on trajectories
+N0781	ex	EC3	benchmark
+N0782	ex	EC3	RL training
+N0783	ex	EC3	tool poisoning benchmark
+N0784	unsure		deterministic scoring of recorded agent trajectory against evidence (searched, fetched, cited)
+N0785	ex	EC3	executive control architecture, no record contribution
+N0786	ex	EC3	LLM-judge bias study
+N0787	unsure		trace diagnostics of web agent failure modes; record is main analysis object
+N0788	ex	EC4	OS audit log integrity
+N0789	ex	EC3	agent RL training
+N0790	ex	EC1	HPC performance trace visualization, not provenance of workflow
+N0791	ex	EC1	HPC performance trace visualization
+N0792	in		community tools collecting data provenance from scripts
+N0793	unsure		analysis pipeline toolkit with provenance documentation at each step
+N0794	ex	EC1	clinical time-series analysis, provenance side
+N0795	ex	EC6	tutorial
+N0796	in		benchmark and evaluation of system-level provenance collectors
+N0797	ex	EC1	quantity origin tracking in interaction networks
+N0798	in		provenance generation from application and OS logs of big data jobs
+N0799	in		simulation records with provenance metadata, queryable database
+N0800	in		AiiDA plugin, provenance DAG of simulation calculations
+N0801	in		file system tracking lineage of command-line analysis
+N0802	ex	EC5	systematic review
+N0803	ex	EC5	scoping review
+N0804	in		storage and query of provenance from astronomical pipelines
+N0805	ex	EC2	materials database, static properties
+N0806	unsure		title: real-time data lineage at UBS; no abstract
+N0807	unsure		title: data lake provenance with semantic technologies; no abstract
+N0808	ex	EC1	green electricity traceability, not computational run
+N0809	unsure		title: lineage file system; no abstract
+N0810	in		SDTL representation capturing provenance from statistical scripts
+N0811	in		combining PROV with SDTL for provenance of statistical script processing

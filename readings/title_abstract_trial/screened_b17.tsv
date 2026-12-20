@@ -1,0 +1,451 @@
+id	decision	criterion	reason
+W04928	ex	EC1	blockchain IoT product provenance in supply chain, physical goods
+W04931	unsure		nanofabrication AI workflow with traceable observation chain, monograph; check record model
+W04932	ex	EC1	AI-generated content detection/attribution, no execution record
+W04934	unsure		AI data governance architecture; unclear whether runs are recorded
+W04938	ex	EC5	scoping review on epilepsy surgery AI
+W04941	ex	EC1	AI in diplomacy chapter, no execution record
+W04942	ex	EC5	review of rice disease detection
+W04943	ex	EC1	AI in theology framework, no execution record
+W04944	ex	EC1	RAG governance scan of enterprise data, no recorded run
+W04947	ex	EC1	opinion on dataset readiness in cell and gene therapy
+W04949	ex	EC6	auditing book chapter, no record model
+W04952	ex	EC6	practitioner guide, not a primary study of a record model
+W04953	ex	EC1	document-work orchestration patterns catalog, no recorded run
+W04955	ex	EC1	archives AI preparation, no execution record
+W04956	ex	EC2	conceptual knowledge index for pipelines, no run record
+W04957	ex	EC1	enterprise AI risk governance survey study
+W04959	ex	EC2	static model supply-chain lineage and license compliance, no run
+W04960	ex	EC1	AI trust essay, no record model
+W04961	ex	EC1	AI visibility, provenance of web content not execution
+W04962	ex	EC1	JSON-LD for LLM training ingestion, not execution record
+W04963	ex	EC1	AI visibility framework, no execution record
+W04964	ex	EC1	attribution of framework publication authorship
+W04966	unsure		lakehouse ML governance with lineage in Unity Catalog; check if lineage of runs is contributed
+W04968	ex	EC1	AI-assisted drawing audit, auditing of documents not of runs
+W04969	ex	EC1	clinical decision support reasoning efficiency
+W04970	ex	EC5	narrative review of ulcerative colitis AI
+W04973	ex	EC1	manuscript replication packet, no executed system record
+W04974	unsure		governed source-to-report pipeline with evidence provenance and traceability; check
+W04975	unsure		reason provenance for AI-assisted research workflow; check if run record is modeled
+W04976	ex	EC1	supply-chain attack surface of coding assistants, code provenance not run record
+W04977	ex	EC1	reproducibility archive of a manuscript's figures, no run record contribution
+W04980	ex	EC1	data governance framework, no recorded execution
+W04983	ex	EC1	web archiving architecture, no execution record
+W04984	ex	EC1	phishing detection framework, no record
+W04988	ex	EC5	review of mobile threat detection
+W04989	unsure		automated data lineage tracking in cloud data platforms; check if pipeline runs are recorded
+W04992	ex	EC1	fact-checking monograph, no record model
+W04993	ex	EC1	skincare formulation monograph
+W04995	ex	EC1	cloud orchestration chapter, no provenance record
+W04997	ex	EC1	generic data governance framework
+W04998	ex	EC1	weather and blockchain contracts
+W04999	ex	EC1	pharmacovigilance data integration, data provenance not run record
+W05000	ex	EC5	integrative review on blockchain chemical lifecycle
+W05002	ex	EC1	deepfake forensics monograph, media authentication
+W05003	ex	EC1	supply chain traceability of goods
+W05004	ex	EC5	narrative review Raman spectroscopy
+W05006	unsure		hospital OS with agent protocol, policy-governed and auditable end-to-end; check record model
+W05007	unsure		MCP agent platform with provenance-aware outputs; check
+W05008	ex	EC1	quantum measurement monograph, no execution record model
+W05009	unsure		MCP agent authority grants with provenance chain and append-only ledger; check
+W05010	ex	EC1	IP release governance, not a computational run
+W05011	ex	EC5	review of AI materials infrastructure
+W05012	ex	EC1	art copyright provenance, art provenance
+W05015	ex	EC2	static dataset documentation generator
+W05016	ex	EC2	data resource AI-readiness definition, static metadata
+W05019	ex	EC1	carbon credit verification monograph
+W05021	ex	EC1	course data package
+W05022	unsure		MLOps framework for ML models with monitoring and versioned registry; check lifecycle records
+W05024	ex	EC1	corporate disclosure text classification
+W05025	unsure		MCP tool server for agent hydrology workflows; check provenance capture
+W05026	ex	EC1	conceptual materials discovery framework, materials provenance not run record
+W05028	unsure		data architecture reconstructing provenance of computed values and stage cost; check
+W05030	ex	EC1	benchmark of code smells, no execution record
+W05032	ex	EC1	battery plating detection
+W05033	ex	EC1	content hash provenance for creative IP, not run record
+W05035	ex	EC1	physics notebooks deposit
+W05037	unsure		orchestration of alert brokers preserving execution provenance; check
+W05038	ex	EC2	artwork dataset with static metadata
+W05039	ex	EC1	astrophysics test pipeline release, no record contribution
+W05041	unsure		plasma toolkit with replayable analysis bundles and provenance; check
+W05044	ex	EC1	health data pipeline governance, no record model
+W05045	ex	EC4	artifact provenance of metals
+W05046	unsure		transparency framework with data lineage tracking in ML training; check
+W05047	ex	EC3	microservice traces only as input for stress warning models
+W05048	ex	EC1	attack on LLM malware analyzers
+W05057	ex	EC1	replication package of product search study
+W05058	unsure		auditable flood workflow framework with provenance tracking; check
+W05060	ex	EC6	software release notes
+W05061	ex	EC5	overview/tutorial of data provenance
+W05062	ex	EC1	adversarial ML notebook
+W05064	in			deterministic ML pipeline with ledger-anchored audit and cryptographic provenance
+W05066	ex	EC3	EHR foundation model, provenance only encoding input
+W05067	in			agentic auditable pipeline with event-sourced provenance
+W05068	unsure		auditable evaluation protocol with workflow provenance for ML segmentation; code-only companion
+W05069	unsure		auditable AI-assisted workflow with provenance labels and revision control; check
+W05071	unsure		literature collection workflow recording provenance, checkpoints and resume; check
+W05072	ex	EC1	knowledge extraction framework, no record contribution
+W05073	unsure		asset manager parsing generation provenance (prompts, workflow graphs); check
+W05076	in			data lineage graph for fault diagnosis in data platforms
+W05077	ex	EC1	IoT sensor architecture
+W05078	ex	EC1	human study of explainability, not run record
+W05079	ex	EC1	sentiment platform evaluation
+W05080	ex	EC1	evidence provenance of claims, not run record
+W05081	ex	EC1	expert audit of model narratives
+W05084	ex	EC3	API call traces only as input to malware classifier
+W05091	ex	EC1	physical sample tracing in entomology
+W05092	ex	EC2	terminology dataset with static metadata
+W05093	ex	EC3	LLM council aggregation method, no record contribution
+W05096	ex	EC4	chemical attribution of castor beans
+W05102	ex	EC1	ontology for experimental data documentation, no run record
+W05103	ex	EC2	ontology of MLIP methods and datasets, static description
+W05105	ex	EC1	ESG metric ontology system, no execution record
+W05106	in		PROV-O/P-Plan traceable data-to-simulation workflow lineage
+W05107	ex	EC1	knowledge graph decision support from documents
+W05110	ex	EC5	overview of deepfake detection
+W05111	ex	EC5	perspective on quantum and blockchain in radiology
+W05112	ex	EC1	MIDI performance dataset
+W05113	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05114	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05115	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05116	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05118	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05119	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05120	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05121	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05122	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05123	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05124	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05125	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05126	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05127	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05130	ex	EC6	code/data deposit accompanying a domain study, no record contribution
+W05131	ex	EC1	spatial dataset deposit
+W05135	ex	EC1	CT dose pipeline, not a run record contribution
+W05136	ex	EC6	reproducibility package deposit
+W05138	ex	EC6	statistical analysis plan
+W05140	ex	EC1	malware detection with threat attribution, not run record
+W05143	ex	EC3	training-sample weighting using data provenance
+W05145	ex	EC6	code deposit for annotation auditing, not run record
+W05150	ex	EC6	reproducibility package deposit
+W05151	ex	EC6	code/data deposit, no record contribution
+W05153	ex	EC6	reproducibility package of an ontology architecture, no execution record
+W05154	ex	EC6	code/data deposit, no record contribution
+W05155	ex	EC6	code/data deposit, no record contribution
+W05158	unsure		inspectable VLM workflow recording observations vs interpretation; check
+W05161	ex	EC1	ML for catalysis dissertation
+W05162	ex	EC6	reproducibility materials of a scoping review
+W05163	ex	EC6	reproducibility materials of a scoping review
+W05164	ex	EC6	reproducibility materials of a scoping review
+W05165	ex	EC1	YOLO grain classification, sediment provenance
+W05166	ex	EC1	YOLO code deposit
+W05167	in		provenance auditing of HPC execution via libc interposition
+W05168	ex	EC4	food provenance authentication
+W05175	ex	EC4	text provenance of Homer
+W05176	ex	EC1	data-collection provenance proxies in ML features, not run record
+W05177	ex	EC1	NER dataset
+W05178	ex	EC1	RAG benchmark
+W05179	ex	EC6	artifact package for hardware planner
+W05181	ex	EC1	archaeology classification
+W05182	ex	EC1	archaeological digital twins book
+W05184	in		reproducibility validation re-executing workflows with signed attestations and drift evidence
+W05186	unsure		governed data pipelines with lineage tracking in compute layer; check
+W05187	ex	EC6	data deposit of case study
+W05188	unsure		artefact-linked architecture for traceable ML benchmarking runs; perspective, check
+W05189	ex	EC1	general architecture analysis, no record
+W05190	in		provenance-aware signed handoff receipts for IoT data pipeline stages
+W05192	unsure		healthcare analytics reference architecture with provenance concerns; check
+W05194	ex	EC1	historical map pipeline
+W05199	ex	EC2	static deployment metadata of on-chain agent
+W05200	ex	EC6	code/data deposit, no record contribution
+W05202	unsure		engineering brief with witness events and provenance for AI-assisted workflows; check
+W05206	unsure		artifact evaluation framework with provenance hashing and replay manifests for EDA workflows; check
+W05208	ex	EC1	AI adoption in accounting, conceptual
+W05212	ex	EC5	critical review
+W05213	ex	EC5	scoping review
+W05215	ex	EC5	review or survey
+W05216	ex	EC5	review or survey
+W05220	ex	EC5	review or survey
+W05221	ex	EC5	review or survey
+W05224	ex	EC5	review or survey
+W05225	ex	EC5	review or survey
+W05229	ex	EC5	review or survey
+W05231	ex	EC5	review or survey
+W05232	ex	EC5	review or survey
+W05233	ex	EC5	review or survey
+W05234	ex	EC5	review or survey
+W05236	ex	EC5	review or survey
+W05237	ex	EC5	review or survey
+W05238	ex	EC5	review or survey
+W05245	ex	EC5	review or survey
+W05227	ex	EC1	commentary on AI in publishing
+W05240	ex	EC6	analysis scripts deposit
+W05241	ex	EC1	glass chemistry
+W05243	ex	EC1	analytical-system provenance gate for specimens, not computational run record
+W05244	unsure		code provenance and auditability in AI-assisted development; check if records are modeled
+W05247	unsure		agentic AIOps architecture thesis with human accountability; check record/audit
+W05249	unsure		trust architecture for AI review with provenance and execution controls; check
+W05250	ex	EC1	code watermarking, output attribution
+W05251	ex	EC1	exoplanet ML pipeline
+W05252	unsure		workflow management system with traceability for astronomical data production; check
+W05254	ex	EC6	code deposit
+W05255	ex	EC1	educational 3D platform
+W05257	ex	EC6	reproducibility package deposit
+W05258	ex	EC2	ML benchmark dataset of physics events
+W05259	ex	EC6	tutorial data
+W05262	ex	EC1	atomic reference data package
+W05265	unsure		model lineage attestation from fine-tuning trajectory; ML lifecycle lineage, check
+W05267	ex	EC1	journalism attribution ritual
+W05269	ex	EC1	audiovisual dataset
+W05270	ex	EC2	static software citation metadata
+W05271	unsure		policy-as-code continuous AI assurance with executable checks; check whether runs are recorded
+W05273	in		evidence bundles and trace-links with audit-log events for audit-ready AI decisions
+W05275	ex	EC1	human-AI research workflow in physics, no record model
+W05278	unsure		workflow-level auditable-by-construction LLM data pipelines; check provenance contribution
+W05279	unsure		LLM-DAG workflow release with full provenance logging; check
+W05281	ex	EC1	composite screening workflow, data fusion
+W05283	ex	EC1	synthetic clinical inference evaluation
+W05285	ex	EC2	static dataset with provenance metadata
+W05286	ex	EC6	reproducibility release deposit
+W05288	ex	EC6	reproducibility materials deposit
+W05289	ex	EC6	data and code deposit
+W05292	ex	EC6	data and code deposit of benchmark audit
+W05293	ex	EC1	attack on LLM auditors, software release
+W05295	ex	EC1	book on AI use for learning
+W05296	unsure		agentic climate system claiming traceability; check
+W05297	ex	EC1	data-flow mapping of healthcare work systems, no executed run
+W05298	ex	EC6	architecture claims document, no study
+W05301	ex	EC6	architecture claims document, no study
+W05303	ex	EC1	C2PA content provenance
+W05304	ex	EC5	systematic review
+W05305	ex	EC1	image provenance metadata, media
+W05306	ex	EC6	author response
+W05307	ex	EC1	geospatial data infrastructure position
+W05308	unsure		governed learning spec with provenance of learning state transitions; check
+W05311	ex	EC1	copyright chapter
+W05313	ex	EC1	table relationship mining
+W05314	unsure		operation-level data lineage for Python ML pipelines; no abstract, title fits
+W05315	unsure		thesis on governance-first generative AI process with auditability; check
+W05316	in		cryptographic model lineage and EU AI Act compliance in MLOps
+W05318	ex	EC1	citation workflows conceptual
+W05319	ex	EC5	review of compliance checking
+W05321	ex	EC1	certification artifacts ledger, SBOM evidence
+W05324	ex	EC5	review of measurement traceability
+W05326	ex	EC6	talk abstract
+W05329	ex	EC1	aerosol QC system
+W05330	unsure		RBAC and lineage tracking in enterprise data pipelines, survey-based; check
+W05334	ex	EC5	survey of ML for records classification
+W05335	ex	EC1	KG-RAG over creep data, no run record
+W05337	ex	EC1	HIPAA-as-code compliance architecture, no run record
+W05343	ex	EC1	microscopy monograph
+W05344	ex	EC5	review of screening platforms
+W05346	ex	EC1	policy-driven pipeline architecture, no record contribution
+W05347	ex	EC1	content authenticity monograph
+W05352	ex	EC1	quantum health monograph
+W05354	ex	EC1	mathematics report
+W05355	ex	EC1	document compliance validation monograph
+W05357	ex	EC2	trait database
+W05358	ex	EC1	conceptual ASI definition
+W05359	unsure		sealed execution manifest binding evidence of protocol runs; check
+W05360	ex	EC1	conceptual architecture
+W05361	unsure		verification layer for LLM agent claims with evidence provenance and audit trails; software record, check
+W05363	ex	EC6	software or data deposit, no record contribution
+W05364	ex	EC6	software or data deposit, no record contribution
+W05365	ex	EC6	software or data deposit, no record contribution
+W05367	ex	EC6	software or data deposit, no record contribution
+W05369	ex	EC1	synthetic image verification concept
+W05370	ex	EC6	software or data deposit, no record contribution
+W05371	ex	EC6	software or data deposit, no record contribution
+W05375	ex	EC6	software or data deposit, no record contribution
+W05376	ex	EC6	software or data deposit, no record contribution
+W05377	ex	EC4	artifact provenance of basalt
+W05379	ex	EC1	OCR model
+W05380	ex	EC6	software or data deposit, no record contribution
+W05382	ex	EC6	software or data deposit, no record contribution
+W05386	ex	EC1	EEG event-marker provenance, data not execution record
+W05387	ex	EC6	software or data deposit, no record contribution
+W05388	ex	EC4	museum object provenance
+W05389	ex	EC4	museum object study
+W05390	ex	EC6	software or data deposit, no record contribution
+W05392	unsure		governing LLM agent memory self-modification via version control and records; check
+W05393	ex	EC5	systematic review
+W05394	ex	EC1	film study dataset
+W05395	ex	EC5	survey
+W05397	unsure		benchmark workflow software with provenance and reproducible results (German); check
+W05399	unsure		reference architecture for reproducible benchmark infrastructures (German); check provenance layer
+W05400	ex	EC6	alpha software release
+W05401	ex	EC6	benchmark software release
+W05403	ex	EC6	software or data deposit, no record contribution
+W05406	ex	EC6	software or data deposit, no record contribution
+W05407	ex	EC6	study materials
+W05408	ex	EC6	software or data deposit, no record contribution
+W05409	ex	EC6	software or data deposit, no record contribution
+W05411	ex	EC6	software or data deposit, no record contribution
+W05413	ex	EC1	BERT text classification
+W05416	ex	EC1	semantic claim review of tabular data
+W05417	ex	EC1	conceptual framework for recommendation reliability
+W05418	unsure		AI provenance passport recording AI involvement in research workflow; check
+W05419	ex	EC1	audio capture system for lab recordings
+W05420	ex	EC1	ML validity audit
+W05423	ex	EC6	poster abstract
+W05424	ex	EC6	poster abstract
+W05425	ex	EC6	buyer's guide, not a study
+W05429	in		instrument and decision traces as record of autonomous experimentation
+W05432	unsure		provenance-preserving LLM curation workflow; check record contribution
+W05434	ex	EC5	review
+W05440	ex	EC1	economic essay
+W05441	in		RDF/PROV-O vocabulary of audit runs with model invocations
+W05444	ex	EC1	journalism provenance gap
+W05445	ex	EC6	software or data deposit, no record contribution
+W05446	ex	EC1	teaching toolkit materials
+W05447	ex	EC5	critical synthesis
+W05448	ex	EC6	software or data deposit, no record contribution
+W05449	ex	EC5	narrative review
+W05450	ex	EC5	critical review
+W05451	ex	EC1	blockchain data sharing governance
+W05454	unsure		multi-agent system architecture with observability and execution assurance; check
+W05456	ex	EC2	trip dataset
+W05457	ex	EC1	web modeling pipeline platform, no record contribution
+W05458	ex	EC6	software or data deposit, no record contribution
+W05459	unsure		workflow carrying machine-readable provenance across analysis and design steps; check
+W05461	ex	EC2	embedding dataset
+W05463	unsure		Galaxy bioimage workflows with provenance tracing; check how central
+W05466	ex	EC6	software or data deposit, no record contribution
+W05468	ex	EC1	workflow step knowledge base, no record of runs as contribution
+W05469	ex	EC2	static dataset documentation
+W05470	unsure		GitHub Action checking declared lineage in computational biology projects; check
+W05474	ex	EC1	model fingerprinting for IP, not run record
+W05475	ex	EC6	software or data deposit, no record contribution
+W05476	ex	EC1	blockchain federated learning data sharing
+W05478	ex	EC1	wearable sensing
+W05479	ex	EC1	electronic evidence anchoring
+W05480	ex	EC5	review
+W05481	ex	EC1	accounting monograph
+W05484	unsure		blockchain for LLM provenance and accountability with framework implementation; review element, check
+W05485	ex	EC1	supply chain event tracking
+W05487	ex	EC1	fashion product passports
+W05488	ex	EC1	crop and land registration
+W05489	in		blockchain-anchored provenance of measurement campaign processing pipeline
+W05491	unsure		blockchain provenance of AI training data; check whether training runs are recorded
+W05492	unsure		blockchain record of ML model versions and training provenance; check
+W05496	unsure		blockchain auditable AI model training data sharing; check
+W05497	in		blockchain record of the entire ML pipeline for provenance
+W05498	in		ledger-anchored commitments to processing version and automated and human decisions
+W05500	ex	EC5	survey
+W05501	in		blockchain anchoring of MCP queries and data bundles for LLM provenance
+W05502	ex	EC1	generic secure data exchange
+W05503	ex	EC1	hardware IP provenance
+W05504	unsure		blockchain overlay for auditability and reproducibility of clinical ML pipelines; check
+W05505	ex	EC1	fisheries goods traceability
+W05508	ex	EC5	systematic review
+W05509	unsure		Web3 collaborative training with auditable coordination and artifact lineage; check
+W05510	ex	EC6	software or data deposit, no record contribution
+W05511	ex	EC6	software or data deposit, no record contribution
+W05512	ex	EC6	software or data deposit, no record contribution
+W05513	unsure		resumable design workflow with provenance capture, dataset of computational run records; check
+W05514	unsure		vision for provenance tracking of AI-generated code in IDEs; check for concrete model
+W05515	ex	EC2	static book format with hash provenance
+W05516	ex	EC2	validation dataset
+W05517	ex	EC1	forecasting system
+W05518	ex	EC1	conceptual ML heuristics
+W05519	ex	EC6	software or data deposit, no record contribution
+W05520	ex	EC1	neuropsychiatry monograph
+W05523	ex	EC6	software or data deposit, no record contribution
+W05524	ex	EC6	software or data deposit, no record contribution
+W05525	ex	EC6	software or data deposit, no record contribution
+W05527	ex	EC1	epistemic robustness benchmark, no run record
+W05530	unsure		auditable quantum execution workflow framework; check record contribution
+W05531	ex	EC6	software or data deposit, no record contribution
+W05534	ex	EC6	workflow release record, no study
+W05535	ex	EC5	review protocol
+W05539	ex	EC1	chapter on AI in standards
+W05541	ex	EC1	language documentation tools
+W05544	ex	EC1	food GI ML with data provenance, not run record
+W05545	ex	EC1	biodiversity trait infrastructure
+W05546	ex	EC1	engineering briefing
+W05547	ex	EC1	GenAI governance case study, no record model
+W05548	ex	EC1	content credentials for repositories
+W05549	ex	EC6	software or data deposit, no record contribution
+W05552	ex	EC1	materials ecosystem perspective
+W05555	ex	EC6	talk abstract
+W05556	ex	EC1	ecosystem brief
+W05557	ex	EC1	corpus building
+W05558	ex	EC1	SharePoint metadata
+W05559	ex	EC6	software or data deposit, no record contribution
+W05563	ex	EC1	business statistics chapter
+W05566	unsure		repository-governed system for long-running coding agents with evidence admission and handoff; check
+W05567	unsure		repository governance package for coding agents externalizing evidence and provenance state; check
+W05568	ex	EC6	software or data deposit, no record contribution
+W05570	ex	EC6	software or data deposit, no record contribution
+W05572	ex	EC2	static registry of calculators
+W05575	ex	EC6	software or data deposit, no record contribution
+W05576	ex	EC6	software or data deposit, no record contribution
+W05578	ex	EC6	software or data deposit, no record contribution
+W05580	ex	EC5	narrative literature review on LLM co-auditors
+W05581	ex	EC6	software or data deposit, no record contribution
+W05583	ex	EC6	software or data deposit, no record contribution
+W05585	ex	EC6	software or data deposit, no record contribution
+W05586	ex	EC4	music provenance tracing, other sense
+W05587	ex	EC1	fact-checking writing tool
+W05589	unsure		governance-first wire protocol for agent control plane job contracts; check audit records
+W05590	ex	EC6	software or data deposit, no record contribution
+W05593	unsure		microservice social data infrastructure with provenance claims; check
+W05596	ex	EC1	carbon forecasting for scheduling
+W05597	ex	EC1	carbon sequestration estimation
+W05598	ex	EC6	software or data deposit, no record contribution
+W05599	ex	EC6	software or data deposit, no record contribution
+W05601	ex	EC1	job-matching system
+W05602	ex	EC6	software or data deposit, no record contribution
+W05604	ex	EC6	software or data deposit, no record contribution
+W05605	ex	EC6	software or data deposit, no record contribution
+W05607	unsure		CI/CD workflow monitoring transpilation drift of quantum toolchain runs; check
+W05608	unsure		LLM coding agents operating computational chemistry workflows with provenance; check
+W05609	ex	EC1	knowledge infrastructure
+W05610	unsure		evidence-first incident investigation over observability data; check agent or run records
+W05612	ex	EC6	software or data deposit, no record contribution
+W05613	in		governance enforcing natively generated audit trails in biological ML pipelines
+W05614	unsure		configuration-driven pipeline framework for reproducible variant calling; check provenance
+W05615	unsure		what audit and provenance records establish about actors behind actions; position, check
+W05616	ex	EC1	digital citizenship blockchain prototype
+W05617	unsure		notebook tool writing run provenance file; check size of contribution
+W05618	ex	EC6	software or data deposit, no record contribution
+W05620	ex	EC2	database resource
+W05621	unsure		coordination substrate pattern for multi-agent conflict handling; check record aspect
+W05623	ex	EC6	software or data deposit, no record contribution
+W05624	ex	EC6	software or data deposit, no record contribution
+W05625	ex	EC6	software or data deposit, no record contribution
+W05626	ex	EC6	software or data deposit, no record contribution
+W05628	ex	EC1	AI assurance for NDT, no run record
+W05629	ex	EC6	software or data deposit, no record contribution
+W05630	in		provenance completeness and attestation for cognitive workflow executors
+W05632	ex	EC6	prompt archive deposit
+W05633	ex	EC6	software or data deposit, no record contribution
+W05634	ex	EC2	molecular database
+W05637	ex	EC6	software or data deposit, no record contribution
+W05639	ex	EC6	software or data deposit, no record contribution
+W05640	ex	EC6	software or data deposit, no record contribution
+W05641	ex	EC6	software or data deposit, no record contribution
+W05643	ex	EC5	review of authentication
+W05644	ex	EC6	software or data deposit, no record contribution
+W05645	ex	EC1	representation learning
+W05646	ex	EC6	software or data deposit, no record contribution
+W05647	ex	EC1	property estimation app
+W05650	ex	EC2	dataset release
+W05651	ex	EC6	software or data deposit, no record contribution
+W05652	ex	EC1	CI/CD security vulnerabilities, no record contribution
+W05654	ex	EC2	prediction dataset not execution records of a recorded system
+W05655	ex	EC1	statistics for omics
+W05656	ex	EC3	RAG citation enforcement
+W05658	ex	EC1	platform overview
+W05659	ex	EC6	handbook
+W05660	ex	EC6	software or data deposit, no record contribution
+W05662	ex	EC6	software or data deposit, no record contribution
+W05663	ex	EC6	automated claim verification record deposit
+W05664	ex	EC6	automated claim verification record deposit
+W05665	ex	EC6	automated claim verification record deposit
+W05666	ex	EC6	automated claim verification record deposit
+W05667	ex	EC6	automated claim verification record deposit
+W05668	ex	EC6	automated claim verification record deposit
+W05669	ex	EC6	automated claim verification record deposit
+W05670	ex	EC6	automated claim verification record deposit

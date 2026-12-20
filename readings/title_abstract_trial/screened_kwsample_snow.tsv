@@ -1,0 +1,101 @@
+id	decision	criterion	reason
+SK001	ex	EC4	Occupational robot fatalities, not computational execution
+SK002	ex	EC3	LLM variation operators in metaheuristics tutorial, no record contribution
+SK003	ex	EC3	Training method, no execution record
+SK004	ex	EC1	Serialization format benchmark, no recorded run
+SK005	ex	EC1	Digital forensics tool validation for file systems
+SK006	ex	EC3	Sim-to-real framing for agent evaluation and training
+SK007	ex	EC1	Log anomaly and fault diagnosis for software systems, not an in-scope run record
+SK008	ex	EC1	Empirical analysis of agent social posts, not execution records
+SK009	ex	EC1	Microservice anomaly detection, not an in-scope system
+SK010	ex	EC1	Vision-language model technical report
+SK011	ex	EC1	Title only: encryption for columnar data formats
+SK012	ex	EC5	Survey
+SK013	ex	EC6	Title only, generic explainability item, no study identifiable
+SK014	ex	EC3	Title only: agent benchmark, no record contribution
+SK015	ex	EC3	Code agent benchmark, trajectories only used for scoring
+SK016	ex	EC3	Chart generation multi-agent framework
+SK017	ex	EC3	Capability measurement of LLMs, traces only input to scoring
+SK018	ex	EC3	Runtime coordination of agents, no record contribution
+SK019	ex	EC1	Zero-shot vulnerability repair with LLMs
+SK020	ex	EC3	Chain of thought analysis, no record contribution
+SK021	ex	EC1	Code retrieval evaluation of LLMs
+SK022	ex	EC3	Prompt injection attack across agents, no record model
+SK023	unsure		Mitigation records irreversible tool effects for agent checkpoint-restore; whether the record is a real contribution unclear
+SK024	ex	EC3	RL training method
+SK025	ex	EC3	GUI navigation dataset for training agents
+SK026	ex	EC3	LLM Lisp REPL architecture, no record contribution
+SK027	ex	EC6	Title only, no abstract, generic SE topic
+SK028	ex	EC3	Model architecture for prompt injection defence
+SK029	ex	EC1	LLM code generation empirical study
+SK030	unsure		Title only: LangChain callbacks and tracing, may be product documentation (EC6) but compatible with capture
+SK031	ex	EC3	Multi-agent SLR evaluation copilot, no record contribution
+SK032	ex	EC3	Title only: mining skills from a commit log, trajectory used as input
+SK033	ex	EC3	Position on interactive evaluation design, no record model
+SK034	ex	EC3	Latent monitors evaluation for prompt injection
+SK035	ex	EC1	Human-LLM co-creation factuality study
+SK036	ex	EC3	Self-evolving agent training system
+SK037	ex	EC1	Framing effects in LLM decisions
+SK038	ex	EC3	Prompt attack techniques
+SK039	ex	EC1	Data extraction attack on trained models
+SK040	ex	EC2	Audit cards document evaluations, no run record
+SK041	ex	EC3	Model embedding for instruction hierarchy
+SK042	ex	EC3	Title only: hallucination benchmark
+SK043	ex	EC1	Release provenance in package registries, supply chain not a run
+SK044	ex	EC5	Survey
+SK045	ex	EC3	Information-theoretic analysis of MAS success
+SK046	ex	EC3	GUI agent model
+SK047	ex	EC3	Critique-revision training for structured generation
+SK048	ex	EC1	Text-to-SQL benchmark
+SK049	ex	EC6	Title only, product documentation for MCP
+SK050	ex	EC3	Multi-agent triage disagreement detection
+SK051	ex	EC3	Tool poisoning defence by description generation
+SK052	ex	EC3	Agent experiential learning from trajectories
+SK053	in		Signed append-only action evidence record of agent actions appraised through RATS attestation
+SK054	ex	EC3	Adaptive agent configuration
+SK055	ex	EC1	Telephone scams study
+SK056	ex	EC3	Tool-use VQA dataset
+SK057	ex	EC1	Code model release
+SK058	ex	EC1	Title only: semantic web essay
+SK059	ex	EC1	Statistics for AI evaluation
+SK060	ex	EC3	Agent memory selection
+SK061	ex	EC1	SGX hardware benchmark
+SK062	ex	EC6	Title only, industry prediction
+SK063	ex	EC3	Corner-case curation framework, auditable labels not execution records
+SK064	ex	EC1	Title only: AI governance for SDGs
+SK065	ex	EC3	Misuse indicators over AI service usage, no run record model
+SK066	ex	EC3	Numerical solver self-improvement
+SK067	ex	EC1	Title only: human-AI service systems case study
+SK068	ex	EC6	Title only, software documentation
+SK069	ex	EC3	Offline reward audit for search agents, not an execution record
+SK070	ex	EC3	Agent self-training
+SK071	ex	EC5	Survey
+SK072	ex	EC3	Retrieval and critique model
+SK073	ex	EC3	Agent policy optimization
+SK074	ex	EC1	EU AI Act standards legitimacy, no executed system
+SK075	ex	EC3	Generative agents architecture
+SK076	ex	EC3	Skill interface alignment
+SK077	ex	EC3	Safety preference dataset
+SK078	ex	EC6	Title only, best-practice note
+SK079	ex	EC3	Human approval protocol for agent actions, no record model
+SK080	ex	EC4	Runtime assurance for control systems
+SK081	ex	EC3	Agent memory evolution
+SK082	ex	EC1	Vision essay on agency
+SK083	ex	EC1	Red teaming C2 architecture over MCP
+SK084	ex	EC3	Foundation model benchmark
+SK085	ex	EC3	LLM error location in math solutions
+SK086	ex	EC1	Title only: semantic enrichment for IFC data
+SK087	ex	EC3	Tool-use RL training
+SK088	ex	EC1	User study of AI social platform
+SK089	ex	EC1	Title only: healthcare chatbot perspective
+SK090	ex	EC3	MAS design via trace analysis, traces only input to design refinement
+SK091	ex	EC5	Scoping review
+SK092	ex	EC1	Dialog flow extraction embeddings
+SK093	ex	EC4	Policy improvement in RL planning
+SK094	ex	EC3	LLM fingerprinting from agent behavior, traces only input to classifier
+SK095	ex	EC1	Euro area financial report
+SK096	ex	EC1	Position on contextual confidence in generative AI
+SK097	ex	EC5	Survey
+SK098	ex	EC4	Sequence classification, trace in another sense
+SK099	ex	EC3	Analysis of what evolutionary coding agents evolve, no record model
+SK100	ex	EC3	Table reasoning framework

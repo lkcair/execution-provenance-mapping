@@ -1,0 +1,6 @@
+id	arity	evidence
+W16646	generic	"formal specification for mechanically verifiable" governance; no agent run, Sec 7 conformance bundle only
+W16695	single	"ReAct-style loop"; 225 trajectories of one tool-using agent over three backbones, run one at a time (Sec I, results)
+W16745	generic	"open protocol for autonomous agent-to-agent economic interaction"; draft specification, no reported run
+N0978	generic	"Standalone production specification" for multi-agent teams; 15 adversarial fixtures only, no reported multi-agent run
+N0979	generic	"interposed between an agent and the language model"; architecture paper, no run reported

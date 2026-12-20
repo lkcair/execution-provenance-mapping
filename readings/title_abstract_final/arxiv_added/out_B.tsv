@@ -1,0 +1,70 @@
+H0001	ex	IC2	Customer sentiment ML pipeline framework; no contribution on execution record.
+H0002	ex	IC1	Theory of computing stable neural networks; no workflow, pipeline, or agent records.
+H0003	ex	EC3	Complexity of synthesising norms from labelled agent traces; traces only as input to synthesis.
+H0004	unsure		FAIR principles for scientific workflows and their execution; may touch workflow records, unclear.
+H0005	ex	EC3	Taxonomy and dataset of mobile UI traces to classify action impact with LLMs; traces as input.
+H0006	ex	IC1	Quantum linear system block encoding for Poisson equation; unrelated to execution records.
+H0007	ex	IC2	Agentic clinical NLI reasoning framework evaluated on accuracy; no record contribution.
+H0008	unsure		Audits faithfulness of LLM agent reasoning traces by interventions; audit of agent runs, unclear record.
+H0009	ex	IC1	Biomedical knowledge graph database; provenance only separates data sources, no executions.
+H0010	unsure		Agent runtime for robots with structured audit and provenance logging of actions; record role unclear.
+H0011	ex	EC3	Synthetic web-agent trajectories used to fine-tune a student model; traces as training input.
+H0012	ex	IC2	Evolving agent architectures for optimization; workflows as search objects, no record contribution.
+H0013	unsure		Spreadsheet agent interface branching and preserving execution step traces with explanations; record handling plausible.
+H0014	ex	IC2	Control plane with operational contracts for physical neural networks; auditability only incidental, no record contribution.
+H0015	ex	EC3	Benchmark environment for narrative agents; logged trajectories only feed model evaluation scores.
+H0016	ex	EC3	Compresses agent trajectories to detect unsafe behavior; traces used as detector input.
+H0017	ex	IC2	Edge camera-control agent and benchmark; execution traces only support judge evaluation.
+H0018	unsure		Agent identity and accountability with identity-bearing action traces; attribution of agent actions, record role unclear.
+H0019	ex	IC2	Empirical test of revocation enforcement at retrieval in agent memory; not about execution records.
+H0020	ex	IC2	Closed-loop training framework for a mobile planner agent; trajectories used for data and training.
+H0021	ex	IC2	Multi-agent firm simulation testbed on organizational memory; no record modeling or capture contribution.
+H0022	ex	IC2	Agentic learning infrastructure evaluated by learning gains; provenance of assets is minor, not the contribution.
+H0023	ex	IC2	Compacting reasoning history to cut token cost; reasoning traces not studied as execution record.
+H0024	unsure		Execution-bound evidence certification with provenance isolation for agentic control planes; may concern agent action records.
+H0025	ex	IC2	Model-harness co-evolution using failure attribution to allocate updates; trajectories feed self-improvement training.
+H0026	ex	IC1	Astronomy method for tracing protostellar outflow edges; no computational execution records.
+H0027	ex	IC2	Benchmark of urban multimodal agents with task success scores; no record contribution.
+H0028	unsure		Collective agent memory placement with provenance-annotated evidence structures; record role in multi-agent system unclear.
+H0029	in		Agent-native database recording runtime activities as causally linked events with provenance and event-log reconstruction.
+H0030	ex	EC3	Evaluation of computer-use agents for blind users; execution traces only used to score task outcomes.
+H0031	unsure		Label-based scoping of learned agent artifacts with inherited labels; lineage-like control of memory, record role unclear.
+H0032	in		Standardized execution traces of RAG agents with diagnosis tracking evidence across retrieval steps.
+H0033	ex	EC3	Benchmark of SOC alert triage agents; trajectories recorded only for evaluation of strategies.
+H0034	ex	IC2	Asset lifecycle management for agent skills and memory; traces only feed judge for self-improvement.
+H0035	ex	IC2	Backdoor attack on co-evolving agents through environment interface; no record contribution.
+H0036	in		Root-cause attribution of agent failures from run logs with an open-source debugger, Tracedown.
+H0037	ex	IC2	Verifier error theory for agent teams; logged attempts only replayed to estimate effort, not a record study.
+H0038	ex	IC2	Education assessment using student process evidence and chatlogs; no execution record modeling contribution.
+H0039	ex	EC3	Fine-tuned auditor classifies tool calls against prompt injection; provenance questions serve attack detection.
+H0040	in		Failure attribution of responsible agent and step in multi-agent runs from execution traces on TraceElephant and Who&When.
+H0041	ex	IC2	Audits directional exposure of memory packs before generation; not an execution record contribution.
+H0042	unsure		Abstract cut off; agents keeping causal lineage of assumption history in memory, record role unclear.
+H0043	ex	EC3	Traces and repairs poisoned agent memory entries; attack defense, memory not an execution record.
+H0044	unsure		Incident study of an LLM agent in HPC with a fault provenance method and evidence system.
+H0045	unsure		Selects verification path from the execution trace and lineage of an agent attempt; simulation protocol.
+H0046	ex	IC2	Gates cached values by resource provenance to stop information leakage; access control, not record study.
+H0047	ex	IC2	Analysis of what recursive self-training teaches agent groups; no execution record contribution.
+H0048	ex	IC2	Infrastructure for sharing agent capabilities in labs; execution traces only supplementary material.
+H0049	ex	IC2	Self-evolving agents for wireless simulation; failed trajectories only feed skill learning.
+H0050	unsure		Provenance-aware runtime checking tool arguments against injection; provenance tracking at runtime, defense focus.
+H0051	unsure		SoK on Shadow AI proposing execution-path assurance framework to trace AI use; may be secondary, partly record-related.
+H0052	unsure		Autonomous recommender-research agent with a shared lineage graph of operator transitions; record is its internal memory.
+H0053	ex	IC1	GPU ray-tracing simulator calibrated by LLM agents; hardware simulation, no execution record study.
+H0054	unsure		Communication plane carrying provenance and taint labels across agent messages in multi-agent systems; defense focus.
+H0055	ex	IC1	Gaussian ray tracing for imaging objects in containers; computer vision, unrelated sense.
+H0056	unsure		Forecasting agent benchmark that archives decisions and searches, replays decision points to trace agent behavior.
+H0057	in		Online auditing of multi-agent trajectories, localizing the decisive error step during execution.
+H0058	ex	IC1	Self-evolving chemical structure recognition system; no workflow or execution record.
+H0059	ex	IC2	Verification cascade against harness overfitting in agent self-improvement; no record contribution.
+H0060	ex	IC2	Multi-agent planning pipeline evaluation on blocks-world benchmark; no record contribution.
+H0061	ex	IC2	Adversarial multi-agent botnet orchestration evaluation; logs used only for failure analysis of attacks.
+H0062	ex	IC2	Benchmark construction protocol for coding agents on OpenHarmony; source tracing is of specs, not executions.
+H0063	ex	IC2	Learning team context from coordination drift in multi-agent systems; no record contribution.
+H0064	unsure		Governed agent memory with ledger-grounded repair and provenance stress tests; auditable records plausible.
+H0065	ex	IC2	Study of what agents disclose in calendar coordination; messages traced to outcomes only for evaluation.
+H0066	ex	IC2	FinOps agent with GraphQL access layer over cost data; no execution record contribution.
+H0067	ex	IC2	Agentic gripper design; failure tracing in simulated robot execution is a design step, not record study.
+H0068	ex	IC2	Expert agents for GPU kernel optimization with decision ownership; lineages guide search, no record contribution.
+H0069	ex	IC2	Coding agents for video reasoning; execution traces only used to refine skills.
+H0070	ex	IC2	Memory-enhanced agents for Verilog generation; waveform evidence is hardware debugging feedback, not agent record.

@@ -1,0 +1,142 @@
+F0932	unsure		Evaluates LLM agent analysis runs, checking result text against execution logs; record auditing is partial focus
+F3591	unsure		Runtime verifier for quantum ML pipeline runs with hash-anchored audit trail of decisions
+F0062	unsure		OSM data preparation workflow that records processing provenance; provenance is one feature of the tool
+F0254	ex	IC1	Dataset of network PTP timestamps; records describe network dynamics, not a workflow or agent execution
+F4449	in		Runtime monitor causally attributing MCP agent tool calls to OS process trees with lineage tracking
+F0315	unsure		Agent framework plus log-first benchmark extracting trace-grounded diagnostic signals from runtime logs
+F3815	ex	IC2	Architecture for versioned agent software bodies; versions code artifacts, not execution records
+F4329	ex	IC2	Characterizes KV cache reuse from LLM traces for storage policies; no contribution to execution records
+F3371	ex	IC1	Phenomenological research stance on human experience of AI; no execution records studied
+F2157	unsure		Jupyter platform capturing code interaction and chat telemetry for learning analytics; record role unclear
+F0854	unsure		Multi-agent satellite diagnosis recording SOP execution traces into auditable reports
+F3780	ex	IC2	Hardware agent benchmark; tool invocation logs serve scoring, contribution is evaluation protocol
+F4453	unsure		Verification of agent-built scientific workflow built provenance-complete; record role secondary to verification lessons
+F0362	ex	IC1	Scoping review and focus group on RPA ethics; studies no execution records
+F0551	unsure		AutoML pipeline framework claiming built-in experiment tracking and traceability; evaluation mainly predictive performance
+F3342	ex	IC2	AI-enhanced neuroscience analysis pipeline; contribution is discovery performance, not execution records
+F0544	ex	IC2	Accessibility tool reading notebook error messages for blind students; no execution record contribution
+F3919	ex	IC2	Experiment on architecture spec formats for coding agents; measures code quality, not run records
+F1972	ex	IC1	Static analyzer for Fortran programs; abstract interpretation, no execution records
+F0056	ex	IC1	Position and roadmap on neuro-symbolic safe decision-making; no execution records studied
+F0662	ex	IC1	ML detection of optical link soft failures from telemetry; not workflow or agent execution
+F0999	unsure		Single-cell agent framework with evidence contracts and intermediate artifacts for audit and failure attribution
+F0498	in		Audits web security agent runs via exposure chronology, HTTP evidence provenance, and trace-based evidence checks
+F1987	ex	IC1	Curriculum learning for cooperative multiagent RL; no execution records
+F3139	ex	IC1	Computational NK-style model of human and AI joint adaptation; no execution records
+F0904	unsure		HITL rubric feedback agent with audit logger and lecturer review; auditability is a stated design goal
+F3763	ex	IC2	Benchmark of long-horizon terminal tasks with dense grading; traces used for scoring agents
+F1845	unsure		FairMQ distributed pipeline framework adds monitoring and debugging tools; mainly transport layer work
+F1316	ex	IC2	Evaluates LLM agents on astrodynamics competition with LLM judge; no execution record contribution
+F2168	ex	IC1	Concept for AI bandwidth and data management aboard the ISS; no workflow execution records
+F2401	ex	IC1	Structural controllability of multi-agent dynamical systems; control theory, not execution records
+F0355	ex	IC2	Agentic pipeline composing bug triggers via symbolic execution; contribution is vulnerability analysis
+F0695	ex	IC2	Multi-agent LLM debugging tutor fixing student code; no execution record contribution
+F1967	ex	IC1	Floating-point error sensitivity analysis tool; program analysis, not workflow execution records
+F0442	ex	IC2	Small LLMs for Kubernetes self-healing via prompt chaining; remediation accuracy, not execution records
+F0224	ex	IC2	Token cost model for coding agents over repository histories; economics, not run records
+F0462	ex	IC1	Single-nucleus multi-omic study of autism mouse models; biology, no computational execution records
+F0301	ex	IC1	Differential game model of civil-military R&D subsidies; no execution records
+F0882	ex	IC1	Multi-robot active search and tracking with belief representation; robot trajectories, not execution records
+F3449	ex	IC2	Hierarchical LLM agent that builds ML models; contribution is benchmark performance, not run records
+F1443	ex	IC2	Evaluation framework isolating issue localization for LLM repair; measures repair effectiveness
+F2552	unsure		SQL data pipeline tool extracting dependency DAG and validating schemas, evaluated on execution logs
+F4293	unsure		Runtime guard checking agent tool calls against Lean policies over execution history
+F1421	ex	IC2	Multi-agent RL for Kubernetes reliability; telemetry trains policies, no execution record contribution
+F0381	in		Agentic AutoML architecture producing reproducible execution traces and traceable pipeline generation
+F0604	ex	IC3	Scoping review of AI agents in healthcare research; secondary study
+F4409	ex	IC2	Benchmark of LLM agents designing AI accelerator RTL; contribution is evaluation and feedback design
+F2981	ex	IC2	HPC scheduler log analysis feeding a backfilling algorithm; logs used for scheduling optimization only
+F2416	ex	IC2	Project report on semantics-based data preparation techniques; data quality, not execution records
+F1890	ex	IC3	Perspective proposing GenAI reproduction lab with provenance tracking; not a primary study
+F2778	ex	IC1	Epistemic logic state transition for multi-agent belief; no computational execution records
+F2660	unsure		Dynamic slicing algorithm for agent-oriented programs for debugging; agent and trace scope unclear
+F2446	ex	IC3	Workshop proceedings overview; not a primary study
+F3538	unsure		Design science framework for governed AI query broker with auditable agent traces and review gates
+F3298	ex	IC2	Adds reasoning parameter to LLM function calls to improve accuracy; no execution record contribution
+F4094	ex	IC2	Benchmark scoring coding agent evidence retrieval; traces used to compute scores
+F0012	unsure		Executable epistemic logic in DALI2 multi-agent system producing explanation traces of runtime decisions
+F0937	in		Agent SRE model with OpenTelemetry GenAI telemetry profile, trace completeness, and rollback for agent actions
+F4149	ex	IC1	Agents querying chip simulation waveform dumps for hardware verification; not workflow execution records
+F2449	ex	IC2	Fusion equilibrium reconstruction workflow on HPC; contribution is automation, not execution records
+F2332	unsure		Orbit determination pipeline publishing results with provenance of observations and processing used
+F2220	ex	IC2	Software model for social manufacturing with multi-agent and MQTT; no execution record contribution
+F1217	unsure		Observability layer for communication agents linking drift alerts to transcript evidence; agent execution scope unclear
+F4330	ex	IC2	Robot skill self-improvement using execution records only as input to locate failures
+F3558	unsure		Agent evaluation report tracking tracebacks, timeouts, tool failures via telemetry; mainly accuracy ablation
+F2811	ex	IC1	Control-theoretic observability of multi-agent systems; term used in another sense
+F2708	ex	IC3	Tutorial on data quality assessment for ML; not a primary study
+F1085	ex	IC1	6G network digital twin fusing network telemetry; records are network evidence, not workflow execution
+F1112	in		LLM agents for IIoT with blockchain ledger recording authorized actions for auditability
+F1467	ex	IC1	Multi-agent static interval analysis of programs; no execution records
+F2902	ex	IC2	Python UDF compiler for data science pipelines; performance, not execution records
+F2929	ex	IC1	Statistical model checking of stochastic multi-agent models; simulation traces, not AI system executions
+F3088	ex	IC2	Benchmarking method partitioning problem spaces for AI4S models; error tracing on models, not run records
+F0395	unsure		Multi-agent manufacturing decision support enforcing provenance completeness and auditable evidence links
+F1498	ex	IC3	Position paper calling for comprehensible reproducibility; not a primary study
+F2743	ex	IC1	Satellite payload hardware development; no workflow or agent execution records
+F0310	unsure		Self-healing multi-agent code generation with online auditor parsing execution logs into diagnostic signals
+F1023	ex	IC2	Multi-agent tutor for EDA education; evaluates tool invocation and routing, no record contribution
+F1960	ex	IC3	Workshop summary on radio astronomy data products; not a primary study
+F3180	ex	IC2	Multi-agent error correction via rollback and cross-validation; execution history only an input
+F1727	unsure		MLOps pipeline framework with automated audit logging and compliance auditing on SageMaker
+F3753	ex	IC2	Demo of MCP agent automating optical network lifecycle; no execution record contribution
+F0775	ex	IC2	DRL multi-agent routing for 6G services; telemetry drives control, no record contribution
+F3148	ex	IC3	Review comparing vibe coding and agentic coding; secondary study
+F3647	ex	IC2	Builds agent skills from trajectories and tool traces; traces serve as input to skill construction
+F1261	ex	IC2	Multi-agent code generation with verification agent; pass@1 gains, no execution record contribution
+F2613	unsure		DataOps and MLOps pipelines for subsurface data addressing lineage, context, and model versioning
+F4431	ex	IC2	Text strategy game benchmark for LLM agents; game logs used for ranking and analysis
+F1237	ex	IC2	Contract-driven construction of scientific agents for Rietveld refinement; agent building, not run records
+F0588	ex	IC1	Multi-UAV planning and execution framework; robotic missions, not workflow or AI agent records
+F0611	ex	IC2	Multi-agent PLC code generation with formal verification; code correctness, not execution records
+F4148	ex	IC2	RL-trained append-only memory for web agents; memory for task success, not execution records
+F3498	ex	IC2	LLM hierarchical policies for pair trading via prompt updates; no execution record contribution
+F0555	ex	IC1	Wind tunnel test digital thread with audit trails; records describe physical tests, not computations
+F1474	unsure		Compliance reference architecture with traceability, evidence artefacts, and monitoring for AI systems; design only
+F3042	ex	IC2	Blue sky talk on AI agents for software QA; no execution record contribution
+F3422	ex	IC1	Federated Gaussian splatting for multi-robot 3D reconstruction; no execution records
+F0709	ex	IC2	Benchmark of coding agents drafting environmental impact statements; output quality only
+F2400	ex	IC2	Satellite telemetry anomaly detection in mission control; MLflow tracking incidental to detection models
+F0794	ex	IC2	JUnit testing framework for multi-agent simulation platform; testing, not execution records
+F1840	ex	IC1	ML prediction of satellite pass quality from modem telemetry; not workflow execution records
+F4405	ex	IC1	Generative agent emulating human drivers for AV testing; vehicle trajectories, not execution records
+F2622	ex	IC1	Description of PSLV orbital platform for experiments; no computational execution records
+F0901	unsure		Practitioner patterns for least-privilege agent workflows, including immutable audit trails of tool calls
+F2130	ex	IC1	Secure state estimation and sparse observability in multi-agent control systems; another sense
+F2598	ex	IC1	Real-time traffic forecasting pipeline on optical network telemetry; network records
+F2732	ex	IC2	Cost and performance evaluation of AWS Step Functions workflows; logging only noted
+F1867	unsure		Feature store for MLOps with execution plans, visual feature lineage, and point-in-time checks
+F2328	ex	IC1	Causal inference over production system logs for debugging; records from general systems, not workflows or agents
+F2964	ex	IC2	Code and solution verification framework for neutron transport code; testing, not execution records
+F1956	ex	IC2	GPU utilization analysis of HPC jobs from telemetry; resource efficiency, not execution records
+F4423	unsure		Sandbox inspection framework analyzing coding agent execution traces while optimizing GPU kernels; mostly agent evaluation
+F2851	ex	IC2	Experiment on how data scientists edit generated notebook documentation; no execution records
+F2972	ex	IC1	Robot belief planning with RNN particle reinvigoration; no workflow or AI agent execution records
+F1707	unsure		Self-auditing Bayesian epidemic workflow with checkpointed state graph claiming transparent provenance
+F1638	ex	IC2	Multi-LLM agent system for tabular QA shared task; accuracy, no execution record contribution
+F3281	ex	IC2	Latency-aware multi-agent orchestration learned from traces; traces only training input
+F1889	ex	IC3	Tutorial on building multimodal multi-agent systems; not a primary study
+F2928	ex	IC1	Navigation sensor observability monitoring; term used in control sense
+F1968	unsure		AI lifecycle governance pipeline with runtime monitoring and audit trails for e-government; design only
+F2431	ex	IC1	Timing experiments to predict parallel code generation parameters; no workflow or agent execution records
+F2779	ex	IC2	Demo of neuroevolution adversarial agents to debug game AI; no execution record contribution
+F0067	ex	IC2	Agentic platform for surface chemistry simulations; contribution is modeling accuracy, not run records
+F4396	ex	IC1	Empirical study of hidden AI-directed text on GitHub; records are repository content, not executions
+F2325	ex	IC1	Harmonic-coupled Riccati equations for distributed filtering; mathematical, another sense
+F1146	ex	IC1	Distributed state estimation for multiagent control systems; another sense
+F4289	in		Multi-agent materials analysis recording every choice and result so errors trace back to sources
+F2336	ex	IC1	Root cause tracing in industrial process data; physical process, not computational execution
+F2880	ex	IC1	Reference architectures for on-orbit servicing mission resilience; no execution records
+F1655	ex	IC1	Observability of impulsive multi-agent networks; control theory sense
+F1813	ex	IC2	Information flow structure for ad hoc multi-agent RL teams; communication design, not records
+F0846	ex	IC2	Adaptive LLM multi-agent debugging of code; bug-fix rates, no execution record contribution
+F1367	ex	IC2	Decentralized PPO agents orchestrating generative AI inference; scheduling efficiency, not execution records
+F0049	ex	IC2	Multi-agent RL data pipeline orchestration; observability metrics only train failure prediction
+F2261	ex	IC1	Mixed-precision LU factorization on NPUs and CPUs; performance, no execution records
+F0273	ex	IC2	Runtime residue computation for floating-point debuggers; numerical accuracy, not execution records
+F1884	ex	IC1	Unknown input observer for consensus under false data injection; control theory sense
+F2699	ex	IC1	Radio propagation models for RSSI indoor localization; no computational execution records
+F4055	ex	IC3	Systems review of AI-driven scientific workflows including provenance; secondary study
+F4460	ex	IC2	Big data reference architecture with agentic layer; agent audit trails only listed as component
+F2152	unsure		Interactive visualization infrastructure used to validate and debug microscopy analysis workflows
+F1817	unsure		Visual data wrangling system tracking provenance for undo and generating reproducible scripts

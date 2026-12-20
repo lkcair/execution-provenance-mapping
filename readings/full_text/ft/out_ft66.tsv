@@ -1,0 +1,41 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W08054	ex	EC6	software record, no paper																															
+W08061	ex	EC6	software record, no paper																															
+W08065	ex	EC6	dataset/archive record, no paper																															
+W08072	ex	EC6	no full text (bioRxiv 429 bot check)																															
+W08077	ex	EC6	no full text (IEEE paywall, no open copy)																															
+W08081	ex	EC6	no full text (video page only)																															
+W08083	ex	EC6	no full text (journal page redirects to login, no PDF)																															
+W08089	ex	EC6	no full text (publisher and preprints.org 403 bot check)																															
+W08094	ex	EC6	software record, no paper (zenodo record deleted, 410)																															
+W08110	ex	EC3	conceptual essay on agent memory as operational history; no concrete record model or run capture, no results (read in full)																															
+W08119	ex	EC3	review protocol for checking technical claims against code; not a record model, capture or audit of runs (read in full)																															
+W08123	ex	EC6	software record, no paper																															
+W08159	ex	EC6	no full text (IEEE paywall, no open copy, no arXiv)																															
+W08173	ex	EC6	no full text (zenodo record deleted, 410)																															
+W08175	ex	EC3	conceptual policy-as-code governance framework for bronze ingestion; audit store is a side element, no record model or evaluation (read in full)																															
+W08178	ex	EC6	no full text (IEEE paywall, no open copy)																															
+W08244	ex	EC6	no full text (ACM 403 bot check)																															
+W08248	ex	EC6	no full text (ACM 403 bot check)																															
+W08262	ex	EC5	book chapter surveying privacy in workflows and provenance (taxonomy of existing proposals)																															
+W08279	ex	EC3	docking workflow toolkit; provenance is a side feature (campaign JSON, SQLite results), no record model or provenance evaluation (read in full)																															
+W08287	ex	EC6	software record, no paper																															
+W08289	ex	EC6	software record, no paper																															
+W08292	ex	EC1	records human creative strokes and AI stages for authorship proof; concept note without evaluation, not an execution record of a computational system (read in full)																															
+W08298	ex	EC6	software record, no paper																															
+W08302	ex	EC6	no full text (PeerJ 403 bot check)																															
+W08312	ex	EC6	software record, no paper																															
+W08314	ex	EC5	book chapter overview of workflow provenance solutions (PROV, PROV-ONE, capture, storage, query)																															
+W08315	ex	EC6	figshare figure record, no paper																															
+W08316	ex	EC6	no full text (zenodo 403, retry later; chemRxiv 403 bot check)																															
+W08317	ex	EC6	software record, no paper																															
+W08320	ex	EC6	commentary/editorial on AI disclosure in scholarly publishing (read in full via PMC); also EC1 (no executed system record)																															
+W08322	ex	EC6	software record, no paper																															
+W08325	ex	EC6	poster abstract under 2 pages (GapTrace)																															
+W08328	ex	EC1	provenance labels of data sources (report vs simulator rows) for a surrogate-learning study; no run record (read in full)																															
+W08335	ex	EC3	bioinformatics prioritisation study; provenance only as analysis practice (output registers), no record model or capture contribution (read in full)																															
+W08338	ex	EC6	software record, no paper																															
+W08341	ex	EC6	software record, no paper																															
+W08362	ex	EC3	synthetic 117-case simulation of purpose-constraint propagation; policy metadata and audit log are not an execution record model, no real runs (read in full)																															
+W08331	in		meets IC1-IC4: signed provenance credentials at pipeline boundaries, EvidenceView, pre-writer acceptance gate, evaluated on 3-org run and scaling	2026	Zenodo (preprint)	preprint	Sec	validation	workflow	model|capture|audit_attribution	calls|lineage|check_approval|effect|accountability	versions	capture_library|declared	own_schema	dPLaaX|provin|W3C VC|DID|NATS	several	files	none	signature|hash_chain|content_addressing	record|chain_of_runs	security|accountability|audit	online	none	no	experiment	3-organization black-box run (manufacturer, distributor, retailer), spec vectors in Python and Go, chains to depth 512, 1-14 threads	yes	1	1	1	1	1	Sec 1.4 and 3.5 (data occurrence, EvidenceView, VC hash chain); 3.1 PC-1..3 (pipeline, VC/DID); 3.7 and 5.2 (sink order, pre-writer binding); 4.3 (manifest with contract/cryptosuite/schema versions); 5.5 (NDJSON writer); 6.2-6.9 (experiments); 8 (untested items); 5.1 and data availability (public repos, Zenodo archives)	authors: Yoshi Aoki (1o1 Co., Ltd.); venue: Zenodo preprint. Authors state: source-set completeness, per-agent authorization, semantic verification, durable writing, networked throughput untested; one host, one operator; no replay/expiry protection in evaluated profiles; global-least evidence selection rejected. Pipeline stages are data transforms across organizations, not agents.
+W08334	in		meets IC1-IC4 weakly: blockchain/IPFS provenance layer registering simulation and deep-learning pipeline artefacts with hashes and Merkle root, evaluated on gas and latency	2026	Scientific Reports	journal	other	solution	ml_pipeline	capture	calls|lineage	none	logs_post_hoc	own_schema	Ansys HFSS|PyAEDT|Ethereum (Ganache, Truffle)|IPFS|web3.py	single	distributed	none	merkle|content_addressing|hash_chain	record|run	reproducibility|audit	post_hoc	none	no	experiment	one pipeline run: 300 designs, 3093 artefacts registered (621 .aedt, 1236 CSV, 1236 plots) on a local Ganache chain; gas and latency	no	1	0.5	0.5	0.5	0	Abstract; Sec 3.4 and Algorithm 1 (SHA-256, CID, timestamp on-chain); Sec 4.4 and Algorithm 3 (workflow); Sec 7.1-7.5 (three Solidity contracts: Project/Design/Experiment registries, Merkle root, 2.56e4 gas, 2.06 s per artefact); Sec 8.4 (limits address the antenna scope, not the provenance layer); Data availability on reasonable request	authors: Ashish Pandey, Akhilendra Pratap Singh, Vinay Kumar, Stuti Pandey; venue: Scientific Reports (article in press, 2026). Provenance is the third contribution of an antenna-design paper; artefact-level registration of files after the run, no process-level record; local development chain only; code and data on request.

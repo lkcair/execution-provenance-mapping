@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C09845	unsure		provenance questions for AI system transparency, record unclear
+C09847	ex	EC1	nanopublication source provenance, no executed system
+C09851	ex	EC4	plant pathogen effectors
+C09852	ex	EC3	personalized guardrail for agents, no record
+C09853	ex	EC3	personality role-play agents
+C09854	ex	EC6	no abstract, title not about records
+C09857	ex	EC3	trading multi-agent LLM, no record
+C09858	ex	EC1	LLM quantification cognition study
+C09860	ex	EC4	quantum reinforcement learning
+C09861	ex	EC4	quantum RL for grid security
+C09862	ex	EC1	knowledge graph reasoning GNN
+C09864	ex	EC1	LLM technical report
+C09865	ex	EC3	radiology agentic reasoning, no record
+C09869	ex	EC3	RAG agents drug discovery
+C09872	ex	EC3	KGQA reflection agent
+C09873	ex	EC6	policy consultation response
+C09874	ex	EC4	mass spectrometry chemistry
+C09875	ex	EC4	Salmonella biotyping
+C09876	ex	EC4	APT detection OS provenance graph
+C09878	ex	EC3	drug repurposing agents with evidence graphs
+C09879	ex	EC4	knowledge tracing explainer
+C09880	ex	EC1	user behaviour tracing in web SPA, not workflow or agent
+C09882	ex	EC4	MARL manufacturing control
+C09883	ex	EC4	photoacoustic imaging chemistry
+C09884	ex	EC3	web agent benchmark, score only
+C09885	ex	EC3	agentic AI concept for subsurface data, no record
+C09886	ex	EC3	trace-driven inference simulator, traces as input
+C09888	ex	EC3	urban planning agent framework
+C09889	ex	EC5	systematic review of medical reasoning
+C09891	ex	EC4	RL process control review
+C09892	ex	EC4	polymeric micelles review
+C09893	ex	EC4	sol-gel perovskites review
+C09894	ex	EC4	phototherapeutic agents chemistry
+C09895	ex	EC4	carbon dots petroleum
+C09896	ex	EC4	satellite CDN MARL
+C09897	ex	EC3	simulated environments for recommenders
+C09899	ex	EC3	stone deterioration multi-agent diagnosis
+C09900	ex	EC1	DSL generation with GenAI, no run record
+C09901	ex	EC4	website fingerprinting attack
+C09903	ex	EC3	hallucination reduction agentic RAG
+C09904	ex	EC3	reflection control module for code agents
+C09906	ex	EC4	criminal law complicity theory
+C09907	ex	EC3	LLM refutation benchmark
+C09908	ex	EC1	labour law regulation analysis
+C09909	ex	EC1	medical device regulation classification
+C09910	ex	EC1	regulatory framework for education agents, no record model
+C09911	ex	EC3	multi-agent reflection training
+C09912	ex	EC4	spacecraft control RL
+C09913	ex	EC4	mean field control RL
+C09916	ex	EC4	agricultural RL
+C09917	ex	EC4	Koopman RL estimation
+C09918	ex	EC6	no abstract, title not about records
+C09919	ex	EC3	clinical dialogue agentic paradigms
+C09920	ex	EC1	ontology position paper, no run record
+C09922	ex	EC4	sensor attack state estimation
+C09924	ex	EC3	agent procedural memory
+C09925	ex	EC3	causal memory for recommender agent
+C09926	ex	EC4	VR reminiscence for elders
+C09927	ex	EC3	LLM reproduces network research code
+C09930	ex	EC4	LM interpretability reproduction study
+C09932	ex	EC6	no abstract, explainability requirements title not about records
+C09935	ex	EC4	MADDPG offloading
+C09936	ex	EC1	digital twin workshop scheduling
+C09939	ex	EC1	financial data audit trail, not computational run
+C09940	ex	EC3	LLM agents codify research papers
+C09941	ex	EC4	MARL microgrid EV
+C09942	ex	EC4	resource modeling cyber-physical
+C09944	ex	EC1	human-AI teaming ontology, no run record
+C09945	ex	EC1	seismic processing ML workflow, no record
+C09946	ex	EC1	AI evaluation guidelines digital health
+C09948	ex	EC4	robot manipulation memory
+C09949	unsure		LLM app testing with interaction protocol, abstract cut
+C09951	ex	EC3	reasoning trace evaluation of small LMs
+C09952	ex	EC1	LLM training data emission
+C09953	ex	EC1	retracted AI governance comparison
+C09955	ex	EC3	agent memory recipes
+C09956	ex	EC6	peer review comment, no abstract
+C09958	ex	EC6	peer review comment, no abstract
+C09959	ex	EC6	peer review comment, no abstract
+C09960	ex	EC6	peer review comment, no abstract
+C09961	ex	EC6	peer review comment, no abstract
+C09962	ex	EC6	peer review comment, no abstract
+C09963	ex	EC6	peer review comment, no abstract
+C09965	ex	EC6	peer review comment, no abstract
+C09966	ex	EC6	peer review comment, no abstract
+C09967	ex	EC6	peer review comment, no abstract
+C09968	ex	EC6	peer review comment, no abstract
+C09969	ex	EC6	peer review comment, no abstract
+C09971	ex	EC6	no abstract, peer review tool title
+C09972	ex	EC3	reasoning trace information density
+C09973	ex	EC3	reasoning trace information density
+C09975	ex	EC4	MARL messaging
+C09976	ex	EC3	video reasoning data synthesis
+C09978	ex	EC3	protocol bug detection agent
+C09980	ex	EC4	food HACCP
+C09984	ex	EC3	ranker feedback agent training
+C09985	ex	EC1	temporal KG link prediction
+C09989	ex	EC4	robot benchmarking
+C09990	ex	EC3	planning benchmark for agents
+C09991	ex	EC4	robot spatial trace in VLMs
+C09992	ex	EC4	thesis on robust agent training
+C09993	ex	EC4	seismic U-net
+C09994	ex	EC4	spacecraft meta-RL
+C09995	ex	EC4	anti-jamming RL
+C09997	ex	EC1	text watermark provenance, no run record
+C09999	ex	EC4	taxi repositioning MARL
+C10001	ex	EC3	RTL code generation
+C10003	ex	EC1	runtime verification of monitors, no run record
+C10004	ex	EC6	no abstract, runtime verification title
+C10005	ex	EC6	no abstract, title not about records
+C10007	ex	EC4	manufacturing multi-agent planning
+C10008	ex	EC4	grid RL
+C10010	ex	EC3	feature selection tool, reproducible pipelines incidental
+C10012	ex	EC4	oncology study
+C10013	ex	EC6	no abstract, transactions title not records
+C10014	ex	EC6	no abstract, architecture title not records
+C10015	ex	EC4	cattle salmonellosis
+C10016	ex	EC3	agent memory exchange protocol
+C10017	ex	EC3	assertion generation
+C10018	ex	EC3	agent benchmark mutation
+C10019	ex	EC4	saxitoxin toxicology review
+C10022	ex	EC6	no abstract, title not about records
+C10023	ex	EC4	POMDP policy gradient
+C10024	ex	EC3	policy reasoning traces for compliance training
+C10025	ex	EC4	multi-agent STL control
+C10026	ex	EC3	scam call agent misuse
+C10027	ex	EC3	CT protocol LLM agent
+C10028	ex	EC3	UAV LLM decision evaluation
+C10029	ex	EC4	social networks youth ethics
+C10030	ex	EC6	no abstract, KGQA multi-agent title
+C10032	ex	EC3	science of science AI collaborator
+C10035	ex	EC3	social continual learning framework
+C10037	unsure		science agent protocol, second pillar may cover experiment lifecycle records
+C10038	ex	EC4	autism history theory
+C10039	ex	EC4	TrustZone forensics, OS level
+C10040	ex	EC4	urchin microbiology
+C10041	ex	EC3	SDLC agentic automation
+C10042	ex	EC3	DPO for social agents
+C10043	ex	EC3	VLM distillation with reasoning traces
+C10045	unsure		search and query for HPC and AI workflows, title suggests workflow records
+C10046	ex	EC3	search-time contamination in agent benchmarks
+C10047	ex	EC4	balloon station-keeping RL
+C10048	ex	EC3	security benchmark for LLM agents
+C10049	ex	EC4	satellite MARL
+C10051	ex	EC2	secure training controls, no run record
+C10052	ex	EC4	low-altitude IoT survey
+C10053	unsure		blockchain record verifying agent transaction intent
+C10055	ex	EC3	threat model for agents
+C10056	ex	EC6	no abstract, governance title not about records
+C10059	ex	EC3	agentic workflow firewall, no record
+C10060	ex	EC3	LLM agent security survey
+C10062	ex	EC3	MCP security risks and controls
+C10063	ex	EC3	multi-agent LLM security chapter
+C10064	ex	EC1	financial audit security chapter
+C10065	ex	EC4	sensor fusion trust estimator
+C10066	ex	EC4	thermal trace scene reconstruction
+C10067	ex	EC4	driving risk reasoning
+C10069	ex	EC4	visual navigation optimization
+C10070	ex	EC4	driving scenario generation
+C10071	ex	EC4	selenium lung cancer
+C10073	ex	EC3	sentiment agent swarm for markets
+C10074	ex	EC3	multi-agent optimization via textual backprop
+C10076	ex	EC3	RL self-healing cloud, telemetry as input
+C10077	ex	EC3	self-healing software, observability as input only
+C10078	ex	EC4	traffic RL
+C10079	ex	EC3	cyber defense agents using logs as input
+C10081	ex	EC1	AI trust labels and certificates
+C10082	ex	EC6	no abstract, title not about records
+C10083	ex	EC3	AI memory intent updates
+C10085	ex	EC4	English word semantics
+C10086	ex	EC3	semantic multi-agent organizational memory
+C10088	ex	EC3	batch workflow orchestration with KG, no run record
+C10089	ex	EC1	LLM watermarking
+C10090	ex	EC1	ontology generation with foundation models
+C10091	ex	EC1	KG foundation model
+C10092	ex	EC4	mobility prediction
+C10093	ex	EC3	empathy conversation dataset
+C10094	ex	EC4	sentiment analysis CRISP-DM
+C10097	ex	EC4	multi-view representation learning
+C10098	ex	EC4	POMDP policy optimization
+C10099	ex	EC1	AGI data governance issues, no run record
+C10100	ex	EC4	dermatophyte review
+C10101	ex	EC6	no abstract, title not about records
+C10103	ex	EC4	MARL spatial memory
+C10105	ex	EC4	rural village policy
+C10106	ex	EC5	ship manoeuvring review
+C10107	ex	EC3	prompt injection defence, no run record
+C10108	ex	EC4	MARL communication
+C10109	unsure		learner simulation agents producing auditable logs, side contribution
+C10110	ex	EC3	LLM economic simulation
+C10112	ex	EC6	no abstract, agentic workflow framework title
+C10114	ex	EC3	Simulink generation agents
+C10115	ex	EC3	smart home agent benchmark
+C10116	ex	EC3	social simulation with LLM agents
+C10117	ex	EC3	hashtag simulation agents
+C10118	ex	EC6	no abstract, simulation title
+C10119	ex	EC6	no abstract, simulation title
+C10122	ex	EC3	LLM stand-ins for subjects
+C10123	ex	EC3	team simulation with LLM agents
+C10124	ex	EC5	air combat survey
+C10128	ex	EC6	no abstract, orchestration title not about records
+C10130	ex	EC4	mTOR inhibitors
+C10131	ex	EC4	wireless FL resource allocation
+C10133	unsure		blockchain ethics engine for agents, may log decisions immutably
+C10134	ex	EC4	jamming MARL
+C10136	ex	EC3	simulator generation agents
+C10137	ex	EC3	conversational agent cooperation
+C10138	ex	EC4	game theory optimization
+C10139	ex	EC4	thesauri convergence
+C10142	ex	EC6	no abstract, multi-LLM reasoning title
+C10143	ex	EC4	colorectal cancer study
+C10144	ex	EC3	SWE-agent controller generation evaluation
+C10145	ex	EC4	IIoT edge architecture
+C10146	ex	EC5	SoK survey on agent trust authorization
+C10147	ex	EC3	process mining model quality, no provenance contribution
+C10148	ex	EC4	network games
+C10149	ex	EC4	graph theory
+C10150	ex	EC6	no abstract, conformity title not about records
+C10152	ex	EC3	tool-augmented spatial reasoning RL
+C10153	ex	EC4	knowledge tracing
+C10154	ex	EC3	protein discovery multi-agent, no record
+C10156	ex	EC3	spatial biology agent benchmark, score only
+C10157	ex	EC4	maritime anomaly benchmark
+C10158	ex	EC4	scene graphs for embodied QA
+C10159	ex	EC3	hardware code generation agents
+C10160	ex	EC6	no abstract, specification and evaluation title
+C10163	ex	EC4	self-play RL training
+C10164	ex	EC3	LLM planning search framework
+C10165	ex	EC3	ALife case study of on-chain agents
+C10166	ex	EC1	semantic query ranking engine
+C10167	ex	EC4	MARL shared memory
+C10168	ex	EC4	consensus stability math
+C10169	ex	EC4	deep RL gradients
+C10173	ex	EC3	text-to-SQL reasoning training
+C10174	ex	EC6	no abstract, agent state tracking title
+C10177	ex	EC4	chemistry ring systems
+C10178	ex	EC3	recommender poisoning attack
+C10179	ex	EC4	steel defect detection
+C10180	ex	EC1	EU AI Act application guide, no record model
+C10181	ex	EC4	UAV game control
+C10182	ex	EC3	responsibility position for LLM-MAS, no record model
+C10184	ex	EC4	MARL evolution
+C10185	ex	EC4	gender analysis policy
+C10186	ex	EC1	HR technology audit readiness
+C10187	ex	EC4	consensus optimization math
+C10191	ex	EC4	qualitative research audit trail
+C10194	ex	EC3	data-minimal agent personalization
+C10195	ex	EC3	bias detection multi-agent
+C10196	ex	EC3	PubMed knowledge graphs
+C10198	ex	EC3	injection attack on tabular agents
+C10199	ex	EC3	student profile agent
+C10200	ex	EC4	zebrafish toxicology
+C10201	ex	EC4	LLM training optimizer
+C10202	ex	EC3	scientist AI safety argument
+C10203	ex	EC4	iron oxide nanoparticles
+C10205	ex	EC5	survey of MCP design patterns
+C10206	ex	EC3	energy-aware multi-agent scheduling
+C10207	ex	EC4	fossil infrastructure sustainability
+C10208	ex	EC1	ESG audit accountability finance
+C10209	ex	EC1	blockchain supply chain provenance, goods
+C10210	ex	EC4	EV fleet simulation
+C10211	ex	EC3	SWE benchmark construction
+C10212	ex	EC3	continual learning benchmark
+C10214	ex	EC3	multi-agent debate for issues
+C10216	ex	EC4	embodied benchmark
+C10217	ex	EC3	symbolic interface for LLM geometry
+C10218	ex	EC4	UAV MARL
+C10220	ex	EC4	materials synthesis
+C10221	ex	EC1	detecting synthetic data usage in models, not run records
+C10223	ex	EC1	deceptive content survey
+C10224	ex	EC1	image watermarking
+C10225	ex	EC3	synthetic reasoning traces for training
+C10227	ex	EC5	systematic review of AI literacy
+C10228	ex	EC5	SoK on MCP security
+C10229	ex	EC4	maintenance MARL
+C10233	ex	EC3	translation agents
+C10234	ex	EC6	no abstract, tool usage title
+C10235	ex	EC3	knowledge graph mining from time series
+C10236	ex	EC3	LLM bargaining study
+C10239	ex	EC3	blockchain healthcare LLM, no run record
+C10241	ex	EC4	plant cell cryo imaging
+C10242	ex	EC4	colorectal cancer study
+C10243	ex	EC3	small business task agent
+C10244	ex	EC3	GUI task difficulty modeling
+C10246	ex	EC5	SoK on prompt injection defenses
+C10247	ex	EC4	diffusion quantization
+C10248	ex	EC6	no abstract, TKGQA agent title
+C10249	ex	EC4	human activity sensor traces
+C10251	ex	EC6	no abstract, accounting education title
+C10252	ex	EC1	AI in science data lifecycle tech note
+C10256	ex	EC6	no abstract, RAG framework title
+C10257	ex	EC1	agent economics principles
+C10258	ex	EC4	cartilage cell biology
+C10259	ex	EC1	model lineage inferred from weights, no run record
+C10262	ex	EC3	voice AI testing platform assessment
+C10263	ex	EC5	systematic review text-to-SQL agents
+C10264	ex	EC3	multilingual KGQA agent
+C10268	ex	EC3	backdoor attack study
+C10272	ex	EC6	no abstract, hiring accountability title
+C10273	ex	EC6	no abstract, decision-making adoption title
+C10274	ex	EC3	agent usage field study, logs as input to adoption analysis
+C10276	ex	EC6	no abstract, enterprise strategy title
+C10277	ex	EC1	financial AI governance architecture, no run record
+C10278	ex	EC5	systematization of agent security architectures
+C10280	ex	EC1	agent economy chapter
+C10282	ex	EC6	no abstract, financial audit title
+C10283	ex	EC6	no abstract, data analyst agent title
+C10285	ex	EC6	no abstract, arbitration law title
+C10286	ex	EC4	regulator theorem
+C10287	ex	EC6	no abstract, petrography workflow title
+C10288	ex	EC4	appreciative ontology philosophy
+C10289	ex	EC6	no abstract, governance of agents title not records
+C10291	ex	EC4	teaching workshop
+C10292	ex	EC1	reviewing LLM output burden
+C10294	ex	EC4	cultural heritage policy
+C10295	ex	EC1	AI accountability in immigration policy
+C10297	ex	EC2	archive of retired AI models
+C10299	ex	EC3	agent context management comparison
+C10300	ex	EC4	humanoid robot security
+C10301	ex	EC4	brain drain economics
+C10302	ex	EC4	cancer inhibitor study
+C10303	ex	EC3	scientific literature synthesis framework
+C10304	ex	EC4	matching theory
+C10305	ex	EC6	no abstract, documentary audit title
+C10307	ex	EC4	botanic gardens history
+C10308	ex	EC4	financial audit report lag
+C10309	ex	EC3	state representation for game agents
+C10310	ex	EC4	antifungal therapy study
+C10311	ex	EC5	review of LLMs for science of science
+C10312	ex	EC1	EU AI Act legal analysis
+C10313	ex	EC1	EU AI Act legal analysis
+C10314	ex	EC1	EU AI Act legal analysis
+C10315	ex	EC1	AI Act compliance ethics toolkit, no run record
+C10316	ex	EC1	EU AI Act legal analysis
+C10317	ex	EC1	EU AI Act regulation analysis
+C10318	ex	EC1	EU AI Act finance analysis
+C10319	ex	EC1	EU AI Act legal overview
+C10320	ex	EC4	forest disturbance mapping
+C10323	ex	EC1	AI-assisted coding security thesis
+C10324	ex	EC4	structural health monitoring
+C10325	ex	EC1	AI treaty legal analysis
+C10326	ex	EC6	no abstract, agent levels title
+C10327	ex	EC1	AI Act disinformation legal analysis
+C10328	ex	EC6	no abstract, legal FRIA title
+C10331	ex	EC6	no abstract, history of agents title
+C10332	ex	EC1	lexical name system doctrine, meaning provenance
+C10333	ex	EC1	EU AI Act legal analysis
+C10335	ex	EC3	LLM pattern perception test
+C10339	ex	EC3	event KG for fault diagnosis reasoning
+C10340	unsure		auditable traceable LLM-assisted research workflow with artefact schemas
+C10343	ex	EC4	obesity inflammation review
+C10344	ex	EC6	no abstract, collusion regulation title
+C10347	ex	EC1	verification of AI discovery position
+C10348	ex	EC4	pharmacology study
+C10349	ex	EC3	LLM persona specialization method
+C10352	ex	EC4	pragmatic competence LLM
+C10353	ex	EC3	negotiation reasoning study
+C10355	ex	EC1	AI Act DSA legal analysis
+C10356	ex	EC3	reproducibility checklist of one GNN study, no record model
+C10357	ex	EC1	agentic AI conceptual overview
+C10358	ex	EC5	systematic review of agentic AI
+C10359	ex	EC1	business adoption of agentic workflows
+C10360	ex	EC1	accounting information governance
+C10361	ex	EC6	no abstract, agribusiness title
+C10362	ex	EC6	no abstract, agriculture title
+C10363	ex	EC6	no abstract, audit partner title
+C10364	ex	EC1	accounting system audit trail, not computational run
+C10365	ex	EC4	English learning agents
+C10366	ex	EC5	systematic review data science workflows
+C10368	ex	EC3	agentic supply chain vulnerabilities
+C10369	ex	EC3	topology of reasoning traces
+C10370	ex	EC2	metrology FAIR data
+C10371	ex	EC6	no abstract, courtroom workflow title
+C10372	ex	EC3	persona diversity in agents
+C10373	ex	EC1	document series provenance statement
+C10374	unsure		STAR-XAI protocol for verifying agents, may keep transparent record
+C10376	ex	EC4	shogaol pharmacology
+C10377	ex	EC6	no abstract, agentic AI essay title
+C10381	ex	EC3	LLM creativity loop
+C10383	ex	EC4	catalysis chemistry
+C10384	ex	EC1	QR payment systems conceptual analysis
+C10385	ex	EC4	active inference theory of mind
+C10386	ex	EC3	parallel reasoning decoding
+C10387	ex	EC3	selective reasoning RL training
+C10388	ex	EC3	test-time interaction scaling
+C10389	ex	EC3	agent collaboration platform
+C10390	ex	EC3	latent thought communication
+C10391	ex	EC1	AI revolution essay
+C10392	ex	EC3	thinking traces for LLM raters
+C10393	ex	EC4	Wi-Fi MARL
+C10394	ex	EC4	colorectal cancer extract
+C10395	unsure		compliance-first AI architecture with admissible artefacts, record unclear
+C10396	ex	EC6	no abstract, TKGQA agent title
+C10397	ex	EC3	forecasting agent framework
+C10398	ex	EC6	no abstract, attack title
+C10401	ex	EC3	prompting scaffold template
+C10402	ex	EC3	multi-robot agent benchmark
+C10403	ex	EC3	RL training for tool use
+C10406	ex	EC3	materials discovery agents
+C10407	ex	EC4	philosophy of human-AI ontology

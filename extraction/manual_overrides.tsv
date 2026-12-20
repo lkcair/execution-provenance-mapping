@@ -1,0 +1,260 @@
+id	column	value	reason
+C07842	model	prov_o	manual: uses the PROV-AGENT schema, a PROV extension
+C17204	model	own_schema|prov_export	manual: own Decision Event Schema with PROV-O export
+C14794	integration	single	manual: query spans owner stores of one system
+C18480	ft_decision	ex	manual: adjudicated (2 of 3 readings): governance-gate records, not execution records of runs
+C18480	ft_criterion	EC2	manual
+C18480	ft_reason	adjudicated (2 of 3 readings): governance-gate records, not execution records of runs	manual
+C19325	ft_decision	ex	manual: adjudicated (2 of 3): value-level data provenance in an ELN; agent runs are not recorded
+C19325	ft_criterion	EC1	manual
+C19325	ft_reason	adjudicated (2 of 3): value-level data provenance in an ELN; agent runs are not recorded	manual
+C01276	ft_decision	ex	manual: adjudicated (2 of 3): provenance of a planned HTN plan, no recorded execution
+C01276	ft_criterion	EC1	manual
+C01276	ft_reason	adjudicated (2 of 3): provenance of a planned HTN plan, no recorded execution	manual
+C03137	ft_decision	ex	manual: adjudicated (2 of 3): collaboration provenance of human business processes
+C03137	ft_criterion	EC1	manual
+C03137	ft_reason	adjudicated (2 of 3): collaboration provenance of human business processes	manual
+C08288	ft_decision	ex	manual: adjudicated (2 of 3): learner provenance only fed into LLM prompts, no record contribution
+C08288	ft_criterion	EC3	manual
+C08288	ft_reason	adjudicated (2 of 3): learner provenance only fed into LLM prompts, no record contribution	manual
+C18228	ft_decision	ex	manual: adjudicated: not a verifiable study (placeholder-looking references)
+C18228	ft_criterion	EC6	manual
+C18228	ft_reason	adjudicated: not a verifiable study (placeholder-looking references)	manual
+W09701	ft_decision	ex	manual: results are stated to be synthetic placeholders, not a verifiable study
+W09701	ft_criterion	EC6	manual
+W09701	ft_reason	adjudicated: all numerical results are synthetic placeholder values (abstract, conclusion); not a verifiable study	manual
+N0177	ft_decision	ex	manual EC7
+N0177	ft_criterion	EC7	manual EC7
+N0177	ft_reason	duplicate of C11678: AgentFixer, same study	manual EC7
+W03051	ft_decision	ex	manual EC7
+W03051	ft_criterion	EC7	manual EC7
+W03051	ft_reason	duplicate of C05155: Lattice QCD provenance model, same study	manual EC7
+W00155	ft_decision	ex	manual EC7
+W00155	ft_criterion	EC7	manual EC7
+W00155	ft_reason	duplicate of W00097: BugDoc DEEM short version of the extended paper	manual EC7
+N0051	ft_decision	ex	manual EC7
+N0051	ft_criterion	EC7	manual EC7
+N0051	ft_reason	duplicate of C19480: AgentChaosBench is arXiv 2608.14680, same study as C19480	manual EC7
+W04875	ft_decision	ex	manual EC7
+W04875	ft_criterion	EC7	manual EC7
+W04875	ft_reason	duplicate of W03369: AdProv, same study	manual EC7
+C12668	ft_decision	ex	manual
+C12668	ft_criterion	EC6	manual
+C12668	ft_reason	no full text (fetched a different paper from the same repository: Telemetry Blindness at the Agent-Business Boundary)	manual
+C12337	ft_decision	ex	manual: adjudicated with the second reader: retrospective study of review errors; the correction ledger is not the contribution
+C12337	ft_criterion	EC3	manual
+C12337	ft_reason	adjudicated with the second reader: retrospective study of review errors; the correction ledger is not the contribution	manual
+W03192	ft_decision	ex	manual: adjudicated with the second reader: governance survey where lineage is one factor; no run record contribution
+W03192	ft_criterion	EC3	manual
+W03192	ft_reason	adjudicated with the second reader: governance survey where lineage is one factor; no run record contribution	manual
+C19282	ft_decision	ex	manual: adjudicated with the second reader: white paper without evaluation, not a verifiable study
+C19282	ft_criterion	EC6	manual
+C19282	ft_reason	adjudicated with the second reader: white paper without evaluation, not a verifiable study	manual
+C16487	ft_decision	ex	manual: adjudicated with precedent C09398 and C18609: runtime guardrail whose events are not stored or queried after the run
+C16487	ft_criterion	EC3	manual
+C14505	ft_decision	ex	manual: the Zenodo record holds only a metadata scaffold that states it does not contain the manuscript; no published version found (Crossref title search)
+C14505	ft_criterion	EC6	manual
+W10781	model	prov_o	manual: second reader r5_2: OPUS uses the IVOA Provenance Data Model, which is based on W3C PROV
+N0964	ft_decision	ex	manual: duplicate of N0831 (same PVLDB 2020 nbsafety paper, same technical report text)
+N0964	ft_criterion	EC7	manual
+N0977	ft_decision	ex	manual: duplicate of N0965 (same PVLDB 2022 nbslicer paper; title without the [Scalable Data Science] tag)
+N0977	ft_criterion	EC7	manual
+W13316	ft_decision	ex	manual: Portuguese M.Sc. dissertation (COPPE/UFRJ), not one of the Brazilian venues IC4 accepts in Portuguese
+W13316	ft_criterion	EC6	manual
+W13338	ft_decision	ex	manual: Portuguese M.Sc. dissertation (COPPE/UFRJ), not one of the Brazilian venues IC4 accepts in Portuguese
+W13338	ft_criterion	EC6	manual
+N0617	ft_decision	ex	manual: duplicate of C18007 (same arXiv 2605.10913 Shepherd paper; v1 title)
+N0617	ft_criterion	EC7	manual
+C16901	ft_decision	ex	manual: software release without a paper (EC6), as C12808
+C16901	ft_criterion	EC6	manual: software release without a paper
+C16901	ft_reason	software or data record without a paper (Zenodo code bundle)	manual: consistency with C12808 and the 361 software records
+C16903	ft_decision	ex	manual: software release without a paper (EC6), as C12808
+C16903	ft_criterion	EC6	manual: software release without a paper
+C16903	ft_reason	software or data record without a paper (Zenodo code bundle)	manual: consistency with C12808 and the 361 software records
+C16207	ft_decision	ex	manual: software release without a paper (EC6), as C12808
+C16207	ft_criterion	EC6	manual: software release without a paper
+C16207	ft_reason	software or data record without a paper (Zenodo code bundle)	manual: consistency with C12808 and the 361 software records
+C15791	model	own_schema	manual: own_schema and otel_only exclude each other; the study defines a schema of its own (referee v2 #16)
+C16120	model	own_schema	manual: own_schema and otel_only exclude each other; the study defines a schema of its own (referee v2 #16)
+C16298	model	own_schema	manual: own_schema and otel_only exclude each other; the study defines a schema of its own (referee v2 #16)
+C16599	model	prov_export|own_schema	manual: own_schema and otel_only exclude each other; the study defines a schema of its own (referee v2 #16)
+C16614	model	own_schema	manual: own_schema and otel_only exclude each other; the study defines a schema of its own (referee v2 #16)
+C16618	model	own_schema	manual: own_schema and otel_only exclude each other; the study defines a schema of its own (referee v2 #16)
+C13381	model	own_schema	manual: own_schema and otel_only exclude each other; the study defines a schema of its own (referee v2 #16)
+C11852	model	own_schema	manual: own_schema and otel_only exclude each other; the study defines a schema of its own (referee v2 #16)
+N0032	ft_decision	ex	manual: adjudicated (2 of 3): Conformal stopping gate uses run records only as scorer input.
+N0032	ft_criterion	EC3	manual: adjudicated (2 of 3)
+N0068	ft_decision	ex	manual: adjudicated (2 of 3): Learned Markov error predictor over logs; no record contribution.
+N0068	ft_criterion	EC3	manual: adjudicated (2 of 3)
+N0178	ft_decision	ex	manual: adjudicated (2 of 3): Session graph only feeds supervised attack classifier; graph not the contribution.
+N0178	ft_criterion	EC3	manual: adjudicated (2 of 3)
+N0208	ft_decision	ex	manual: adjudicated (2 of 3): Node impact scores for training and LLM attribution; trace is input.
+N0208	ft_criterion	EC3	manual: adjudicated (2 of 3)
+N0282	ft_decision	ex	manual: adjudicated (2 of 3): Trace checks serve as evaluation metric for skill regressions.
+N0282	ft_criterion	EC3	manual: adjudicated (2 of 3)
+N0299	ft_decision	ex	manual: adjudicated (2 of 3): Empirical study of skill harm; trajectories only evidence for paired comparison.
+N0299	ft_criterion	EC3	manual: adjudicated (2 of 3)
+N0594	ft_decision	ex	manual: adjudicated (2 of 3): Replays validation commands to grade test adequacy; trajectory is analysis input.
+N0594	ft_criterion	EC3	manual: adjudicated (2 of 3)
+S0098	ft_decision	ex	manual: adjudicated (2 of 3): Telemetry feeds drift detection and release policy, not a record contribution.
+S0098	ft_criterion	EC3	manual: adjudicated (2 of 3)
+S0260	ft_decision	ex	manual: adjudicated (2 of 3): Recovery decision contract; audit records are secondary to checkpoint reuse.
+S0260	ft_criterion	EC3	manual: adjudicated (2 of 3)
+S0269	ft_decision	ex	manual: adjudicated (2 of 3): Hallucination benchmark judges trajectories; trace is input to metric.
+S0269	ft_criterion	EC3	manual: adjudicated (2 of 3)
+S0365	ft_decision	ex	manual: adjudicated (2 of 3): training telemetry only feeds a detector and diagnoser
+S0365	ft_criterion	EC3	manual: adjudicated (2 of 3)
+S0527	ft_decision	ex	manual: adjudicated (2 of 3): proofs bind a committed model bundle, not recorded runs
+S0527	ft_criterion	EC2	manual: adjudicated (2 of 3)
+S0703	ft_decision	ex	manual: adjudicated (2 of 3): compares workflow tools; provenance one requirement of ten
+S0703	ft_criterion	EC3	manual: adjudicated (2 of 3)
+W00646	ft_decision	ex	manual: adjudicated (2 of 3): provenance inherited from AiiDA, no record contribution
+W00646	ft_criterion	EC3	manual: adjudicated (2 of 3)
+C10926	ft_decision	ex	manual: adjudicated (2 of 3): Traceability of carbon credit assets, events and actors on blockchain; records business asset lifecycle events, not the execution of a computational system.
+C10926	ft_criterion	EC1	manual: adjudicated (2 of 3)
+C12687	ft_decision	ex	manual: adjudicated (2 of 3): Self-evolution protocol for agent resources; version histories of resources serve updating and rollback, not a model, capture or audit of run records.
+C12687	ft_criterion	EC3	manual: adjudicated (2 of 3)
+C12769	ft_decision	ex	manual: adjudicated (2 of 3): MCTS-based repair of multi-agent failures; replayable failure trajectories are only input to the repair search and the benchmark targets repair, not the record.
+C12769	ft_criterion	EC3	manual: adjudicated (2 of 3)
+C13821	ft_decision	ex	manual: adjudicated (2 of 3): Provenance and lineage of data inside knowledge graphs (source, transformation, confidence), not the record of an executed system run.
+C13821	ft_criterion	EC1	manual: adjudicated (2 of 3)
+C13846	ft_decision	ex	manual: adjudicated (2 of 3): PROBE uses failed-run telemetry as input to diagnosis and recovery guidance; the contribution is recovery, with no new model, capture or audit of the record.
+C13846	ft_criterion	EC3	manual: adjudicated (2 of 3)
+C07132	ft_decision	ex	manual: adjudicated (2 of 3): CI/CD logs are only input to an LLM root cause and remediation pipeline; no contribution about the log record itself.
+C07132	ft_criterion	EC3	manual: adjudicated (2 of 3)
+W09833	ft_decision	ex	manual: adjudicated (2 of 3): Its record holds the status, evidence and publication permission of research claims plus an action ledger of claim transitions, not the execution of an agent, workflow or ML pipeline.
+W09833	ft_criterion	EC1	manual: adjudicated (2 of 3)
+W13131	ft_decision	ex	manual: adjudicated (2 of 3): Its contribution is a data poisoning attack study; the proposed hashing, Merkle and signature defense commits to datasets and manifests, not to a record of pipeline runs.
+W13131	ft_criterion	EC1	manual: adjudicated (2 of 3)
+C14647	ft_decision	ex	same study as C11087 (arXiv 2607.25637), found twice; C11087 kept
+C14647	ft_criterion	EC7	same study as C11087 (arXiv 2607.25637)
+C14647	ft_reason	same study as C11087 (arXiv 2607.25637)	EC7 duplicate found on 17/11
+N0073	ft_decision	ex	manual EC7 (16/12 number audit): arXiv version of the FSE 2026 paper, kept as C10161
+N0073	ft_criterion	EC7	manual EC7 (16/12 number audit): arXiv version of the FSE 2026 paper, kept as C10161
+S0257	ft_decision	ex	manual EC7 (16/12 number audit): arXiv version of the ICLR paper, kept as C11552
+S0257	ft_criterion	EC7	manual EC7 (16/12 number audit): arXiv version of the ICLR paper, kept as C11552
+C14781	ft_decision	ex	manual EC7 (16/12 number audit): arXiv version of the Digital Threats article, kept as R0012
+C14781	ft_criterion	EC7	manual EC7 (16/12 number audit): arXiv version of the Digital Threats article, kept as R0012
+C16053	ft_decision	ex	manual EC7 (16/12 number audit): second record of the same arXiv preprint 2609.17930, kept as S0250
+C16053	ft_criterion	EC7	manual EC7 (16/12 number audit): second record of the same arXiv preprint 2609.17930, kept as S0250
+N0853	ft_decision	ex	manual EC7 (16/12 number audit): arXiv version of the ICPE 2026 work-in-progress paper, kept as N0011
+N0853	ft_criterion	EC7	manual EC7 (16/12 number audit): arXiv version of the ICPE 2026 work-in-progress paper, kept as N0011
+S0119	ft_decision	ex	manual EC7 (16/12 number audit): second record of the same arXiv preprint 2607.20491, kept as S0114
+S0119	ft_criterion	EC7	manual EC7 (16/12 number audit): second record of the same arXiv preprint 2607.20491, kept as S0114
+C08528	ft_decision	ex	manual EC7 (16/12 number audit): second record of the same arXiv preprint 2509.23735, kept as S0154
+C08528	ft_criterion	EC7	manual EC7 (16/12 number audit): second record of the same arXiv preprint 2509.23735, kept as S0154
+N0330	ft_decision	ex	blind full-text reading 16/12, adjudicated: Pramana defines a typed claim attestation wire format that records an agent's claims with their sources and verifies them against the source; it records the grounding of output content, not the agent's executed steps.
+N0330	ft_criterion	EC1	blind full-text reading 16/12, adjudicated: Pramana defines a typed claim attestation wire format that records an agent's claims with their sources and verifies them against the source; it records the grounding of output content, not the agent's executed steps.
+W01491	ft_decision	ex	blind full-text reading 16/12, adjudicated: OneProvenance extracts coarse-grained provenance of database queries and stored procedures from query event logs for Microsoft Purview; its record is database query provenance, which the map excludes.
+W01491	ft_criterion	EC1	blind full-text reading 16/12, adjudicated: OneProvenance extracts coarse-grained provenance of database queries and stored procedures from query event logs for Microsoft Purview; its record is database query provenance, which the map excludes.
+S0134	ft_decision	ex	blind full-text reading 16/12, adjudicated: The OCED report proposes a core data model for object-centric event data exchanged between source information systems and process mining tools, whose events describe business process observations such as purchase orders and invoices rather than executions of a computational workflow, pipeline, or ag
+S0134	ft_criterion	EC1	blind full-text reading 16/12, adjudicated: The OCED report proposes a core data model for object-centric event data exchanged between source information systems and process mining tools, whose events describe business process observations such as purchase orders and invoices rather than executions of a computational workflow, pipeline, or ag
+C16817	ft_decision	ex	blind full-text reading 16/12, adjudicated: Attributes the origin of unsafe code in self-evolving coding agents from archived program versions, timestamps, and behavioral fingerprints, explicitly without execution or derivation records.
+C16817	ft_criterion	EC1	blind full-text reading 16/12, adjudicated: Attributes the origin of unsafe code in self-evolving coding agents from archived program versions, timestamps, and behavioral fingerprints, explicitly without execution or derivation records.
+C00627	ft_decision	ex	blind full-text reading 16/12, adjudicated: Registers AI assets (datasets, operations, models) with hash, URL, metadata, and parent links in a blockchain smart contract for traceability and exchange, without recording any execution.
+C00627	ft_criterion	EC2	blind full-text reading 16/12, adjudicated: Registers AI assets (datasets, operations, models) with hash, URL, metadata, and parent links in a blockchain smart contract for traceability and exchange, without recording any execution.
+C18910	ft_decision	ex	blind full-text reading 16/12, adjudicated: An impact review that synthesizes infrastructure for AI-assisted materials discovery and argues for provenance-linked living scientific records, discussing ScienceClaw x Infinite as one illustration.
+C18910	ft_criterion	EC5	blind full-text reading 16/12, adjudicated: An impact review that synthesizes infrastructure for AI-assisted materials discovery and argues for provenance-linked living scientific records, discussing ScienceClaw x Infinite as one illustration.
+C15931	ft_decision	ex	blind full-text reading 16/12, adjudicated: Attaches column-level derivation lineage of SQL query results to cached agent memory entries for access control, a provenance of database query results rather than of the agent execution.
+C15931	ft_criterion	EC1	blind full-text reading 16/12, adjudicated: Attaches column-level derivation lineage of SQL query results to cached agent memory entries for access control, a provenance of database query results rather than of the agent execution.
+W00054	ft_decision	ex	blind full-text reading 16/12, adjudicated: Couples code profilers with PROV-Df workflow provenance and domain data for runtime debugging queries, but it was first published online in June 2018, before 2020.
+W00054	ft_criterion	IC4	blind full-text reading 16/12, adjudicated: Couples code profilers with PROV-Df workflow provenance and domain data for runtime debugging queries, but it was first published online in June 2018, before 2020.
+C18270	ft_decision	ex	blind full-text reading 16/12, adjudicated: Proposes a typed provenance graph over memory evidence and claims plus a release guardrail for an agent's autobiographical assertions; the record tracks the epistemic origin of stored claims, not the agent's execution.
+C18270	ft_criterion	EC1	blind full-text reading 16/12, adjudicated: Proposes a typed provenance graph over memory evidence and claims plus a release guardrail for an agent's autobiographical assertions; the record tracks the epistemic origin of stored claims, not the agent's execution.
+C13618	ft_decision	ex	blind full-text reading 16/12, adjudicated: ContextNest specifies governed, versioned, hash-chained knowledge vaults for agent retrieval; its records describe the provenance and versions of documents, with context-consumption audit traces as one mechanism.
+C13618	ft_criterion	EC1	blind full-text reading 16/12, adjudicated: ContextNest specifies governed, versioned, hash-chained knowledge vaults for agent retrieval; its records describe the provenance and versions of documents, with context-consumption audit traces as one mechanism.
+W00150	ft_decision	ex	blind full-text reading 16/12, adjudicated: Online data reduction with provenance monitoring and user steering in d-Chiron extends PROV-Wf for user adaptations, but the article was first available online in December 2017, before 2020.
+W00150	ft_criterion	IC4	blind full-text reading 16/12, adjudicated: Online data reduction with provenance monitoring and user steering in d-Chiron extends PROV-Wf for user adaptations, but the article was first available online in December 2017, before 2020.
+W02881	ft_decision	ex	blind full-text reading 16/12, adjudicated: IBIS registers datasets, licenses, and models on a blockchain for copyright compliance; its lineage is registry metadata (model identifier, hyperparameters, training dataset ids) written after training, with no capture of the training execution.
+W02881	ft_criterion	EC2	blind full-text reading 16/12, adjudicated: IBIS registers datasets, licenses, and models on a blockchain for copyright compliance; its lineage is registry metadata (model identifier, hyperparameters, training dataset ids) written after training, with no capture of the training execution.
+W01090	ft_decision	ex	blind full-text reading 16/12, adjudicated: Proposes role-based access control for scientific workflow provenance with policy quality checks, but it was first published online in June 2019, before 2020.
+W01090	ft_criterion	IC4	blind full-text reading 16/12, adjudicated: Proposes role-based access control for scientific workflow provenance with policy quality checks, but it was first published online in June 2019, before 2020.
+C18360	ft_decision	ex	blind full-text reading 16/12, adjudicated: Specifies an immutable community record of artifacts, claims, arguments, and evidence citations that agents publish; it records scientific discourse and self-reported analyses, with no capture of agent executions.
+C18360	ft_criterion	EC1	blind full-text reading 16/12, adjudicated: Specifies an immutable community record of artifacts, claims, arguments, and evidence citations that agents publish; it records scientific discourse and self-reported analyses, with no capture of agent executions.
+C01662	ft_decision	ex	blind full-text reading 16/12, adjudicated: Vamsa derives which dataset columns feed an ML model by static analysis of Python scripts, so it records no execution of the script.
+C01662	ft_criterion	EC2	blind full-text reading 16/12, adjudicated: Vamsa derives which dataset columns feed an ML model by static analysis of Python scripts, so it records no execution of the script.
+C16510	year	2026	first public version is the SSRN preprint of 2026 (10.2139/ssrn.6947764); the journal version is dated 2027 (16/12 number audit)
+C15621	frameworks	Who&When (Magentic-One|CaptainAgent traces)	framework names separated by | (16/12 number audit)
+N0256	frameworks	SmolAgents|OpenDeepSearch|OpenManus|OctoTools|Magentic-One|OWL|BFCL function-calling agents	framework names separated by | (16/12 number audit)
+N0286	frameworks	AutoGen|LangGraph|CAMEL|MetaGPT|OpenAI Agents SDK|TraceElephant traces	framework names separated by | (16/12 number audit)
+N0422	frameworks	OpenHands|SWE-agent output directories|SWE-bench Lite|SWE-Gym|PostgreSQL|cloud object store	framework names separated by | (16/12 number audit)
+N0652	frameworks	RationAI digital-pathology ML pipeline (custom)|W3C PROV bundles	framework names separated by | (16/12 number audit)
+N0661	frameworks	DfAnalyzer (DfA-lib C++/Python/Java); libMesh|FEniCS|Spark applications	framework names separated by | (16/12 number audit)
+N0665	frameworks	rdtLite|E2ETools (provSummarizeR|provDebugR|provExplainR|provParseR)|R	framework names separated by | (16/12 number audit)
+N0967	frameworks	iKNOW (Django|Docker)	framework names separated by | (16/12 number audit)
+W65571	frameworks	Who&When|TraceElephant|CatchBench multi-agent traces	framework names separated by | (16/12 number audit)
+W59134	frameworks	Who&When and MAD corpora|six multi-agent systems	framework names separated by | (16/12 number audit)
+S0452	model	prov_o	provcheck_out_5 (18/12): d-Chiron keeps Chiron's W3C PROV compliant schema (Sec 3, 4)
+W02916	model	prov_o|ontology_other	provcheck_out_5 (18/12): OntoExpLine with its ProvONE branch (PROV-O extension) and DfAnalyzer PROV data model (Sec 2, 4)
+F2147	model	prov_o|ontology_other	provcheck_out_5 (18/12): Doc-Bias ontology extends PROV-O with DCAT and ML Schema (Sec V)
+G5355	model	prov_o	provcheck_out_5 (18/12): audit records modeled in PROV-DM entities, activities, agents (Sec 2, 3.5)
+C15229	venue	arXiv	audit 18/12: arXiv 2607.24117 (Raja, independent researcher); the SBBD 2026 DOI 10.5753/sbbd.2026.249150 belongs to another paper, merged by mistake in the trial searches
+C15229	venue_type	preprint	audit 18/12: arXiv preprint, no peer-reviewed version
+C15229	community	AI	audit 18/12: preprint, community judged from topic (claim provenance in multi-agent knowledge systems)
+C11996	venue	Findings of the Association for Computational Linguistics: EMNLP 2026	venuecheck 18/12: published version, https://doi.org/10.18653/2026.findings-emnlp.598
+C11996	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+C11996	community	AI	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+C19004	venue	Proceedings of the AAAI Symposium Series vol. 10 (AAAI Fall Symposium 2026)	venuecheck 18/12: published version, https://doi.org/10.1609/aaaiss.v10i1.43519
+C19004	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+C19004	community	AI	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+S0085	venue	2026 IEEE Working Conference on Software Visualization (VISSOFT)	venuecheck 18/12: published version, https://doi.org/10.1109/vissoft71254.2026.00030
+S0085	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+S0085	community	SE	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+N0256	venue	Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026, main)	venuecheck 18/12: published version, https://doi.org/10.18653/2026.emnlp-main.925
+N0256	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+N0256	community	AI	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+C08575	venue	ICLR 2026 (International Conference on Learning Representations)	venuecheck 18/12: published version, https://proceedings.iclr.cc/paper_files/paper/2026/hash/2f5fdce256ff0d7fb774da76e5e63209-Abstract-Conference.html
+C08575	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+C08575	community	AI	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+C19679	venue	2026 IEEE International Conference on eScience (eScience)	venuecheck 18/12: published version, https://doi.org/10.1109/escience70237.2026.00039
+C19679	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+C19679	community	DB	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+C19536	venue	Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026)	venuecheck 18/12: published version, https://doi.org/10.18653/2026.realm-1.46
+C19536	venue_type	workshop	venuecheck 18/12: the published version is classified (Section 3.4)
+C19536	community	AI	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+C19128	venue	Findings of the Association for Computational Linguistics: EMNLP 2026	venuecheck 18/12: published version, https://doi.org/10.18653/2026.findings-emnlp.437
+C19128	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+C19128	community	AI	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+C05160	venue	2023 IEEE International Conference on Cluster Computing (CLUSTER)	venuecheck 18/12: published version, https://doi.org/10.1109/cluster52292.2023.00026
+C05160	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+C05160	community	other	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+S0025	venue	2026 IEEE International Conference on Software Maintenance and Evolution (ICSME)	venuecheck 18/12: published version, https://doi.org/10.1109/icsme67971.2026.00115
+S0025	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+S0025	community	SE	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+W10230	venue	GigaScience 9(12), giaa106 (2020)	venuecheck 18/12: published version, https://doi.org/10.1093/gigascience/giaa106
+W10230	venue_type	journal	venuecheck 18/12: the published version is classified (Section 3.4)
+W10230	community	other	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+C07798	venue	ICLR 2026 (International Conference on Learning Representations)	venuecheck 18/12: published version, https://proceedings.iclr.cc/paper_files/paper/2026/hash/134ed7a477770f227f12450ef0cbb8f4-Abstract-Conference.html
+C07798	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+C07798	community	AI	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+S0263	venue	Findings of the Association for Computational Linguistics: EMNLP 2026	venuecheck 18/12: published version, https://doi.org/10.18653/2026.findings-emnlp.530
+S0263	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+S0263	community	AI	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+C11688	venue	Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations	venuecheck 18/12: published version, https://doi.org/10.18653/2026.emnlp-demos.84
+C11688	venue_type	conference	venuecheck 18/12: the published version is classified (Section 3.4)
+C11688	community	AI	venuecheck 18/12: a peer-reviewed study takes the community of its venue
+N0149	venue	arXiv	venuecheck 18/12: no documented TVCG acceptance (unfilled IEEE VGTC template), arXiv 2603.28106
+N0149	venue_type	preprint	venuecheck 18/12: no documented acceptance
+C13242	venue_type	conference	venue convention 18/12: Findings of the ACL are proceedings, typed conference as the other Findings studies
+C00422	venue_type	journal	venue convention 18/12: PVLDB is a journal, as for C17257, W00268, S0747
+C17893	community	AI	community convention 18/12: one community per specialized venue (ACL)
+C19666	community	AI	community convention 18/12: one community per specialized venue (ACM CAIS)
+S0535	community	DB	community convention 18/12: one community per specialized venue (IEEE eScience)
+W31490	community	DB	community convention 18/12: one community per specialized venue (IEEE eScience)
+W57516	community	DB	community convention 18/12: one community per specialized venue (IEEE eScience)
+C06748	community	other	community convention 18/12: one community per specialized venue (IEEE TPDS)
+W00103	community	other	community convention 18/12: one community per specialized venue (FGCS)
+W02913	community	DB	community convention 18/12: one community per specialized venue (JIDM)
+G5353	community	AI	community convention 18/12: one community per specialized venue (NeurIPS)
+C03149	community	other	community convention 18/12: one community per specialized venue (WORKS)
+N0822	community	SW	community convention 18/12: one community per specialized venue (WWW Companion)
+C13323	community	AI	community convention 18/12: one community per specialized venue (REALM, an ACL workshop)
+W38446	community	AI	community convention 18/12: one community per specialized venue (EMNLP)
+C14009	venue	ICPE 2026 (ACM/SPEC International Conference on Performance Engineering)	venue 18/12: DOI 10.1145/3777911.3801104 in studies.bib
+C06415	venue	VLDB 2024 PhD Workshop	venue 18/12: arXiv journal_ref "VLDB 2024 Workshop: VLDB Ph.D. Workshop"
+C14009	venue	Companion of the 17th ACM/SPEC International Conference on Performance Engineering (ICPE 2026)	venue 18/12: Crossref 10.1145/3777911.3801104, work-in-progress paper, proceedings-article
+C17775	model	own_schema	consistency 18/12: "OpenTelemetry only" means no model beyond the spans, so it cannot stand with a schema of the study's own
+C11438	model	own_schema	consistency 18/12: "OpenTelemetry only" means no model beyond the spans, so it cannot stand with a schema of the study's own
+W29054	model	own_schema	consistency 18/12: "OpenTelemetry only" means no model beyond the spans, so it cannot stand with a schema of the study's own
+W30246	model	own_schema	consistency 18/12: "OpenTelemetry only" means no model beyond the spans, so it cannot stand with a schema of the study's own
+W38532	model	own_schema	consistency 18/12: "OpenTelemetry only" means no model beyond the spans, so it cannot stand with a schema of the study's own

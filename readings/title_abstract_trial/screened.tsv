@@ -1,0 +1,1815 @@
+id	decision	criterion	reason
+C00045	ex	EC6	IETF internet draft, not a study
+C00046	ex	EC6	ML-Schema web document, not a study
+C00047	ex	EC6	software package metadata, not a study
+C00048	ex	EC5	survey
+C00049	ex	EC6	protocol specification
+C00050	ex	EC6	grey source
+C00051	ex	EC6	standard specification
+C00052	ex	EC6	W3C specification
+C00053	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C00054	ex	EC2	ML metadata schema
+C00055	ex	EC6	pull request, not a study
+C00056	ex	EC1	ontology methodology
+C00057	ex	EC2	ML schema ontology
+C00058	ex	EC6	W3C specification
+C00059	ex	EC6	W3C specification
+C00060	ex	EC6	ontology specification
+C00061	ex	EC6	W3C specification
+C00062	ex	EC6	W3C specification
+C00063	ex	EC6	W3C specification
+C00064	ex	EC2	ML lifecycle provenance
+C00065	ex	EC6	W3C specification
+C00066	ex	EC6	registry artifact, not a study
+C00067	ex	EC6	W3C specification
+C00068	ex	EC6	trace artifact, not a study
+C00069	ex	EC3	reasoning model evaluation, no record
+C00070	ex	EC6	W3C specification
+C00071	ex	EC6	community group page
+C00182	ex	EC4	multi-agent UAV planning
+C00272	ex	EC4	other sense of agent/trace/lineage/provenance
+C00274	ex	EC3	ontology or KG used as domain tool, no execution record
+C00418	ex	EC4	other sense of agent/trace/lineage/provenance
+C00422	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C00502	ex	EC4	multi-agent control or learning, other sense
+C00514	ex	EC4	multi-agent control or learning, other sense
+C00521	ex	EC1	decision ontology
+C00530	ex	EC4	other sense of agent/trace/lineage/provenance
+C00640	ex	EC4	other sense of agent/trace/lineage/provenance
+C00644	ex	EC4	other sense of agent/trace/lineage/provenance
+C00710	ex	EC1	training data influence
+C00740	ex	EC4	other sense of agent/trace/lineage/provenance
+C00792	ex	EC4	other sense of agent/trace/lineage/provenance
+C00882	ex	EC4	other sense of agent/trace/lineage/provenance
+C00887	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C00913	ex	EC4	multi-agent control or learning, other sense
+C01074	ex	EC4	multi-agent control or learning, other sense
+C01075	ex	EC4	multi-agent control or learning, other sense
+C01081	ex	EC3	ontology or KG used as domain tool, no execution record
+C01113	ex	EC3	ontology or KG used as domain tool, no execution record
+C01140	ex	EC4	multi-agent control or learning, other sense
+C01167	ex	EC3	ontology or KG used as domain tool, no execution record
+C01169	ex	EC3	ontology or KG used as domain tool, no execution record
+C01173	ex	EC4	other sense of agent/trace/lineage/provenance
+C01188	ex	EC4	multi-agent control or learning, other sense
+C01197	ex	EC4	multi-agent control or learning, other sense
+C01234	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C01273	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C01274	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C01276	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C01277	in		PROV-O tracking of agents in multi-agent analysis
+C01278	ex	EC4	other sense of agent/trace/lineage/provenance
+C01279	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C01350	ex	EC3	ontology or KG used as domain tool, no execution record
+C01423	ex	EC3	ontology or KG used as domain tool, no execution record
+C01568	ex	EC3	ontology or KG used as domain tool, no execution record
+C01587	ex	EC3	ontology or KG used as domain tool, no execution record
+C01592	ex	EC1	NLP faithfulness
+C01597	unsure		title only: traceability and accountability in autonomous agents
+C01600	ex	EC3	agents used as tool, no execution record
+C01603	ex	EC4	other sense of agent/trace/lineage/provenance
+C01655	ex	EC4	other sense of agent/trace/lineage/provenance
+C01662	ex	EC2	ML script provenance
+C01688	ex	EC2	ML workflow provenance
+C01774	ex	EC4	other sense of agent/trace/lineage/provenance
+C01792	ex	EC4	multi-agent control or learning, other sense
+C01801	unsure		accountability ontology for AI systems; agent scope unclear
+C01838	ex	EC3	ontology or KG used as domain tool, no execution record
+C01915	ex	EC4	other sense of agent/trace/lineage/provenance
+C02077	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C02081	ex	EC1	economics
+C02175	ex	EC3	agents used as tool, no execution record
+C02189	ex	EC4	other sense of agent/trace/lineage/provenance
+C02231	ex	EC4	other sense of agent/trace/lineage/provenance
+C02239	ex	EC4	other sense of agent/trace/lineage/provenance
+C02298	ex	EC1	ontology tool
+C02348	ex	EC4	other sense of agent/trace/lineage/provenance
+C02392	ex	EC4	multi-agent control or learning, other sense
+C02420	ex	EC3	ontology or KG used as domain tool, no execution record
+C02437	ex	EC4	other sense of agent/trace/lineage/provenance
+C02504	ex	EC4	other sense of agent/trace/lineage/provenance
+C02530	ex	EC4	multi-agent control or learning, other sense
+C02562	ex	EC4	multi-agent control or learning, other sense
+C02566	ex	EC4	multi-agent control or learning, other sense
+C02607	ex	EC4	multi-agent control or learning, other sense
+C02608	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C02611	unsure		blame attribution in multi-agent decision making; record use unclear
+C02625	ex	EC3	ontology for teaming, no run record
+C02645	ex	EC4	transparency control model
+C02707	ex	EC2	ML pipelines
+C02725	ex	EC4	multi-agent control or learning, other sense
+C02781	ex	EC1	ontology
+C02782	ex	EC1	ontology
+C02794	unsure		accountability in multiagent organizations; record use unclear
+C02829	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C02836	ex	EC4	multi-agent control or learning, other sense
+C02930	unsure		accountability tooling for AI systems; agent scope unclear
+C02967	ex	EC4	multi-agent control or learning, other sense
+C02992	ex	EC5	survey
+C03137	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C03187	ex	EC3	ontology or KG used as domain tool, no execution record
+C03195	unsure		accountability in multi-agent organizations; no abstract
+C03224	ex	EC1	AI risk ontology, no agent
+C03297	in		decision provenance of autonomous agents with W3C PROV
+C03380	ex	EC4	transparency control model
+C03393	ex	EC4	multi-agent control or learning, other sense
+C03432	ex	EC3	supply-chain signing vulnerabilities, no agent run record
+C03521	ex	EC3	ontology or KG used as domain tool, no execution record
+C03553	ex	EC4	multi-agent control or learning, other sense
+C03596	ex	EC3	ontology or KG used as domain tool, no execution record
+C03690	ex	EC2	DL provenance
+C03730	ex	EC1	ontology engineering
+C03739	ex	EC4	multi-agent control or learning, other sense
+C03742	ex	EC5	survey
+C03821	ex	EC3	MAS with ontology for ideas
+C03845	ex	EC4	multi-agent control or learning, other sense
+C03862	ex	EC4	multi-agent control or learning, other sense
+C03943	ex	EC4	other sense of agent/trace/lineage/provenance
+C03946	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C03983	ex	EC1	reproducible builds
+C04005	in		runtime attestation and provenance tracking for AI agents
+C04119	ex	EC3	ontology or KG used as domain tool, no execution record
+C04152	ex	EC2	ML pipeline observability
+C04200	unsure		RAInS accountability KG for AI systems; agent scope unclear
+C04330	in		forensic analysis of prompt injection on LLM agents
+C04360	ex	EC4	multi-agent control or learning, other sense
+C04363	ex	EC4	multi-agent control or learning, other sense
+C04415	ex	EC3	ontology or KG used as domain tool, no execution record
+C04420	ex	EC6	vocabulary specification
+C04434	ex	EC1	SBOM study
+C04457	ex	EC4	other sense of agent/trace/lineage/provenance
+C04471	ex	EC4	other sense of agent/trace/lineage/provenance
+C04475	ex	EC4	multi-agent control or learning, other sense
+C04492	ex	EC4	multi-agent control or learning, other sense
+C04518	ex	EC3	agent framework
+C04604	ex	EC4	multi-agent control or learning, other sense
+C04657	ex	EC3	ontology or KG used as domain tool, no execution record
+C04668	ex	EC6	vocabulary specification
+C04703	ex	EC4	multi-agent control or learning, other sense
+C04720	ex	EC4	multi-agent control or learning, other sense
+C04725	ex	EC6	vocabulary specification
+C04726	ex	EC6	vocabulary specification
+C04731	ex	EC1	evidence ontology, no agent
+C04744	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C04800	ex	EC3	ontology or KG used as domain tool, no execution record
+C04809	unsure		LLM agent governance with auditability; mechanism unclear
+C04875	ex	EC3	ontology or KG used as domain tool, no execution record
+C04876	ex	EC4	multi-agent control or learning, other sense
+C04903	ex	EC3	CoT faithfulness
+C04924	ex	EC4	multi-agent control or learning, other sense
+C04950	ex	EC4	multi-agent control or learning, other sense
+C04953	ex	EC1	NLG attribution
+C04968	ex	EC2	ML experiment provenance
+C04973	ex	EC4	multi-agent control or learning, other sense
+C04975	ex	EC3	ontology or KG used as domain tool, no execution record
+C04988	ex	EC4	multi-agent control or learning, other sense
+C04992	ex	EC4	satellite telemetry
+C05001	ex	EC4	multi-agent control or learning, other sense
+C05007	ex	EC4	multi-agent control or learning, other sense
+C05020	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C05046	ex	EC4	multi-agent control or learning, other sense
+C05049	ex	EC4	multi-agent control or learning, other sense
+C05055	ex	EC4	observability analysis in MAS, other sense
+C05056	ex	EC4	observability analysis in MAS, other sense
+C05073	ex	EC3	ontology or KG used as domain tool, no execution record
+C05081	ex	EC4	multi-agent control or learning, other sense
+C05099	ex	EC4	multi-agent control or learning, other sense
+C05100	ex	EC4	multi-agent control or learning, other sense
+C05126	ex	EC6	white paper, grey source
+C05135	ex	EC1	unrelated
+C05160	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C05180	ex	EC3	agents used for cloud RCA
+C05187	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C05202	ex	EC3	agent learning
+C05249	ex	EC4	multi-agent control or learning, other sense
+C05272	ex	EC3	prompting
+C05278	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C05299	ex	EC4	multi-agent control or learning, other sense
+C05306	ex	EC4	multi-agent control or learning, other sense
+C05389	ex	EC3	KG reasoning
+C05393	ex	EC1	AI Act analysis, no agent
+C05399	ex	EC3	ontology or KG used as domain tool, no execution record
+C05404	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C05407	ex	EC4	multi-agent control or learning, other sense
+C05425	ex	EC1	training data attribution
+C05429	ex	EC4	transparency in simulation
+C05430	ex	EC3	prompting
+C05462	ex	EC4	multi-agent control or learning, other sense
+C05487	ex	EC4	multi-agent control or learning, other sense
+C05709	ex	EC4	multi-agent control or learning, other sense
+C05741	ex	EC3	architecture taxonomy, no record contribution
+C05778	ex	EC3	ontology or KG used as domain tool, no execution record
+C05786	ex	EC3	captures agent I/O only to predict MAS performance
+C05788	in		AgentOps observability of LLM agents
+C05789	ex	EC3	ontology or KG used as domain tool, no execution record
+C05791	ex	EC3	agent framework
+C05792	ex	EC3	runtime enforcement, no record
+C05798	ex	EC1	AI documentation, no agent
+C05811	ex	EC1	AI Act cataloguing, no agent
+C05856	ex	EC3	ontology or KG used as domain tool, no execution record
+C05871	ex	EC4	multi-agent control or learning, other sense
+C05877	ex	EC3	agents used for log-based threat detection
+C05885	ex	EC3	agent framework, no record contribution
+C05892	ex	EC3	ontology or KG used as domain tool, no execution record
+C05898	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C05900	ex	EC3	agents used as tool, no execution record
+C05922	ex	EC3	ontology or KG used as domain tool, no execution record
+C05960	ex	EC4	multi-agent control or learning, other sense
+C05962	ex	EC1	data integration
+C05967	ex	EC4	multi-agent control or learning, other sense
+C05983	ex	EC3	ontology or KG used as domain tool, no execution record
+C06007	ex	EC3	agents used as tool, no execution record
+C06012	unsure		accountability semantics in MAS; no abstract
+C06018	ex	EC3	ontology or KG used as domain tool, no execution record
+C06026	ex	EC3	ontology or KG used as domain tool, no execution record
+C06035	ex	EC1	context attribution
+C06040	ex	EC1	database provenance
+C06041	unsure		traceability for conversational assistants; abstract unclear
+C06055	ex	EC1	dataset metadata
+C06059	ex	EC3	ontology or KG used as domain tool, no execution record
+C06071	ex	EC1	privacy vocabulary
+C06079	ex	EC3	agents used as tool, no execution record
+C06118	ex	EC1	AI Act ontology, no agent
+C06119	ex	EC3	ontology or KG used as domain tool, no execution record
+C06142	ex	EC3	ontology or KG used as domain tool, no execution record
+C06144	ex	EC4	network telemetry
+C06164	ex	EC3	prompt programming
+C06211	ex	EC3	ontology or KG used as domain tool, no execution record
+C06249	ex	EC3	evaluation process model, no record
+C06264	ex	EC3	agents used for RCA
+C06292	in		forensic artifacts of AutoGen multi-agent platform
+C06317	ex	EC3	ontology or KG used as domain tool, no execution record
+C06323	ex	EC4	multi-agent control or learning, other sense
+C06326	ex	EC3	governance essay, no record model
+C06362	ex	EC4	multi-agent control or learning, other sense
+C06385	unsure		instance IDs for AI systems; agent link and record unclear
+C06400	ex	EC3	debate
+C06402	ex	EC4	other sense of agent/trace/lineage/provenance
+C06464	ex	EC3	KPI framework
+C06492	ex	EC3	ontology or KG used as domain tool, no execution record
+C06507	ex	EC4	blockchain food traceability
+C06529	ex	EC4	multi-agent control or learning, other sense
+C06534	ex	EC3	agents used for RCA
+C06539	ex	EC3	agent system
+C06567	ex	EC3	agent framework
+C06585	ex	EC4	multi-agent control or learning, other sense
+C06587	ex	EC4	multi-agent control or learning, other sense
+C06590	ex	EC4	other sense of agent/trace/lineage/provenance
+C06598	ex	EC4	multi-agent control or learning, other sense
+C06599	ex	EC4	multi-agent control or learning, other sense
+C06608	ex	EC3	ontology or KG used as domain tool, no execution record
+C06609	ex	EC4	multi-agent control or learning, other sense
+C06654	ex	EC4	multi-agent control or learning, other sense
+C06656	ex	EC3	ontology or KG used as domain tool, no execution record
+C06659	ex	EC4	multi-agent control or learning, other sense
+C06673	ex	EC3	ontology or KG used as domain tool, no execution record
+C06674	ex	EC4	multi-agent control or learning, other sense
+C06675	ex	EC4	multi-agent control or learning, other sense
+C06676	ex	EC1	domain ontology
+C06698	ex	EC4	multi-agent control or learning, other sense
+C06713	ex	EC4	multi-agent control or learning, other sense
+C06719	ex	EC4	multi-agent control or learning, other sense
+C06728	ex	EC3	ontology or KG used as domain tool, no execution record
+C06737	ex	EC1	unrelated
+C06751	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C06754	ex	EC2	provenance for ML explainability
+C06781	ex	EC6	regulation text
+C06812	ex	EC3	RAG customer service
+C06829	ex	EC1	ontology engineering
+C06837	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C06860	ex	EC4	multi-agent control or learning, other sense
+C06861	ex	EC4	multi-agent control or learning, other sense
+C06865	ex	EC1	package signing
+C06907	ex	EC3	ontology or KG used as domain tool, no execution record
+C06914	ex	EC3	information flow defence without run record
+C06930	ex	EC4	network telemetry
+C06939	ex	EC2	dataset provenance audit
+C06986	ex	EC3	token attribution
+C07007	ex	EC3	agents used as tool, no execution record
+C07049	ex	EC3	MAS design ontology
+C07050	ex	EC3	agents used as tool, no execution record
+C07051	ex	EC3	LLM and KG roadmap
+C07058	ex	EC1	ontology analysis
+C07060	ex	EC3	ontology or KG used as domain tool, no execution record
+C07064	ex	EC3	ontology or KG used as domain tool, no execution record
+C07079	in		agent visibility: identifiers, real-time monitoring, activity logs
+C07085	in		Watson cognitive observability of LLM agent reasoning traces
+C07090	ex	EC2	model cards
+C07107	ex	EC2	workflow provenance for RTAI, ML lifecycle vision
+C07109	ex	EC1	scientific workflows
+C07112	ex	EC3	ontology or KG used as domain tool, no execution record
+C07465	ex	EC3	ontology or KG used as domain tool, no execution record
+C07476	ex	EC3	ontology or KG used as domain tool, no execution record
+C07493	ex	EC4	multi-agent control or learning, other sense
+C07503	ex	EC3	ontology or KG used as domain tool, no execution record
+C07510	ex	EC4	MARL controls observability pipeline
+C07514	ex	EC3	ontology or KG used as domain tool, no execution record
+C07541	in		provenance-aware KG in multi-agent decision support for traceability
+C07552	ex	EC6	product guide
+C07566	ex	EC4	multi-agent control or learning, other sense
+C07569	in		MCP-based tamper-proof provenance and accountability for agents
+C07573	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C07575	ex	EC3	ontology or KG used as domain tool, no execution record
+C07579	ex	EC5	survey
+C07580	ex	EC5	survey
+C07586	ex	EC5	survey
+C07601	ex	EC5	survey
+C07608	ex	EC1	workflow terminology
+C07619	in		A2A/MCP routing with auditability
+C07622	in		failure attribution in multi-agent LLM logs
+C07629	unsure		no abstract; accountability for MAS
+C07640	in		records verifiable interaction provenance of MAS, attributes responsibility
+C07641	in		traces responsibility flows with lifecycle auditing in MAS
+C07644	unsure		monitoring framework for agentic AI; record use unclear
+C07668	unsure		observability and logging of LLM coding agents
+C07672	ex	EC4	multi-agent control or learning, other sense
+C07682	ex	EC3	agent discovery directory
+C07683	ex	EC3	agent protocol
+C07689	ex	EC3	ontology or KG used as domain tool, no execution record
+C07690	ex	EC3	agent used as judge
+C07698	in		builds dependency graph from agent runtime traces for security
+C07706	ex	EC4	financial auditing profession
+C07711	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C07748	unsure		agentic AI accountability position; concrete model unclear
+C07760	ex	EC3	ontology or KG used as domain tool, no execution record
+C07763	in		process mining of agent execution for observability
+C07768	ex	EC3	ontology or KG used as domain tool, no execution record
+C07776	ex	EC3	agents used for RCA
+C07798	in		failure attribution in agentic execution traces
+C07806	ex	EC3	agent framework
+C07808	ex	EC3	tool importance attribution
+C07809	in		eBPF observability of AI agents
+C07826	ex	EC3	ontology or KG used as domain tool, no execution record
+C07842	in		provenance-aware multi-agent architecture for reproducible experiments
+C07852	ex	EC5	systematic review
+C07891	ex	EC3	ontology or KG used as domain tool, no execution record
+C07924	in		accountability architectural tactic for LLM multi-agent systems
+C07927	ex	EC3	diagnosis agent, reasoning chain output only
+C07929	ex	EC3	ontology or KG used as domain tool, no execution record
+C07946	ex	EC3	ontology or KG used as domain tool, no execution record
+C07950	ex	EC4	multi-agent control or learning, other sense
+C07954	ex	EC3	ontology or KG used as domain tool, no execution record
+C07955	ex	EC3	ontology or KG used as domain tool, no execution record
+C07956	ex	EC3	ontology or KG used as domain tool, no execution record
+C07957	ex	EC3	agents used as tool, no execution record
+C07962	ex	EC1	AI Act mapping, no agent
+C07995	ex	EC3	ontology or KG used as domain tool, no execution record
+C08022	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C08023	ex	EC3	chaos engineering robustness
+C08027	ex	EC3	agent testing guide
+C08031	ex	EC4	multi-agent control or learning, other sense
+C08040	unsure		no abstract; audit of multi-agent LLM messages
+C08042	unsure		audit-safe agentic RAG with provenance tracking; mechanism unclear
+C08045	ex	EC3	forecasting agents
+C08046	unsure		audit trail for tool-use agent runs; ledger certificates
+C08047	unsure		abstract missing or ambiguous on record/audit contribution
+C08049	in		workflow audit of multi-agent process
+C08056	unsure		abstract missing or ambiguous on record/audit contribution
+C08069	ex	EC3	agent used as tool or defence, no execution record contribution
+C08076	ex	EC1	no LLM agent system in scope
+C08083	ex	EC3	agent used as tool or defence, no execution record contribution
+C08088	in		failure attribution for MAS
+C08089	ex	EC3	agent used as tool or defence, no execution record contribution
+C08090	ex	EC3	agent used as tool or defence, no execution record contribution
+C08100	ex	EC3	agent used as tool or defence, no execution record contribution
+C08112	ex	EC3	agent used as tool or defence, no execution record contribution
+C08113	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C08127	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C08143	in		observability of agentic systems
+C08162	ex	EC3	agent used as tool or defence, no execution record contribution
+C08174	unsure		abstract missing or ambiguous on record/audit contribution
+C08179	ex	EC3	agent used as tool or defence, no execution record contribution
+C08203	ex	EC3	agent used as tool or defence, no execution record contribution
+C08211	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C08214	ex	EC3	agent used as tool or defence, no execution record contribution
+C08224	ex	EC3	agent used as tool or defence, no execution record contribution
+C08228	ex	EC3	agent used as tool or defence, no execution record contribution
+C08254	ex	EC3	agent used as tool or defence, no execution record contribution
+C08263	ex	EC3	agent used as tool or defence, no execution record contribution
+C08265	ex	EC3	agent used as tool or defence, no execution record contribution
+C08268	ex	EC3	agent used as tool or defence, no execution record contribution
+C08276	ex	EC3	agent used as tool or defence, no execution record contribution
+C08278	ex	EC3	agent used as tool or defence, no execution record contribution
+C08288	unsure		abstract missing or ambiguous on record/audit contribution
+C08290	ex	EC3	agent used as tool or defence, no execution record contribution
+C08297	ex	EC3	agent used as tool or defence, no execution record contribution
+C08322	ex	EC3	agent used as tool or defence, no execution record contribution
+C08323	unsure		abstract missing or ambiguous on record/audit contribution
+C08339	in		DLT audit trails in multi-agent finance
+C08351	ex	EC3	agent used as tool or defence, no execution record contribution
+C08352	ex	EC1	no LLM agent system in scope
+C08356	ex	EC3	agent used as tool or defence, no execution record contribution
+C08364	in		agent run record, trace, provenance or failure attribution
+C08406	unsure		abstract missing or ambiguous on record/audit contribution
+C08418	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C08433	ex	EC3	agent used as tool or defence, no execution record contribution
+C08442	ex	EC3	agent used as tool or defence, no execution record contribution
+C08452	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C08484	ex	EC3	agent used as tool or defence, no execution record contribution
+C08485	unsure		abstract missing or ambiguous on record/audit contribution
+C08516	ex	EC3	agent used as tool or defence, no execution record contribution
+C08517	ex	EC3	agent used as tool or defence, no execution record contribution
+C08538	ex	EC3	agent used as tool or defence, no execution record contribution
+C08544	ex	EC3	agent used as tool or defence, no execution record contribution
+C08564	ex	EC2	ML or data lifecycle provenance, no agent run
+C08570	ex	EC3	agent used as tool or defence, no execution record contribution
+C08575	in		agent run record, trace, provenance or failure attribution
+C08581	ex	EC3	agent used as tool or defence, no execution record contribution
+C08590	ex	EC1	no LLM agent system in scope
+C08605	ex	EC2	ML or data lifecycle provenance, no agent run
+C08653	ex	EC3	agent used as tool or defence, no execution record contribution
+C08666	ex	EC1	no LLM agent system in scope
+C08668	ex	EC3	agent used as tool or defence, no execution record contribution
+C08677	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C08684	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C08688	ex	EC3	agent used as tool or defence, no execution record contribution
+C08703	in		agent run record, trace, provenance or failure attribution
+C08718	unsure		abstract missing or ambiguous on record/audit contribution
+C08719	ex	EC3	agent used as tool or defence, no execution record contribution
+C08722	ex	EC3	agent used as tool or defence, no execution record contribution
+C08725	in		audit store of agent actions
+C08768	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C08802	ex	EC3	agent used as tool or defence, no execution record contribution
+C08828	ex	EC3	agent used as tool or defence, no execution record contribution
+C08845	ex	EC3	agent used as tool or defence, no execution record contribution
+C08847	ex	EC3	agent used as tool or defence, no execution record contribution
+C08868	in		audit trail for agentic ITSM
+C08889	unsure		abstract missing or ambiguous on record/audit contribution
+C08891	ex	EC3	agent used as tool or defence, no execution record contribution
+C08894	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C08895	ex	EC3	agent used as tool or defence, no execution record contribution
+C08909	ex	EC3	agent used as tool or defence, no execution record contribution
+C08916	ex	EC3	agent used as tool or defence, no execution record contribution
+C08918	ex	EC3	agent used as tool or defence, no execution record contribution
+C08920	ex	EC3	agent used as tool or defence, no execution record contribution
+C08937	ex	EC3	agent used as tool or defence, no execution record contribution
+C08949	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C08954	unsure		abstract missing or ambiguous on record/audit contribution
+C08971	ex	EC3	agent used as tool or defence, no execution record contribution
+C08989	in		agent run record, trace, provenance or failure attribution
+C09010	ex	EC3	agent used as tool or defence, no execution record contribution
+C09038	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09042	ex	EC6	not a study (spec, review note, workshop text, video or grey source)
+C09061	ex	EC3	agent used as tool or defence, no execution record contribution
+C09063	ex	EC3	agent used as tool or defence, no execution record contribution
+C09073	ex	EC3	agent used as tool or defence, no execution record contribution
+C09079	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09082	ex	EC2	ML or data lifecycle provenance, no agent run
+C09086	ex	EC3	agent used as tool or defence, no execution record contribution
+C09088	ex	EC3	agent used as tool or defence, no execution record contribution
+C09094	unsure		abstract missing or ambiguous on record/audit contribution
+C09106	unsure		abstract missing or ambiguous on record/audit contribution
+C09116	ex	EC3	agent used as tool or defence, no execution record contribution
+C09119	ex	EC3	agent used as tool or defence, no execution record contribution
+C09128	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C09129	ex	EC3	agent used as tool or defence, no execution record contribution
+C09143	ex	EC3	agent used as tool or defence, no execution record contribution
+C09153	ex	EC3	agent used as tool or defence, no execution record contribution
+C09160	in		message history and checkpoints for MAS debugging
+C09161	ex	EC3	agent used as tool or defence, no execution record contribution
+C09170	ex	EC3	agent used as tool or defence, no execution record contribution
+C09190	unsure		abstract missing or ambiguous on record/audit contribution
+C09197	ex	EC3	agent used as tool or defence, no execution record contribution
+C09210	ex	EC3	agent used as tool or defence, no execution record contribution
+C09219	ex	EC3	agent used as tool or defence, no execution record contribution
+C09223	ex	EC3	agent used as tool or defence, no execution record contribution
+C09225	ex	EC3	agent used as tool or defence, no execution record contribution
+C09238	unsure		abstract missing or ambiguous on record/audit contribution
+C09241	ex	EC3	agent used as tool or defence, no execution record contribution
+C09244	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09280	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C09281	ex	EC3	agent used as tool or defence, no execution record contribution
+C09287	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09291	ex	EC3	agent used as tool or defence, no execution record contribution
+C09304	unsure		abstract missing or ambiguous on record/audit contribution
+C09320	ex	EC3	agent used as tool or defence, no execution record contribution
+C09342	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09353	ex	EC3	agent used as tool or defence, no execution record contribution
+C09381	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C09382	in		agent run record, trace, provenance or failure attribution
+C09384	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09393	ex	EC2	ML or data lifecycle provenance, no agent run
+C09409	in		agent run record, trace, provenance or failure attribution
+C09413	ex	EC3	agent used as tool or defence, no execution record contribution
+C09424	ex	EC1	no LLM agent system in scope
+C09441	ex	EC3	agent used as tool or defence, no execution record contribution
+C09442	ex	EC6	not a study (spec, review note, workshop text, video or grey source)
+C09450	ex	EC3	agent used as tool or defence, no execution record contribution
+C09454	ex	EC3	agent used as tool or defence, no execution record contribution
+C09469	ex	EC3	agent used as tool or defence, no execution record contribution
+C09470	ex	EC3	agent used as tool or defence, no execution record contribution
+C09472	ex	EC3	agent used as tool or defence, no execution record contribution
+C09482	ex	EC3	agent used as tool or defence, no execution record contribution
+C09487	unsure		abstract missing or ambiguous on record/audit contribution
+C09504	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C09526	ex	EC3	agent used as tool or defence, no execution record contribution
+C09537	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C09543	ex	EC3	agent used as tool or defence, no execution record contribution
+C09546	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09548	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09552	ex	EC3	agent used as tool or defence, no execution record contribution
+C09563	ex	EC3	agent used as tool or defence, no execution record contribution
+C09564	ex	EC3	agent used as tool or defence, no execution record contribution
+C09568	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09574	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09577	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C09597	ex	EC3	agent used as tool or defence, no execution record contribution
+C09604	ex	EC3	agent used as tool or defence, no execution record contribution
+C09608	ex	EC1	no LLM agent system in scope
+C09623	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09624	ex	EC5	systematic comparison of observability techniques (review)
+C09646	ex	EC1	no LLM agent system in scope
+C09649	ex	EC3	agent used as tool or defence, no execution record contribution
+C09660	ex	EC3	agent used as tool or defence, no execution record contribution
+C09674	ex	EC3	agent used as tool or defence, no execution record contribution
+C09676	ex	EC2	ML or data lifecycle provenance, no agent run
+C09682	ex	EC3	agent used as tool or defence, no execution record contribution
+C09684	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09745	ex	EC3	agent used as tool or defence, no execution record contribution
+C09749	ex	EC1	no LLM agent system in scope
+C09751	ex	EC3	agent used as tool or defence, no execution record contribution
+C09752	ex	EC3	agent used as tool or defence, no execution record contribution
+C09780	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09784	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09812	ex	EC3	agent used as tool or defence, no execution record contribution
+C09814	ex	EC3	agent used as tool or defence, no execution record contribution
+C09816	ex	EC3	agent used as tool or defence, no execution record contribution
+C09819	unsure		abstract missing or ambiguous on record/audit contribution
+C09821	in		PROV-based model of prompts and completions
+C09822	ex	EC3	agent used as tool or defence, no execution record contribution
+C09824	ex	EC3	agent used as tool or defence, no execution record contribution
+C09830	ex	EC3	agent used as tool or defence, no execution record contribution
+C09832	in		PROV extension for agent interactions
+C09843	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C09849	ex	EC1	no LLM agent system in scope
+C09870	ex	EC3	agent used as tool or defence, no execution record contribution
+C09871	ex	EC3	agent used as tool or defence, no execution record contribution
+C09890	ex	EC3	agent used as tool or defence, no execution record contribution
+C09898	ex	EC3	agent used as tool or defence, no execution record contribution
+C09928	ex	EC3	agent used as tool or defence, no execution record contribution
+C09957	ex	EC6	review comment, not a study
+C09977	ex	EC3	agent used as tool or defence, no execution record contribution
+C09982	ex	EC3	agent used as tool or defence, no execution record contribution
+C09986	ex	EC3	agent used as tool or defence, no execution record contribution
+C09987	ex	EC3	agent used as tool or defence, no execution record contribution
+C10000	unsure		abstract missing or ambiguous on record/audit contribution
+C10011	unsure		abstract missing or ambiguous on record/audit contribution
+C10033	ex	EC3	agent used as tool or defence, no execution record contribution
+C10057	ex	EC3	agent used as tool or defence, no execution record contribution
+C10058	unsure		abstract missing or ambiguous on record/audit contribution
+C10072	ex	EC3	agent used as tool or defence, no execution record contribution
+C10084	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C10087	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C10113	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C10125	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C10126	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C10135	ex	EC5	survey or systematic review
+C10161	in		agent run record, trace, provenance or failure attribution
+C10170	ex	EC3	agent used as tool or defence, no execution record contribution
+C10192	ex	EC3	agent used as tool or defence, no execution record contribution
+C10193	unsure		abstract missing or ambiguous on record/audit contribution
+C10219	ex	EC3	agent used as tool or defence, no execution record contribution
+C10230	ex	EC3	agent used as tool or defence, no execution record contribution
+C10238	in		AgentOps vision for observing agent runs
+C10240	ex	EC3	agent used as tool or defence, no execution record contribution
+C10245	ex	EC3	agent used as tool or defence, no execution record contribution
+C10254	in		agent run record, trace, provenance or failure attribution
+C10255	in		agent run record, trace, provenance or failure attribution
+C10260	ex	EC3	agent used as tool or defence, no execution record contribution
+C10266	ex	EC3	agent used as tool or defence, no execution record contribution
+C10269	unsure		abstract missing or ambiguous on record/audit contribution
+C10271	ex	EC3	agent used as tool or defence, no execution record contribution
+C10281	ex	EC3	agent used as tool or defence, no execution record contribution
+C10296	unsure		abstract missing or ambiguous on record/audit contribution
+C10342	unsure		abstract missing or ambiguous on record/audit contribution
+C10350	ex	EC3	agent used as tool or defence, no execution record contribution
+C10382	ex	EC3	agent used as tool or defence, no execution record contribution
+C10399	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C10423	ex	EC3	agent used as tool or defence, no execution record contribution
+C10429	in		agent run record, trace, provenance or failure attribution
+C10431	unsure		abstract missing or ambiguous on record/audit contribution
+C10435	ex	EC3	agent used as tool or defence, no execution record contribution
+C10440	ex	EC3	agent used as tool or defence, no execution record contribution
+C10448	ex	EC3	agent used as tool or defence, no execution record contribution
+C10464	ex	EC3	agent used as tool or defence, no execution record contribution
+C10466	in		agent run record, trace, provenance or failure attribution
+C10467	in		agent run record, trace, provenance or failure attribution
+C10493	in		agent run record, trace, provenance or failure attribution
+C10503	ex	EC3	agent used as tool or defence, no execution record contribution
+C10507	ex	EC3	agent used as tool or defence, no execution record contribution
+C10550	unsure		abstract missing or ambiguous on record/audit contribution
+C10551	unsure		abstract missing or ambiguous on record/audit contribution
+C10563	ex	EC3	agent used as tool or defence, no execution record contribution
+C10567	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C10593	in		agent run record, trace, provenance or failure attribution
+C10598	in		agent run record, trace, provenance or failure attribution
+C10627	ex	EC3	agent used as tool or defence, no execution record contribution
+C10631	ex	EC3	agent used as tool or defence, no execution record contribution
+C10635	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C10642	in		agent run record, trace, provenance or failure attribution
+C10645	in		agent run record, trace, provenance or failure attribution
+C10646	in		agent run record, trace, provenance or failure attribution
+C10657	in		agent run record, trace, provenance or failure attribution
+C10676	ex	EC2	ML or data lifecycle provenance, no agent run
+C10680	ex	EC3	agent used as tool or defence, no execution record contribution
+C10681	in		agent run record, trace, provenance or failure attribution
+C11087	unsure		untitled ontology file of aiprov (F(AI)2R), PROV-O extension for AI-in-the-loop; check full text
+C11088	ex	EC3	agent used as tool or defence, no execution record contribution
+C11090	ex	EC3	agent used as tool or defence, no execution record contribution
+C11094	ex	EC6	not a study (spec, review note, workshop text, video or grey source)
+C11101	ex	EC3	agent used as tool or defence, no execution record contribution
+C11107	unsure		abstract missing or ambiguous on record/audit contribution
+C11186	ex	EC3	agent used as tool or defence, no execution record contribution
+C11190	ex	EC3	agent used as tool or defence, no execution record contribution
+C11192	in		agent run record, trace, provenance or failure attribution
+C11202	ex	EC3	agent used as tool or defence, no execution record contribution
+C11235	in		agent run record, trace, provenance or failure attribution
+C11237	in		agent run record, trace, provenance or failure attribution
+C11245	ex	EC3	agent used as tool or defence, no execution record contribution
+C11247	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C11251	ex	EC3	agent used as tool or defence, no execution record contribution
+C11252	ex	EC3	agent used as tool or defence, no execution record contribution
+C11258	ex	EC3	agent used as tool or defence, no execution record contribution
+C11267	ex	EC3	agent used as tool or defence, no execution record contribution
+C11269	in		agent run record, trace, provenance or failure attribution
+C11278	in		agent run record, trace, provenance or failure attribution
+C11286	ex	EC3	agent used as tool or defence, no execution record contribution
+C11289	ex	EC3	agent used as tool or defence, no execution record contribution
+C11293	ex	EC3	agent used as tool or defence, no execution record contribution
+C11295	ex	EC3	agent used as tool or defence, no execution record contribution
+C11297	ex	EC3	agent used as tool or defence, no execution record contribution
+C11300	ex	EC3	agent used as tool or defence, no execution record contribution
+C11302	ex	EC1	no LLM agent system in scope
+C11325	ex	EC3	agent used as tool or defence, no execution record contribution
+C11328	ex	EC3	agent used as tool or defence, no execution record contribution
+C11335	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C11339	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C11352	ex	EC3	agent used as tool or defence, no execution record contribution
+C11370	ex	EC3	agent used as tool or defence, no execution record contribution
+C11373	unsure		abstract missing or ambiguous on record/audit contribution
+C11380	ex	EC5	survey or systematic review
+C11384	ex	EC5	survey or systematic review
+C11393	ex	EC5	survey or systematic review
+C11403	ex	EC3	agent used as tool or defence, no execution record contribution
+C11411	ex	EC3	agent used as tool or defence, no execution record contribution
+C11413	in		agent run record, trace, provenance or failure attribution
+C11414	ex	EC7	duplicate of C11415 (empty title)
+C11415	in		agent run record, trace, provenance or failure attribution
+C11434	ex	EC6	not a study (spec, review note, workshop text, video or grey source)
+C11442	in		agent run record, trace, provenance or failure attribution
+C11460	ex	EC3	agent used as tool or defence, no execution record contribution
+C11476	in		agent run record, trace, provenance or failure attribution
+C11477	in		agent run record, trace, provenance or failure attribution
+C11486	ex	EC3	agent used as tool or defence, no execution record contribution
+C11488	in		agent run record, trace, provenance or failure attribution
+C11495	ex	EC3	agent used as tool or defence, no execution record contribution
+C11500	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C11503	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C11516	in		agent run record, trace, provenance or failure attribution
+C11526	ex	EC3	agent used as tool or defence, no execution record contribution
+C11529	unsure		abstract missing or ambiguous on record/audit contribution
+C11535	ex	EC3	agent used as tool or defence, no execution record contribution
+C11552	in		agent run record, trace, provenance or failure attribution
+C11555	ex	EC3	agent used as tool or defence, no execution record contribution
+C11557	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C11565	unsure		abstract missing or ambiguous on record/audit contribution
+C11572	unsure		abstract missing or ambiguous on record/audit contribution
+C11573	ex	EC3	agent used as tool or defence, no execution record contribution
+C11576	in		agent run record, trace, provenance or failure attribution
+C11578	ex	EC3	agent used as tool or defence, no execution record contribution
+C11579	unsure		abstract missing or ambiguous on record/audit contribution
+C11585	in		agent run record, trace, provenance or failure attribution
+C11586	ex	EC3	agent used as tool or defence, no execution record contribution
+C11587	in		agent run record, trace, provenance or failure attribution
+C11599	in		agent run record, trace, provenance or failure attribution
+C11606	in		agent run record, trace, provenance or failure attribution
+C11613	ex	EC3	agent used as tool or defence, no execution record contribution
+C11620	in		agent run record, trace, provenance or failure attribution
+C11621	ex	EC5	categorization of agent system operations (survey-like)
+C11622	in		agent run record, trace, provenance or failure attribution
+C11624	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C11636	unsure		abstract missing or ambiguous on record/audit contribution
+C11639	unsure		abstract missing or ambiguous on record/audit contribution
+C11643	in		agent run record, trace, provenance or failure attribution
+C11644	ex	EC3	agent used as tool or defence, no execution record contribution
+C11648	in		agent run record, trace, provenance or failure attribution
+C11652	ex	EC3	agent used as tool or defence, no execution record contribution
+C11653	in		agent run record, trace, provenance or failure attribution
+C11655	ex	EC3	agent used as tool or defence, no execution record contribution
+C11665	ex	EC3	agent used as tool or defence, no execution record contribution
+C11668	in		agent run record, trace, provenance or failure attribution
+C11674	unsure		abstract missing or ambiguous on record/audit contribution
+C11677	ex	EC3	agent used as tool or defence, no execution record contribution
+C11682	in		agent run record, trace, provenance or failure attribution
+C11683	in		agent run record, trace, provenance or failure attribution
+C11684	in		agent run record, trace, provenance or failure attribution
+C11689	ex	EC3	agent used as tool or defence, no execution record contribution
+C11711	unsure		abstract missing or ambiguous on record/audit contribution
+C11725	in		MCP provenance ledger
+C11734	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C11806	ex	EC3	agent used as tool or defence, no execution record contribution
+C11815	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C11822	unsure		abstract missing or ambiguous on record/audit contribution
+C11856	ex	EC3	agent used as tool or defence, no execution record contribution
+C11864	ex	EC3	agent used as tool or defence, no execution record contribution
+C11865	ex	EC3	agent used as tool or defence, no execution record contribution
+C11866	ex	EC3	agent used as tool or defence, no execution record contribution
+C11868	ex	EC6	not a study (spec, review note, workshop text, video or grey source)
+C11872	ex	EC3	agent used as tool or defence, no execution record contribution
+C11882	in		ontology linking agent actions with audit trails
+C11883	ex	EC7	whitepaper of C11882
+C11891	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C11907	ex	EC3	agent used as tool or defence, no execution record contribution
+C11926	unsure		abstract missing or ambiguous on record/audit contribution
+C11944	ex	EC3	agent used as tool or defence, no execution record contribution
+C11951	in		agent run record, trace, provenance or failure attribution
+C11953	in		agent run record, trace, provenance or failure attribution
+C11954	ex	EC3	agent used as tool or defence, no execution record contribution
+C11961	unsure		ontology for agentic systems, abstract missing
+C11962	unsure		ontology-driven environments for MAS, abstract missing
+C11964	ex	EC3	ontology guiding agent analytics, no execution record
+C11967	unsure		AgentOps patterns for observable operations, prior
+C11973	unsure		benchmark auditing agent privacy, check use of traces
+C11983	ex	EC3	audits API backbone identity, not agent run record
+C11985	in		auditable stateful LLM workflow architecture with usage accounting
+C11991	ex	EC3	trace replay for serving benchmarking only
+C11996	in		failure diagnosis from execution trajectories
+C12014	in		tracing spans to temporal action graphs
+C12022	unsure		MAS failure analysis via variation streams, ambiguous
+C12024	in		observing agent behavior during execution
+C12025	in		debugger over agent run trace
+C12029	in		agent telemetry benchmark and toolkit
+C12030	in		OpenTelemetry-style agent tracing conventions
+C12031	in		structured logging framework for agent observability
+C12032	in		causal graph tracing for root cause in MAS
+C12034	ex	EC3	prompt injection attack tracing defence
+C12035	in		agent trajectories as provenance for trust and reuse
+C12036	in		replayable security diagnosis across agent runtimes
+C12053	ex	EC3	BIM querying agent, no record
+C12068	in		audit trail and accountability architecture for agentic workflows
+C12069	unsure		grades tool-call traces for safety, ambiguous record contribution
+C12100	ex	EC3	cloud ops copilot, no agent record contribution
+C12108	ex	EC5	systematic literature review
+C12119	unsure		legal analysis of agents under EU law, compliance angle
+C12143	ex	EC3	economic analysis agent
+C12175	ex	EC1	risk ontologies, no agent system
+C12181	ex	EC3	BI platform with RAG
+C12184	in		observability and compliance governance for multi-agent workflows
+C12210	ex	EC3	construction review agent by title
+C12230	unsure		conceptual model for accountable MAS, abstract missing
+C12244	ex	EC2	AI BOM for model training
+C12249	ex	EC3	dataset of agent-authored PRs, not execution record
+C12253	ex	EC2	AI BOM generation from MLOps
+C12258	unsure		PROV-O extension for AI, software release record
+C12260	ex	EC3	information seeking benchmark
+C12267	unsure		accountability of agentic accounting, conceptual
+C12272	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C12276	ex	EC1	algorithm identity, no agent system
+C12279	ex	EC4	consumer perception sense of provenance
+C12281	in		provenance graph defence for LLM agents
+C12291	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C12300	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C12302	ex	EC3	EHR agent, no record contribution
+C12305	unsure		plant phenotyping agentic framework, in prior corpus
+C12311	ex	EC3	agent does Kubernetes RCA, not agent run record
+C12332	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C12337	ex	EC1	LLM-assisted reviews, not agentic
+C12341	ex	EC3	smart contract auditing agent
+C12356	ex	EC3	target recognition ontology
+C12358	unsure		knowledge provenance in MAS, mathematical framework
+C12361	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C12362	ex	EC3	workforce planning agent
+C12378	unsure		MDE observability of MAS, only scenario description visible
+C12381	unsure		ontology for LLM agent systems, abstract missing
+C12382	ex	EC3	competency extraction agent
+C12383	ex	EC3	knowledge graph discovery agent
+C12389	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C12397	ex	EC3	RL training review
+C12400	ex	EC4	specification-code traceability sense
+C12408	in		annotation workbench for agent traces
+C12412	in		network traffic dataset for auditing agent behavior
+C12422	ex	EC3	trajectories as training signal
+C12425	ex	EC3	experience memory
+C12433	ex	EC3	ontology learning prompts
+C12452	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C12462	unsure		AgentOps architecture, abstract missing
+C12473	ex	EC3	proprietary framework text, no record contribution
+C12477	ex	EC1	educational assessment, no agent system
+C12481	ex	EC3	GPU kernel benchmark
+C12484	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C12485	unsure		prompt injection defence in prior corpus
+C12497	ex	EC3	finance reasoning agent
+C12500	ex	EC7	artifact of a provenance-analysis paper
+C12503	ex	EC1	ontology language, no agent
+C12504	in		claim-aware observability for scientific agents
+C12528	in		failure attribution in MAS
+C12529	ex	EC4	RL agents
+C12532	ex	EC3	knowledge graph agent
+C12552	unsure		evidence for coding agent changes, prior
+C12560	ex	EC3	tool optimization from traces
+C12561	unsure		trajectory benchmark for safety diagnosis
+C12568	ex	EC3	task ontology construction
+C12574	ex	EC3	agent memory continuity
+C12580	ex	EC4	attributed provenance of advice
+C12585	unsure		auditable agentic audio framework, ambiguous
+C12593	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C12595	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C12597	unsure		audit trails for LLM accountability, agent scope unclear
+C12598	in		accountability layers and fault origin in multi-agent pipelines
+C12600	ex	EC3	multi-agent DFMEA protocol, reproducibility artifact
+C12601	in		integrity failure of agent audit trails
+C12602	in		tamper-evident record and causal attribution for MAS
+C12605	in		auditable agents, records of actions
+C12607	ex	EC3	wastewater modeling agents
+C12614	unsure		auditable evaluation of AML agents, ambiguous
+C12615	ex	EC3	Kubernetes RCA system, not agent record
+C12616	in		decision traces for auditable LLM agents
+C12617	ex	EC3	agent memory compilation
+C12618	ex	EC3	agent memory storage
+C12620	ex	EC3	agent audits recommender systems
+C12621	ex	EC1	model alignment auditing, no agent system
+C12625	unsure		auditing action settlement and replay in agent environments
+C12626	in		attribution of agent actions for auditing
+C12627	unsure		auditing agent harness safety, ambiguous
+C12628	in		auditing agent decisions beyond logs
+C12633	unsure		auditing tool-using agents, error propagation
+C12634	ex	EC3	evaluation validity of automated evaluators
+C12635	ex	EC3	game evaluation of agents
+C12636	ex	EC4	bipartite network motifs
+C12638	unsure		auditing cascading risks in MAS, ambiguous
+C12641	unsure		auditing emergent cooperation in agent systems
+C12642	ex	EC3	healthcare benchmark
+C12643	unsure		auditing harness tampering in agents
+C12645	ex	EC3	reasoning tree aggregation
+C12646	unsure		provenance sensitivity of action selection
+C12647	ex	EC3	deposit for deliberation comparison tutorial
+C12649	ex	EC3	evaluation evidence for self-improvement
+C12651	in		audit of agent tool traces
+C12653	ex	EC3	data quality rule discovery
+C12654	ex	EC3	infrastructure files, no record study
+C12663	ex	EC6	author response, not a study
+C12672	unsure		authority separation in agentic finance, ambiguous
+C12674	ex	EC3	authorization architecture, no record
+C12677	ex	EC3	authorization propagation, no record
+C12690	ex	EC1	automated logging of software
+C12691	in		automata learned from agent traces for monitoring
+C12693	ex	EC3	benchmark auditing
+C12701	ex	EC3	optimization modeling agents
+C12704	unsure		compliance evidence from audit trails at API gateway, agent scope unclear
+C12705	ex	EC3	metadata standardization agent
+C12708	ex	EC3	textbook auditing agents
+C12715	ex	EC3	query annotation
+C12722	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C12728	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C12754	ex	EC3	knowledge graph construction
+C12773	ex	EC3	conceptual vocabulary of agents
+C12781	ex	EC3	traces as harness optimization input
+C12800	ex	EC3	monitoring technique for misaligned actions
+C12803	unsure		fault injection study and field log of agent system
+C12805	unsure		provenance-aware shared memory for agents
+C12844	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C12846	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C12848	ex	EC3	benchmark auditing
+C12879	ex	EC3	design-time verification
+C12890	in		propagation profiles over agent security traces
+C12896	ex	EC3	trace-level synthesis of reasoning
+C12904	ex	EC3	experiment fidelity auditing
+C12906	ex	EC3	RCA agents study on microservices
+C12908	unsure		auditing communication in LLM MAS, ambiguous
+C12909	unsure		process-level error analysis of coding agents, abstract missing
+C12914	in		tracing cross-layer evidence in agent execution
+C12917	ex	EC5	survey
+C12919	ex	EC3	task progress properties, no record contribution
+C12922	in		GNN failure attribution in MAS
+C12924	ex	EC3	rational AI layer, no record
+C12929	ex	EC3	knowledge graph memory
+C12935	in		position proposing belief state as forensic record
+C12940	ex	EC3	deliberation for KGQA
+C12968	unsure		auditable output control for agentic workflows
+C12991	ex	EC6	podcast episode summary
+C13001	ex	EC4	MAS decision model, control
+C13006	unsure		auditable reproducible bioinformatics agents
+C13021	in		audit record requirements under EU and UK rules
+C13022	unsure		black-box forensics of conversational agents
+C13024	in		failure attribution in LLM MAS
+C13027	ex	EC3	audit sampling certification
+C13031	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C13062	ex	EC3	personality dynamics
+C13065	unsure		provenance-aware authorization for MAS delegation
+C13066	unsure		tamper-evident records, agent scope unclear
+C13070	unsure		runtime auditing of LLM MAS, ambiguous
+C13072	ex	EC3	BCI prompt injection audit
+C13076	ex	EC3	search agent security
+C13081	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C13082	unsure		dependency graph evidence in MAS repair
+C13105	ex	EC3	clinical follow-up framework
+C13129	ex	EC2	AIBOM standard
+C13139	unsure		policy-driven MAS trust framework, ambiguous
+C13152	ex	EC3	peer review simulation
+C13157	ex	EC3	debate for explainability
+C13158	ex	EC3	criterion revision in agents
+C13161	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C13185	in		failure attribution from trajectories
+C13213	unsure		access control with verifiable provenance for MAS
+C13214	unsure		provenance-aware authorization for agentic payments
+C13224	ex	EC1	medical VLM
+C13225	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C13239	in		counterfactual attribution of agent failures by replay
+C13242	in		failure attribution debugging for MAS, abstract missing
+C13254	in		causal attribution of agent failures from logs
+C13256	ex	EC3	information leakage attack
+C13271	ex	EC4	MARL training
+C13287	in		cryptographic provenance protocol for agents
+C13297	ex	EC3	fault taxonomy from issues, no record
+C13301	ex	EC3	RAG for forensics
+C13308	ex	EC3	RCA method
+C13323	in		replay of agent runs for regression testing
+C13332	ex	EC3	neuroscience agent
+C13342	ex	EC3	compliance audit agents
+C13345	ex	EC3	false attribution propagation
+C13347	ex	EC1	documentation generation
+C13369	in		cost-aware tracing of agent trajectories
+C13373	unsure		receipt-based audit of agentic QA
+C13386	ex	EC3	clinical skills
+C13395	unsure		governed agent trajectory drift, ambiguous
+C13397	ex	EC3	agent platform architecture
+C13398	in		behavioral provenance for AI agents in cloud
+C13399	ex	EC3	RCA benchmark
+C13413	in		failure attribution in long-horizon MAS
+C13417	ex	EC7	code release of a failure attribution paper
+C13426	ex	EC1	code knowledge graph
+C13430	ex	EC3	test-suite auditing
+C13438	ex	EC3	regulatory reasoning agents
+C13445	in		hash-linked provenance record of agent behavior history
+C13462	ex	EC4	network telemetry fault analysis
+C13478	ex	EC3	collusion auditing, no record contribution
+C13491	in		provenance loss in agent context compaction
+C13493	ex	EC3	methodology comparison, no record
+C13497	ex	EC3	RAG strategies comparison
+C13520	unsure		workflow-level policy compliance, prior corpus
+C13526	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C13532	ex	EC1	processor ontology, no agent system
+C13541	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C13546	unsure		conflict signals as telemetry for agent workflows
+C13569	ex	EC3	scheming monitor
+C13587	unsure		trace-based containment evaluation
+C13589	in		tamper-evident audit trails for agent authorization decisions
+C13591	unsure		recording human stewardship of agent decisions, prior
+C13597	in		provenance of context compaction in agents
+C13605	unsure		provenance-aware memory primitive for agents
+C13606	unsure		observability for shared agent memory
+C13607	ex	EC3	epistemic grounding probing
+C13611	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C13621	ex	EC3	fault diagnosis via automata
+C13624	unsure		IETF draft observation profile for agent handoffs
+C13627	in		observability framework for enterprise AI agents
+C13661	unsure		production telemetry of agent fleet
+C13674	in		forensic reconstruction from agent records
+C13675	in		provenance integrity in agentic workflows
+C13695	ex	EC3	susceptibility to context ranking
+C13699	unsure		counterfactual trace auditing of agent skills
+C13710	unsure		semantic observability layer for MAS, abstract missing
+C13713	ex	EC3	competency question generation
+C13714	ex	EC3	competency question generation
+C13726	ex	EC3	credit assignment evaluation
+C13731	ex	EC1	archaeology ontology
+C13733	in		observability context propagation across agent tool chains
+C13737	ex	EC3	transfer learning agent
+C13740	unsure		observability reference architecture for LLM test automation
+C13752	unsure		provenance-first architecture whitepaper
+C13776	in		provenance and lifecycle layer for agent protocols
+C13781	in		execution trace instrumentation for cybersecurity agents
+C13785	ex	EC4	attack chain provenance in cybersecurity sense
+C13798	ex	EC3	Cypher translation
+C13826	unsure		what agent traces do not record, code release
+C13841	unsure	EC3	second reader in agreement sample: send to full text
+C13843	unsure		agent trace analysis for latent order
+C13845	ex	EC3	log-mediated reasoning
+C13847	ex	EC3	program repair
+C13861	ex	EC6	decision letter, not a study
+C13864	unsure		governance model for accountability in multi-agent AI
+C13867	ex	EC6	changelog, product documentation
+C13879	ex	EC3	deception auditing
+C13900	unsure		execution audit of an agent system
+C13905	in		dependency-guided failure attribution
+C13913	ex	EC3	conceptual agent definition
+C13917	in		replayable runtime for auditable agent workflows
+C13926	ex	EC3	preregistration of experiment
+C13937	in		provenance across agent frameworks via Flowcept
+C13938	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C13940	ex	EC3	bioinformatics workflow package
+C13941	ex	EC3	smart contract auditing skills
+C13949	unsure		auditable complaint investigation agents
+C13955	ex	EC3	auditing domain agent
+C13959	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C13964	ex	EC3	thesis on RCA agent
+C13996	in		action receipt record for delegated agent work
+C14002	in		cascade failure attribution for MAS
+C14004	unsure		census of coding agent traces in version control, prior
+C14009	in		anomaly detection on multi-agent traces
+C14014	unsure		provenance DAG for credit assignment in MAS
+C14018	in		deterministic replay for agent systems
+C14021	in		root cause analysis in multi-agent LLM systems from execution records
+C14053	ex	EC3	dialogue generation
+C14055	unsure	EC3	second reader in agreement sample: send to full text
+C14069	ex	EC3	coalition simulation
+C14073	unsure		accountability score model for multi-agent research systems
+C14075	ex	EC1	soil digital twin
+C14078	ex	EC3	reasoning traces for learning analytics
+C14083	ex	EC3	novelty audit
+C14092	in		provenance-bearing graphs from agent episodes
+C14096	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C14097	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C14102	ex	EC4	APT intrusion provenance graphs
+C14105	unsure		accountability in agent deployments, conceptual
+C14117	ex	EC3	benchmark contract audit
+C14126	ex	EC3	fault localization in code
+C14129	ex	EC3	latent communication audit
+C14141	ex	EC3	document VQA
+C14143	ex	EC3	memory audits
+C14144	ex	EC3	multilingual injection measurement
+C14147	ex	EC3	triage bias simulation
+C14154	ex	EC3	verifier contamination
+C14155	ex	EC3	agent triage evaluation
+C14158	unsure		identity and accountability framework, abstract missing
+C14164	ex	EC3	agent memory
+C14171	ex	EC3	injection detector, trajectories as input
+C14176	ex	EC3	drug safety agents
+C14177	ex	EC3	drug QA benchmark
+C14191	ex	EC3	research agent by title
+C14205	unsure		trace-grounded benchmark over MCP servers
+C14208	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C14213	in		trace-based failure-aware observability
+C14225	ex	EC3	agent memory
+C14234	ex	EC3	search optimization
+C14241	ex	EC3	hardware verification agents
+C14263	in		auditing agent behavior from traces
+C14264	in		failure management from reasoning trace representation
+C14276	unsure		semantic execution runtime, state transfer and recording
+C14290	unsure	EC3	second reader in agreement sample: send to full text
+C14305	ex	EC3	psychometric simulation
+C14307	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C14321	ex	EC3	debugging agent analysis
+C14324	ex	EC3	geoscience search
+C14337	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C14349	ex	EC3	behavioral firewall
+C14353	unsure		accountability architecture field experiment
+C14354	unsure		clinical agent governance case study, abstract missing
+C14358	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C14364	unsure		trustworthy agentic AI engineering, prior
+C14378	ex	EC3	knowledge graph grounding
+C14390	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C14394	ex	EC3	whitepaper on ECM
+C14437	in		error propagation modeling for failure attribution
+C14438	in		event-sourced verifiable architecture for agent audits
+C14469	ex	EC3	compliance checking agent, not agent run record
+C14471	ex	EC3	reproducibility of literature by agents
+C14488	ex	EC3	ontology function definitions
+C14491	ex	EC3	RAG traceability
+C14499	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C14504	unsure		auditable event-driven coordination of agents
+C14505	in		event-sourced replay for agent orchestration
+C14506	ex	EC6	product documentation (ADK events page)
+C14513	ex	EC3	regression test selection artifact
+C14514	unsure		cryptographic execution evidence for agents
+C14517	unsure		verifiable provenance for agentic AI, abstract missing
+C14522	ex	EC1	knowledge graph validation
+C14523	ex	EC3	VQA agent artifact
+C14531	ex	EC3	trace-driven optimization
+C14534	unsure		claim-level evidence drift monitoring with replay
+C14536	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C14539	ex	EC3	RCA method
+C14541	ex	EC3	skill evolution
+C14561	in		failure localization by restarting agent runs
+C14575	ex	EC3	trace generation for training
+C14583	in		cross-layer execution provenance for agentic software
+C14587	ex	EC3	trajectory mining for memory
+C14609	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C14622	ex	EC3	KG reasoning
+C14632	ex	EC3	ontology of role design, dataset
+C14646	unsure		provenance-grounded agent memory
+C14647	unsure		AI contribution provenance for research artefacts; agent scope unclear
+C14651	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C14658	unsure		empirical analysis of coding-agent trajectories; record use unclear
+C14660	ex	EC4	MARL policy training failure modes
+C14667	ex	EC3	CoT monitoring of collusion, no record model
+C14668	in		failure attribution in agent trajectories
+C14681	ex	EC3	forensic agent for vulnerability commits, no agent-run record
+C14704	ex	EC3	benchmark of financial agents, not execution record
+C14708	in		failure attribution used for MAS reflection
+C14712	ex	EC3	search agent benchmark, answers not records
+C14713	ex	EC3	fingerprinting PR authorship, not run record
+C14724	unsure		audit-ready agent governance schemas; software artifact
+C14728	unsure		auditable question formation by agents; record role unclear
+C14749	unsure		empirical study of RCA agent trajectories; agents analyse other systems
+C14755	ex	EC3	replayable forecasting environments for training
+C14770	ex	EC3	policy enforcement, no record
+C14788	unsure		chain-of-custody and AI-agent provenance; unclear
+C14792	ex	EC3	RCA agents diagnose microservices, not agent records
+C14794	unsure		derivation currency (plan lineage) in agent memory
+C14800	unsure		execution lineage for agent work; no abstract
+C14803	ex	EC5	survey
+C14810	unsure		replay and provenance problem map for agent workflows
+C14821	in		causal error graphs for agentic trace diagnosis
+C14822	ex	EC3	verification of financial artifacts, not record
+C14836	unsure		ontology-governed auditable decisions; agent record role unclear
+C14839	ex	EC3	conceptual behavior framework
+C14844	ex	EC3	auditable concepts for prediction, not run record
+C14846	ex	EC3	thematic analysis, no record model
+C14849	ex	EC5	review
+C14850	unsure		agent audit logs; no abstract
+C14851	ex	EC3	software composition analysis
+C14883	unsure		failed trajectories to diagnose harness flaws
+C14884	ex	EC5	survey
+C14892	in		hierarchical failure attribution from logs
+C14905	ex	EC3	KG completion
+C14921	unsure		reconstructing workflows from raw system traces; agent scope unclear
+C14922	unsure		provenance-aware agent memory
+C14930	ex	EC3	forecasting scaffold
+C14935	unsure		trajectory analysis and causal extraction from execution traces
+C14953	in		decision provenance for multi-agent cyber agents
+C14962	unsure		auditable reproducible agent workstation
+C14965	unsure		auditable enterprise agents harness
+C14975	ex	EC5	systematic review
+C14995	in		runtime records and oversight findings for agentic AI
+C15006	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C15011	ex	EC1	text-to-KG
+C15017	ex	EC1	TEI to KG
+C15029	unsure		accountability structures in agentic SE; no abstract
+C15030	ex	EC3	traces used for world modeling
+C15032	ex	EC3	traces used to compile skills
+C15034	ex	EC3	forensic recreation of privilege escalation
+C15037	ex	EC5	survey
+C15044	ex	EC1	ontology curation
+C15046	ex	EC3	fine-tuning MAS with KG
+C15053	ex	EC3	investment research agents
+C15062	ex	EC3	trace-driven routing
+C15067	ex	EC3	RCA agents for microservices
+C15072	unsure		graph-based anomaly monitoring benchmark for MAS
+C15073	ex	EC1	MCQ generation
+C15090	ex	EC1	KG from news
+C15128	ex	EC3	hidden-state tracking for reasoning
+C15129	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C15132	in		information flow tracking for LLM agents
+C15146	ex	EC4	partial observability MARL
+C15148	ex	EC1	data catalog tagging
+C15166	unsure		governance gaps in MCP/A2A/ACP; no abstract
+C15169	unsure		governance maturity of agent systems; no abstract
+C15172	in		governance-aware agent telemetry
+C15174	ex	EC4	MARL retail coordination
+C15189	ex	EC5	critical review
+C15192	ex	EC3	shared memory management
+C15228	in		graph of agent traces and dependencies
+C15229	in		claim-level provenance in multi-agent systems
+C15239	in		visualizing execution traces of agents
+C15242	ex	EC5	survey
+C15245	ex	EC5	survey
+C15248	ex	EC3	alignment in report generation
+C15253	ex	EC3	KG-guided materials design
+C15255	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C15257	unsure		generative flows modeling in LLM-native systems; no abstract
+C15276	ex	EC4	public Internet traces of other agents
+C15282	in		claim-computation binding audit of tool calls
+C15288	ex	EC3	process KG for agents
+C15290	ex	EC4	control theory observability
+C15300	unsure		auditing silent tool failures in agents
+C15302	ex	EC1	foundational ontology
+C15305	unsure		identity, provenance, accountability for AI agents
+C15317	in		forensic readiness and attribution for multi-agent AI
+C15318	unsure		breadcrumbs from web agent trajectories for verification
+C15319	unsure		trace safety for MCP workflows
+C15323	ex	EC3	toxicity audit of agent posts
+C15345	ex	EC6	tool release notes
+C15347	in		delegation provenance for AI agent actions
+C15348	in		delegation provenance protocol for agentic AI
+C15351	ex	EC3	KG construction
+C15372	ex	EC4	MARL opponent adaptation
+C15390	ex	EC3	memory supervision using trajectories
+C15397	unsure		accountability via agent insurance and verifiable records
+C15399	ex	EC3	DDoS investigation agent
+C15402	unsure		provenance-score detection of prompt injection
+C15413	in		trace-level provenance for agent evaluation
+C15422	ex	EC1	ontology engineering talk
+C15426	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C15468	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C15469	in		audit trail specification for agentic workflows
+C15473	in		traceability and failure attribution in multi-agent supply chains
+C15474	ex	EC4	attack trace reconstruction
+C15513	unsure		accountability proof block for agent halts
+C15576	in		corpus-level trace diagnostics for agents
+C15577	ex	EC3	fairness audit of agents
+C15585	ex	EC3	monitor evasion behavior
+C15595	ex	EC3	variability models and ontologies
+C15598	ex	EC1	IT audit controls
+C15602	ex	EC3	delegation framework, no record
+C15621	in		failure attribution for LLM MAS
+C15639	unsure		system-level accountability for agentic systems
+C15659	ex	EC3	KG search for agents
+C15661	ex	EC3	MAS analysis of genetic networks
+C15678	ex	EC7	reference implementation of C15229
+C15683	ex	EC3	prompt specification audit
+C15688	in		offline-verifiable provenance for agentic LLMs
+C15692	unsure		security judging of agent traces
+C15694	ex	EC6	repository release notes
+C15707	unsure		auditable MAS under inter-organisational policies; no abstract
+C15711	ex	EC6	tool release for Kafka observability
+C15719	unsure		state abstraction for LLM-agent traces (artifact record)
+C15724	ex	EC3	kernel crash diagnosis agent
+C15726	ex	EC3	KG enrichment
+C15750	ex	EC3	ontological memory architecture
+C15751	ex	EC3	ontological information plane
+C15755	ex	EC3	KG-grounded diagnosis agents
+C15756	ex	EC3	symptom extraction
+C15760	unsure		traceable auditable agent decisions via KG
+C15762	ex	EC3	KG as agent memory
+C15763	ex	EC3	KG data layer
+C15767	ex	EC3	KG vs SQL
+C15768	ex	EC3	KG for verification
+C15773	in		debugging multi-agent execution traces
+C15776	ex	EC5	survey
+C15777	ex	EC3	fingerprinting agents, not record
+C15791	in		verifiable provenance trust layer for agents
+C15804	ex	EC3	ontology-driven structuring
+C15807	ex	EC6	framework documentation
+C15875	ex	EC3	least-privilege audit data
+C15877	in		claim-to-evidence trace graphs for auditing agents
+C15879	unsure		evidence ledger for multimodal agent trajectories
+C15894	ex	EC3	RCA agents on logs
+C15917	ex	EC3	defect localization
+C15920	ex	EC6	documentation
+C15925	ex	EC3	skill induction from traces
+C15927	ex	EC3	KG construction
+C15928	unsure		trajectory evaluation of production agent traces
+C15931	unsure		lineage-aware memory governance
+C15932	unsure		delegation lineage protocol for LLM agents
+C15941	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C15948	in		agent trace tampering and audit integrity
+C15952	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C15993	ex	EC3	generative agent simulation
+C16004	ex	EC3	knowledge extraction
+C16036	ex	EC3	latent monitor evasion
+C16045	ex	EC3	authorization composition
+C16046	ex	EC3	runtime source-code security audit
+C16050	ex	EC3	KG context memory
+C16051	in		structured execution traces for failure localization
+C16052	ex	EC3	blockchain forensics agent
+C16053	unsure		locating hidden failures in agent trajectories
+C16055	unsure		position on log analysis for agent evaluation
+C16056	in		shared durable log for agent reliability
+C16062	in		trajectory attribution benchmark
+C16070	in		root-cause localization in agent trajectories
+C16071	ex	EC3	search evaluation
+C16088	ex	EC3	KG construction
+C16090	ex	EC4	cloud scheduling
+C16091	ex	EC3	KG completion
+C16105	ex	EC2	ML observability, no agent
+C16114	unsure		traceable multi-assistant research with citation provenance
+C16115	ex	EC4	collaborative reasoning partial observability
+C16118	ex	EC3	stress testing framework
+C16120	in		observability evaluation suite for LLM MAS
+C16122	ex	EC3	memory attacks
+C16124	ex	EC3	bot detection
+C16125	ex	EC3	knowledge tracing
+C16131	ex	EC3	KG construction
+C16136	ex	EC3	design traceability in participatory design
+C16137	unsure		manifest and local audit trail for medical agents
+C16151	in		chained audit trails for agent actions via MCP
+C16157	unsure		provenance-aware shared memory
+C16159	ex	EC3	MAPF ontology for planner explanation
+C16164	unsure		verifiable provenance for MCP geoprocessing
+C16177	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C16179	ex	EC3	ontology generation
+C16182	in		implicit failures and process observability in MAS
+C16184	in		failure attribution in MAS
+C16196	ex	EC3	unfaithfulness via internal representations
+C16211	ex	EC3	evaluation controls, not record
+C16213	unsure		accountability controls in MCP servers
+C16214	ex	EC3	practitioner survey of agent building
+C16233	ex	EC3	clinical decision support
+C16255	ex	EC3	memory writing evaluation
+C16256	ex	EC3	memory auditing
+C16257	unsure		post-hoc causal attribution auditing of agent memory
+C16259	ex	EC3	memory traces for reasoning
+C16264	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C16269	in		cryptographic provenance and lineage for agent memory
+C16284	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C16289	unsure		provenance-aware memory architecture
+C16290	unsure		memory provenance tracking firewall
+C16296	ex	EC3	memory architecture
+C16298	in		telemetry protocol for LLM agents
+C16301	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C16302	ex	EC3	memory risk benchmark
+C16322	unsure	EC3	second reader in agreement sample: send to full text
+C16324	ex	EC3	self-correction
+C16328	unsure		trace-based oracle for testing MAS
+C16330	ex	EC3	access control
+C16358	ex	EC4	OS provenance forensics
+C16359	ex	EC3	bias audit
+C16366	unsure		observability against cascading prompt injection in MAS
+C16368	ex	EC3	social simulation
+C16370	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C16393	ex	EC4	requirements traceability
+C16402	ex	EC3	KG construction
+C16405	ex	EC3	social-network discourse corpus, not execution record
+C16411	unsure	EC3	second reader in agreement sample: send to full text
+C16451	unsure		mandate and provenance in multi-agent networks
+C16454	unsure		blockchain audit trails with multi-agent framework; agent type unclear
+C16473	ex	EC3	KG construction
+C16474	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C16475	ex	EC3	KG construction
+C16482	ex	EC3	juridical ontologies
+C16505	ex	EC1	robot ontology
+C16510	in		deterministic execution lineage for agent workflows
+C16513	ex	EC4	coordination games
+C16518	ex	EC3	ontology for equipment
+C16533	ex	EC4	partial observability agent
+C16542	ex	EC5	survey
+C16574	in		trace contracts for database agents
+C16583	unsure		norm provenance measured on agent logs
+C16593	ex	EC5	review
+C16596	ex	EC3	conversation degradation audit
+C16599	in		tamper-evident replayable evidence of agent runs
+C16604	in		number provenance auditing of agent analyses
+C16608	ex	EC3	KGQA
+C16613	in		observability and causal tracing for agentic pipelines
+C16614	in		observability and fault injection for MAS
+C16615	unsure		observability and orchestration perspective
+C16618	in		tracing and observability for agent workflows
+C16619	in		observability of delegated execution
+C16622	unsure		observability in large-scale MAS; AI scope unclear
+C16623	unsure		observability in agentic systems; no abstract
+C16626	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C16627	ex	EC4	MARL
+C16634	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C16646	ex	EC3	instruction adherence auditing
+C16648	ex	EC3	MAPF explanation
+C16656	ex	EC7	software release of C16657
+C16657	unsure		agent-aware dataset lineage
+C16663	ex	EC4	MAPF planning
+C16665	unsure		audit model for AI agents
+C16682	ex	EC3	audit budget allocation
+C16688	ex	EC3	evaluation system
+C16697	unsure		executable compliance and traceability for AI
+C16698	ex	EC3	manufacturing ontology
+C16706	unsure		ontology of agentic AI; no abstract
+C16707	unsure		ontology of LLM agent systems
+C16713	ex	EC3	neurosymbolic reasoning
+C16714	ex	EC3	dataset selection agent
+C16718	ex	EC3	driving ontology
+C16719	unsure		project memory tracking reasons behind coding-agent changes
+C16720	ex	EC3	extraction
+C16721	ex	EC3	ontology constraints
+C16724	unsure		provenance-constrained diagnosis in agent-engineered systems
+C16734	ex	EC3	incident detection analysis
+C16745	ex	EC2	ML benchmark run provenance
+C16750	ex	EC3	trajectory synthesis
+C16751	ex	EC6	model page
+C16752	ex	EC6	model page
+C16754	ex	EC3	trajectory training
+C16755	ex	EC3	skill auditing
+C16756	ex	EC6	documentation
+C16762	ex	EC3	cognition ontology
+C16763	ex	EC3	operational ontology guide
+C16774	ex	EC3	dental agent
+C16817	in		origin attribution across agent and code lineage
+C16831	unsure		trace design for human oversight of agents
+C16838	ex	EC3	synthetic data for ontology
+C16842	unsure		observable MAS framework
+C16853	ex	EC3	phenotype mapping
+C16860	in		provenance-aware capability enforcement for agents
+C16862	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C16865	ex	EC3	runtime auditing of responses
+C16874	ex	EC3	manuscript generation
+C16875	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C16880	in		immutable action provenance and accountability for agents
+C16886	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C16889	ex	EC4	MARL
+C16891	unsure		provenanced access for agent wallets
+C16896	unsure		auditable state mutation for MAS
+C16899	ex	EC3	ontology learning
+C16911	ex	EC3	simulation agents
+C16914	unsure		inspecting internals of MAS
+C16938	unsure		execution audit for evolving agents
+C16943	unsure		agent memory with PROV-O links
+C16945	ex	EC3	KG retrieval
+C16953	ex	EC3	CoT monitoring persuasion
+C16975	ex	EC3	physics audit
+C16978	ex	EC3	decision support
+C16984	unsure		provenance and intent contracts for agent actions
+C16994	unsure		provenance of tool responses for agent security
+C17000	ex	EC3	discharge planning
+C17008	ex	EC6	documentation
+C17014	ex	EC3	ontology risk prevention
+C17019	unsure		policy provenance for agentic AI
+C17026	ex	EC3	policy KG
+C17027	in		execution tree with replay for agents
+C17051	ex	EC3	synthetic log generation
+C17061	ex	EC3	grid monitoring
+C17068	ex	EC3	teaching
+C17073	in		observability measurement for agentic systems
+C17075	in		measurement validity of agent telemetry
+C17090	unsure		learning failure monitors from agent traces
+C17094	ex	EC6	review of another paper
+C17102	unsure		runtime monitoring in MAS
+C17104	ex	EC3	privacy compliance auditing of apps
+C17114	unsure		provenance memory for multi-agent AI
+C17117	ex	EC3	RCA agents
+C17124	ex	EC3	privacy auditing
+C17132	ex	EC3	IT audits by agents
+C17134	unsure		policy compliance audit of agent trajectories
+C17170	ex	EC3	faithfulness auditing
+C17171	ex	EC3	clinical memory
+C17179	ex	EC3	prompt injection ontology
+C17204	in		reconstructability of agent decisions from records
+C17212	unsure		signed trajectories for shared workflows
+C17226	unsure		auditable agent architecture
+C17232	unsure		provenance integrity in agentic workflows; no abstract
+C17233	unsure		provenance chains in multi-agent memory
+C17237	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17242	in		provenance-based pre-action authorization
+C17243	unsure		provenance-bound attestation of context for actions
+C17244	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C17246	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17248	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17249	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17252	in		provenance tracking for action selection
+C17258	ex	EC3	confidence estimation
+C17281	ex	EC3	game agents auditing
+C17302	unsure		trace-to-diagnosis pipeline for agentic services
+C17306	ex	EC3	contextuality auditor
+C17311	in		fault attribution for LLM systems
+C17313	ex	EC3	KG construction
+C17316	in		branching provenance for LLM visualization workflows
+C17322	ex	EC1	rare disease KG
+C17331	ex	EC3	RCA agents
+C17342	ex	EC6	readme
+C17343	ex	EC6	readme
+C17344	ex	EC6	readme
+C17345	ex	EC6	readme
+C17346	ex	EC6	readme
+C17347	ex	EC6	readme
+C17348	ex	EC6	readme
+C17349	ex	EC6	readme
+C17350	ex	EC6	readme
+C17351	ex	EC6	product documentation (grey source)
+C17352	ex	EC6	product documentation (grey source)
+C17353	ex	EC6	product documentation (grey source)
+C17354	ex	EC6	product documentation (grey source)
+C17355	ex	EC6	product documentation (grey source)
+C17356	ex	EC6	product documentation (grey source)
+C17357	ex	EC6	product documentation (grey source)
+C17358	ex	EC6	product documentation (grey source)
+C17359	ex	EC6	product documentation (grey source)
+C17360	ex	EC6	product documentation (grey source)
+C17361	ex	EC6	product documentation (grey source)
+C17362	ex	EC6	product documentation (grey source)
+C17363	ex	EC6	product documentation (grey source)
+C17364	ex	EC6	product documentation (grey source)
+C17366	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17384	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17420	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17421	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17429	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17435	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17436	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17458	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17466	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17481	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17490	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17494	unsure		abstract missing or ambiguous on record contribution; full text
+C17518	unsure		abstract missing or ambiguous on record contribution; full text
+C17531	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17542	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17548	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17561	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17575	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17588	unsure		abstract missing or ambiguous on record contribution; full text
+C17599	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17614	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17623	unsure		abstract missing or ambiguous on record contribution; full text
+C17644	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17648	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17650	ex	EC2	ML/model/data lineage without agent run
+C17658	ex	EC4	other sense of agent/trace/traceability
+C17668	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17669	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17671	unsure		abstract missing or ambiguous on record contribution; full text
+C17673	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17684	unsure		abstract missing or ambiguous on record contribution; full text
+C17692	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17693	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17695	unsure		abstract missing or ambiguous on record contribution; full text
+C17704	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17705	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17721	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17722	unsure		abstract missing or ambiguous on record contribution; full text
+C17726	unsure		abstract missing or ambiguous on record contribution; full text
+C17729	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17752	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17761	unsure		abstract missing or ambiguous on record contribution; full text
+C17762	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17763	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17765	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17772	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17773	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17775	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17779	unsure		abstract missing or ambiguous on record contribution; full text
+C17788	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17790	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17812	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17813	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17819	ex	EC7	code of the same study as C18325
+C17820	ex	EC7	code of the same study as C18325
+C17828	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17832	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17838	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17843	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17851	unsure	EC3	second reader in agreement sample: send to full text
+C17854	unsure		abstract missing or ambiguous on record contribution; full text
+C17861	ex	EC2	ML/model/data lineage without agent run
+C17873	unsure		abstract missing or ambiguous on record contribution; full text
+C17891	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17893	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17903	ex	EC4	other sense of agent/trace/traceability
+C17904	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17912	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17916	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17927	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17930	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17941	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C17943	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17947	ex	EC6	product documentation (grey source)
+C17954	ex	EC1	no LLM agent or multi-agent system in scope
+C17965	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17969	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17972	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17985	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17994	unsure		abstract missing or ambiguous on record contribution; full text
+C18007	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18027	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18035	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18037	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18066	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18067	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18075	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18092	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18096	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18099	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18109	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18118	unsure		abstract missing or ambiguous on record contribution; full text
+C18131	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18149	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18174	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18187	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18188	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C18190	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18194	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18199	ex	EC6	product documentation (grey source)
+C18200	ex	EC6	product documentation (grey source)
+C18205	ex	EC4	other sense of agent/trace/traceability
+C18211	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18215	unsure		abstract missing or ambiguous on record contribution; full text
+C18227	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C18228	unsure		abstract missing or ambiguous on record contribution; full text
+C18235	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18236	unsure		abstract missing or ambiguous on record contribution; full text
+C18261	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18268	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18270	unsure		abstract missing or ambiguous on record contribution; full text
+C18274	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18287	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18293	unsure		abstract missing or ambiguous on record contribution; full text
+C18311	unsure		abstract missing or ambiguous on record contribution; full text
+C18315	ex	EC1	no LLM agent or multi-agent system in scope
+C18321	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18322	unsure		abstract missing or ambiguous on record contribution; full text
+C18323	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18325	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18332	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18382	unsure		abstract missing or ambiguous on record contribution; full text
+C18384	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18391	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18394	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18395	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18396	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18403	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18409	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18422	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C18425	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18428	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18446	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18447	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18466	unsure		abstract missing or ambiguous on record contribution; full text
+C18480	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18500	unsure		abstract missing or ambiguous on record contribution; full text
+C18506	ex	EC5	survey/review; kept as secondary study
+C18508	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C18517	unsure		abstract missing or ambiguous on record contribution; full text
+C18521	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18522	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18528	unsure		abstract missing or ambiguous on record contribution; full text
+C18543	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18593	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18599	unsure		abstract missing or ambiguous on record contribution; full text
+C18609	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18611	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18644	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18648	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C18655	unsure		abstract missing or ambiguous on record contribution; full text
+C18658	unsure		abstract missing or ambiguous on record contribution; full text
+C18676	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C18681	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C18707	unsure		abstract missing or ambiguous on record contribution; full text
+C18727	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18745	ex	EC2	ML/model/data lineage without agent run
+C18752	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18757	unsure		abstract missing or ambiguous on record contribution; full text
+C18781	ex	EC6	thesis proposal, workshop front matter or withdrawn
+C18791	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18793	ex	EC6	thesis proposal, workshop front matter or withdrawn
+C18799	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C18825	unsure		abstract missing or ambiguous on record contribution; full text
+C18827	unsure		abstract missing or ambiguous on record contribution; full text
+C18836	unsure		abstract missing or ambiguous on record contribution; full text
+C18840	ex	EC5	survey/review; kept as secondary study
+C18849	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18850	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18860	ex	EC4	other sense of agent/trace/traceability
+C18861	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18868	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18872	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18884	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18885	unsure		abstract missing or ambiguous on record contribution; full text
+C18887	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18888	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18898	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18907	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18913	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18924	unsure		abstract missing or ambiguous on record contribution; full text
+C18931	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18935	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18948	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18949	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18951	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18952	unsure		abstract missing or ambiguous on record contribution; full text
+C18961	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18968	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18969	ex	EC4	other sense of agent/trace/traceability
+C18970	unsure		abstract missing or ambiguous on record contribution; full text
+C18971	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C18986	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18998	unsure		abstract missing or ambiguous on record contribution; full text
+C18999	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19001	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19003	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19004	unsure		abstract missing or ambiguous on record contribution; full text
+C19006	ex	EC6	product documentation (grey source)
+C19008	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19012	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19013	unsure		abstract missing or ambiguous on record contribution; full text
+C19014	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19017	unsure		abstract missing or ambiguous on record contribution; full text
+C19021	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19023	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19024	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19025	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19026	unsure		abstract missing or ambiguous on record contribution; full text
+C19027	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19035	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19037	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19040	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19041	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19042	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19046	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19047	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19050	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19051	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19057	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19060	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19061	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19062	unsure		abstract missing or ambiguous on record contribution; full text
+C19063	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19064	ex	EC4	other sense of agent/trace/traceability
+C19065	unsure		abstract missing or ambiguous on record contribution; full text
+C19069	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19073	unsure		abstract missing or ambiguous on record contribution; full text
+C19077	unsure		abstract missing or ambiguous on record contribution; full text
+C19080	unsure		abstract missing or ambiguous on record contribution; full text
+C19083	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19084	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19085	unsure		abstract missing or ambiguous on record contribution; full text
+C19086	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19087	ex	EC6	product documentation (grey source)
+C19088	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19089	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19090	ex	EC1	no LLM agent or multi-agent system in scope
+C19104	ex	EC4	other sense of agent/trace/traceability
+C19107	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19110	ex	EC1	no LLM agent or multi-agent system in scope
+C19113	ex	EC2	ML/model/data lineage without agent run
+C19126	ex	EC4	other sense of agent/trace/traceability
+C19127	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19128	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19129	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19130	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19131	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19133	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19135	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19136	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19137	unsure		abstract missing or ambiguous on record contribution; full text
+C19141	unsure		abstract missing or ambiguous on record contribution; full text
+C19143	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19166	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19167	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19168	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19171	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19181	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19183	unsure		abstract missing or ambiguous on record contribution; full text
+C19188	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19205	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19210	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19218	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19238	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19247	ex	EC4	other sense of agent/trace/traceability
+C19262	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19281	unsure		abstract missing or ambiguous on record contribution; full text
+C19294	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19296	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19299	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19308	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19311	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19319	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19325	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19333	unsure		abstract missing or ambiguous on record contribution; full text
+C19334	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19339	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19346	unsure		abstract missing or ambiguous on record contribution; full text
+C19348	unsure		abstract missing or ambiguous on record contribution; full text
+C19351	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19357	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19360	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C19361	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19367	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19368	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19371	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19384	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19385	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19392	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19415	unsure		abstract missing or ambiguous on record contribution; full text
+C19417	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19418	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19420	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19425	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19449	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19455	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19459	unsure		abstract missing or ambiguous on record contribution; full text
+C19473	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19474	unsure		abstract missing or ambiguous on record contribution; full text
+C19475	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19476	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19477	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19480	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19483	unsure		abstract missing or ambiguous on record contribution; full text
+C19496	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19498	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19516	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19519	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19521	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19522	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19523	unsure		abstract missing or ambiguous on record contribution; full text
+C19524	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19526	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19528	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19530	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19533	unsure		abstract missing or ambiguous on record contribution; full text
+C19539	unsure		abstract missing or ambiguous on record contribution; full text
+C19540	unsure		abstract missing or ambiguous on record contribution; full text
+C19541	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19546	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19554	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19593	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19603	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19607	unsure		abstract missing or ambiguous on record contribution; full text
+C19609	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19613	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19620	unsure		abstract missing or ambiguous on record contribution; full text
+C19621	unsure		abstract missing or ambiguous on record contribution; full text
+C19623	unsure		abstract missing or ambiguous on record contribution; full text
+C19626	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19630	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19647	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19651	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19653	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19654	unsure	EC3	rescued for full text: title names a record, provenance, or integrity term
+C19659	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19661	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19666	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19674	ex	EC6	thesis proposal, workshop front matter or withdrawn
+C19678	unsure		abstract missing or ambiguous on record contribution; full text
+C19679	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C19685	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19698	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19703	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19725	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term
+C19734	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19735	unsure	EC1	rescued for full text: title names a record, provenance, or integrity term

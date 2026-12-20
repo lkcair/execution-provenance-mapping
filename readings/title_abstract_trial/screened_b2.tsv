@@ -1,0 +1,364 @@
+id	decision	criterion	reason
+C08047	unsure		abstract missing or ambiguous on record/audit contribution
+C08049	in		workflow audit of multi-agent process
+C08056	unsure		abstract missing or ambiguous on record/audit contribution
+C08069	ex	EC3	agent used as tool or defence, no execution record contribution
+C08076	ex	EC1	no LLM agent system in scope
+C08083	ex	EC3	agent used as tool or defence, no execution record contribution
+C08088	in		failure attribution for MAS
+C08089	ex	EC3	agent used as tool or defence, no execution record contribution
+C08090	ex	EC3	agent used as tool or defence, no execution record contribution
+C08100	ex	EC3	agent used as tool or defence, no execution record contribution
+C08112	ex	EC3	agent used as tool or defence, no execution record contribution
+C08113	ex	EC3	agent used as tool or defence, no execution record contribution
+C08127	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C08143	in		observability of agentic systems
+C08162	ex	EC3	agent used as tool or defence, no execution record contribution
+C08174	unsure		abstract missing or ambiguous on record/audit contribution
+C08179	ex	EC3	agent used as tool or defence, no execution record contribution
+C08203	ex	EC3	agent used as tool or defence, no execution record contribution
+C08211	ex	EC1	no LLM agent system in scope
+C08214	ex	EC3	agent used as tool or defence, no execution record contribution
+C08224	ex	EC3	agent used as tool or defence, no execution record contribution
+C08228	ex	EC3	agent used as tool or defence, no execution record contribution
+C08254	ex	EC3	agent used as tool or defence, no execution record contribution
+C08263	ex	EC3	agent used as tool or defence, no execution record contribution
+C08265	ex	EC3	agent used as tool or defence, no execution record contribution
+C08268	ex	EC3	agent used as tool or defence, no execution record contribution
+C08276	ex	EC3	agent used as tool or defence, no execution record contribution
+C08278	ex	EC3	agent used as tool or defence, no execution record contribution
+C08288	unsure		abstract missing or ambiguous on record/audit contribution
+C08290	ex	EC3	agent used as tool or defence, no execution record contribution
+C08297	ex	EC3	agent used as tool or defence, no execution record contribution
+C08322	ex	EC3	agent used as tool or defence, no execution record contribution
+C08323	unsure		abstract missing or ambiguous on record/audit contribution
+C08339	in		DLT audit trails in multi-agent finance
+C08351	ex	EC3	agent used as tool or defence, no execution record contribution
+C08352	ex	EC1	no LLM agent system in scope
+C08356	ex	EC3	agent used as tool or defence, no execution record contribution
+C08364	in		agent run record, trace, provenance or failure attribution
+C08406	unsure		abstract missing or ambiguous on record/audit contribution
+C08418	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C08433	ex	EC3	agent used as tool or defence, no execution record contribution
+C08442	ex	EC3	agent used as tool or defence, no execution record contribution
+C08452	ex	EC3	agent used as tool or defence, no execution record contribution
+C08484	ex	EC3	agent used as tool or defence, no execution record contribution
+C08485	unsure		abstract missing or ambiguous on record/audit contribution
+C08516	ex	EC3	agent used as tool or defence, no execution record contribution
+C08517	ex	EC3	agent used as tool or defence, no execution record contribution
+C08538	ex	EC3	agent used as tool or defence, no execution record contribution
+C08544	ex	EC3	agent used as tool or defence, no execution record contribution
+C08564	ex	EC2	ML or data lifecycle provenance, no agent run
+C08570	ex	EC3	agent used as tool or defence, no execution record contribution
+C08575	in		agent run record, trace, provenance or failure attribution
+C08581	ex	EC3	agent used as tool or defence, no execution record contribution
+C08590	ex	EC1	no LLM agent system in scope
+C08605	ex	EC2	ML or data lifecycle provenance, no agent run
+C08653	ex	EC3	agent used as tool or defence, no execution record contribution
+C08666	ex	EC1	no LLM agent system in scope
+C08668	ex	EC3	agent used as tool or defence, no execution record contribution
+C08677	ex	EC3	agent used as tool or defence, no execution record contribution
+C08684	ex	EC1	no LLM agent system in scope
+C08688	ex	EC3	agent used as tool or defence, no execution record contribution
+C08703	in		agent run record, trace, provenance or failure attribution
+C08718	unsure		abstract missing or ambiguous on record/audit contribution
+C08719	ex	EC3	agent used as tool or defence, no execution record contribution
+C08722	ex	EC3	agent used as tool or defence, no execution record contribution
+C08725	in		audit store of agent actions
+C08768	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C08802	ex	EC3	agent used as tool or defence, no execution record contribution
+C08828	ex	EC3	agent used as tool or defence, no execution record contribution
+C08845	ex	EC3	agent used as tool or defence, no execution record contribution
+C08847	ex	EC3	agent used as tool or defence, no execution record contribution
+C08868	in		audit trail for agentic ITSM
+C08889	unsure		abstract missing or ambiguous on record/audit contribution
+C08891	ex	EC3	agent used as tool or defence, no execution record contribution
+C08894	ex	EC3	agent used as tool or defence, no execution record contribution
+C08895	ex	EC3	agent used as tool or defence, no execution record contribution
+C08909	ex	EC3	agent used as tool or defence, no execution record contribution
+C08916	ex	EC3	agent used as tool or defence, no execution record contribution
+C08918	ex	EC3	agent used as tool or defence, no execution record contribution
+C08920	ex	EC3	agent used as tool or defence, no execution record contribution
+C08937	ex	EC3	agent used as tool or defence, no execution record contribution
+C08949	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C08954	unsure		abstract missing or ambiguous on record/audit contribution
+C08971	ex	EC3	agent used as tool or defence, no execution record contribution
+C08989	in		agent run record, trace, provenance or failure attribution
+C09010	ex	EC3	agent used as tool or defence, no execution record contribution
+C09038	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09042	ex	EC6	not a study (spec, review note, workshop text, video or grey source)
+C09061	ex	EC3	agent used as tool or defence, no execution record contribution
+C09063	ex	EC3	agent used as tool or defence, no execution record contribution
+C09073	ex	EC3	agent used as tool or defence, no execution record contribution
+C09079	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09082	ex	EC2	ML or data lifecycle provenance, no agent run
+C09086	ex	EC3	agent used as tool or defence, no execution record contribution
+C09088	ex	EC3	agent used as tool or defence, no execution record contribution
+C09094	unsure		abstract missing or ambiguous on record/audit contribution
+C09106	unsure		abstract missing or ambiguous on record/audit contribution
+C09116	ex	EC3	agent used as tool or defence, no execution record contribution
+C09119	ex	EC3	agent used as tool or defence, no execution record contribution
+C09128	ex	EC3	agent used as tool or defence, no execution record contribution
+C09129	ex	EC3	agent used as tool or defence, no execution record contribution
+C09143	ex	EC3	agent used as tool or defence, no execution record contribution
+C09153	ex	EC3	agent used as tool or defence, no execution record contribution
+C09160	in		message history and checkpoints for MAS debugging
+C09161	ex	EC3	agent used as tool or defence, no execution record contribution
+C09170	ex	EC3	agent used as tool or defence, no execution record contribution
+C09190	unsure		abstract missing or ambiguous on record/audit contribution
+C09197	ex	EC3	agent used as tool or defence, no execution record contribution
+C09210	ex	EC3	agent used as tool or defence, no execution record contribution
+C09219	ex	EC3	agent used as tool or defence, no execution record contribution
+C09223	ex	EC3	agent used as tool or defence, no execution record contribution
+C09225	ex	EC3	agent used as tool or defence, no execution record contribution
+C09238	unsure		abstract missing or ambiguous on record/audit contribution
+C09241	ex	EC3	agent used as tool or defence, no execution record contribution
+C09244	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09280	ex	EC3	agent used as tool or defence, no execution record contribution
+C09281	ex	EC3	agent used as tool or defence, no execution record contribution
+C09287	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09291	ex	EC3	agent used as tool or defence, no execution record contribution
+C09304	unsure		abstract missing or ambiguous on record/audit contribution
+C09320	ex	EC3	agent used as tool or defence, no execution record contribution
+C09342	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09353	ex	EC3	agent used as tool or defence, no execution record contribution
+C09381	ex	EC3	agent used as tool or defence, no execution record contribution
+C09382	in		agent run record, trace, provenance or failure attribution
+C09384	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09393	ex	EC2	ML or data lifecycle provenance, no agent run
+C09409	in		agent run record, trace, provenance or failure attribution
+C09413	ex	EC3	agent used as tool or defence, no execution record contribution
+C09424	ex	EC1	no LLM agent system in scope
+C09441	ex	EC3	agent used as tool or defence, no execution record contribution
+C09442	ex	EC6	not a study (spec, review note, workshop text, video or grey source)
+C09450	ex	EC3	agent used as tool or defence, no execution record contribution
+C09454	ex	EC3	agent used as tool or defence, no execution record contribution
+C09469	ex	EC3	agent used as tool or defence, no execution record contribution
+C09470	ex	EC3	agent used as tool or defence, no execution record contribution
+C09472	ex	EC3	agent used as tool or defence, no execution record contribution
+C09482	ex	EC3	agent used as tool or defence, no execution record contribution
+C09487	unsure		abstract missing or ambiguous on record/audit contribution
+C09504	ex	EC3	agent used as tool or defence, no execution record contribution
+C09526	ex	EC3	agent used as tool or defence, no execution record contribution
+C09537	ex	EC3	agent used as tool or defence, no execution record contribution
+C09543	ex	EC3	agent used as tool or defence, no execution record contribution
+C09546	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09548	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09552	ex	EC3	agent used as tool or defence, no execution record contribution
+C09563	ex	EC3	agent used as tool or defence, no execution record contribution
+C09564	ex	EC3	agent used as tool or defence, no execution record contribution
+C09568	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09574	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09577	ex	EC3	agent used as tool or defence, no execution record contribution
+C09597	ex	EC3	agent used as tool or defence, no execution record contribution
+C09604	ex	EC3	agent used as tool or defence, no execution record contribution
+C09608	ex	EC1	no LLM agent system in scope
+C09623	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09624	ex	EC5	systematic comparison of observability techniques (review)
+C09646	ex	EC1	no LLM agent system in scope
+C09649	ex	EC3	agent used as tool or defence, no execution record contribution
+C09660	ex	EC3	agent used as tool or defence, no execution record contribution
+C09674	ex	EC3	agent used as tool or defence, no execution record contribution
+C09676	ex	EC2	ML or data lifecycle provenance, no agent run
+C09682	ex	EC3	agent used as tool or defence, no execution record contribution
+C09684	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09745	ex	EC3	agent used as tool or defence, no execution record contribution
+C09749	ex	EC1	no LLM agent system in scope
+C09751	ex	EC3	agent used as tool or defence, no execution record contribution
+C09752	ex	EC3	agent used as tool or defence, no execution record contribution
+C09780	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09784	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C09812	ex	EC3	agent used as tool or defence, no execution record contribution
+C09814	ex	EC3	agent used as tool or defence, no execution record contribution
+C09816	ex	EC3	agent used as tool or defence, no execution record contribution
+C09819	unsure		abstract missing or ambiguous on record/audit contribution
+C09821	in		PROV-based model of prompts and completions
+C09822	ex	EC3	agent used as tool or defence, no execution record contribution
+C09824	ex	EC3	agent used as tool or defence, no execution record contribution
+C09830	ex	EC3	agent used as tool or defence, no execution record contribution
+C09832	in		PROV extension for agent interactions
+C09843	ex	EC1	no LLM agent system in scope
+C09849	ex	EC1	no LLM agent system in scope
+C09870	ex	EC3	agent used as tool or defence, no execution record contribution
+C09871	ex	EC3	agent used as tool or defence, no execution record contribution
+C09890	ex	EC3	agent used as tool or defence, no execution record contribution
+C09898	ex	EC3	agent used as tool or defence, no execution record contribution
+C09928	ex	EC3	agent used as tool or defence, no execution record contribution
+C09957	ex	EC6	review comment, not a study
+C09977	ex	EC3	agent used as tool or defence, no execution record contribution
+C09982	ex	EC3	agent used as tool or defence, no execution record contribution
+C09986	ex	EC3	agent used as tool or defence, no execution record contribution
+C09987	ex	EC3	agent used as tool or defence, no execution record contribution
+C10000	unsure		abstract missing or ambiguous on record/audit contribution
+C10011	unsure		abstract missing or ambiguous on record/audit contribution
+C10033	ex	EC3	agent used as tool or defence, no execution record contribution
+C10057	ex	EC3	agent used as tool or defence, no execution record contribution
+C10058	unsure		abstract missing or ambiguous on record/audit contribution
+C10072	ex	EC3	agent used as tool or defence, no execution record contribution
+C10084	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C10087	ex	EC3	agent used as tool or defence, no execution record contribution
+C10113	ex	EC1	no LLM agent system in scope
+C10125	ex	EC3	agent used as tool or defence, no execution record contribution
+C10126	ex	EC3	agent used as tool or defence, no execution record contribution
+C10135	ex	EC5	survey or systematic review
+C10161	in		agent run record, trace, provenance or failure attribution
+C10170	ex	EC3	agent used as tool or defence, no execution record contribution
+C10192	ex	EC3	agent used as tool or defence, no execution record contribution
+C10193	unsure		abstract missing or ambiguous on record/audit contribution
+C10219	ex	EC3	agent used as tool or defence, no execution record contribution
+C10230	ex	EC3	agent used as tool or defence, no execution record contribution
+C10238	in		AgentOps vision for observing agent runs
+C10240	ex	EC3	agent used as tool or defence, no execution record contribution
+C10245	ex	EC3	agent used as tool or defence, no execution record contribution
+C10254	in		agent run record, trace, provenance or failure attribution
+C10255	in		agent run record, trace, provenance or failure attribution
+C10260	ex	EC3	agent used as tool or defence, no execution record contribution
+C10266	ex	EC3	agent used as tool or defence, no execution record contribution
+C10269	unsure		abstract missing or ambiguous on record/audit contribution
+C10271	ex	EC3	agent used as tool or defence, no execution record contribution
+C10281	ex	EC3	agent used as tool or defence, no execution record contribution
+C10296	unsure		abstract missing or ambiguous on record/audit contribution
+C10342	unsure		abstract missing or ambiguous on record/audit contribution
+C10350	ex	EC3	agent used as tool or defence, no execution record contribution
+C10382	ex	EC3	agent used as tool or defence, no execution record contribution
+C10399	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C10423	ex	EC3	agent used as tool or defence, no execution record contribution
+C10429	in		agent run record, trace, provenance or failure attribution
+C10431	unsure		abstract missing or ambiguous on record/audit contribution
+C10435	ex	EC3	agent used as tool or defence, no execution record contribution
+C10440	ex	EC3	agent used as tool or defence, no execution record contribution
+C10448	ex	EC3	agent used as tool or defence, no execution record contribution
+C10464	ex	EC3	agent used as tool or defence, no execution record contribution
+C10466	in		agent run record, trace, provenance or failure attribution
+C10467	in		agent run record, trace, provenance or failure attribution
+C10493	in		agent run record, trace, provenance or failure attribution
+C10503	ex	EC3	agent used as tool or defence, no execution record contribution
+C10507	ex	EC3	agent used as tool or defence, no execution record contribution
+C10550	unsure		abstract missing or ambiguous on record/audit contribution
+C10551	unsure		abstract missing or ambiguous on record/audit contribution
+C10563	ex	EC3	agent used as tool or defence, no execution record contribution
+C10567	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C10593	in		agent run record, trace, provenance or failure attribution
+C10598	in		agent run record, trace, provenance or failure attribution
+C10627	ex	EC3	agent used as tool or defence, no execution record contribution
+C10631	ex	EC3	agent used as tool or defence, no execution record contribution
+C10635	ex	EC3	agent used as tool or defence, no execution record contribution
+C10642	in		agent run record, trace, provenance or failure attribution
+C10645	in		agent run record, trace, provenance or failure attribution
+C10646	in		agent run record, trace, provenance or failure attribution
+C10657	in		agent run record, trace, provenance or failure attribution
+C10676	ex	EC2	ML or data lifecycle provenance, no agent run
+C10680	ex	EC3	agent used as tool or defence, no execution record contribution
+C10681	in		agent run record, trace, provenance or failure attribution
+C11087	unsure		untitled ontology file of aiprov (F(AI)2R), PROV-O extension for AI-in-the-loop; check full text
+C11088	ex	EC3	agent used as tool or defence, no execution record contribution
+C11090	ex	EC3	agent used as tool or defence, no execution record contribution
+C11094	ex	EC6	not a study (spec, review note, workshop text, video or grey source)
+C11101	ex	EC3	agent used as tool or defence, no execution record contribution
+C11107	unsure		abstract missing or ambiguous on record/audit contribution
+C11186	ex	EC3	agent used as tool or defence, no execution record contribution
+C11190	ex	EC3	agent used as tool or defence, no execution record contribution
+C11192	in		agent run record, trace, provenance or failure attribution
+C11202	ex	EC3	agent used as tool or defence, no execution record contribution
+C11235	in		agent run record, trace, provenance or failure attribution
+C11237	in		agent run record, trace, provenance or failure attribution
+C11245	ex	EC3	agent used as tool or defence, no execution record contribution
+C11247	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C11251	ex	EC3	agent used as tool or defence, no execution record contribution
+C11252	ex	EC3	agent used as tool or defence, no execution record contribution
+C11258	ex	EC3	agent used as tool or defence, no execution record contribution
+C11267	ex	EC3	agent used as tool or defence, no execution record contribution
+C11269	in		agent run record, trace, provenance or failure attribution
+C11278	in		agent run record, trace, provenance or failure attribution
+C11286	ex	EC3	agent used as tool or defence, no execution record contribution
+C11289	ex	EC3	agent used as tool or defence, no execution record contribution
+C11293	ex	EC3	agent used as tool or defence, no execution record contribution
+C11295	ex	EC3	agent used as tool or defence, no execution record contribution
+C11297	ex	EC3	agent used as tool or defence, no execution record contribution
+C11300	ex	EC3	agent used as tool or defence, no execution record contribution
+C11302	ex	EC1	no LLM agent system in scope
+C11325	ex	EC3	agent used as tool or defence, no execution record contribution
+C11328	ex	EC3	agent used as tool or defence, no execution record contribution
+C11335	ex	EC3	agent used as tool or defence, no execution record contribution
+C11339	ex	EC3	agent used as tool or defence, no execution record contribution
+C11352	ex	EC3	agent used as tool or defence, no execution record contribution
+C11370	ex	EC3	agent used as tool or defence, no execution record contribution
+C11373	unsure		abstract missing or ambiguous on record/audit contribution
+C11380	ex	EC5	survey or systematic review
+C11384	ex	EC5	survey or systematic review
+C11393	ex	EC5	survey or systematic review
+C11403	ex	EC3	agent used as tool or defence, no execution record contribution
+C11411	ex	EC3	agent used as tool or defence, no execution record contribution
+C11413	in		agent run record, trace, provenance or failure attribution
+C11414	ex	EC7	duplicate of C11415 (empty title)
+C11415	in		agent run record, trace, provenance or failure attribution
+C11434	ex	EC6	not a study (spec, review note, workshop text, video or grey source)
+C11442	in		agent run record, trace, provenance or failure attribution
+C11460	ex	EC3	agent used as tool or defence, no execution record contribution
+C11476	in		agent run record, trace, provenance or failure attribution
+C11477	in		agent run record, trace, provenance or failure attribution
+C11486	ex	EC3	agent used as tool or defence, no execution record contribution
+C11488	in		agent run record, trace, provenance or failure attribution
+C11495	ex	EC3	agent used as tool or defence, no execution record contribution
+C11500	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C11503	ex	EC3	agent used as tool or defence, no execution record contribution
+C11516	in		agent run record, trace, provenance or failure attribution
+C11526	ex	EC3	agent used as tool or defence, no execution record contribution
+C11529	unsure		abstract missing or ambiguous on record/audit contribution
+C11535	ex	EC3	agent used as tool or defence, no execution record contribution
+C11552	in		agent run record, trace, provenance or failure attribution
+C11555	ex	EC3	agent used as tool or defence, no execution record contribution
+C11557	ex	EC3	agent used as tool or defence, no execution record contribution
+C11565	unsure		abstract missing or ambiguous on record/audit contribution
+C11572	unsure		abstract missing or ambiguous on record/audit contribution
+C11573	ex	EC3	agent used as tool or defence, no execution record contribution
+C11576	in		agent run record, trace, provenance or failure attribution
+C11578	ex	EC3	agent used as tool or defence, no execution record contribution
+C11579	unsure		abstract missing or ambiguous on record/audit contribution
+C11585	in		agent run record, trace, provenance or failure attribution
+C11586	ex	EC3	agent used as tool or defence, no execution record contribution
+C11587	in		agent run record, trace, provenance or failure attribution
+C11599	in		agent run record, trace, provenance or failure attribution
+C11606	in		agent run record, trace, provenance or failure attribution
+C11613	ex	EC3	agent used as tool or defence, no execution record contribution
+C11620	in		agent run record, trace, provenance or failure attribution
+C11621	ex	EC5	categorization of agent system operations (survey-like)
+C11622	in		agent run record, trace, provenance or failure attribution
+C11624	ex	EC3	agent used as tool or defence, no execution record contribution
+C11636	unsure		abstract missing or ambiguous on record/audit contribution
+C11639	unsure		abstract missing or ambiguous on record/audit contribution
+C11643	in		agent run record, trace, provenance or failure attribution
+C11644	ex	EC3	agent used as tool or defence, no execution record contribution
+C11648	in		agent run record, trace, provenance or failure attribution
+C11652	ex	EC3	agent used as tool or defence, no execution record contribution
+C11653	in		agent run record, trace, provenance or failure attribution
+C11655	ex	EC3	agent used as tool or defence, no execution record contribution
+C11665	ex	EC3	agent used as tool or defence, no execution record contribution
+C11668	in		agent run record, trace, provenance or failure attribution
+C11674	unsure		abstract missing or ambiguous on record/audit contribution
+C11677	ex	EC3	agent used as tool or defence, no execution record contribution
+C11682	in		agent run record, trace, provenance or failure attribution
+C11683	in		agent run record, trace, provenance or failure attribution
+C11684	in		agent run record, trace, provenance or failure attribution
+C11689	ex	EC3	agent used as tool or defence, no execution record contribution
+C11711	unsure		abstract missing or ambiguous on record/audit contribution
+C11725	in		MCP provenance ledger
+C11734	ex	EC3	agent used as tool or defence, no execution record contribution
+C11806	ex	EC3	agent used as tool or defence, no execution record contribution
+C11815	ex	EC4	agent/trace/provenance in another sense (MARL, biology, OS or network, art)
+C11822	unsure		abstract missing or ambiguous on record/audit contribution
+C11856	ex	EC3	agent used as tool or defence, no execution record contribution
+C11864	ex	EC3	agent used as tool or defence, no execution record contribution
+C11865	ex	EC3	agent used as tool or defence, no execution record contribution
+C11866	ex	EC3	agent used as tool or defence, no execution record contribution
+C11868	ex	EC6	not a study (spec, review note, workshop text, video or grey source)
+C11872	ex	EC3	agent used as tool or defence, no execution record contribution
+C11882	in		ontology linking agent actions with audit trails
+C11883	ex	EC7	whitepaper of C11882
+C11891	ex	EC3	agent used as tool or defence, no execution record contribution
+C11907	ex	EC3	agent used as tool or defence, no execution record contribution
+C11926	unsure		abstract missing or ambiguous on record/audit contribution
+C11944	ex	EC3	agent used as tool or defence, no execution record contribution
+C11951	in		agent run record, trace, provenance or failure attribution
+C11953	in		agent run record, trace, provenance or failure attribution
+C11954	ex	EC3	agent used as tool or defence, no execution record contribution

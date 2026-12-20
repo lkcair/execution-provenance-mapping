@@ -1,0 +1,25 @@
+R0151	ex	EC5	Scoping review of agentic AI in healthcare applications; secondary study, no execution record contribution.
+R0152	ex	EC5	Survey of LLM security; secondary study, no execution record focus.
+R0153	ex	IC1	Blockchain access control for health records; no workflow or agent execution record.
+R0154	ex	IC1	Verifiable ledger database for tamper-evident data history; not a workflow, pipeline, or agent execution.
+R0155	ex	IC1	Cybersecurity digital twin position paper; no workflow or agent execution record.
+R0156	ex	EC5	Scoping review of LLM agents in nursing; secondary study, no execution record.
+R0157	ex	IC2	Quantitative security assurance scores for LLM applications; not about execution record.
+R0158	ex	IC2	Position on contestability for multi-agent care systems; human-in-the-loop design, no record modeling or capture.
+R0159	ex	IC1	Chameleon-signature message protocol with formal accountability; not a workflow or agent execution record.
+R0160	unsure		Supplementary data on offline-verifiable accountability evidence bundles for cross-organization agent messaging; abstract absent.
+R0161	ex	IC1	Blockchain access control for data sharing; title only, no execution record of workflows or agents.
+R0162	ex	IC1	Group capability access control with ring signatures; title only, cryptographic access control.
+R0163	ex	IC1	Anonymous credential scheme with revocation; cryptographic credentials, no execution record.
+R0164	ex	IC1	Attribute-based access control with delegation in IoT; no execution record.
+R0165	ex	IC1	Configurable transparency log for certificates and messaging; not workflow or agent execution record.
+R0166	ex	IC1	Decentralized authorization and delegation for medical data sharing; no execution record.
+R0167	ex	IC1	Lightweight cryptographic protocol for medical file protection; no execution record.
+R0168	ex	IC1	Verifiable auditable authorizations for industrial IoT; title only, access authorization not execution record.
+R0169	ex	IC2	Satisfiability of workflows under delegation with Petri nets; access control analysis, not execution record.
+R0170	ex	IC3	Conference proceedings front matter, not a primary study.
+R0171	ex	IC1	Certificate Transparency log protocol; web PKI, not workflow or agent execution.
+R0172	ex	IC2	Taxonomy and evaluation of LLM-agent security defenses by attack success; not about execution records.
+R0173	ex	IC2	Security and threat analysis of A2A protocol; no execution record contribution.
+R0174	ex	IC2	Security benchmark for A2A multi-agent attacks; benchmark of attacks, not execution record.
+R0175	ex	EC1	NIST review of digital forensics techniques; secondary and about computer evidence, not computational execution records.

@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C10409	ex	EC1	educational multi-agent RL framework, no run record
+C10410	ex	EC1	engineering design agents, no record contribution
+C10411	unsure		financial close agents with governed layer, audit trail unclear
+C10412	ex	EC1	geothermal drilling data project
+C10413	ex	EC1	SIEM consent chatbot, not run provenance
+C10414	ex	EC1	title only, agent transport modeling
+C10415	ex	EC3	student interactions stored for personalization only
+C10416	ex	EC4	patient safety root cause training sim
+C10417	ex	EC1	RAN agentic architecture blueprint, no records
+C10418	ex	EC3	prompt injection prevention, no run record
+C10419	ex	EC1	6G semantic agentic networks vision
+C10421	ex	EC1	business strategy ontology, no runs
+C10424	ex	EC1	LLM agents tuning Linux schedulers
+C10425	unsure		AI audit tooling title, no abstract
+C10426	ex	EC1	course instructor agent experience
+C10427	ex	EC4	argumentation preferences theory
+C10430	ex	EC4	MARL communication for robots
+C10434	ex	EC1	human robot knowledge graphs
+C10436	ex	EC1	temporal KG reasoning model
+C10437	ex	EC1	molecular simulation agents, no record
+C10438	ex	EC1	cloud metric and log anomaly benchmark
+C10439	ex	EC1	graph foundation models
+C10442	ex	EC1	LLM social simulation validation
+C10443	ex	EC1	watermarks and red-teaming proposal
+C10444	ex	EC4	RL cyber simulation environment
+C10446	ex	EC3	explainability blueprint, no execution record
+C10450	ex	EC4	RL predictive maintenance for cloud
+C10451	ex	EC1	LLM social influence simulation
+C10452	unsure		versioning of agent artifacts and behaviors
+C10453	ex	EC1	evidence structures title only, no run record
+C10457	ex	EC3	behavioral guidance for agents, no record
+C10459	ex	EC1	trace reconstruction sequences
+C10460	ex	EC1	course scheduling explanations
+C10461	ex	EC1	stepwise reasoning in VLMs
+C10462	ex	EC1	robot behavior forecasting
+C10463	ex	EC1	ancestry extraction from literature
+C10465	ex	EC1	LM interpretability analysis
+C10468	ex	EC4	microbial community traceability
+C10469	unsure		anomaly detection over agent execution traces
+C10470	ex	EC1	attributing alignment to training sources
+C10471	ex	EC1	hallucination detection from decoding
+C10472	ex	EC4	zinc anode chemistry
+C10473	ex	EC4	LLM factual recall interpretability
+C10474	ex	EC4	rare earth tracers in fjords
+C10475	ex	EC4	LLM mechanism competition
+C10476	ex	EC1	LLM reasoning in strategic games
+C10477	ex	EC4	multilingual representation transcoders
+C10478	ex	EC4	Telegram election debate analysis
+C10479	ex	EC4	financial disruptions audit trail policy
+C10480	ex	EC4	Salmonella genomic evolution
+C10481	ex	EC1	LLM reasoning paths in RTL generation
+C10482	ex	EC4	representation geometry of LMs
+C10483	ex	EC4	identifying LLM behind text
+C10484	ex	EC4	membership inference attacks
+C10485	ex	EC4	nanonutrient tracking in plants
+C10487	ex	EC1	continuous evaluation of test generation
+C10488	ex	EC4	medical knowledge query diversity
+C10489	ex	EC1	verifying LLM output by deterministic replicability
+C10490	ex	EC4	underwater sensor network scheduling
+C10492	ex	EC1	KG refinement with LLMs
+C10498	ex	EC4	affordance trajectories of human identity
+C10499	ex	EC4	UAV trajectory control RL
+C10501	ex	EC1	AI document analysis for AML compliance
+C10502	ex	EC1	agentic AI in media workflows overview
+C10504	ex	EC1	LLM agent LaTeX formatting benchmark title
+C10505	ex	EC1	transparency in emergency AI, policy discussion
+C10506	unsure		live provenance tracking for autonomous industrial decisions
+C10508	unsure		data agents with transparent reasoning layers, record unclear
+C10509	ex	EC1	philosophy of AI and society
+C10510	ex	EC4	Ebola treatment review
+C10512	ex	EC5	review of TRiSM for agentic systems
+C10513	ex	EC1	MCP exfiltration attack demo
+C10514	ex	EC1	TRIZ innovation agents
+C10516	ex	EC1	blockchain broker reputation
+C10517	ex	EC1	trust-weighted retrieval agents
+C10519	ex	EC1	eSIM identities for agents
+C10520	ex	EC4	UAV routing MADRL
+C10522	ex	EC1	trust-aware orchestration against attacks
+C10523	ex	EC5	survey of trustworthy agentic AI
+C10524	ex	EC1	Web3 trust in smart cities
+C10525	ex	EC1	Web3 GenAI trust policy analysis
+C10526	ex	EC1	design patterns title only
+C10527	ex	EC5	survey of threats to LLM agents
+C10528	ex	EC1	thumbnail selection agents
+C10531	ex	EC1	LLM market simulation
+C10534	ex	EC4	UAV path planning MAPPO
+C10535	ex	EC1	Ethereum transaction explanation
+C10536	ex	EC1	financial audit model overview
+C10538	ex	EC4	UAV relay selection RL blockchain
+C10541	ex	EC1	medical multi-agent decision framework
+C10542	ex	EC1	red teaming attack on agents
+C10543	ex	EC1	GUI agent model
+C10544	ex	EC1	UI agent model training
+C10545	ex	EC1	long-horizon capability benchmark
+C10546	ex	EC4	nerve agent fluorescent probe
+C10547	ex	EC1	KG retrieval uncertainty for QA
+C10548	ex	EC1	agency conceptual essay
+C10549	ex	EC1	agentic AI overview title only
+C10552	ex	EC1	consciousness theory
+C10553	ex	EC1	consciousness theory
+C10554	ex	EC1	food tracking assistant LLM
+C10555	unsure		agent governance platform control plane, audit unclear
+C10556	ex	EC1	robot world model pretraining
+C10557	ex	EC1	autonomous lab operating system
+C10558	ex	EC1	LLM coordination cognitive load
+C10559	ex	EC1	video generalist agent framework
+C10560	ex	EC4	physics ontology of universe
+C10561	ex	EC1	unlearning traces in model outputs
+C10565	ex	EC1	agent decision logic newsvendor
+C10566	ex	EC4	inverse RL metric mining
+C10568	ex	EC1	cockpit knowledge graph
+C10569	ex	EC4	explaining RL attacker policies
+C10570	ex	EC1	lab governance emerging technologies
+C10572	ex	EC4	safe RL beamforming
+C10573	ex	EC1	user style identification
+C10576	ex	EC1	requirements elicitation agents
+C10577	unsure		blockchain audit trail title only
+C10578	ex	EC4	MARL power grid recovery
+C10579	ex	EC1	RL agents finding web bugs
+C10581	ex	EC1	ML for document workflows
+C10582	ex	EC1	role-specialized agents for product development
+C10583	ex	EC1	LLM emergent values
+C10585	ex	EC1	generative agent social norm validation
+C10586	ex	EC4	citrus waste nanomaterials review
+C10587	ex	EC4	value drift during post-training
+C10589	ex	EC5	review of vector stores for ML observability
+C10590	ex	EC1	vector databases in agentic AI
+C10591	ex	EC4	MARL traffic signal fairness
+C10592	ex	EC4	DRL traffic navigation
+C10595	ex	EC1	verified code generation for agent safety
+C10597	ex	EC1	auditing study summaries, not runs
+C10599	ex	EC1	streaming video LLM memory
+C10601	ex	EC4	MARL reward shaping
+C10602	ex	EC5	VLA models review
+C10603	ex	EC1	visualization agent framework
+C10604	ex	EC1	attack graph from vulnerability KG
+C10605	ex	EC1	business insight extraction agents
+C10606	ex	EC1	vulnerability repair evaluation
+C10609	ex	EC1	web agent subtask benchmark
+C10610	ex	EC1	watermark data provenance in FL
+C10612	ex	EC6	prompt injection tutorial
+C10613	ex	EC1	Web3 agent token landscape
+C10614	ex	EC1	web agent benchmark tasks
+C10617	ex	EC1	website generation benchmark
+C10618	ex	EC1	web agent training efficiency
+C10620	ex	EC4	soft sensing network
+C10621	ex	EC1	welfare model with economic agents
+C10622	ex	EC3	agent memory distillation
+C10623	ex	EC1	human AI symbol meaning study
+C10625	ex	EC1	agentic AI overview title only
+C10626	ex	EC1	theory of data value
+C10629	ex	EC1	agentic latency bottleneck study
+C10630	ex	EC1	GitHub issue readiness for Copilot
+C10633	ex	EC1	collusion fraud benchmark simulation
+C10638	ex	EC1	LLM moral dilemma behavior
+C10639	ex	EC1	persona dialogue generation
+C10641	ex	EC1	LLM opinion dynamics
+C10643	ex	EC1	attributing behaviors to training data
+C10647	ex	EC1	book recommendation pipeline
+C10648	ex	EC1	video moment retrieval
+C10650	ex	EC5	survey responsible generative AI
+C10652	ex	EC1	legal liability of AI advertising
+C10653	ex	EC1	agentic capabilities essay
+C10654	ex	EC1	moral evolution agent simulation
+C10655	ex	EC1	web agent vulnerability analysis
+C10659	ex	EC4	wildfire forest ecology
+C10660	ex	EC1	LLM agents social dilemma
+C10661	ex	EC1	EU AI Act dataset bias
+C10662	ex	EC1	game learning peer agent
+C10663	ex	EC1	agentic AI philosophy essay
+C10664	ex	EC1	psychiatric diagnosis agents
+C10665	ex	EC4	crop simulator for RL
+C10668	ex	EC1	workflows and models title, no run record
+C10669	ex	EC1	world modeling benchmark
+C10670	ex	EC1	virtual human behavior generation
+C10671	ex	EC4	bioactive glass XPS
+C10673	ex	EC1	AR proactive agents
+C10674	ex	EC1	agent temporal blindness tool use
+C10678	ex	EC1	LLM web app scanning
+C10679	ex	EC1	tool orchestration framework title only
+C10682	ex	EC1	LLM agent radiotherapy planning, no record
+C10683	ex	EC1	bridge maintenance scheduling agents
+C10685	unsure		zero-trust agent orchestration, audit logging unclear
+C10686	ex	EC1	AI Act legal commentary
+C10687	ex	EC4	colitis biochemistry in rats
+C10688	ex	EC1	conversational agent benchmark
+C10689	ex	EC1	educational multi-agent search system
+C10690	ex	EC1	marine cyberphysical agent control model
+C10692	ex	EC6	no title or abstract in record
+C10693	ex	EC6	no title or abstract in record
+C10694	ex	EC6	no title or abstract in record
+C10695	ex	EC6	no title or abstract in record
+C10696	ex	EC6	no title or abstract in record
+C10697	ex	EC6	no title or abstract in record
+C10698	ex	EC6	no title or abstract in record
+C10699	ex	EC6	no title or abstract in record
+C10700	ex	EC6	no title or abstract in record
+C10701	ex	EC6	no title or abstract in record
+C10702	ex	EC6	no title or abstract in record
+C10704	ex	EC6	no title or abstract in record
+C10705	ex	EC6	no title or abstract in record
+C10707	ex	EC6	no title or abstract in record
+C10708	ex	EC6	no title or abstract in record
+C10709	ex	EC6	no title or abstract in record
+C10710	ex	EC6	no title or abstract in record
+C10711	ex	EC6	no title or abstract in record
+C10712	ex	EC6	no title or abstract in record
+C10713	ex	EC6	no title or abstract in record
+C10714	ex	EC6	no title or abstract in record
+C10715	ex	EC6	no title or abstract in record
+C10716	ex	EC6	no title or abstract in record
+C10717	ex	EC6	no title or abstract in record
+C10718	ex	EC6	no title or abstract in record
+C10719	ex	EC6	no title or abstract in record
+C10720	ex	EC6	no title or abstract in record
+C10721	ex	EC6	no title or abstract in record
+C10723	ex	EC6	no title or abstract in record
+C10724	ex	EC6	no title or abstract in record
+C10725	ex	EC6	no title or abstract in record
+C10726	ex	EC6	no title or abstract in record
+C10727	ex	EC6	no title or abstract in record
+C10728	ex	EC6	no title or abstract in record
+C10729	ex	EC6	no title or abstract in record
+C10730	ex	EC6	no title or abstract in record
+C10731	ex	EC6	no title or abstract in record
+C10732	ex	EC6	no title or abstract in record
+C10733	ex	EC6	no title or abstract in record
+C10734	ex	EC6	no title or abstract in record
+C10735	ex	EC6	no title or abstract in record
+C10736	ex	EC6	no title or abstract in record
+C10737	ex	EC6	no title or abstract in record
+C10738	ex	EC6	no title or abstract in record
+C10739	ex	EC6	no title or abstract in record
+C10740	ex	EC6	no title or abstract in record
+C10741	ex	EC6	no title or abstract in record
+C10742	ex	EC6	no title or abstract in record
+C10743	ex	EC6	no title or abstract in record
+C10744	ex	EC6	no title or abstract in record
+C10745	ex	EC6	no title or abstract in record
+C10746	ex	EC6	no title or abstract in record
+C10747	ex	EC6	no title or abstract in record
+C10748	ex	EC6	no title or abstract in record
+C10749	ex	EC6	no title or abstract in record
+C10750	ex	EC6	no title or abstract in record
+C10751	ex	EC6	no title or abstract in record
+C10752	ex	EC6	no title or abstract in record
+C10753	ex	EC6	no title or abstract in record
+C10754	ex	EC6	no title or abstract in record
+C10755	ex	EC6	no title or abstract in record
+C10756	ex	EC6	no title or abstract in record
+C10757	ex	EC6	no title or abstract in record
+C10758	ex	EC6	no title or abstract in record
+C10759	ex	EC6	no title or abstract in record
+C10760	ex	EC6	no title or abstract in record
+C10762	ex	EC6	no title or abstract in record
+C10763	ex	EC6	no title or abstract in record
+C10764	ex	EC6	no title or abstract in record
+C10765	ex	EC6	no title or abstract in record
+C10766	ex	EC6	no title or abstract in record
+C10767	ex	EC6	no title or abstract in record
+C10768	ex	EC6	no title or abstract in record
+C10769	ex	EC6	no title or abstract in record
+C10770	ex	EC6	no title or abstract in record
+C10771	ex	EC6	no title or abstract in record
+C10772	ex	EC6	no title or abstract in record
+C10773	ex	EC6	no title or abstract in record
+C10774	ex	EC6	no title or abstract in record
+C10775	ex	EC6	no title or abstract in record
+C10776	ex	EC6	no title or abstract in record
+C10777	ex	EC6	no title or abstract in record
+C10778	ex	EC6	no title or abstract in record
+C10779	ex	EC6	no title or abstract in record
+C10780	ex	EC6	no title or abstract in record
+C10781	ex	EC6	no title or abstract in record
+C10782	ex	EC6	no title or abstract in record
+C10783	ex	EC6	no title or abstract in record
+C10784	ex	EC6	no title or abstract in record
+C10785	ex	EC6	no title or abstract in record
+C10786	ex	EC6	no title or abstract in record
+C10787	ex	EC6	no title or abstract in record
+C10788	ex	EC6	no title or abstract in record
+C10789	ex	EC6	no title or abstract in record
+C10790	ex	EC6	no title or abstract in record
+C10791	ex	EC6	no title or abstract in record
+C10792	ex	EC6	no title or abstract in record
+C10793	ex	EC6	no title or abstract in record
+C10794	ex	EC6	no title or abstract in record
+C10795	ex	EC6	no title or abstract in record
+C10796	ex	EC6	no title or abstract in record
+C10797	ex	EC6	no title or abstract in record
+C10798	ex	EC6	no title or abstract in record
+C10800	ex	EC6	no title or abstract in record
+C10801	ex	EC6	no title or abstract in record
+C10802	ex	EC6	no title or abstract in record
+C10803	ex	EC6	no title or abstract in record
+C10804	ex	EC6	no title or abstract in record
+C10805	ex	EC6	no title or abstract in record
+C10806	ex	EC6	no title or abstract in record
+C10807	ex	EC6	no title or abstract in record
+C10808	ex	EC6	no title or abstract in record
+C10809	ex	EC6	no title or abstract in record
+C10810	ex	EC6	no title or abstract in record
+C10811	ex	EC6	no title or abstract in record
+C10812	ex	EC6	no title or abstract in record
+C10813	ex	EC6	no title or abstract in record
+C10814	ex	EC6	no title or abstract in record
+C10815	ex	EC6	no title or abstract in record
+C10816	ex	EC6	no title or abstract in record
+C10817	ex	EC6	no title or abstract in record
+C10818	ex	EC6	no title or abstract in record
+C10819	ex	EC6	no title or abstract in record
+C10820	ex	EC6	no title or abstract in record
+C10821	ex	EC6	no title or abstract in record
+C10822	ex	EC6	no title or abstract in record
+C10823	ex	EC6	no title or abstract in record
+C10824	ex	EC6	no title or abstract in record
+C10825	ex	EC6	no title or abstract in record
+C10826	ex	EC6	no title or abstract in record
+C10827	ex	EC6	no title or abstract in record
+C10828	ex	EC6	no title or abstract in record
+C10829	ex	EC6	no title or abstract in record
+C10830	ex	EC6	no title or abstract in record
+C10831	ex	EC6	no title or abstract in record
+C10832	ex	EC6	no title or abstract in record
+C10833	ex	EC6	no title or abstract in record
+C10834	ex	EC6	no title or abstract in record
+C10835	ex	EC6	no title or abstract in record
+C10836	ex	EC6	no title or abstract in record
+C10837	ex	EC6	no title or abstract in record
+C10838	ex	EC6	no title or abstract in record
+C10839	ex	EC6	no title or abstract in record
+C10840	ex	EC6	no title or abstract in record
+C10841	ex	EC6	no title or abstract in record
+C10842	ex	EC6	no title or abstract in record
+C10843	ex	EC6	no title or abstract in record
+C10844	ex	EC6	no title or abstract in record
+C10845	ex	EC6	no title or abstract in record
+C10846	ex	EC6	no title or abstract in record
+C10847	ex	EC6	no title or abstract in record
+C10848	ex	EC6	no title or abstract in record
+C10850	ex	EC6	no title or abstract in record
+C10851	ex	EC6	no title or abstract in record
+C10852	ex	EC6	no title or abstract in record
+C10853	ex	EC6	no title or abstract in record
+C10854	ex	EC6	no title or abstract in record
+C10855	ex	EC6	no title or abstract in record
+C10857	ex	EC6	no title or abstract in record
+C10858	ex	EC6	no title or abstract in record
+C10859	ex	EC6	no title or abstract in record
+C10860	ex	EC6	no title or abstract in record
+C10861	ex	EC6	no title or abstract in record
+C10862	ex	EC6	no title or abstract in record
+C10863	ex	EC6	no title or abstract in record
+C10864	ex	EC6	no title or abstract in record
+C10865	ex	EC6	no title or abstract in record
+C10866	ex	EC6	no title or abstract in record
+C10867	ex	EC6	no title or abstract in record
+C10868	ex	EC6	no title or abstract in record
+C10870	ex	EC6	no title or abstract in record
+C10871	ex	EC6	no title or abstract in record
+C10872	ex	EC6	no title or abstract in record
+C10873	ex	EC6	no title or abstract in record
+C10874	ex	EC6	no title or abstract in record
+C10875	ex	EC6	no title or abstract in record
+C10876	ex	EC6	no title or abstract in record
+C10877	ex	EC6	no title or abstract in record
+C10878	ex	EC6	no title or abstract in record
+C10879	ex	EC6	no title or abstract in record
+C10880	ex	EC6	no title or abstract in record
+C10881	ex	EC6	no title or abstract in record
+C10882	ex	EC6	no title or abstract in record
+C10883	ex	EC6	no title or abstract in record
+C10884	ex	EC6	no title or abstract in record
+C10885	ex	EC6	no title or abstract in record
+C10886	ex	EC6	no title or abstract in record
+C10887	ex	EC6	no title or abstract in record
+C10888	ex	EC6	no title or abstract in record
+C10889	ex	EC6	no title or abstract in record
+C10890	ex	EC6	no title or abstract in record
+C10891	ex	EC6	no title or abstract in record
+C10892	ex	EC6	no title or abstract in record
+C10893	ex	EC6	no title or abstract in record
+C10894	ex	EC6	no title or abstract in record
+C10895	ex	EC6	no title or abstract in record
+C10896	ex	EC6	no title or abstract in record
+C10897	ex	EC6	no title or abstract in record
+C10898	ex	EC6	no title or abstract in record
+C10899	ex	EC6	no title or abstract in record
+C10900	ex	EC6	no title or abstract in record
+C10901	ex	EC6	no title or abstract in record
+C10902	ex	EC6	no title or abstract in record
+C10903	ex	EC6	no title or abstract in record
+C10904	ex	EC6	no title or abstract in record
+C10905	ex	EC6	no title or abstract in record
+C10907	ex	EC6	no title or abstract in record
+C10908	ex	EC6	no title or abstract in record
+C10909	ex	EC6	no title or abstract in record
+C10910	ex	EC6	no title or abstract in record
+C10911	ex	EC6	no title or abstract in record
+C10912	ex	EC6	no title or abstract in record

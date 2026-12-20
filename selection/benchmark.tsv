@@ -1,0 +1,32 @@
+id	kind	role	why
+C09832	agent	control	PROV-AGENT: W3C PROV model for agent interactions, the provenance model closest to the topic
+C16614	agent	control	Observability and fault injection for LLM-based multi-agent systems (ICST 2026): peer-reviewed study of the agent record
+C01688	ml	control	Workflow provenance in the lifecycle of scientific machine learning: PROV-based, the most cited workflow and ML study inside the map
+C10646	agent	benchmark	Which Agent Causes Task Failures and When (ICML): most cited study inside the map, failure attribution over agent logs
+C10657	agent	benchmark	Why Do Multi-Agent LLM Systems Fail (NeurIPS): failure taxonomy built from execution traces
+C10493	agent	benchmark	TRAIL: trace reasoning and issue localization over agent traces
+C09160	agent	benchmark	Interactive Debugging and Steering of Multi-Agent AI Systems (CHI)
+C05784	agent	benchmark	AgentLens (IEEE TVCG): visual analysis of agent behaviors from their records
+N0197	agent	benchmark	Process-Centric Analysis of Agentic Software Systems (OOPSLA): model of agent trajectories
+C07085	agent	benchmark	Watson: cognitive observability framework for LLM-powered agents
+C09382	agent	benchmark	LumiMAS: monitoring and observability of multi-agent systems, on CrewAI and LangGraph
+C12029	agent	benchmark	AgentTelemetry: observability benchmark and toolkit for LLM agents
+C17204	agent	benchmark	Decision Trace Reconstructor: adapters over vendor SDKs, exports PROV-O (closest work)
+C16599	agent	benchmark	NovaFabric: tamper-evident, replayable evidence of agent runs (closest work)
+C11684	agent	benchmark	AgentGraph: trace-to-graph platform for agentic systems
+C15877	agent	benchmark	LEDGER: claim-to-evidence trace graphs for auditing LLM agents
+C05197	workflow	benchmark	Recording provenance of workflow runs with RO-Crate
+C05404	workflow	benchmark	Multi-workflow provenance and data observability (integration across workflows)
+N0524	workflow	benchmark	AiiDA 1.0: provenance of every calculation, most cited workflow study in OpenAlex
+C06748	workflow	benchmark	PROV-IO: cross-platform provenance framework on HPC, PROV-O
+C01726	workflow	benchmark	Polyflow: joint queries over the provenance of several workflow systems
+N0661	workflow	benchmark	DfAnalyzer: runtime dataflow analysis with provenance
+W01298	workflow	benchmark	End-to-end provenance representation of scientific experiments, PROV-O
+C09067	workflow	benchmark	HyProv: hybrid provenance management for scientific workflows
+C00422	ml	benchmark	Fine-grained provenance of preprocessing pipelines in data science (PVLDB)
+W00268	ml	benchmark	Reproducibility of data science pipelines through transparent provenance capture (PVLDB)
+N0694	ml	benchmark	LIMA: fine-grained lineage tracing in machine learning systems (SIGMOD)
+N0516	ml	benchmark	Atlas: ML lifecycle provenance and transparency
+C08557	ml	benchmark	DLProv: provenance services for deep learning workflows, PROV
+C10676	ml	benchmark	yProv4ML: provenance tracking for machine learning systems
+C09846	ml	benchmark	Provenance tracking in large-scale machine learning systems

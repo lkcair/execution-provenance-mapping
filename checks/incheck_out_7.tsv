@@ -1,0 +1,10 @@
+id	decision	criterion	reason	quote	where
+C17368	in	IC2	Design of a hash-chained, per-agent tamper-evident audit trail of desktop AI agent activity exportable for DPDP and SOC 2 compliance, with no evaluation.	hash-chained tamper-evident audit trail exportable for compliance	Abstract
+C03100	in	IC2	ProvDeploy automates instrumentation and containerized deployment of provenance capture (DfAnalyzer) for HPC scientific workflows, evaluated on SciPhy.	identificando os pontos onde os dados de proveniência podem ser capturados	Section 3
+C15349	in	IC2	Librarian agent mirrors multi-agent coordination into a Git timeline used for audit, attribution, recovery; 153/153 events persisted.	The librarian mirrors the resulting coordination traffic	Section 2
+C11099	in	IC2	Proposes AgentTrace trace model and interface for post-hoc audit of computer-use agent actions, resources, authorities, provenance, evaluated by scenarios.	AgentTrace represents agent execution as a structured trace composed of five core entities	Section 5.2
+C13628	in	IC2	Hash-chained provenance-banded authorization record of agent actions for continuous underwriting evidence, with measured results.	Each gate decision is appended to a hash-chained log in which every	Section 4
+C18175	in	IC2	Cryptographically linked Evidence Chain ledger of intents and actions enables audit and deterministic replay, verified on 7,500 actions.	Auditability is an important requirement for mediated execution.	Section 5.4
+C17672	in	IC2	ROSClaw defines structured audit and provenance logging of LLM agent tool calls and uses it for failure attribution.	provenance logging remain invariant	Abstract
+C09050	in	IC2	Protocol design includes signed, Merkle-structured hash-chained audit ledger of agent approvals mapped to EU AI Act Article 12; no evaluation.	Cryptographic linking: Each record includes a hash of the previous record	Section 4.4
+W00646	ex	EC3	Contribution is common workflow interfaces; AiiDA provenance is delegated infrastructure, not the study contribution.	Full provenance and reproducibility of the workflows is guaranteed through the use of the AiiDA	Abstract

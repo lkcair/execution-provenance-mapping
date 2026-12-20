@@ -1,0 +1,411 @@
+id	decision	criterion	reason
+SA04000	ex	EC1	no recorded execution of an in-scope system
+SA04001	unsure		graph of agent session tool calls for attack detection, security graph of run
+SA04002	ex	EC1	no recorded execution of an in-scope system
+SA04003	unsure		governance framework with compliance evaluation for MAS, record unclear
+SA04004	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04005	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04006	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04007	ex	EC5	survey or review
+SA04008	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04009	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04010	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04011	ex	EC5	survey or review
+SA04012	ex	EC6	no abstract, title off topic or non-study
+SA04013	ex	EC3	LLM agents refining ML pipelines, no record contribution
+SA04014	ex	EC6	no abstract, title off topic or non-study
+SA04015	ex	EC6	no abstract, title off topic or non-study
+SA04016	ex	EC6	no abstract, title off topic or non-study
+SA04017	ex	EC6	no abstract, title off topic or non-study
+SA04018	ex	EC3	deployment contracts for containers, no run record
+SA04019	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04020	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04021	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04022	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04023	ex	EC1	no recorded execution of an in-scope system
+SA04024	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04025	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04026	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04027	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04028	unsure		no abstract, title suggests auditable task graphs for code generation agents
+SA04029	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04030	ex	EC5	survey or review
+SA04031	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04032	ex	EC5	survey or review
+SA04033	ex	EC1	no recorded execution of an in-scope system
+SA04034	ex	EC5	survey or review
+SA04035	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04036	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04037	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04038	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04039	ex	EC5	survey
+SA04040	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04041	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04042	ex	EC1	no recorded execution of an in-scope system
+SA04043	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04044	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04045	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04046	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04047	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04048	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04049	ex	EC1	no recorded execution of an in-scope system
+SA04050	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04051	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04052	ex	EC1	no recorded execution of an in-scope system
+SA04053	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04054	ex	EC5	survey or review
+SA04055	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04056	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04057	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04058	ex	EC1	no recorded execution of an in-scope system
+SA04059	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04060	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04061	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04062	ex	EC1	no recorded execution of an in-scope system
+SA04063	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04064	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04065	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04066	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04067	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04068	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04069	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04070	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04071	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04072	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04073	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04074	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04075	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04076	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04077	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04078	ex	EC1	no recorded execution of an in-scope system
+SA04079	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04080	ex	EC1	no recorded execution of an in-scope system
+SA04081	ex	EC1	no recorded execution of an in-scope system
+SA04082	ex	EC6	no abstract, title off topic or non-study
+SA04083	ex	EC6	no abstract, title off topic or non-study
+SA04084	ex	EC6	no abstract, title off topic or non-study
+SA04085	unsure		title only (OpenTelemetry), compatible with capture
+SA04086	ex	EC6	no abstract, title off topic or non-study
+SA04087	ex	EC6	no abstract, title off topic or non-study
+SA04088	ex	EC6	no abstract, title off topic or non-study
+SA04089	ex	EC6	no abstract, title off topic or non-study
+SA04090	unsure		taxonomy built from failed multi-agent trajectories, unclear if record contribution
+SA04091	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04092	in		failure detection and decisive-step attribution over agent runs
+SA04093	ex	EC1	no recorded execution of an in-scope system
+SA04094	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04095	in		Graphectory captures structure of agent execution trajectories for process analysis
+SA04096	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04097	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04098	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04099	unsure		large trajectory failure study, record side contribution possible
+SA04100	ex	EC1	no recorded execution of an in-scope system
+SA04101	ex	EC3	trajectories only as input to a judge benchmark
+SA04102	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04103	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04104	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04105	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04106	ex	EC3	agent critiques meta-evaluation dataset, judge task
+SA04107	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04108	ex	EC1	no recorded execution of an in-scope system
+SA04109	unsure		trajectory dataset and process assessment for SWE agents, record contribution unclear
+SA04110	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04111	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04112	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04113	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04114	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04115	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04116	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04117	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04118	ex	EC5	survey or review
+SA04119	in		Graphectory encodes agent trajectories as graphs for process-centric analysis
+SA04120	ex	EC1	no recorded execution of an in-scope system
+SA04121	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04122	ex	EC5	survey or review
+SA04123	ex	EC5	survey or review
+SA04124	ex	EC5	survey or review
+SA04125	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04126	unsure		no abstract, error identification for multi-agent systems, title only
+SA04127	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04128	ex	EC1	no recorded execution of an in-scope system
+SA04129	ex	EC1	no recorded execution of an in-scope system
+SA04130	ex	EC5	survey or review
+SA04131	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04132	ex	EC1	no recorded execution of an in-scope system
+SA04133	ex	EC1	no recorded execution of an in-scope system
+SA04134	ex	EC6	no abstract, title off topic or non-study
+SA04135	ex	EC6	no abstract, title off topic or non-study
+SA04136	ex	EC6	no abstract, title off topic or non-study
+SA04137	ex	EC6	no abstract, title off topic or non-study
+SA04138	ex	EC6	no abstract, title off topic or non-study
+SA04139	ex	EC6	no abstract, title off topic or non-study
+SA04140	ex	EC6	no abstract, title off topic or non-study
+SA04141	ex	EC6	no abstract, title off topic or non-study
+SA04142	ex	EC6	no abstract, title off topic or non-study
+SA04143	ex	EC1	no recorded execution of an in-scope system
+SA04144	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04145	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04146	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04147	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04148	ex	EC1	no recorded execution of an in-scope system
+SA04149	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04150	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04151	ex	EC1	no recorded execution of an in-scope system
+SA04152	ex	EC5	survey or review
+SA04153	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04154	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04155	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04156	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04157	ex	EC1	no recorded execution of an in-scope system
+SA04158	ex	EC1	no recorded execution of an in-scope system
+SA04159	ex	EC5	survey or review
+SA04160	ex	EC1	no recorded execution of an in-scope system
+SA04161	in		error attribution over multi-agent traces with conformal prediction
+SA04162	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04163	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04164	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04165	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04166	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04167	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04168	ex	EC1	no recorded execution of an in-scope system
+SA04169	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04170	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04171	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04172	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04173	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04174	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04175	unsure		post-hoc attribution over execution DAG, side contribution possible
+SA04176	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04177	ex	EC1	no recorded execution of an in-scope system
+SA04178	ex	EC1	no recorded execution of an in-scope system
+SA04179	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04180	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04181	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04182	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04183	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04184	unsure		recoverability with persisted state and evidence binding, unclear
+SA04185	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04186	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04187	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04188	unsure		records aligned checkpoints of agent context and environment, unclear
+SA04189	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04190	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04191	unsure		failure localization taxonomy over agent components, unclear
+SA04192	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04193	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04194	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04195	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04196	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04197	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04198	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04199	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04200	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04201	ex	EC1	no recorded execution of an in-scope system
+SA04202	ex	EC1	no recorded execution of an in-scope system
+SA04203	unsure		append-only typed event log of agent development, record-like
+SA04204	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04205	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04206	in		event-sourced agent runtime with replayable log and auditable promotions
+SA04207	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04208	ex	EC1	no recorded execution of an in-scope system
+SA04209	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04210	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04211	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04212	unsure		checkpoint alignment for tool agent recovery, unclear if record model
+SA04213	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04214	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04215	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04216	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04217	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04218	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04219	ex	EC5	survey or review
+SA04220	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04221	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04222	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04223	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04224	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04225	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04226	ex	EC1	no recorded execution of an in-scope system
+SA04227	ex	EC1	no recorded execution of an in-scope system
+SA04228	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04229	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04230	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04231	ex	EC1	no recorded execution of an in-scope system
+SA04232	unsure		hallucination evaluation over full research trajectory, unclear
+SA04233	ex	EC5	survey or review
+SA04234	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04235	ex	EC1	no recorded execution of an in-scope system
+SA04236	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04237	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04238	ex	EC6	no abstract, title off topic or non-study
+SA04239	ex	EC5	survey or review
+SA04240	ex	EC1	no recorded execution of an in-scope system
+SA04241	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04242	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04243	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04244	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04245	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04246	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04247	ex	EC5	survey or review
+SA04248	ex	EC6	no abstract, title off topic or non-study
+SA04249	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04250	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04251	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04252	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04253	unsure		failure taxonomy localizing workflow stages, unclear
+SA04254	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04255	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04256	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04257	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04258	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04259	ex	EC3	replay corpus used for compaction prediction
+SA04260	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04261	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04262	unsure		observes what each hop received to name first altering hop, trace-like capture
+SA04263	in		compiles agent execution record into epistemic event graph for audit
+SA04264	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04265	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04266	ex	EC1	root cause analysis of generic causal data
+SA04267	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04268	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04269	ex	EC5	survey or review
+SA04270	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04271	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04272	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04273	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04274	ex	EC1	no recorded execution of an in-scope system
+SA04275	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04276	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04277	ex	EC1	no recorded execution of an in-scope system
+SA04278	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04279	ex	EC1	no recorded execution of an in-scope system
+SA04280	ex	EC1	no recorded execution of an in-scope system
+SA04281	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04282	ex	EC1	no recorded execution of an in-scope system
+SA04283	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04284	in		post-run diagnosis over run transition graph localizing failure-critical subtrajectories
+SA04285	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04286	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04287	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04288	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04289	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04290	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04291	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04292	ex	EC1	no recorded execution of an in-scope system
+SA04293	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04294	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04295	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04296	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04297	ex	EC1	no recorded execution of an in-scope system
+SA04298	ex	EC1	no recorded execution of an in-scope system
+SA04299	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04300	in		benchmark of agent trajectories for hallucination step attribution
+SA04301	ex	EC4	tabular log debugging of real-world systems, not an AI system run
+SA04302	ex	EC1	no recorded execution of an in-scope system
+SA04303	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04304	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04305	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04306	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04307	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04308	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04309	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04310	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04311	ex	EC1	no recorded execution of an in-scope system
+SA04312	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04313	ex	EC6	no abstract, title off topic or non-study
+SA04314	ex	EC1	no recorded execution of an in-scope system
+SA04315	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04316	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04317	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04318	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04319	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04320	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04321	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04322	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04323	ex	EC1	no recorded execution of an in-scope system
+SA04324	ex	EC1	no recorded execution of an in-scope system
+SA04325	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04326	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04327	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04328	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04329	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04330	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04331	ex	EC5	survey or review
+SA04332	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04333	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04334	ex	EC5	survey or review
+SA04335	ex	EC5	survey or review
+SA04336	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04337	ex	EC5	survey or review
+SA04338	ex	EC1	no recorded execution of an in-scope system
+SA04339	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04340	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04341	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04342	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04343	ex	EC6	no abstract, title off topic or non-study
+SA04344	ex	EC6	no abstract, title off topic or non-study
+SA04345	ex	EC6	no abstract, title off topic or non-study
+SA04346	ex	EC6	no abstract, title off topic or non-study
+SA04347	ex	EC1	no recorded execution of an in-scope system
+SA04348	ex	EC6	no abstract, title off topic or non-study
+SA04349	ex	EC6	no abstract, title off topic or non-study
+SA04350	ex	EC6	no abstract, title off topic or non-study
+SA04351	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04352	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04353	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04354	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04355	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04356	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04357	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04358	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04359	ex	EC1	no recorded execution of an in-scope system
+SA04360	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04361	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04362	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04363	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04364	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04365	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04366	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04367	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04368	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04369	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04370	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04371	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04372	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04373	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04374	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04375	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04376	ex	EC1	no recorded execution of an in-scope system
+SA04377	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04378	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04379	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04380	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04381	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04382	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04383	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04384	ex	EC1	no recorded execution of an in-scope system
+SA04385	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04386	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04387	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04388	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04389	ex	EC5	survey or review
+SA04390	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04391	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04392	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04393	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04394	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04395	ex	EC1	no recorded execution of an in-scope system
+SA04396	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04397	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04398	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04399	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04400	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04401	ex	EC1	no recorded execution of an in-scope system
+SA04402	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04403	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04404	ex	EC1	no recorded execution of an in-scope system
+SA04405	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04406	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04407	ex	EC3	failure prediction classifier over runs, no record contribution
+SA04408	ex	EC3	agent or LLM study with no contribution about the execution record
+SA04409	ex	EC3	agent or LLM study with no contribution about the execution record

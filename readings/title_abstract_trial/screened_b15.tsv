@@ -1,0 +1,451 @@
+id	decision	criterion	reason
+W03127	ex	EC1	defect analysis framework, no execution record contribution
+W03128	ex	EC1	WSN authentication, data provenance in other sense
+W03129	ex	EC1	image tampering hashing
+W03135	ex	EC4	philological provenance
+W03141	ex	EC4	timber forensic genetics
+W03153	ex	EC1	book on AI biotechnology
+W03154	ex	EC1	backdoor detection in models
+W03158	ex	EC4	geochemical provenance
+W03161	ex	EC4	parchment genetics
+W03163	unsure		provenance tool for interaction history of visual analytics sessions
+W03168	unsure		Mars mosaic processing pipeline, abstract mentions traceability priority
+W03170	ex	EC1	business process model for archive, no run record
+W03173	ex	EC4	cell lineage
+W03177	ex	EC1	dataset review, secondary
+W03178	ex	EC1	multimodal model capabilities
+W03182	ex	EC1	vendor risk framework
+W03186	unsure		transparency for ML model compilation service, may log compilation
+W03191	ex	EC2	static metadata of ML objects
+W03192	unsure		MLOps governance for reproducibility and data provenance in pipelines
+W03194	in		provenance framework tracing data processing in marine science
+W03195	in		provenance integrity of workflow-derived datasets via blockchain
+W03197	unsure		Reana workflow data provenance, ongoing-work session abstract
+W03198	in		lineage and audit trail for distributed ML pipelines
+W03200	ex	EC1	sample metadata standards
+W03203	unsure		replication with lineage/provenance in testbed experiments
+W03204	ex	EC4	geological provenance
+W03205	ex	EC4	isotope provenance
+W03207	ex	EC1	binary provenance signalling
+W03210	ex	EC1	explainability frameworks, no execution record
+W03212	ex	EC1	accounting ledger
+W03213	unsure		no abstract; title on provenance of data processing pipelines
+W03214	unsure		blockchain tamper-resistant records for AI monitoring, unclear what is recorded
+W03217	ex	EC1	specimen registration
+W03218	in		FAIR metagenomics workflow with provenance tracking
+W03220	ex	EC4	geochemistry
+W03221	unsure		digital thread traceable CFD simulation framework
+W03223	in		Docker workflow specification adding provenance context
+W03224	ex	EC2	dataset documentation extraction
+W03226	ex	EC4	ceramic provenance
+W03231	ex	EC1	blockchain CPS middleware
+W03233	in		provenance capture for Spark scientific workflows
+W03236	ex	EC1	medical review
+W03239	ex	EC4	archaeological spectroscopy
+W03249	unsure		lineage of workflows across research infrastructures
+W03256	ex	EC1	network intrusion detection
+W03266	ex	EC1	white paper unrelated
+W03268	ex	EC1	legal evidence
+W03271	unsure		HTE pipeline with sample provenance tracking
+W03273	ex	EC2	raw dataset release
+W03274	ex	EC4	physics theory
+W03275	ex	EC4	physics theory
+W03277	ex	EC4	physics theory
+W03278	ex	EC1	theoretical ML paradigm
+W03283	ex	EC4	isotope provenance
+W03284	unsure		blockchain-assisted federated learning, may record model lifecycle
+W03285	ex	EC1	digital evidence custody
+W03286	ex	EC1	omics data sharing integrity
+W03287	ex	EC1	EEG model
+W03289	ex	EC4	library catalogue
+W03290	ex	EC5	systematic review, APT
+W03291	ex	EC5	review of data governance
+W03292	ex	EC5	survey of editors
+W03294	in		provenance collection and analytics pipeline for digital twin metadata
+W03295	ex	EC1	ML data platform, no record contribution
+W03296	unsure		datalake with automatic provenance and version tracking as one feature
+W03298	ex	EC1	carbon credit MRV
+W03299	ex	EC1	cattle monitoring
+W03301	in		blockchain provenance and audit logs of ML pipeline lifecycle events
+W03303	ex	EC4	geological provenance
+W03305	in		fault tolerance for hybrid workflows using execution provenance
+W03306	ex	EC1	cyber defense RL, not execution record
+W03309	in		lineage tracking across lakehouse catalogs for audit
+W03313	in		LLM-based data lineage extraction from scripts
+W03316	ex	EC1	clinical meta-research framework
+W03317	in		FAIR containerized workflow with machine-actionable provenance chains
+W03320	ex	EC1	credit regulation blockchain
+W03322	ex	EC4	cultural heritage provenance, no abstract
+W03323	ex	EC5	overview of blockchain federated learning
+W03325	ex	EC1	package supply chain defense
+W03326	unsure		clinical data governance with provenance of versioned releases
+W03328	ex	EC3	RAG pipeline citation provenance
+W03329	ex	EC5	review
+W03330	ex	EC5	review
+W03334	ex	EC5	survey
+W03335	in		blockchain audit trail of federated learning training updates
+W03338	ex	EC1	cultural goods documentation
+W03340	unsure		data catalog with lineage analysis and auditability
+W03344	ex	EC1	astronomy data component
+W03348	ex	EC3	benchmark framework; provenanced data only input
+W03351	ex	EC1	discharge summarization
+W03352	in		explorer for PROV provenance of workflows
+W03354	unsure		AiiDAlab reproducible workflows, provenance role unclear from abstract
+W03358	ex	EC1	video container forensics
+W03362	ex	EC1	fault diagnosis model
+W03364	ex	EC1	data quality, lineage incidental
+W03365	ex	EC1	clinical RAG usage evaluation
+W03366	ex	EC1	clinical RAG usage evaluation
+W03367	ex	EC1	clinical RAG usage evaluation
+W03368	ex	EC1	data archive infrastructure
+W03369	in		provenance of process adaptations at execution time
+W03372	ex	EC1	ETL orchestration overview
+W03376	ex	EC4	jade archaeometry
+W03380	unsure		ontology for scientific workflow metadata in engineering
+W03381	ex	EC4	plankton imaging
+W03383	ex	EC1	federated learning defense
+W03387	unsure		trust graph with verification lineage for multi-agent systems
+W03388	ex	EC1	food traceability
+W03389	ex	EC6	tutorial, compliance
+W03390	ex	EC6	tutorial, compliance
+W03391	ex	EC1	predictive analytics framework
+W03393	ex	EC1	AI in design survey
+W03394	unsure		interface preserving iteration history and authorship of generative process
+W03395	ex	EC1	essay
+W03397	ex	EC2	AI risk scanning, static evidence
+W03398	ex	EC1	developer survey
+W03400	ex	EC1	art auctions
+W03401	unsure		AI model passport for traceability, may record lifecycle
+W03402	ex	EC1	AI data governance overview
+W03404	ex	EC1	IT audit architecture, not execution record of AI
+W03405	ex	EC1	document provenance for flowchart extraction
+W03406	ex	EC1	insurance AI review
+W03409	ex	EC1	creativity review
+W03410	ex	EC5	review of data auditing governance
+W03412	ex	EC1	data quality strategy
+W03413	ex	EC1	digital twin framework, data provenance only generic
+W03418	ex	EC1	retail data governance review
+W03419	ex	EC1	portfolio management
+W03421	ex	EC1	animation labor
+W03427	ex	EC4	food geographic origin
+W03428	ex	EC4	isotope provenance
+W03429	ex	EC1	solubility model
+W03430	ex	EC1	ETL quality engineering, no record contribution
+W03436	ex	EC1	annotation platform, no record contribution evident
+W03438	ex	EC4	sedimentary provenance
+W03439	ex	EC1	cloud queries on cancer data
+W03446	ex	EC1	resume screening
+W03447	ex	EC1	NACE coding
+W03448	ex	EC5	review
+W03449	ex	EC2	static dataset
+W03451	unsure		provenance tracking of lab notebook entries with knowledge graphs
+W03453	ex	EC1	data platform governance
+W03454	ex	EC1	public health governance
+W03455	ex	EC1	data pipeline architecture, no record contribution
+W03456	unsure		compliance reporting with immutable logging, tracing and lineage in trading platforms
+W03457	ex	EC1	supply networks
+W03459	unsure		provenance-driven research context from CWL processes
+W03460	unsure		provenance attestations for Argo Workflows runs
+W03461	ex	EC1	music archive
+W03462	ex	EC4	archaeology tutorial
+W03467	ex	EC1	drug discovery review
+W03471	ex	EC4	isotope provenance
+W03472	ex	EC1	semantic mappings
+W03473	ex	EC1	order extraction
+W03474	ex	EC1	legal authorship attribution
+W03475	ex	EC4	geochronology provenance
+W03477	in		logging and verifiability across ML pipeline stages
+W03487	in		publication container anchored to computational provenance
+W03488	unsure		build and test workflows with provenance chains for climate models
+W03490	in		automated lineage capture in distributed ETL pipelines
+W03491	ex	EC5	systematic review
+W03492	ex	EC3	agents deploying pipelines, no record contribution
+W03495	ex	EC1	conceptual role model
+W03496	unsure		Snakemake-style workflow with reproducibility and sensitivity tracking
+W03500	in		command-line tool documenting data workflow steps with inputs, code, outputs
+W03502	ex	EC2	static dataset
+W03506	ex	EC1	health governance
+W03508	ex	EC1	education governance
+W03512	ex	EC1	food big data
+W03513	unsure		versioned data registry with ETL pipelines per dataset
+W03514	ex	EC1	bioinformatics overview
+W03516	in		provenance-aware bioimaging analysis workflow tracking
+W03520	ex	EC1	synthetic clinical data platform
+W03522	ex	EC1	digital evidence custody
+W03524	ex	EC1	cyber defense analytics
+W03525	ex	EC1	federated learning architecture, no record focus
+W03526	ex	EC1	supply chain blockchain
+W03528	in		immutable audit log of MCP queries with provenance
+W03529	ex	EC1	drug supply chain
+W03530	ex	EC1	IoT blockchain
+W03531	in		blockchain record of data deltas for provenance in AI training pipelines
+W03532	in		on-chain lineage of preprocessing and annotation events for AI training
+W03534	ex	EC1	certificate blockchain
+W03535	ex	EC1	fisheries supply chain
+W03536	ex	EC1	EHR privacy
+W03537	ex	EC1	agriculture supply chain
+W03538	unsure		blockchain data provenance for AI crop forecasting
+W03540	ex	EC1	blockchain cloud architecture
+W03542	ex	EC1	biodiscovery pipeline data
+W03544	unsure		provenance of 3D digitization and interpretation processes
+W03548	ex	EC1	reproducible mining workflow, no record contribution
+W03549	ex	EC1	dataset trust score
+W03553	ex	EC1	warehouse blockchain
+W03554	unsure		containerized scientific tools embedding metadata for hydrology workflows
+W03555	in		captures analysis environment and provenance for R workflows
+W03558	ex	EC1	art production legal framework
+W03563	ex	EC4	physics theory
+W03564	ex	EC4	physics theory
+W03565	unsure		R package with provenance tracking of image workflows
+W03566	ex	EC1	biodiversity database
+W03570	ex	EC1	citation verification
+W03573	ex	EC4	geochronology provenance
+W03574	ex	EC4	manuscripts
+W03575	ex	EC1	tampering detection
+W03579	unsure		robotic autonomous test-learn cycle with provenance
+W03580	ex	EC1	fraud architecture
+W03581	ex	EC1	healthcare architecture
+W03583	ex	EC1	literature map data
+W03584	unsure		replication package with provenance manifests and run logs
+W03586	ex	EC1	instability metric
+W03588	ex	EC4	timber origin
+W03590	ex	EC1	data contract architecture
+W03592	ex	EC4	isotope provenance
+W03594	ex	EC1	identity governance
+W03595	ex	EC1	ICS cybersecurity
+W03597	ex	EC2	code and data deposit
+W03598	ex	EC1	physiology modeling
+W03599	unsure		experimental materials workflow with data provenance
+W03602	ex	EC1	physics corpus
+W03605	unsure		CI/CD for regulated biomedical with embedded cryptographic mechanisms, abstract truncated
+W03606	ex	EC2	static dataset
+W03608	ex	EC4	correction notice
+W03611	ex	EC1	creative blockchain
+W03612	ex	EC1	book on CRISPR
+W03613	unsure		entity linking pipeline with row-level provenance tracking
+W03614	ex	EC5	review
+W03619	ex	EC1	annotation package
+W03621	ex	EC2	data and code supplement
+W03622	ex	EC2	data and code supplement
+W03625	ex	EC1	security data architecture
+W03627	ex	EC4	cell lineage
+W03628	ex	EC1	governance chapter
+W03629	ex	EC1	governance frameworks
+W03630	ex	EC1	governance of generative AI data
+W03631	ex	EC1	field data archive
+W03634	ex	EC1	security governance
+W03635	ex	EC1	critical infrastructure security
+W03636	in		data provenance in ML pipelines to reuse computations
+W03637	ex	EC1	soybean traceability
+W03638	ex	EC1	cryptosystem synthesis
+W03640	ex	EC1	data governance framework
+W03643	ex	EC1	blockchain federated learning satellites
+W03645	unsure		declarative reproducible analysis workflows, record role unclear
+W03646	ex	EC4	craft knowledge
+W03651	ex	EC4	ceramic classification
+W03654	ex	EC1	cloud security framework
+W03657	ex	EC1	deepfake detection
+W03660	ex	EC1	content accountability with DIDs
+W03661	ex	EC1	financial compliance design
+W03663	ex	EC1	network diffusion provenance, other sense
+W03665	ex	EC1	governance framework
+W03667	unsure		AI tool integration platform with data lineage tracking
+W03671	unsure		visualization capturing traceable analytic process with LLMs
+W03672	ex	EC1	digital preservation
+W03674	ex	EC4	soil provenance
+W03676	unsure		validator-gated reproducible AI scoring architecture, may log runs
+W03680	ex	EC1	telemetry data provenance for digital twin
+W03685	ex	EC1	HR storytelling
+W03686	ex	EC1	crop IoT platform
+W03688	ex	EC1	software supply chain
+W03695	ex	EC1	training data auditing of models
+W03696	ex	EC2	data deposit
+W03700	ex	EC1	synthetic data comparison
+W03704	ex	EC1	data product discovery
+W03707	ex	EC1	imaging instrument
+W03712	ex	EC2	software release notes
+W03713	ex	EC3	prompt injection case study, no record contribution
+W03714	ex	EC6	editorial
+W03717	ex	EC1	image provenance
+W03719	unsure		provenance-based ML explanations, may be database-style provenance
+W03721	ex	EC4	concrete provenance
+W03723	ex	EC2	reproducibility pack dataset
+W03725	ex	EC1	data watermarking
+W03726	ex	EC1	book
+W03727	ex	EC5	survey
+W03729	ex	EC1	institutional blockchain
+W03730	ex	EC1	cloud architecture, no record contribution
+W03734	ex	EC1	knowledge graph FAIRness
+W03737	ex	EC1	data integrity for forecasting
+W03738	ex	EC1	data quality automation
+W03741	ex	EC1	ESG standard
+W03743	ex	EC4	beer authentication
+W03744	unsure		provenance metadata for CI/CD pipeline runs
+W03747	ex	EC1	data quality workflows
+W03749	ex	EC1	orchestration overview
+W03758	in		automated lineage and access logs across regulated workflows for audit
+W03759	ex	EC1	scholarly metadata integration
+W03760	ex	EC1	food traceability
+W03761	ex	EC2	lifecycle documentation, static metadata
+W03763	ex	EC1	museum data
+W03764	ex	EC1	food traceability
+W03765	ex	EC2	metadata for generated sound
+W03767	ex	EC4	cell lineage
+W03768	ex	EC1	cultural benchmarking
+W03771	ex	EC1	ethics frameworks
+W03772	ex	EC4	dendrochronology
+W03773	in		verifiable audit trails of human decisions in ML data pipelines
+W03774	ex	EC1	ethics of medical data
+W03776	unsure		governance mechanisms for AI training pipelines, may specify lineage records
+W03777	ex	EC6	white paper
+W03778	ex	EC1	dataset ownership verification evasion
+W03779	unsure		LLM committee grading with auditable traces
+W03780	ex	EC4	isotopic origin
+W03781	ex	EC4	rice origin
+W03784	in		evaluation of provenance management tool for research workflows in VR fieldwork
+W03785	ex	EC5	systematic review
+W03791	unsure		causal tracing of clinical decisions from data to recommendation, audit-ready
+W03794	ex	EC1	food claims
+W03795	ex	EC1	semiring annotations for relevance propagation, database-style
+W03799	ex	EC1	literature review tool
+W03800	in		Galaxy workflows with RO-Crate provenance packaging
+W03801	unsure		ML digital twin infrastructure, role of records unclear
+W03802	ex	EC1	LLM watermarking
+W03803	ex	EC6	training course
+W03804	unsure		report on provenance and reproducibility for AiiDA workflows
+W03805	in		FAIR digital objects with provenance for Autosubmit workflows
+W03808	in		cell-level provenance capture in numpy array workflows
+W03811	unsure		blockchain-verifiable auditing of credit ML models
+W03812	ex	EC1	pipelines without record contribution
+W03816	ex	EC1	smart city security
+W03819	ex	EC1	federated control architecture
+W03823	ex	EC1	claim retrieval
+W03828	ex	EC6	course slides
+W03829	ex	EC1	image forensics
+W03831	ex	EC4	soil provenance
+W03832	unsure		model-driven traceability of forecasting system specifications and adjustments
+W03833	ex	EC1	resource profiling
+W03835	ex	EC5	review
+W03837	unsure		data observability framework across pipelines
+W03839	ex	EC6	course
+W03841	ex	EC1	3D interoperability pipeline
+W03842	in		lifecycle-aware reproducibility infrastructure for ML iterations
+W03843	unsure		browser Galaxy-based analysis environment, record role unclear
+W03848	in		evidence and provenance generation across AI pipelines
+W03849	unsure		ML pipeline lessons mentioning provenance and monitoring gaps
+W03852	ex	EC6	keynote
+W03853	ex	EC1	water supply chain
+W03854	ex	EC4	olive oil origin, no abstract
+W03858	ex	EC4	clonal lineage
+W03859	in		computational provenance fusion in RO-Crate
+W03861	ex	EC1	UAP observatory
+W03863	ex	EC2	curated database
+W03864	ex	EC1	thesis on GenAI use
+W03868	ex	EC1	publishing overview
+W03875	ex	EC4	timber origin data
+W03876	ex	EC4	timber origin
+W03879	ex	EC6	session slides
+W03880	ex	EC4	seafood origin
+W03882	ex	EC1	data standard
+W03884	unsure		symbolic traces of research workflows for auditing
+W03891	ex	EC1	concrete database
+W03896	ex	EC1	EHR data provenance, not execution
+W03897	in		documents ML workflow provenance for tabular data
+W03898	ex	EC1	design workflow
+W03904	ex	EC1	halal supply chain
+W03906	ex	EC1	data management overview
+W03908	ex	EC6	poster
+W03909	ex	EC1	XAI participatory design
+W03910	ex	EC1	preservation metadata
+W03912	ex	EC2	code dataset
+W03914	ex	EC1	yield prediction with data provenance layer
+W03915	ex	EC5	review
+W03916	in		interactive lineage tracing for data transformation scripts
+W03917	ex	EC2	dataset
+W03918	ex	EC4	artifact provenance
+W03924	ex	EC1	NFT attack
+W03926	in		data versioning and lineage tracking in ETL workflows
+W03927	in		end-to-end traceability and lineage in cloud-native business workflows
+W03939	unsure		no abstract; provenance indexing and querying in data preparation pipelines
+W03946	unsure		provenance organization of experimental workflows in nanosafety
+W03947	ex	EC1	language model resource
+W03949	ex	EC1	materials data integration
+W03951	ex	EC1	pharma supply chain
+W03952	ex	EC1	governance framework
+W03953	ex	EC1	M&A framework
+W03955	ex	EC1	cold chain
+W03956	ex	EC4	isotope provenance
+W03957	ex	EC1	seafloor classification
+W03961	unsure		blockchain audit trails and provenance in data engineering workflows
+W03962	ex	EC1	linguistic data
+W03963	in		data lineage for enterprise pipelines
+W03965	in		field-level lineage knowledge graph across pipelines
+W03967	ex	EC4	ceramic provenance
+W03969	ex	EC4	nuclear forensics
+W03973	ex	EC1	software supply chain
+W03974	ex	EC4	sediment provenance
+W03977	ex	EC1	mobile health system
+W03982	ex	EC1	label extraction
+W03986	ex	EC4	manuscripts
+W03987	ex	EC4	manuscripts
+W03991	ex	EC1	learning health systems position
+W03992	in		vision of lineage representation across data science libraries
+W03996	ex	EC1	trade analytics architecture
+W03997	ex	EC1	NFT creation
+W03998	unsure		semiconductor R&D pipelines using scientific data provenance
+W04005	unsure		ML detection of broken lineage links among database objects
+W04007	ex	EC1	trusted execution for data security
+W04009	ex	EC1	water maintenance
+W04011	unsure		linked data lineage for governance of data flows
+W04013	ex	EC1	text compression
+W04014	ex	EC6	workshop
+W04016	ex	EC1	neurosymbolic framework
+W04017	in		lineage capture and rollback recovery in data pipelines
+W04018	ex	EC4	lapis lazuli provenance
+W04023	ex	EC1	food ML overview
+W04024	ex	EC4	geographic microbiota
+W04025	unsure		no abstract; ML lineage information framework for MLOps pipelines
+W04027	ex	EC1	CAD generation
+W04029	ex	EC5	chapter overview of IDS
+W04032	ex	EC1	banking data engineering
+W04034	ex	EC1	3D scan processing pipeline
+W04035	ex	EC1	ethics toolkit
+W04036	ex	EC1	ethics toolkit
+W04041	unsure		computed materials database built with workflow provenance
+W04042	ex	EC2	dataset
+W04044	ex	EC1	medallion architecture
+W04045	ex	EC2	knowledge graph dataset
+W04049	ex	EC2	metadata package
+W04051	in		provenance collection with ontology and LLM for digital twin data
+W04052	ex	EC1	ETL orchestration
+W04054	ex	EC4	lapis lazuli provenance
+W04055	ex	EC4	special issue geology
+W04056	unsure		computational workflow framework for simulations, record role unclear
+W04058	ex	EC1	data catalog inference
+W04068	ex	EC1	MLOps service framework, no record contribution
+W04071	ex	EC1	data mesh case
+W04072	ex	EC1	molecule watermarking
+W04076	in		metagenome pipelines with integrated provenance tracking
+W04077	ex	EC1	garment archive
+W04078	ex	EC1	LiDAR classification
+W04079	ex	EC1	data space design
+W04082	ex	EC6	seminar report
+W04085	ex	EC2	pipeline release record
+W04093	ex	EC5	review
+W04096	unsure		neuroscience experiment runtime with synchronized logging and provenance
+W04097	ex	EC1	stone reuse design
+W04100	in		containerized neuroimaging pipelines with progress and provenance database
+W04102	ex	EC1	neurosymbolic language
+W04104	ex	EC1	biotech manuscript
+W04105	ex	EC1	NFT valuation
+W04106	ex	EC1	media authenticity
+W04110	ex	EC1	blockchain deep learning overview
+W04111	ex	EC2	dataset
+W04112	ex	EC1	governance concept
+W04115	ex	EC1	watermarking
+W04116	ex	EC4	OS provenance intrusion detection
+W04117	ex	EC1	dataset audit
+W04123	ex	EC1	lakehouse optimization
+W04126	ex	EC1	clinical data mapping
+W04127	ex	EC1	sensor network security
+W03180	ex	EC4	paleontology

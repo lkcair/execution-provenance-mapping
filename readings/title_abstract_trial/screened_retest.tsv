@@ -1,0 +1,201 @@
+id	decision	criterion	reason
+W03579	ex	EC3	robotic DBTL optimizer; data import, no contribution about the record
+W09630	ex	EC1	knowledge graph metamodel with provenance metadata, no executed system record
+C18237	ex	EC3	VLA codebase, no record contribution
+W01002	ex	EC1	provenance of archived language data artefacts
+C14156	ex	EC3	hidden-state probes for failure prediction, not about record
+W03812	unsure		Snakemake pipelines with integrated provenance tracking, extent unclear
+W00193	unsure		metadata enhancement pipeline keeping provenance of each enhancement, side contribution
+W08602	ex	EC6	replication package deposit
+W06577	ex	EC3	dataset deposit for another article, logs not the object
+W09602	ex	EC3	monograph on remote sensing, provenance only mentioned
+W05656	ex	EC1	document page-level provenance and citations in RAG
+C12421	ex	EC3	HPC agent benchmark scoring tasks
+C15161	unsure		governance architecture with immutable audit logging layer for agents
+W07950	ex	EC3	veterinary framework book, provenance only mentioned
+C10330	ex	EC5	narrative review
+C08312	ex	EC3	collaboration reasoning, no record
+W04127	ex	EC4	wireless sensor network encryption, blockchain provenance of sensor data
+W04193	ex	EC4	manuscript provenance
+C17711	ex	EC3	benchmark of reproduction code fidelity
+C13592	ex	EC3	multimedia verification debate, provenance of arguments not of a run
+W09344	ex	EC3	weather generator tool, provenance metadata only an export feature
+C19068	in		benchmark of whether agent frameworks record tool calls in traces
+W01529	ex	EC5	systematic literature review
+C12690	ex	EC3	generating logging statements in code, not recording agent runs
+W06965	ex	EC3	research book on geospatial AI, provenance only mentioned
+W06035	ex	EC6	data deposit for an article
+C18344	unsure		spec format for agent swarms including provenance and runtime events fields
+W05295	ex	EC1	book on learning with AI, source provenance in reading
+C15772	unsure		provenance-aware knowledge graph multi-agent framework, extent unclear
+C10445	ex	EC3	neuro-symbolic code planning, no record
+W06309	unsure		OSDU activity model giving workflow context and traceability for seismic interpretation
+C15883	ex	EC3	legal responsibility theory, no record model
+W07670	ex	EC1	speech media provenance
+C11097	ex	EC3	network remediation agents, no record contribution
+C09008	ex	EC3	runtime safety enforcement for agents, no record contribution
+W04054	ex	EC4	archaeological material provenance
+W06956	ex	EC3	prompt methodology for annotation guidelines
+W06334	ex	EC1	source text provenance and hashes in a text analysis notebook
+W09431	ex	EC3	theoretical consequence mapping, explicitly not an execution trace
+W00227	ex	EC3	imaging package, metadata preserved for provenance as feature only
+C11363	unsure		multi-agent credit pipeline with tamper-proof audit logging, extent unclear
+W09019	ex	EC3	semantic data platform dissertation, no run record contribution
+C12387	unsure		auditable agent runtime architecture for regulated SOC, audit scope unclear
+W01535	in		provenance plus anomaly data for root cause in distributed Jupyter notebooks
+W03256	ex	EC4	network intrusion detection using packet provenance
+W09845	in		provenance-aware job execution layer recording runtime identity and state
+W06219	ex	EC6	data cache deposit
+C17309	unsure		agent with inspectable trace of decisions and tool calls, trace may be side contribution
+C17714	ex	EC3	troubleshooting agent policy, no record contribution
+C19656	ex	EC3	position on prompt engineering vs runtimes, no record model
+W09348	ex	EC6	architecture diagrams publication, not a study
+W07960	ex	EC6	superseded reproducibility package
+W04321	ex	EC3	ETL overview, lineage mentioned as best practice only
+W04016	ex	EC4	provenance semirings in neurosymbolic reasoning
+W07464	unsure		AI governance fabric with data lineage and audit trail for ML lending pipelines
+W09643	ex	EC4	cocoa geographic provenance
+W03962	ex	EC1	digitization of legacy data, provenance of data points
+W07043	unsure		graph store for genomics with provenance tracking of lifecycle operations
+C13237	ex	EC3	credential exfiltration detection, no record
+W07542	ex	EC6	dataset deposit
+W07451	ex	EC1	image dataset provenance and leakage audit, not a run record
+W07257	ex	EC3	safety evaluation of model services, no record contribution
+C16027	unsure		agent CLI with tamper-evident chained audit logs, product description only
+C14614	unsure		claim-checking layer for agent tool execution using provenance facts, record role unclear
+C14599	ex	EC5	state of the art review
+W02991	ex	EC4	pottery provenance classification
+W01228	ex	EC1	data metrology projects, data provenance only
+C15386	ex	EC3	hypergraph knowledge representation for reasoning
+W04082	ex	EC6	Dagstuhl seminar report
+W04415	ex	EC6	talk abstract
+W08482	unsure		simulation toolkit whose workspace keeps logs and provenance, extent unclear
+W09339	ex	EC5	systematic review
+W08343	ex	EC6	software release for a manuscript
+C15532	unsure		multi-agent synthesis framework enforcing provenance tracking, extent unclear
+W07190	ex	EC3	reasoning validation with provenance labels on claims, not run record
+W02840	ex	EC1	blockchain for nursing records
+W06826	unsure		workflow IR recording data lineage and verifiers for LLM planned geo workflows
+C18974	ex	EC3	agent topology benchmark, no record contribution
+W08918	ex	EC6	metadata dataset deposit
+C07772	ex	EC3	topic extraction agent, no record
+C13467	ex	EC3	distilling traces into skills, traces only input
+W05939	ex	EC6	curated dataset deposit
+C18262	ex	EC3	guard model trained on trajectories, no record contribution
+W03657	ex	EC1	artwork provenance and deepfake detection
+W02596	ex	EC1	blockchain ledger for IoT data, generic data provenance
+C13694	ex	EC3	bias testing of hiring system, no record
+C12937	unsure		logs structured decision trajectories of agent committees to diagnose fairness, audit use over runs
+C18228	unsure		title only, observability taxonomy for multi-agent systems
+C07526	ex	EC3	self-evolving agent framework, no record
+W02431	ex	EC1	provenance of articles for classification, no abstract
+W01969	ex	EC6	editorial on media forensics
+W06374	ex	EC3	research governance concept, no record model
+W07258	ex	EC6	reproducibility package deposit
+W07380	in		notebook to RO-Crate with retrospective provenance model
+C09887	ex	EC3	Bayesian optimization with LLM reasoning, no record
+W00646	unsure		AiiDA based workflows with full provenance, record is infrastructure side
+W09625	unsure		conceptual traceable and auditable pipelines of multimodal models, record role unclear
+W07666	ex	EC6	dataset deposit
+W05126	ex	EC6	analysis code deposit
+W08435	ex	EC6	dataset deposit
+W06554	ex	EC3	benchmark generator, provenance only of generated stations
+C16349	ex	EC3	agent evaluation arena, no record contribution
+W04455	ex	EC4	geochemical provenance
+C15707	unsure		title only, framework for auditable multi-agent systems
+W03592	ex	EC4	strontium isotope provenance
+W00975	ex	EC2	template repository, static resources
+W04559	ex	EC6	dataset deposit
+W02913	in		capture of ML pre-processing provenance linked to explainability
+W06647	ex	EC6	dataset deposit
+W09024	ex	EC3	lexicon of meaning drift, no record model
+C18937	ex	EC3	LLM agents in ABM model checking, no record
+W06883	ex	EC6	data deposit
+C16690	unsure		intermediate representation with provenance and session records for agentic speech pipelines
+C04971	unsure		MLOps toolkit with model provenance tracking, extent unclear
+W09009	ex	EC1	book chapter on tool selection, SBOM practices
+W08624	ex	EC1	research evidence collection tool, not a computational run
+C17640	ex	EC6	reproducibility materials deposit
+W01010	ex	EC1	blockchain oracle in supply chain
+W05120	ex	EC6	analysis code deposit
+W04215	ex	EC3	digitisation pipeline, data provenance only an output feature
+C18247	ex	EC3	validation agent pipeline for MBSE, no record contribution
+C02686	ex	EC3	RL with language models in text games
+W06791	ex	EC3	concept paper on clinical information architecture
+C16237	ex	EC3	simulated hospital for agent benchmarking
+W05680	ex	EC6	dataset deposit
+C14174	unsure		agent runtime governance with immutable audit log as one of six boundaries
+W07067	ex	EC1	visual analytics interaction history, not a computational system run
+W08723	ex	EC6	reproducibility package deposit
+W02665	ex	EC3	cyber integrity readiness index, no record model
+C14996	ex	EC3	robotic ultrasound agent, no record
+W08098	ex	EC1	archival knowledge graph with PROV-O attribution of annotations
+W06241	ex	EC3	touch classifier development, participant provenance only
+W04701	ex	EC6	corpus data descriptor
+W05781	ex	EC6	software release for a manuscript
+W08683	ex	EC6	reproducibility package deposit
+W07384	unsure		runtime recording child process execution metadata and evidence digests, software release
+C19679	in		workflow cards summarising provenance of a workflow execution
+C12681	unsure		compiler that records live agent behavior to compile it, record role unclear
+W01939	ex	EC2	static dataset description language
+W05181	ex	EC4	archaeological provenance classification
+C17909	ex	EC3	self-evolving agents learning from failures, trajectories only input
+C18895	ex	EC3	agent for authorship metadata, no record
+W04453	ex	EC1	Wikidata modelling workflow, data provenance statements
+W03296	unsure		datalake with automatic provenance and version tracking, side contribution
+C09394	ex	EC4	geological provenance, no abstract
+C10441	ex	EC3	Earth observation agent benchmark
+W06208	ex	EC4	philosophy of deepfakes
+C11802	ex	EC3	clinical agent safety orchestration, no record
+W01104	in		PRUNE workflow system with provenance of every derived item
+W06234	ex	EC6	data deposit
+W08689	ex	EC6	reproducibility package deposit
+W09838	in		ML provenance saved to verify interpretability requirements
+W04847	ex	EC4	healthcare access control
+C06160	ex	EC4	plant pathogen invasion provenance
+C12774	ex	EC3	runtime topology mutation using telemetry, no record contribution
+W09479	ex	EC1	provenance of synthetic content, briefing
+W08766	ex	EC6	reproducibility package deposit
+W06524	ex	EC3	proposal of discovery evaluation workflow, no record model
+W07454	ex	EC6	supplementary research package
+W09060	unsure		audit trail standard for computational drug discovery pipelines, standard not abstract detail
+C18435	ex	EC3	negotiation benchmark scoring, no record contribution
+C12188	ex	EC4	AI and autism social analysis
+W08684	ex	EC6	reproducibility package deposit
+W09732	ex	EC6	archival technical note on a scratchpad operator
+W09201	ex	EC6	docking dataset deposit
+C15304	unsure		governed multi-agent framework with end-to-end provenance tracking
+W03863	ex	EC1	curated genome database, data provenance only
+C14775	ex	EC3	logic of responsibility, no execution record
+W04836	unsure		accountable agent architecture with action provenance structures and auditability
+C17723	ex	EC3	agent memory security, no record contribution
+C09970	ex	EC4	archaeological provenance review
+W09725	ex	EC3	tumour pipeline application, provenance metadata on report values
+W06390	ex	EC6	reproducibility capsule deposit
+W03726	ex	EC3	book on connected systems, provenance only mentioned
+W06784	unsure		operationalizing data lineage in regulatory reporting platforms, position
+C15164	unsure		policy-as-code runtime governance for agents, auditable behavior, demo
+W09246	ex	EC6	review record of another preprint
+W02102	unsure		KNIME spatial workflow tool for reproducibility and provenance
+W05162	ex	EC6	reproducibility materials deposit
+W07837	ex	EC3	white paper on agent package, no implemented record model
+C18744	ex	EC1	personal data schema, provenance of data records
+C18817	ex	EC3	tool over-calling bias analysis, no record
+C12292	ex	EC5	survey
+W03383	unsure		federated learning with tamper-evident model provenance, extent unclear
+W09303	ex	EC6	dataset deposit
+W09756	ex	EC3	data platform comparison, lineage as one dimension
+W08941	ex	EC6	reproducibility package deposit
+W04578	ex	EC4	tree ring provenance
+W05558	ex	EC1	metadata for reporting, no executed system
+W05772	unsure		deterministic replay and receipts for sonification workflows, unclear fit
+W02383	ex	EC1	compliance evidence for software development process, not a run of a system
+W08591	ex	EC6	replication package deposit
+C15116	ex	EC3	agent memory layer, provenance of beliefs only
+W00592	unsure		title only, astronomical pipeline provenance use case
+C18251	ex	EC3	stateless research agents, no record contribution
+W08990	ex	EC3	security threat model for ML pipelines, provenance as one control
+W08980	ex	EC1	Web3 trust network for manufacturing jobs
+C17333	ex	EC3	clinical multi-agent reasoning, no record
+W07659	ex	EC6	analysis code deposit
+W04918	ex	EC6	data and scripts deposit

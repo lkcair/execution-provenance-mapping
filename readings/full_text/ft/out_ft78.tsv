@@ -1,0 +1,41 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W01937	ex	EC6	no full text (unpaywall link refused)																															
+W02085	ex	EC6	no full text (unpaywall link unreachable, connection timed out)																															
+W02086	ex	EC6	no full text (unpaywall link refused)																															
+W02234	ex	EC6	no full text (unpaywall link refused)																															
+W02245	ex	EC6	no full text (unpaywall link refused)																															
+W02308	ex	EC6	no full text (unpaywall link refused)																															
+W02342	ex	EC6	no full text (unpaywall link refused)																															
+W02352	ex	EC6	no full text (unpaywall link refused)																															
+W02400	ex	EC6	no full text (unpaywall link refused)																															
+W02416	ex	EC3	translates Geoweaver workflow definitions (workflow.json) into CWL for portability; no execution record modeled, captured or queried in this paper (history capture is prior work)																															
+W02420	ex	EC6	no full text (unpaywall link refused)																															
+W02465	ex	EC6	no full text (unpaywall link refused)																															
+W02574	in		record-level why-provenance captured from ML data preparation pipeline runs (mlinspect) used to screen leakage, fairness and GDPR record usage	2024	Datenbank-Spektrum	journal	DB	solution	ml_pipeline	audit_attribution|capture|tool	calls|lineage	none	capture_library	own_schema	mlinspect|mlflow|pandas|scikit-learn|keras	single	files	labeling_index	none	none	debugging|compliance|audit	post_hoc	none	no	case_study	3 example pipelines (Reviews, Ratings, Credit) on public datasets with injected faults; qualitative	yes	1	0.5	0.5	0.5	1	Sect.1 and 4 (mlinspect provenance polynomials as sets of input record ids, pipeline templates, artifacts and run data stored in mlflow); Sect.5.1-5.2 (qualitative evaluation, no baseline); Conclusion	authors: Sebastian Schelter, Shubha Guha, Stefan Grafberger; venue: Datenbank-Spektrum 24 (2024). Authors state no baseline exists so evaluation is qualitative; provenance tracking performance deferred to earlier mlinspect papers
+W02649	ex	EC6	no full text (unpaywall link returned HTML instead of PDF)																															
+W02777	ex	EC6	no full text (unpaywall link returned HTML instead of PDF)																															
+W02885	ex	EC6	no full text (unpaywall link refused)																															
+W03010	ex	EC6	no full text (unpaywall link refused)																															
+W03168	ex	EC6	no full text (unpaywall link refused)																															
+W03198	ex	EC6	no full text (unpaywall link unreachable, connection timed out)																															
+W03305	ex	EC6	no full text (unpaywall link refused)																															
+W03313	ex	EC6	no full text (unpaywall link refused)																															
+W03496	ex	EC6	no full text (unpaywall link refused)																															
+W03671	ex	EC3	viewpoint on visualization for human-LLM analysis; no concrete record model or run capture; provenance only as research desideratum with a GPT-4 prompt exploration																															
+W03719	ex	EC6	no full text (unpaywall link refused)																															
+W03744	ex	EC6	no full text (unpaywall link unreachable, connection timed out)																															
+W03758	ex	EC6	no full text (unpaywall link returned HTML instead of PDF)																															
+W03811	in		ledger records model version/training metadata hashes, data lineage events, fairness summaries and alerts for a credit-scoring ML pipeline (audit and compliance)	2025	AAAI/ACM Conference on AI, Ethics, and Society (AIES)	conference	AI	solution	ml_pipeline	audit_attribution|model	lineage|accountability	content_hash	declared	own_schema	Hyperledger Fabric|XGBoost	single	distributed	none	hash_chain|signature	record	audit|compliance|accountability	both	none	no	experiment	1 dataset (German Credit with injected regional skew), 5-fold CV; ledger layer not evaluated separately	no	1	0.5	0	1	0	Methodology, Blockchain-Verifiable Auditing (chaincode records (i)-(iv), timestamp, signer identity, digests); Evaluation and Results; Conclusion and Limitations	authors: Samah S. Kareem; venue: AIES 2025. Limits stated: single benchmark with synthetic regional skew; future: real-world validation, adaptive thresholds, privacy-preserving monitoring. 3-page paper, record model only sketched; evaluation measures fairness of the model, not the audit trail
+W03926	in		practitioner guideline for lineage capture (direct and log-based) and data versioning in ETL workflow runs with Atlas, OpenLineage, Neo4j; no evaluation	2025	International Journal of Science and Research (IJSR)	journal	DB	opinion	workflow	guideline	calls|lineage	none	capture_library|logs_post_hoc	ontology_other	Delta Lake|Apache Atlas|OpenLineage|Neo4j|Apache Airflow|Prefect|Databricks|dbt|Apache Spark|Debezium	several	graph_db	none	none	none	audit|compliance|observability	post_hoc	none	no	none	none	no	0.5	0	0	0.5	0	Sect.3.2 (direct vs indirect lineage, capture design, central graph store), Sect.4 (step-by-step integration with Atlas/Databricks/Airflow), Sect.5 (challenges)	authors: Mounica Achanta, Dharanidhar Vuppu; venue: IJSR 14(5), 2025. Borderline IC3 (no concrete model, no evaluation, generic ETL guidance), kept as guideline; no limits beyond generic challenges
+W03965	ex	EC6	no full text (unpaywall link refused)																															
+W04005	ex	EC6	no full text (unpaywall link refused)																															
+W04011	ex	EC6	no full text (unpaywall link unreachable, connection timed out)																															
+W04025	ex	EC6	no full text (unpaywall link refused)																															
+W04226	ex	EC6	no full text (unpaywall link refused)																															
+W04229	in		AiiDA provenance graph of Guix-built container and Snakemake simulation workflow runs on three HPC clusters, used to verify bit-for-bit reproducibility	2025	Environmental Earth Sciences	journal	other	experience	workflow	capture|guideline	calls|lineage|parallel	content_hash	capture_library	own_schema	AiiDA|aiida-shell|Snakemake|GNU Guix|Apptainer	several	relational	none	content_addressing	run	reproducibility|audit	post_hoc	none	no	experiment	3 HPC clusters (JUWELS, Barnard, EVE) plus 1 PC; MPI simulations and one Snakemake workflow (AREHS); SHA1 comparison of outputs	yes	1	0.5	1	0.5	1	Introduction and 'AiiDA for data provenance' (automatic tracking of inputs, outputs, execution environments; queryable graph); 'Reproducibility study' (node IDs, SHA1 checksums, RemoteData); Appendix B (verdi and Python queries on Materials Cloud archive); Discussion	authors: Lars Bilke, Thomas Fischer, Dmitri Naumov, Tobias Meisel; venue: Environmental Earth Sciences 84:502 (2025). Provenance is delegated to existing AiiDA; AiiDA database backend not named in the paper (relational is assumed). Bit-for-bit reproducibility only within the tested systems and identical decomposition
+W04330	ex	EC6	no full text (unpaywall link refused)																															
+W04380	ex	EC6	protocols.io protocol (step-by-step product/tutorial documentation of a Scipion-EM workflow), not a study																															
+W04386	ex	EC6	no full text (unpaywall link refused)																															
+W04608	ex	EC6	no full text (unpaywall link refused)																															
+W04625	ex	EC6	no full text (unpaywall link refused)																															
+W04644	ex	EC6	no full text (unpaywall link refused)																															

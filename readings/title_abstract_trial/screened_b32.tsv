@@ -1,0 +1,6 @@
+id	decision	criterion	reason
+N0973	in		BABS tool tracks full audit trail of BIDS App processing runs on HPC via DataLad for reproducibility
+N0974	ex	EC1	synthetic entity-resolution dataset; "duplicate lineage" is record derivation in data, no recorded execution
+N0975	ex	EC1	community questionnaire on research data management needs; no recorded execution of a system
+N0976	ex	EC5	review cataloging neuroimaging tools for analytical variability and provenance
+N0977	in		nbslicer instruments notebook runs to capture dynamic data dependencies (lineage) for slicing, reproducibility, re-execution

@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C07461	ex	EC5	review of LLM hackathon projects in chemistry
+C07462	ex	EC4	biblical text translation
+C07463	ex	EC1	no abstract, title about data interoperability not records
+C07464	ex	EC4	tumor culture biology
+C07466	ex	EC4	biblical text
+C07467	unsure		blockchain audit trail of AI decisions, withdrawn notice
+C07468	ex	EC3	benchmark of agent constraint violations, not records
+C07469	ex	EC3	biosecurity guardrails for LLMs
+C07470	ex	EC4	satellite network security
+C07472	ex	EC1	history of AI
+C07474	ex	EC1	cognitive digital twin with LLM agent
+C07475	ex	EC1	no abstract, diagnosis agent framework
+C07478	ex	EC3	framework comparison, no record contribution
+C07479	ex	EC1	no abstract, LLM agents for detection evolution
+C07481	ex	EC1	safety bounds for hybrid pipelines
+C07482	ex	EC4	financial audit knowledge graph
+C07483	ex	EC5	MARL review in games
+C07485	unsure		blockchain audit for federated learning compliance
+C07487	ex	EC4	biofilm mathematical model
+C07488	ex	EC1	accelerator domain ontology, no runs
+C07489	ex	EC4	military cyber threats
+C07490	ex	EC4	pedestrian behaviour study
+C07492	unsure		reproducible declarative ML ensemble design with auditability
+C07495	ex	EC4	distributional RL theory
+C07497	ex	EC4	MARL vessel control
+C07498	ex	EC4	MARL spectrum sharing
+C07500	ex	EC4	geological provenance of minerals
+C07501	ex	EC1	no abstract, Petri net testing of MAS
+C07502	ex	EC1	no abstract, dialogue system explainability
+C07504	unsure		provenance of analytical actions in visual analytics
+C07505	ex	EC1	no abstract, entity tracking with LLM agents
+C07508	ex	EC4	bin packing RL
+C07509	ex	EC4	crowd evacuation MARL
+C07512	ex	EC1	aircraft uncertainty quantification
+C07513	ex	EC4	financial audit risk graph
+C07515	ex	EC4	multi-agent path planning
+C07516	ex	EC4	car-following dynamics
+C07517	ex	EC1	no abstract, skill prediction
+C07518	ex	EC3	legal reasoning benchmark, not execution record
+C07519	ex	EC1	no abstract, summarizing agent for certification
+C07520	ex	EC4	microgrid scheduling MARL
+C07521	ex	EC1	AI singularity math framework
+C07524	ex	EC4	free energy message passing
+C07525	ex	EC1	no abstract, IT architecture vs social engineering
+C07528	ex	EC3	agents generating gene sets, no run record
+C07529	ex	EC4	UAV cargo planning agents
+C07530	unsure		LLM agent data access governance, audit role unclear
+C07531	ex	EC4	O-RAN resource allocation DRL
+C07532	ex	EC3	dialect bias QA agents
+C07534	ex	EC3	metamaterial design agents
+C07535	ex	EC1	no abstract, design automation agents
+C07537	unsure		explainability of BDI agent behaviour from execution
+C07538	ex	EC1	no abstract, wind power diagnostics
+C07539	ex	EC4	driving trajectory dataset
+C07542	ex	EC4	voltage control MADRL
+C07543	ex	EC4	SVM extension
+C07544	ex	EC1	no abstract, bug fix time classifier
+C07545	ex	EC4	nanoparticle synthesis
+C07546	ex	EC4	UAV spectrum DRL
+C07547	ex	EC3	identity and access for agents
+C07548	ex	EC3	agentic code translation pilot study
+C07549	ex	EC4	CBRN hazard classification
+C07550	ex	EC1	no abstract, agent building guide
+C07553	ex	EC1	no abstract, MCP A2A interoperability
+C07555	ex	EC1	AI personhood essay
+C07556	unsure		EU AI Act deployment model, accountability and logging unclear
+C07557	unsure		provenance model for archived data processing history
+C07558	ex	EC1	IoT reliability ontology
+C07559	ex	EC1	no abstract, MLOps infrastructure benchmark
+C07560	ex	EC5	scoping review of agentic AI
+C07561	ex	EC1	no abstract, LLM improvement framework
+C07562	ex	EC5	agriculture AI review
+C07563	ex	EC5	review of GenAI DevOps
+C07564	ex	EC5	MARL review
+C07565	ex	EC4	dental materials review
+C07568	ex	EC5	mental health LLM review
+C07571	ex	EC3	physics simulation agents, no record contribution
+C07572	ex	EC3	climate science agent system
+C07576	ex	EC4	electrochemical sensor
+C07577	ex	EC4	browser distraction extension
+C07578	ex	EC1	data attribution to RL training samples
+C07582	ex	EC5	survey of efficient reasoning
+C07583	ex	EC5	survey of LLM and data
+C07584	ex	EC5	survey of LLM program repair
+C07585	ex	EC5	survey of medical multi-agent systems
+C07588	ex	EC5	MARL AUV survey
+C07589	ex	EC5	time series reasoning survey
+C07590	ex	EC5	scientific LLM survey
+C07591	ex	EC5	agentic security survey
+C07592	ex	EC5	AgentOps survey
+C07593	ex	EC5	agent security risks survey
+C07597	ex	EC5	deepfake detection survey
+C07598	ex	EC5	biology chemistry LLM survey
+C07599	ex	EC5	AI hospital agents survey
+C07600	ex	EC2	static metadata for ML models survey
+C07602	ex	EC5	hallucination systematic review
+C07603	ex	EC5	formal verification review for agents
+C07604	ex	EC5	generative AI systematic review
+C07605	ex	EC5	RAG systematic review
+C07606	ex	EC3	security threat analysis of computer use agents
+C07607	ex	EC1	no abstract, AI opacity taxonomy
+C07609	ex	EC4	actor-critic RL theory
+C07613	unsure		EEG analysis architecture with reproducibility of pipelines
+C07614	unsure		AutoML BI pipeline with auditable traceability
+C07617	ex	EC4	keystroke reconstruction attack
+C07620	ex	EC1	agent-to-human messaging protocol
+C07623	ex	EC4	proof assistant trust thesis
+C07624	ex	EC4	cancer drug platform
+C07626	ex	EC3	conceptual research agents for immunogenomics
+C07627	ex	EC4	academic cheating survey
+C07630	ex	EC1	no abstract, accountability essay
+C07631	ex	EC3	medical multi-agent QA system
+C07632	ex	EC4	fluorescent probes
+C07633	ex	EC1	acknowledgments
+C07634	ex	EC1	acknowledgments
+C07636	ex	EC4	embodied planning
+C07637	ex	EC4	toxicology study
+C07638	ex	EC4	Hanabi coordination challenge
+C07639	ex	EC4	game theory misinformation
+C07642	ex	EC3	multi-agent reasoning method
+C07643	ex	EC4	no abstract, trajectory prediction
+C07645	ex	EC3	response refinement agents
+C07646	ex	EC4	radio SLAM
+C07647	ex	EC1	microservice root cause, not workflow or agent run
+C07648	ex	EC4	traffic signal MARL
+C07649	ex	EC4	UAV mission planning
+C07650	ex	EC4	world models
+C07652	ex	EC1	no abstract, agent energy perspective
+C07653	ex	EC4	plastics chemicals
+C07658	ex	EC5	AIGC forensics review
+C07659	ex	EC4	nanotherapeutics review
+C07660	ex	EC5	energy management review
+C07661	ex	EC4	GLP-1 pain review
+C07662	ex	EC4	nanoparticles review
+C07663	ex	EC4	silica nanoparticles review
+C07664	ex	EC4	carbon nanomaterials review
+C07665	ex	EC4	alkaloid biosynthesis
+C07670	ex	EC4	wildlife pollution
+C07671	ex	EC1	no abstract, adversarial attacks on agents
+C07673	ex	EC3	bug reproduction agent
+C07675	in		protocol instrumentation graph of MCP agent activity
+C07678	ex	EC3	agent trajectories unified only for fine-tuning
+C07681	unsure		RL training framework capturing agent execution traces
+C07684	ex	EC1	agent OS blueprint, no run record
+C07685	ex	EC3	RL training with code execution
+C07686	ex	EC3	computer use agent framework
+C07687	ex	EC1	agent transaction protocol
+C07688	ex	EC3	tool orchestration privacy benchmark
+C07691	ex	EC4	air monitoring BDI platform
+C07693	ex	EC3	agent environment interface generation
+C07694	ex	EC3	SOP automation agentic workflow
+C07695	ex	EC3	agent testing meta-agent
+C07696	ex	EC3	education agentic workflows
+C07697	ex	EC1	no abstract, smart contract detection agents
+C07699	ex	EC3	LLM judge for agent safety, not record contribution
+C07700	ex	EC3	mobile GUI agent training
+C07703	ex	EC1	no abstract, agentic AI overview
+C07709	ex	EC1	no abstract, agentic microservices
+C07710	ex	EC3	cybersecurity agent dissertation
+C07712	ex	EC3	agentic microservice evolution
+C07713	ex	EC3	credit risk agentic application
+C07714	ex	EC5	agentic computer vision review
+C07718	ex	EC3	agentic RAN management concept
+C07720	ex	EC5	career guidance agentic review
+C07721	ex	EC3	identity framework for agentic microservices
+C07723	ex	EC3	cloudburst prediction agents
+C07724	ex	EC3	BSS customer lifecycle agents
+C07725	ex	EC3	agentic software development concept
+C07727	unsure		agent governance framework, audit trail role unclear
+C07728	ex	EC1	no abstract, human oversight position
+C07729	ex	EC3	home energy LLM scheduler
+C07730	ex	EC3	agentic AI in banking overview
+C07731	ex	EC1	no abstract, enterprise agentic AI
+C07732	ex	EC3	agentic AI in insurance overview
+C07733	ex	EC1	no abstract, legal agentic design
+C07735	ex	EC3	lab automation agents with scaffold
+C07736	ex	EC1	data governance discussion, no run record
+C07737	ex	EC3	prompt pattern conceptual mapping
+C07738	ex	EC1	no abstract, agent security controls
+C07739	ex	EC5	review of agentic AI in power systems
+C07740	ex	EC5	review of agentic AI systems
+C07742	ex	EC1	conceptual definition of agentic AI
+C07744	unsure		governance model for agentic workflows, logging role unclear
+C07745	ex	EC3	project coordination decision system
+C07746	ex	EC1	no abstract, agentic decision-making overview
+C07747	ex	EC1	no abstract, EU AI Act agentic discussion
+C07749	ex	EC1	enterprise agentic AI overview
+C07750	ex	EC3	prior authorization agent workflows
+C07753	ex	EC3	surrogate modeling agent
+C07755	ex	EC3	graph RAG multi-agent method
+C07756	ex	EC1	no abstract, causal graph agentic computing
+C07758	ex	EC5	review of LLM robotic systems
+C07759	ex	EC1	no abstract, clinical summarization
+C07762	ex	EC3	agentic process automation overview
+C07766	ex	EC1	no abstract, agentic RAG systems
+C07770	ex	EC3	multi-agent MARL workflow method
+C07771	ex	EC3	agentic RL algorithm
+C07773	ex	EC5	agentic RAG survey
+C07774	ex	EC3	agentic RPA concept
+C07775	ex	EC1	agentic services computing vision
+C07777	ex	EC5	radiology agentic systems review
+C07778	ex	EC1	vertical agent design guide
+C07779	ex	EC1	agentic web vision
+C07780	unsure		economic research agent workflow with trustworthy execution layer
+C07781	ex	EC1	conceptual theory of agentic SE
+C07782	ex	EC3	course development agent workflow
+C07783	ex	EC1	no abstract, access control extraction
+C07784	ex	EC3	robot planning workflows
+C07785	ex	EC1	no abstract, workflow generation by MCTS
+C07786	ex	EC1	no abstract, human-AI collaboration case
+C07791	ex	EC3	instruction following benchmark
+C07792	ex	EC1	position on AAMAS concepts
+C07794	ex	EC3	misalignment propensity benchmark
+C07797	ex	EC3	GUI agent context management
+C07799	ex	EC3	agentic 6G network control
+C07800	ex	EC3	recommender agent benchmark
+C07801	ex	EC3	agent instruction tuning
+C07802	ex	EC3	Minecraft crash reproduction agent
+C07803	ex	EC4	causal world models theory
+C07804	unsure		agentic governance framework, assurance records unclear
+C07805	ex	EC3	legal judgment multi-agent simulation
+C07807	unsure		runtime security defense for computer-use agents, monitoring record unclear
+C07810	ex	EC1	agent team development methodology
+C07811	ex	EC4	ecology agent-based models
+C07812	ex	EC4	OS audit log provenance graphs for APT hunting
+C07814	ex	EC2	no abstract, agricultural ontology
+C07815	ex	EC3	farmer enquiry agents
+C07816	ex	EC1	AI and collective memory review
+C07817	unsure		no abstract, act on AI auditability in clinical software
+C07818	ex	EC1	policy report on AI accountability
+C07819	ex	EC1	essay on EU AI Act
+C07820	ex	EC1	no abstract, agent overview
+C07821	ex	EC4	6G MARL networking
+C07822	ex	EC1	AI agent behavioral science perspective
+C07823	ex	EC3	parameter tuning agent for source finding
+C07825	ex	EC1	no abstract, indoor informatics agents
+C07828	ex	EC1	no abstract, building calibration agent
+C07829	ex	EC1	no abstract, agentic interactions
+C07831	ex	EC1	enterprise API architecture for agents
+C07833	ex	EC1	expert analysis of agentic systems
+C07834	ex	EC1	AI agents in IT management overview
+C07835	ex	EC1	book chapter on agent autonomy
+C07836	ex	EC1	no abstract, agents and business workflow
+C07837	ex	EC1	legal perspective on AI agents
+C07838	ex	EC1	personal workflow agents overview
+C07839	ex	EC3	conceptual knowledge navigator agents
+C07841	ex	EC1	no abstract, agents for economics
+C07843	ex	EC5	systematic review of knowledge agents
+C07844	ex	EC1	smart city agent deployments analysis
+C07845	ex	EC4	card game agents
+C07846	ex	EC5	drug discovery agents overview
+C07847	ex	EC3	education agent trends
+C07848	ex	EC1	no abstract, agent lifecycle security
+C07849	ex	EC1	position on regulating agents
+C07850	ex	EC1	health care agent value alignment
+C07853	ex	EC1	no abstract, enterprise agent trends
+C07854	ex	EC4	no abstract, financial internal audit
+C07855	ex	EC1	AI peer review essay
+C07856	unsure		no abstract, AI audit and compliance frameworks
+C07857	ex	EC1	organizational AI audit and risk management
+C07858	ex	EC4	no abstract, simulation agents
+C07859	ex	EC5	chatbot systematic review
+C07861	ex	EC1	no abstract, radiobiology ontology
+C07862	ex	EC4	threat detection ML system
+C07863	ex	EC1	AI generations essay
+C07864	ex	EC1	compliance checking of documentation, no runs
+C07865	ex	EC1	no abstract, agentic governance preparation
+C07866	ex	EC1	no abstract, LLMs in clinical workflows
+C07867	ex	EC1	no abstract, AI in manufacturing
+C07868	ex	EC4	photojournalism ethics
+C07869	ex	EC5	radiology AI review
+C07870	ex	EC5	no abstract, AI liability legal review
+C07872	ex	EC5	review of lab automation agents
+C07873	ex	EC1	systemic risk framework
+C07874	ex	EC4	DDoS defense agents
+C07875	ex	EC1	sintering knowledge graph perspective
+C07877	ex	EC1	no abstract, AML workflow optimization
+C07878	ex	EC3	bibliometric multiagent framework
+C07879	ex	EC4	graph database indexing
+C07880	ex	EC4	digital twin air compressors
+C07881	ex	EC1	AI-enhanced ETL modernization, no record contribution
+C07882	ex	EC4	post-quantum algorithm selection
+C07883	ex	EC5	finance agentic AI career review
+C07884	unsure		no abstract, audit trail generation framework in ERP
+C07885	ex	EC3	literature mining for synthesis
+C07886	unsure		MLOps retraining architecture with governance controls
+C07887	ex	EC3	crypto regulatory analysis agents
+C07888	ex	EC1	portfolio optimization workflow impact study
+C07890	ex	EC1	no abstract, health plan analytics
+C07892	ex	EC1	book on AI workflow automation
+C07895	ex	EC3	operator assistant agents for control system
+C07898	ex	EC5	building digital twin review
+C07901	unsure		data observability and root cause agent for pipelines
+C07902	ex	EC3	ECM content pipeline automation agents
+C07903	ex	EC3	HAZOP AI methodology
+C07904	ex	EC4	cybersecurity project dashboards
+C07905	ex	EC3	oil and gas decision support MAS
+C07906	unsure		root cause analysis of data integrity across ETL workflows
+C07908	unsure		MLOps platform for FAIR AI lifecycle, provenance unclear
+C07909	in		blockchain recording of AI interaction trajectories for audit
+C07910	ex	EC1	no abstract, document extraction agent
+C07911	ex	EC2	static documentation profile for AI systems
+C07912	ex	EC3	inventory agent bias benchmark
+C07914	ex	EC3	LLM-assisted exploration workflow
+C07917	ex	EC1	no abstract, planning agent framework
+C07918	ex	EC4	system audit log threat investigation
+C07919	ex	EC1	patent inventorship attribution
+C07921	ex	EC3	medical VQA agentic method
+C07923	ex	EC4	broadcast protocol theory
+C07930	ex	EC1	legal guide to EU AI Act
+C07931	ex	EC3	decoding methods for agents
+C07933	ex	EC4	UAV task offloading
+C07934	in		auditable agent tool call records stored
+C07935	ex	EC4	geographic knowledge graph construction
+C07937	ex	EC4	flowshop scheduling DRL
+C07938	ex	EC4	IoV auction mechanism
+C07939	unsure		RAG document platform with provenance and auditability
+C07940	ex	EC1	no abstract, EU AI Act evaluation
+C07941	ex	EC4	HIV RNA review
+C07943	ex	EC4	no abstract, building stone study
+C07944	ex	EC3	LLM-assisted literature meta-synthesis
+C07947	ex	EC4	anti-jamming Dec-POMDP
+C07948	ex	EC4	Q-learning test synthesis
+C07949	ex	EC1	zero trust identity architecture
+C07951	ex	EC4	IoT restroom monitoring
+C07953	ex	EC3	Nash equilibrium LLM agent
+C07958	ex	EC4	STPA safety analysis tracing
+C07961	ex	EC1	legal graph RAG ontology
+C07963	ex	EC4	no abstract, knowledge graph learning overview
+C07965	ex	EC1	medical record audit trail, not AI or workflow run
+C07966	ex	EC3	analog design agents
+C07967	ex	EC1	Oracle ERP agent overview
+C07968	ex	EC4	no abstract, language model idioms
+C07969	ex	EC4	no abstract, ontology matching
+C07970	ex	EC3	multi-agent system design
+C07971	ex	EC4	avatar gaze synthesis
+C07972	ex	EC4	no abstract, annotation workflow tool
+C07974	ex	EC4	gadolinium tracer
+C07975	ex	EC4	UAV data collection
+C07976	ex	EC4	long-context inference
+C07977	ex	EC1	no abstract, essay on collaborative intelligence
+C07978	ex	EC4	no abstract, drought behaviour prediction
+C07979	ex	EC4	no abstract, knowledge tracing in education
+C07982	ex	EC1	no abstract, agentic architecture framework
+C07983	ex	EC1	agent architecture guide
+C07984	ex	EC1	no abstract, deterministic agentic workflow design
+C07986	ex	EC1	no abstract, architectural patterns for agents
+C07989	ex	EC3	agent behavioural coherence test
+C07993	ex	EC3	thought graph reasoning agents
+C07994	ex	EC1	no abstract, retail forecasting agents
+C07997	ex	EC3	multi-agent system design discovery
+C07999	ex	EC4	agriculture AI overview
+C08000	ex	EC3	predictive maintenance agent concept
+C08001	ex	EC5	accounting research framework and agenda
+C08002	ex	EC4	election information integrity policy
+C08003	ex	EC5	radiomics lung disease review
+C08005	ex	EC1	EU AI Act in e-commerce
+C08006	ex	EC1	no abstract, pharmaceutical care
+C08007	ex	EC4	no abstract, agricultural initiative
+C08009	ex	EC5	anesthesia AI review
+C08010	ex	EC1	AI in higher education policy
+C08011	ex	EC4	no abstract, dairy farming AI
+C08012	ex	EC4	no abstract, seed science AI
+C08013	ex	EC1	no abstract, big data decision-making
+C08014	ex	EC4	virtual organoids review
+C08015	ex	EC5	electronic warfare AI survey
+C08017	ex	EC1	no abstract, ASIC design agents
+C08019	ex	EC3	inventory control agent framework
+C08020	unsure		FL compliance aspects with FAIR and audit concerns
+C08021	ex	EC4	systematic review screening software
+C08024	ex	EC4	corporate audit committees
+C08025	ex	EC1	societal impact of agents
+C08030	ex	EC3	agent puzzle environment
+C08032	ex	EC3	advertisement embedding attacks
+C08033	ex	EC3	autonomous inference attack agent
+C08035	ex	EC3	spoken dialogue benchmark
+C08036	ex	EC4	no abstract, world models
+C08038	ex	EC4	public budget fiscal audit
+C08041	ex	EC1	SQL accounting audit log, no AI or workflow
+C08043	ex	EC4	software security audit risk
+C08044	ex	EC1	AI literacy education auditability
+C08048	unsure		no abstract, auditing AI accountability
+C08050	ex	EC4	IT auditing chapter
+C08051	unsure		no abstract, auditability framework for AI learning analytics
+C08052	ex	EC1	AR human-AI teams position
+C08053	ex	EC4	Hanabi MARL
+C08054	ex	EC1	no abstract, cloud self-healing agents
+C08055	ex	EC4	vanilla isotope analysis
+C08057	ex	EC1	authentication for agents
+C08058	ex	EC1	no abstract, author response
+C08059	ex	EC1	biography index
+C08061	ex	EC1	no abstract, knowledge graph construction in MAS
+C08062	ex	EC3	auto-scaling agent generation
+C08063	ex	EC3	chemical schematics agents
+C08064	ex	EC3	EEG classification with vision LLM
+C08068	ex	EC4	CTI attack graphs, OS provenance
+C08070	ex	EC3	CVE triage agent
+C08071	ex	EC4	cyber defense RL
+C08072	ex	EC4	quantum circuit RL
+C08073	ex	EC1	no abstract, eligibility workflows

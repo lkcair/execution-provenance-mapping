@@ -1,0 +1,2 @@
+id	decision	criterion	reason	quote	where
+W00646	ex	EC3	The contribution is code-agnostic workflow interfaces for DFT engines, evaluated on computed material properties and cross-verification, while the AiiDA provenance graph is inherited infrastructure with no new record model, capture, store or audit contribution.	Full provenance and reproducibility of the workflows is guaranteed through the use of the AiiDA infrastructure.	Abstract; Sec. II A and Sec. 6

@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C16854	ex	EC1	workflow collection for agent execution, no run record
+C16855	ex	EC1	governance risk assessment methodology, no run record
+C16856	ex	EC3	agent belief state for efficiency
+C16858	ex	EC3	multimodal agent memory retrieval
+C16859	ex	EC3	transaction authorization for DeFi agents
+C16866	ex	EC3	human-AI experiment platform
+C16868	ex	EC1	no abstract, title not about run records
+C16869	ex	EC3	on-device mobile agent framework
+C16870	unsure		cost accounting evidence for AI workflow runs
+C16872	ex	EC1	empirical analysis of DeFi agents performance
+C16873	ex	EC3	literature discovery multi-agent system
+C16877	ex	EC3	paper-to-code generation agent
+C16878	ex	EC3	paper feedback agent framework
+C16881	ex	EC1	smart contract obligation interface
+C16882	ex	EC4	fair division agents, other sense
+C16883	ex	EC3	opinion simulation LLM agents
+C16884	ex	EC3	partial agent evaluation decision layer
+C16885	ex	EC3	automated research harness, not record focused
+C16887	ex	EC3	KV cache persistence for structured generation
+C16888	ex	EC3	legal agent framework, trajectories as input
+C16890	ex	EC5	scoping review of participatory AI design
+C16893	ex	EC3	LLM kernel vulnerability reproduction study
+C16894	ex	EC3	agentic vulnerability reconstruction pipeline
+C16895	ex	EC3	patching agent benchmark
+C16897	ex	EC3	shared state views for LLM workflows
+C16898	ex	EC3	lifelong agent benchmark
+C16900	ex	EC3	architectural drift in AI workflows
+C16902	ex	EC3	reputation penalty for marketplace agents
+C16906	ex	EC1	no abstract, PCB design title
+C16908	ex	EC3	carbon footprint estimation benchmark
+C16910	unsure		proof-carrying tool calls, no abstract
+C16912	ex	EC1	auditable reasoning graph extraction from papers
+C16913	ex	EC1	pediatric image consent governance
+C16917	ex	EC1	no abstract, title not about run records
+C16918	ex	EC3	peptide design agent
+C16921	ex	EC1	no abstract, title not about run records
+C16923	ex	EC1	legal PERM compliance toolkit
+C16924	unsure		agent recovery histories scored against effect ledger
+C16928	ex	EC3	persistent agent research case study
+C16929	ex	EC3	denial-of-wallet attacks on agents
+C16931	ex	EC3	persistent identity multi-agent framework
+C16932	ex	EC1	general information field theory
+C16933	ex	EC3	LLM orchestration of robot teams
+C16934	ex	EC1	fact store source tracking, not run records
+C16936	ex	EC3	persona opinion simulation
+C16937	ex	EC3	persona gambling behavior experiment
+C16940	ex	EC3	personalized web agent benchmark
+C16941	ex	EC3	simulated users for filter bubble auditing
+C16942	ex	EC3	synthetic persona with retrieved evidence
+C16944	ex	EC1	personal health data spaces
+C16946	ex	EC1	no abstract, agriculture advisory title
+C16947	ex	EC3	personality social simulation with LLM agents
+C16948	ex	EC5	review of personalized federated learning
+C16949	ex	EC1	no abstract, network management title
+C16950	ex	EC3	agent personalization policy learning
+C16951	ex	EC3	agent persona memory framework
+C16954	ex	EC3	persuasion effect on agent behavior
+C16955	ex	EC1	no abstract, edge AI title
+C16956	ex	EC3	protein modification benchmark
+C16960	ex	EC1	no abstract, PK/PD modeling title
+C16962	ex	EC1	pharmaceutical supply chain provenance, not computational runs
+C16964	ex	EC3	plant phenotyping agent platform
+C16967	ex	EC3	satellite self-healing agents
+C16968	ex	EC3	video interview assessment agent
+C16969	ex	EC3	phone agent benchmark and harness
+C16970	ex	EC3	CFD neurosymbolic agent
+C16972	ex	EC3	robot crew LLM architecture
+C16973	ex	EC3	physicist supervised AI coding case study
+C16974	ex	EC3	collective behavior of agent communities
+C16976	ex	EC3	hardware quality delegation governance
+C16979	ex	EC3	CAD design agent architecture
+C16980	ex	EC4	goal-conditioned reinforcement learning
+C16983	ex	EC1	privacy impact assessment benchmark
+C16986	ex	EC1	no abstract, PII detection benchmark title
+C16987	ex	EC3	prompt injection toolkit
+C16988	ex	EC3	recommendation experiment agent
+C16993	ex	EC1	pipeline design methodology, no run record
+C16995	ex	EC3	bioinformatics skill graph agents
+C16997	ex	EC3	jailbreak evaluation reproduction agent
+C17002	ex	EC3	pathology reasoning agent
+C17003	ex	EC1	maintenance work order ontology, not computational runs
+C17004	ex	EC3	sleeper attack on agents
+C17005	ex	EC1	governance text analysis of AI platforms
+C17007	ex	EC1	survey of reviewer trust in AI pull requests
+C17009	ex	EC4	school management model
+C17010	ex	EC3	vulnerability PoC generation agents
+C17012	ex	EC3	no abstract, memory poisoning attack title
+C17013	ex	EC3	backdoor attack on DNA models
+C17016	unsure		production observability for LLM infrastructure code, no abstract
+C17017	ex	EC3	agent policy and world model training
+C17022	ex	EC1	edge intelligence policy governance
+C17031	ex	EC3	cheap LLM agent society simulation
+C17036	ex	EC3	Bayesian orchestration position
+C17037	ex	EC3	behavioral tests position for agents
+C17038	ex	EC3	collusion risk certification position
+C17039	ex	EC3	AI scientist outcome evaluation position
+C17041	ex	EC1	employee voice field study
+C17042	ex	EC4	Islamic school leadership
+C17043	ex	EC4	philosophical ontology of AI
+C17045	unsure		EU AI Act post-market monitoring architecture
+C17046	ex	EC1	post-quantum AI security theory
+C17047	ex	EC1	post-quantum crypto for agent protocols
+C17048	ex	EC1	post-quantum migration for agent systems
+C17050	ex	EC1	media provenance, not computational runs
+C17052	ex	EC3	agent security awareness training
+C17053	ex	EC1	no abstract, data augmentation title
+C17057	unsure		postmortems for LLM failures, no abstract
+C17058	ex	EC3	post-training automation benchmark
+C17060	ex	EC1	no abstract, substation agent title
+C17062	ex	EC3	power system agent benchmark
+C17064	ex	EC3	power system retrieval benchmark
+C17065	ex	EC3	agent interoperability on edge
+C17072	ex	EC1	pre-registration bundle for simulation paper
+C17076	ex	EC1	no abstract, tool execution in semiconductor title
+C17078	ex	EC3	no abstract, next action prediction from internal state
+C17080	ex	EC4	theory of agency, other sense
+C17082	ex	EC4	spiking agents foraging, other sense
+C17085	ex	EC3	communication topology diagnostic
+C17086	ex	EC1	no abstract, clinical runtime verification title
+C17087	ex	EC3	library refactoring agents
+C17088	ex	EC3	negotiation benchmark for agents
+C17091	ex	EC1	no abstract, water-meter monitoring title
+C17092	ex	EC1	provenance metadata of knowledge graph evidence, not runs
+C17100	ex	EC5	scoping review of AI preservation sources
+C17103	ex	EC3	no abstract, work item retrieval validation title
+C17105	ex	EC3	booking agent preference benchmark
+C17107	ex	EC3	mobile agent privacy leakage benchmark
+C17108	ex	EC1	no abstract, agentic AI principles title
+C17109	ex	EC1	AI business integration principles
+C17110	ex	EC4	AI consciousness philosophy
+C17111	ex	EC3	IDS pipeline memory factorial study
+C17112	ex	EC1	biosecurity policy strategies
+C17113	ex	EC3	no abstract, program repair agents title
+C17115	ex	EC3	agent memory substrate
+C17116	ex	EC4	visual object tracking
+C17119	ex	EC1	privacy preference controls for agents
+C17120	ex	EC3	machine unlearning for ransomware detection
+C17122	ex	EC3	privacy RAG rewriting
+C17125	ex	EC3	human-AI shared symbols design
+C17127	ex	EC3	self-distillation training
+C17128	ex	EC3	no abstract, privacy gateway title
+C17129	ex	EC3	agent programmatic memory
+C17130	ex	EC5	survey of proactive agents
+C17133	ex	EC3	probabilistic orchestration of perception agents
+C17137	ex	EC4	cooperative MARL diagnostics
+C17138	ex	EC3	no abstract, reasoning trace trajectories title
+C17139	ex	EC3	chemical simulation agent framework
+C17143	ex	EC6	workshop proceedings
+C17145	ex	EC6	conference proceedings
+C17146	ex	EC1	BPM concepts for agentic organizations, no record model
+C17149	ex	EC1	no abstract, process safety title
+C17152	ex	EC4	electronic poetry editing
+C17153	ex	EC1	EU cloud procurement law analysis
+C17155	ex	EC3	multi-turn RL for agents
+C17156	ex	EC3	website continuity benchmark
+C17157	ex	EC1	ethics analysis tool
+C17158	ex	EC1	audit professional skepticism, financial audit
+C17159	ex	EC3	agent memory benchmark
+C17161	ex	EC3	LLM agent privacy profiling
+C17164	ex	EC3	PoC generation agent
+C17167	ex	EC3	online video understanding agent
+C17169	ex	EC1	EU AI Act prohibited practices legal analysis
+C17174	ex	EC1	no abstract, prompt engineering title
+C17175	ex	EC3	prompt injection threat model
+C17177	ex	EC3	no abstract, prompt injection in clinical AI title
+C17180	ex	EC3	prompt injection review on Azure
+C17181	ex	EC3	A2A agent card injection
+C17184	ex	EC3	bioinformatics agent benchmark
+C17186	ex	EC1	no abstract, prompting title
+C17187	ex	EC3	prompt obfuscation for privacy
+C17189	ex	EC3	agent identity from memory topology
+C17192	ex	EC3	idea judgment benchmark
+C17193	ex	EC1	scientific record verification viewpoint
+C17195	unsure		proof-carrying agent action evidence after execution
+C17196	ex	EC3	formal certificates for pipeline computations
+C17200	ex	EC1	type theory provenance, no executed system
+C17202	ex	EC3	autoformalization agent
+C17203	ex	EC3	no abstract, linguistic strategies in LLMs title
+C17211	ex	EC3	trace rewriting against distillation
+C17216	ex	EC2	prompt specification draft, static artifact
+C17217	ex	EC3	no abstract, protocol translation vulnerability title
+C17218	ex	EC3	protocol attacks on agentic commerce
+C17219	unsure		execution governance layer for agents, may record actions
+C17220	unsure		rated provenance of KG triples by production method
+C17223	ex	EC1	cryptographic provenance of synthetic content
+C17224	ex	EC1	authority verification protocol for transactions
+C17225	unsure		runtime compliance evidence for agent decisions
+C17228	ex	EC1	runtime verification of distributed program traces
+C17229	ex	EC4	APT provenance in operational technology security
+C17231	ex	EC1	provenance of human-AI authorship, not runs
+C17240	ex	EC1	data provenance trust for vehicles
+C17247	in		provenance layer recording decision traces of LLM wiki
+C17251	ex	EC3	trading agent behavior study
+C17253	ex	EC1	software build attestation benchmark
+C17260	ex	EC1	decision intelligence framework
+C17261	ex	EC1	animal nutrition databases
+C17262	ex	EC3	agent memory distillation
+C17265	ex	EC3	physics model construction agent
+C17266	ex	EC5	scoping review wastewater surveillance
+C17267	ex	EC4	public perception survey of social agents
+C17268	unsure		self-driving lab harness with auditable command records
+C17272	ex	EC3	privacy-preserving agent workflow state
+C17273	ex	EC3	agent LLM serving efficiency
+C17274	ex	EC3	knowledge graph question answering
+C17275	ex	EC4	quantum multi-agent reinforcement learning
+C17276	ex	EC3	no abstract, LLM inference isolation title
+C17282	ex	EC3	AI-authored refactoring PR quality
+C17285	ex	EC4	Bayesian persuasion theory
+C17286	unsure		recording of automated experiment processes
+C17287	ex	EC4	quantum MARL
+C17288	ex	EC1	quantum measurement monograph
+C17289	ex	EC1	no abstract, quantum agents title
+C17291	ex	EC1	no abstract, quantum computing title
+C17292	ex	EC4	no abstract, quantum game theory title
+C17293	ex	EC4	no abstract, quantum ML for agents title
+C17294	ex	EC3	LLM routing optimization
+C17295	ex	EC1	quantum simulation monograph
+C17297	ex	EC3	SQL query tuning with MCP
+C17301	ex	EC1	AI productivity queueing analysis
+C17307	ex	EC3	split LLM inference compression
+C17314	unsure		RAG pipeline benchmarking with resource telemetry
+C17317	ex	EC3	fuzz harness generation
+C17321	ex	EC3	agentic RL exploration
+C17323	ex	EC3	agent memory architecture
+C17326	ex	EC3	no abstract, R copilot title
+C17328	ex	EC1	raw data quality chapter
+C17330	ex	EC1	no abstract, root cause multi-agent system title
+C17334	ex	EC1	no abstract, benchmark gains tracing title
+C17336	ex	EC3	no abstract, smartphone agent security title
+C17338	ex	EC3	no abstract, RL for diffusion models title
+C17339	ex	EC1	black-box LLM model attribution
+C17340	ex	EC1	compiler theory
+C17341	ex	EC3	subsea cable news extraction
+C17365	ex	EC3	agent deployment qualification
+C17367	ex	EC1	AI competence framework
+C17369	unsure		no abstract, anomaly detection in healthcare workflows
+C17370	ex	EC4	drainage reinforcement learning control
+C17372	ex	EC4	voltage control MARL
+C17373	ex	EC1	AI in telecom networks
+C17374	ex	EC1	no abstract, agentic use cases title
+C17375	ex	EC3	least privilege asset identification for agents
+C17377	ex	EC3	math discovery multi-agent system
+C17383	ex	EC3	no abstract, reasoning graph poisoning detection title
+C17385	ex	EC4	no abstract, reasoning trace discourse title
+C17386	ex	EC4	no abstract, reasoning trace segmentation title
+C17387	ex	EC3	math tutoring framework
+C17390	unsure		proof-carrying experiment logs for AI-designed pipeline
+C17391	ex	EC1	paclitaxel formulation review
+C17393	ex	EC1	business anthropology agenda
+C17394	ex	EC1	deepfake policy proposal
+C17395	ex	EC3	medical diagnosis agent
+C17396	ex	EC3	psychology effects benchmark for agents
+C17398	ex	EC3	agent memory benchmark
+C17400	ex	EC1	privacy sanitization legal treatise
+C17402	ex	EC3	living materials multi-agent reasoning
+C17403	in		event architecture for AI Act Article 12 records
+C17405	ex	EC3	business rule recovery workflow
+C17406	ex	EC3	reproducibility artifact for memory study
+C17410	ex	EC4	no abstract, recursive ontology philosophy title
+C17412	ex	EC1	skill registry empirical study
+C17416	ex	EC3	agent red teaming benchmark
+C17417	ex	EC1	no abstract, Reddit classification title
+C17422	ex	EC1	no abstract, LLM latency title
+C17423	unsure		no abstract, OpenTelemetry observability framework title
+C17425	ex	EC1	AI clinical access speculation
+C17426	ex	EC3	figure reconstruction benchmark
+C17430	ex	EC3	no abstract, long-horizon planning title
+C17434	ex	EC3	plant genomics autonomous agents
+C17437	ex	EC3	crypto trading agents
+C17438	ex	EC3	agent lifecycle model selection and registry
+C17440	ex	EC1	requirements engineering for agent safety
+C17441	ex	EC1	legal analysis of agent regulation
+C17442	ex	EC1	EU AI Act overview chapter
+C17443	ex	EC1	economic impact of EU AI Act
+C17445	ex	EC1	securities law analysis
+C17446	ex	EC1	no abstract, open source AI definition title
+C17448	ex	EC1	UK and EU agent regulation comparison
+C17449	ex	EC1	Korea and EU AI law comparison
+C17450	ex	EC1	AI regulation mapping
+C17453	ex	EC5	review of AI in cardiology
+C17454	ex	EC3	enterprise RAG knowledge layer
+C17455	ex	EC3	paper to agent conversion
+C17456	ex	EC1	interview on safety case ontology
+C17457	ex	EC1	no abstract, RL multi-agent title
+C17460	ex	EC1	no abstract, RL practice title
+C17462	ex	EC4	reinforcement learning theory
+C17463	ex	EC3	RL reasoning optimization
+C17464	ex	EC3	agent world model learning
+C17465	ex	EC5	rejoinder to survey discussion
+C17467	ex	EC4	economic simulation ontology
+C17469	ex	EC3	RL training engine
+C17470	ex	EC1	no abstract, reliability title
+C17471	ex	EC5	rapid review of legal AI reliability
+C17474	ex	EC3	CI run reliability of AI bots, runs only analyzed
+C17476	ex	EC1	assurance case for agentic reliability risks
+C17477	ex	EC4	MARL for MAC protocols
+C17478	ex	EC1	no abstract, reliable evaluation title
+C17479	ex	EC3	no abstract, GUI test execution title
+C17486	ex	EC3	recommendation agent memory
+C17487	ex	EC3	agent memory evolution
+C17489	ex	EC1	claim graph of scholarly record
+C17495	ex	EC3	state-centric agent work methodology
+C17497	ex	EC1	replication package on agent framework issues
+C17501	ex	EC3	replication package for MCP sandboxing
+C17504	ex	EC3	replication package on technical debt and agent cost
+C17509	ex	EC1	workshop report on age restrictions
+C17510	ex	EC1	medical reporting guideline for LLM studies
+C17511	ex	EC3	repository generation benchmark
+C17512	ex	EC4	Deleuzian philosophy of multi-agent systems
+C17513	ex	EC3	clinical RAG hallucination study
+C17515	ex	EC3	bug reproduction test generation
+C17516	ex	EC3	vulnerability reproduction benchmark
+C17523	ex	EC1	review reproducibility materials for food traceability
+C17524	ex	EC1	no abstract, recommender research reproducibility title
+C17527	ex	EC4	no abstract, agent-based simulation FAIR title
+C17533	ex	EC3	requirements elicitation environment
+C17534	ex	EC1	no abstract, request for proposals
+C17535	ex	EC5	systematic review of agents in requirements engineering
+C17536	ex	EC1	no abstract, agricultural extension title
+C17537	ex	EC3	paper-to-simulation recovery agent
+C17543	ex	EC3	no abstract, medical diagnostic LLM title
+C17544	ex	EC3	no abstract, interruption-resumption agent algorithm title
+C17545	ex	EC3	grid fault knowledge graph agent
+C17547	ex	EC3	accounting system architecture
+C17549	ex	EC1	no abstract, research state abstraction title
+C17550	ex	EC3	AI research agent benchmark
+C17551	ex	EC3	research compilation multi-agent system
+C17552	ex	EC3	literature RAG multi-agent
+C17554	in		streaming runtime diagnosis metrics for multi-agent traces
+C17558	ex	EC3	skill distillation from resources
+C17559	ex	EC1	agent intent conveyance policy response
+C17562	ex	EC1	no abstract, responsible AI title
+C17563	ex	EC1	no abstract, agricultural responsible AI title
+C17564	ex	EC5	governance-aligned review of responsible AI
+C17569	ex	EC3	power flow agent benchmark
+C17570	ex	EC3	trading agent timing study
+C17573	ex	EC1	no abstract, advertising model title
+C17577	ex	EC1	communication model conceptual paper
+C17578	ex	EC3	logic optimization operator compression
+C17579	ex	EC1	URL detection dataset provenance bias
+C17580	ex	EC3	MCP server security scanner study
+C17582	ex	EC1	EU Digital Omnibus legal analysis
+C17584	ex	EC1	no abstract, TRIZ narrative title
+C17586	ex	EC3	CI repair experience reconstruction
+C17587	unsure		hierarchical failure attribution in RAG pipeline
+C17589	ex	EC1	no abstract, RAG title
+C17591	unsure		RAG audit architecture with provenance tracking
+C17592	ex	EC1	art provenance search
+C17593	ex	EC1	no abstract, RAG enterprise data title
+C17594	ex	EC3	supply chain RAG agent
+C17597	ex	EC3	agent training from trajectories
+C17598	ex	EC3	test-time training for agents
+C17601	unsure		diagnostic of where agents fail in reverse engineering
+C17604	ex	EC6	peer review comment, not a study
+C17605	ex	EC6	peer review comment, not a study
+C17607	ex	EC6	peer review comment, not a study
+C17608	ex	EC6	peer review comment, not a study
+C17609	ex	EC6	peer review comment, not a study
+C17610	ex	EC6	peer review comment, not a study
+C17611	ex	EC6	peer review comment, not a study
+C17612	ex	EC6	peer review comment, not a study
+C17613	ex	EC3	online revision recovery in agent workflows
+C17615	ex	EC3	text ranking in deep research
+C17616	ex	EC4	no abstract, argumentation frameworks title
+C17617	ex	EC3	reward shaping for agents
+C17621	ex	EC4	theatre ontology
+C17624	unsure		verifiable chain of agent authority at execution
+C17625	ex	EC3	no abstract, tabular analysis agent title
+C17626	ex	EC3	requirement review multi-agent
+C17631	ex	EC3	agent decomposition pilot
+C17632	ex	EC4	qualitative research audit trail
+C17633	ex	EC3	agents as operating systems position
+C17636	ex	EC1	risk concept for AI agents, legal
+C17637	ex	EC1	no abstract, AI regulation risk title
+C17639	ex	EC4	maritime accident event logic graph
+C17641	ex	EC3	assurance carryover workflow theory
+C17649	ex	EC3	embodied agent self-evolution
+C17651	ex	EC4	robotic regret minimization
+C17653	ex	EC3	world model robotic benchmark
+C17654	ex	EC3	mining agent architecture position
+C17655	ex	EC4	no abstract, multi-agent coordination deception title
+C17659	ex	EC3	rocket design engineering agent
+C17662	ex	EC1	pre-deployment threat modelling method
+C17664	ex	EC5	review of agentic AI in laboratories
+C17665	ex	EC1	no abstract, agriculture marketing title
+C17674	ex	EC1	no abstract, MoE routing safety audit title
+C17676	ex	EC1	RPA identity governance pattern
+C17677	ex	EC3	autonomous post-training agent study
+C17678	ex	EC3	optimizer agent self-improvement
+C17682	ex	EC1	binary language for agents
+C17689	ex	EC3	runtime configuration governance case study
+C17691	ex	EC3	runtime dependability certificates
+C17696	ex	EC4	no abstract, neural controller monitoring title
+C17697	ex	EC4	no abstract, neural controller monitoring title
+C17699	ex	EC4	syscall policy enforcement for generated programs
+C17700	ex	EC3	no abstract, agent sandbox protection title
+C17703	ex	EC3	robot planning execution monitoring
+C17706	unsure		no abstract, tamper-evident accountability for AI systems title
+C17707	ex	EC3	Rust vulnerability benchmark
+C17709	ex	EC1	software supply chain knowledge graph

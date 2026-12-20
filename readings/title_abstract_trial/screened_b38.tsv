@@ -1,0 +1,331 @@
+id	decision	criterion	reason
+W15868	ex	EC1	technical note comparing an AI-drift forecast with later literature; no recorded run of a system
+W15869	ex	EC1	formalization of a versioned provenance-preserving knowledge graph system; graph data provenance, no recorded workflow or agent run
+W15872	ex	EC5	review protocol on recursive training of LLMs
+W15873	ex	EC6	code and data deposit for a metamodel verification study, not a study on execution records
+W15874	ex	EC6	analysis code deposit with execution locks for a pavement study, not a study
+W15875	ex	EC6	code and results deposit for a medical AI reference-standard study
+W15876	ex	EC6	reproducibility package deposit for a debt-trap model
+W15877	unsure		LLM agent regenerates code under an execution contract with a proposed provenance rule over runs; unclear if runs are recorded as a model
+W15879	ex	EC1	biotech prediction preregistration audit; no recorded run of a computational system in scope
+W15880	ex	EC1	biotech prediction benchmark results disclosure; no execution record contribution
+W15881	ex	EC6	evidence record deposit for a battery impedance manuscript
+W15882	ex	EC6	simulation code and data deposit with a per-run log, not a study on the record
+W15884	ex	EC6	code and aggregated data deposit for an RL control campaign
+W15887	ex	EC1	calibration validation framework for forecasting models; decision audit trail incidental, no recorded pipeline run
+W15888	ex	EC1	tape archival format and software; no execution provenance
+W15889	ex	EC6	artifact deposit for a vulnerability remediation study
+W15891	ex	EC4	essay on provenance of scholarly credit, other sense
+W15893	ex	EC6	replication archive for a behavioural assay study
+W15894	ex	EC6	replication archive for a survey weighting study
+W15895	ex	EC6	replication archive of forecasts and run manifest for a finance benchmark
+W15896	ex	EC6	replication archive for an agricultural decision support note
+W15897	ex	EC6	replication artifact for a container vulnerability study
+W15898	ex	EC6	replication package for an agent-based macroeconomic model
+W15899	ex	EC6	replication package for a vaccine distribution MILP
+W15900	ex	EC6	research data and code deposit for a simulation study
+W15901	ex	EC6	replication materials deposit for a commodity markets study
+W15902	ex	EC6	replication data and code deposit for a carbon emissions study
+W15903	ex	EC6	replication data and code deposit for a carbon emissions study
+W15905	ex	EC6	replication data deposit for a flood mapping study
+W15908	ex	EC6	replication materials deposit for a deployed AI statistical audit study
+W15930	ex	EC6	replication data and code deposit for a regional economics study
+W15931	ex	EC6	replication data deposit for a refactoring forecasting study
+W15932	ex	EC6	replication materials deposit for a sentencing study
+W15933	ex	EC6	replication materials deposit for a CI test-selection study
+W15934	ex	EC6	replication materials deposit for a road safety study
+W15935	ex	EC6	replication package and source archive for a procurement study
+W15937	ex	EC6	replication package for an administrative geography study
+W15938	ex	EC6	replication package for a program repair comparison
+W15939	ex	EC6	replication package for an LLM plan generation study
+W15940	ex	EC6	replication package for a wavelet entropy study
+W15941	ex	EC6	replication package for a fiscal exposure study
+W15942	ex	EC6	replication package for an embodied agents study
+W15944	ex	EC6	replication package for an authorization-sink study
+W15947	ex	EC6	replication package for a static analyzer study
+W15948	ex	EC6	replication package for a labor market study
+W15949	ex	EC6	replication package (run records) for the SysML v2 LLM regeneration case study; the article itself is screened separately
+W15950	ex	EC6	replication package for an award forecasting study
+W15952	ex	EC6	replication package for a dependency vulnerability benchmark
+W15953	unsure		no abstract; replication package whose title is about auditable provenance of multi-level simulation runs; check the article
+W15956	ex	EC6	replication package for a defect prediction study
+W15957	ex	EC6	replication package for a Helm chart mining study
+W15959	ex	EC1	replication package on Verified Purchase provenance of online reviews; data provenance only
+W15960	ex	EC1	AI governance framework on representation integrity; no recorded execution
+W15961	unsure		representation profile with a receipt-lineage graph of proposals, decisions and executions; unclear what system runs are recorded
+W15962	ex	EC6	code and data deposit for an organizational risk evidence architecture
+W15963	ex	EC1	reproduced simulation summary with content credentials on figures; media provenance (C2PA-like), not a run record study
+W15964	ex	EC1	note on an evidence record for conversation-derived artifacts; no recorded run of a system in scope
+W15965	ex	EC6	reproducibility archive for an automated vehicle safety study
+W15966	ex	EC6	reproducibility archive for a mutation signature study
+W15967	ex	EC6	reproducibility archive for a CO2 custody transfer study
+W15968	ex	EC6	reproducibility archive for a quantum discrimination study
+W15970	ex	EC6	reproducibility archive for a maintenance inference study
+W15971	ex	EC6	reproducibility archive for a dependence analysis study
+W15973	ex	EC6	reproducibility artifacts for an LLM serving simulation study
+W15974	ex	EC6	reproducibility artifacts for an inverse identification study
+W15975	ex	EC6	reproducibility code for a genetic code study
+W15976	ex	EC6	reproducibility code for a weak-lensing study
+W15977	ex	EC6	reproducibility data and code for a wind turbine fault study
+W15978	ex	EC6	reproducibility data and code for a heat-pump study
+W15979	ex	EC6	reproducibility data and code for a hyperspectral landfill study
+W15980	ex	EC6	reproducibility data and code for a hyperspectral landfill study
+W15981	ex	EC6	reproducibility data archive for a stochastic predictors preprint
+W15983	ex	EC6	reproducibility files for a flexibility verification study
+W15984	ex	EC6	reproducibility and audit package for a scientific AI fidelity manuscript, not the study itself
+W15985	ex	EC6	reproducibility materials for a gene program study
+W15986	ex	EC6	reproducibility materials deposit for a cohort study
+W15987	ex	EC6	reproducibility materials deposit for an institutional dynamics model
+W15988	ex	EC6	reproducibility package for a scientific publishing model study
+W15990	ex	EC6	reproducibility materials for a transcriptomic study
+W15991	ex	EC6	reproducibility materials for a UAV delivery simulation study
+W15992	ex	EC6	reproducibility materials for a resource allocation study
+W15994	ex	EC6	reproducibility materials for an LLM serving memory study
+W15995	ex	EC6	reproducibility materials for a longitudinal survey decomposition
+W15996	ex	EC6	reproducibility materials for a representational discovery benchmark
+W15997	ex	EC6	reproducibility package for an OOD reliability study
+W15998	ex	EC6	reproducibility package for a quantum channel discrimination study
+W15999	ex	EC6	reproducibility package for an EnergyPlus building simulation study
+W16000	ex	EC6	reproducibility package for a stepped-wedge trial methods paper
+W16001	ex	EC6	reproducibility package for an artwork color divergence study
+W16003	ex	EC6	reproducibility package for an epidemic surveillance simulation
+W16004	ex	EC6	reproducibility package for a provenance-aware secondary agricultural data framework; data provenance deposit
+W16006	ex	EC6	reproducibility package for an LLM antibiotic recommendation benchmark
+W16007	ex	EC6	reproducibility package for a transcriptomic prognostic model
+W16008	ex	EC6	reproducibility package for a radar sensing simulation
+W16009	ex	EC6	reproducibility package for a DG dispatch benchmark
+W16010	ex	EC6	reproducibility package for a project buffer monitoring simulation
+W16011	ex	EC6	reproducibility package for molecular dynamics simulations
+W16012	ex	EC6	reproducibility package for a ChEMBL duplicate annotation study
+W16014	ex	EC6	reproducibility package for a river-stage forecasting study
+W16015	ex	EC6	reproducibility package for a glioblastoma simulation study
+W16016	ex	EC6	reproducibility package for a federated energy forecasting study
+W16017	ex	EC6	reproducibility package for a contingency-table statistic
+W16018	ex	EC6	reproducibility package for a microgrid simulation study
+W16019	ex	EC6	reproducibility package for a disome profiling reanalysis
+W16022	ex	EC6	reproducibility package for a crystal acoustics study
+W16026	ex	EC6	reproducibility supplement for a digital twin friction study
+W16027	ex	EC6	code deposit for a drill-and-blast recording provenance audit (physical operations records)
+W16029	ex	EC6	reproduction archive for a perceptual-estimation model check
+W16033	ex	EC6	reproduction package for a thermoelastic damping study
+W16035	ex	EC1	requirements and design paper for an unbuilt trading order engine; requirement provenance, no recorded run
+W16039	ex	EC6	research artifact for a norm medians study
+W16041	ex	EC6	research data and replay code for an IFC editing evaluation audit
+W16042	ex	EC6	research data deposit for an eVTOL study
+W16043	ex	EC6	research materials deposit for a robot policy simulation study
+W16044	ex	EC6	result-recomputation archive for a tool-using agent experience reuse study
+W16046	ex	EC1	conceptual LLM text-to-3D scene framework without implementation; no recorded run or record contribution
+W16048	ex	EC6	infrastructure deposit supporting a research software identity audit
+W16049	ex	EC1	qualitative case study of audit trails in a public financial information system; no workflow, ML, or agent run recorded
+W16050	ex	EC1	pulsar timing statistical diagnostic; no execution record contribution
+W16053	ex	EC6	reproducibility package for an LLM reasoning-settings study
+W16054	ex	EC6	code and derived data deposit for a plant stress study
+W16055	ex	EC6	results deposit for a pre-registered Linear A experiment
+W16056	ex	EC6	replication package for a multi-agent GenAI reverse engineering pipeline
+W16057	in		action layer for LLM agents where every action is a bound provenance record with authority, undo recipe and hash-chained log; evaluated on 41 actions
+W16058	ex	EC6	supplementary data and reproducibility materials for a language model benchmark
+W16059	ex	EC5	data deposit of a critical review on patch correctness evidence
+W16062	ex	EC6	software release notes of an RF measurement library with a provenance graph; product documentation
+W16063	ex	EC6	research data deposit for a DNN metamorphic test prioritization study
+W16064	ex	EC4	network telemetry dataset for root cause analysis in computer networks
+W16065	ex	EC6	prospective protocol registration without results
+W16067	ex	EC6	reproducibility repository for a number theory numerical verification
+W16068	ex	EC6	reproducibility code and evidence for an optimization verification study
+W16070	ex	EC6	container image deposit for fusion simulations
+W16071	ex	EC3	LLM agents orchestrating flood models for decision support; reproducibility only discussed, no record contribution
+W16072	ex	EC3	verification of consequence behavior in agent-facing tool projections; no record of agent runs
+W16073	ex	EC6	release candidate of a relation-centred reference architecture; software release without a study of execution records
+W16075	ex	EC6	reproducibility package for an exchange model simulation
+W16077	ex	EC6	ocean model output dataset
+W16078	unsure		runtime freezing decision capsules and provenance-adjacency graphs to audit independence of multi-source AI decisions; unclear if pipeline runs are recorded
+W16079	ex	EC6	data and code deposit for a rotor inverse recovery study
+W16080	ex	EC6	ROS 2 bag dataset for LiDAR simulation
+W16081	ex	EC3	case report of ChatGPT claiming actions it never executed; no record model or capture
+W16082	ex	EC1	report on token swap fee mechanisms; no recorded run in scope
+W16085	ex	EC3	threat modeling overlay for agentic AI authority; no execution record contribution
+W16088	ex	EC6	dataset of scalar and vector C program pairs
+W16089	ex	EC6	deposit of experimental results and SLURM logs for an embeddings study
+W16092	ex	EC6	research package for a safe sequential diagnosis manuscript
+W16093	ex	EC3	speculative safety standard gating AI actions on authorization and provenance conditions; no execution record contribution or evaluation
+W16094	ex	EC3	speculative safety standard for mediated execution of AI actions; no execution record contribution or evaluation
+W16095	ex	EC3	formal specification of a gated AI transition system with an authorization ledger; no execution record of runs
+W16098	ex	EC1	conceptual constitutional governance architecture for consequence-bearing execution; no recorded run
+W16099	ex	EC1	governance doctrine on conflicting runtime evidence; conceptual, no recorded run
+W16100	ex	EC1	governance doctrine on override authority; conceptual, no recorded run
+W16101	ex	EC1	governance doctrine on runtime recovery; conceptual, no recorded run
+W16102	ex	EC1	formal specification of a governance doctrine with a breach record object; no recorded run of a system in scope
+W16103	ex	EC1	governance doctrine on authority basis; conceptual, no recorded run
+W16104	ex	EC1	governance doctrine on offline evidential continuity; conceptual, no recorded run
+W16105	ex	EC6	reproducibility data deposit for underwater telemetry digital twins
+W16106	ex	EC6	reproducibility package for an SDN DDoS defense study
+W16107	ex	EC6	secondary-evidence deposit for a CARLA navigation controller study
+W16108	ex	EC6	deposit of agent benchmark run records behind a separate paper; object is agent outcomes, not a study of the record
+W16109	ex	EC6	reproducibility package for a clinical trial termination study
+W16110	ex	EC6	supplemental material for a vulnerability detection study
+W16113	ex	EC6	data and code deposit for a quantum battery study
+W16114	ex	EC1	conceptual specifications for replayable computation and constitutional reasoning; no recorded run evaluated
+W16116	ex	EC6	frozen specification of a simulation architecture
+W16117	ex	EC6	reproducibility artifact for an LLM-serving scheduler study
+W16118	ex	EC6	data and software archive of an ECG database preprocessing audit
+W16119	ex	EC6	frozen search strategy for an evidence mapping
+W16123	ex	EC6	agent and task configuration files deposit without runs
+W16124	ex	EC6	climate indicator dataset
+W16125	ex	EC6	climate indicator dataset
+W16126	ex	EC6	frozen reference release of a neuromorphic engine
+W16127	ex	EC6	sea ice model output dataset
+W16128	ex	EC6	image dataset for cargo seal detection
+W16129	ex	EC1	automated note on cuneiform search results; no recorded run in scope
+W16130	ex	EC6	run output deposit of a Nextflow metabarcoding pipeline, not a study of the record
+W16132	ex	EC6	research software and reproducibility evidence deposit for a valuation study
+W16133	ex	EC6	replication package for a DC nanogrid study
+W16135	unsure		image processing pipeline with deterministic execution, manifest binding and signed evidence lineage of 345 artifacts; unclear if pipeline-run provenance or media provenance only
+W16136	ex	EC5	review of multi-tenant cloud security literature
+W16137	ex	EC1	medical image watermarking; media provenance only
+W16139	ex	EC5	survey of AI data center LAN security
+W16140	in		execution-time authorization for agent tool actions with replay-oriented decision provenance records, tamper-evident logs and deterministic replay for incident reconstruction
+W16143	unsure		observation-completeness flaw in automated assurance over execution traces and event streams; unclear which system runs are audited
+W16144	ex	EC3	conceptual governance architecture for agentic software; no execution record model or capture
+W16145	ex	EC6	consolidated OSF project archive for a simulation program
+W16147	ex	EC1	knowledge-first semantic artifact proposal; provenance of knowledge and documents, no recorded run
+W16148	ex	EC1	semantic custody model for evolving software repositories; no recorded run in scope
+W16150	ex	EC3	position essay on semantic governance for multi-agent execution; refers elsewhere for the schema, no record contribution here
+W16151	ex	EC6	prospective protocol and source archive without results
+W16153	ex	EC6	experiment job deposit for a semantic roundtrip study
+W16156	ex	EC4	no abstract; provenance-based intrusion detection on edge systems, OS provenance graph sense
+W16157	ex	EC6	reproducibility package for a SQL education pilot
+W16158	ex	EC6	proprietary product description of an agent pre-execution gate
+W16160	ex	EC3	session re-attestation protocol consuming provenance evidence; conceptual, no execution record contribution
+W16161	ex	EC1	text-to-diagram pipeline with element-to-word provenance; no recorded run
+W16162	ex	EC6	reproducibility code for a federated learning digital twin study
+W16167	unsure		technical note proposing an auditable AI execution-path receipt schema, not implemented; unclear system and whether it is a concrete record model
+W16170	unsure		trust-gated skill transfer for AI systems with tamper-evident audit logs and rollback; record may be a side contribution
+W16171	ex	EC6	audited source release for a planetary spacing hypothesis
+W16172	ex	EC6	curated dataset of galaxy scaling relations
+W16173	ex	EC6	USGS data release of lahar simulation outputs
+W16174	ex	EC6	simulated data and model weights deposit for CO2 retrieval
+W16175	ex	EC6	simulated trajectory tables for a bacteria motility study
+W16176	ex	EC6	simulation and verification data for a quadrotor control study
+W16177	ex	EC6	archived simulation record for a double-slit study
+W16178	ex	EC1	methodological framework for falsifiable structural fingerprints; no recorded run in scope
+W16179	ex	EC6	simulation code deposit for an offline payments paper
+W16180	ex	EC6	simulation code and data for a mobile robot control study
+W16181	ex	EC6	simulation code and results for a gastric cancer study
+W16182	ex	EC6	simulation data and analysis provenance deposit for a chemistry study
+W16183	ex	EC6	simulation data and code for a microgrid RL study
+W16184	ex	EC6	simulation data and code for a UAS authorization study
+W16185	ex	EC6	simulation data and code for a reactor optimization study
+W16186	ex	EC6	simulation dataset for underwater DTN forwarding
+W16187	ex	EC6	simulation data for a transistor study
+W16188	ex	EC6	simulation data for a direct air capture study
+W16189	ex	EC6	simulation dataset for underwater network routing
+W16190	ex	EC6	simulation dataset for a WSN routing metric reconstruction
+W16192	ex	EC6	simulation results deposit for an SEM study
+W16195	ex	EC6	code and output release for a transmission-rate recovery comparison
+W16196	ex	EC6	software release for a PPI relation-ranking study
+W16197	ex	EC6	replication package for a software maintenance study
+W16198	ex	EC6	educational resource on smart manufacturing
+W16200	unsure		transit decision-support prototype with provenance labels on every generated output and an audit log of reviewed decisions; unclear if in-scope system run is recorded
+W16202	ex	EC6	hackathon event report on Snakemake development
+W16203	ex	EC6	code and aggregate data deposit for a public-response forecasting study
+W16204	ex	EC1	civics curriculum chapter; no recorded run
+W16205	ex	EC1	software supply chain hygiene of MCP servers (SBOM, SLSA); supply-chain provenance only
+W16208	ex	EC6	forecasting research software description
+W16209	ex	EC1	theoretical AGI architecture with a provenance ledger concept; no implementation or recorded run
+W16210	ex	EC6	technical documentation of an image sonification framework
+W16211	ex	EC6	source code and data deposit for a tungsten dust model
+W16212	ex	EC6	source data and reproduction package for a critical-materials study
+W16213	ex	EC6	source data and plotting scripts for an emissions inversion study
+W16214	ex	EC6	source data for a spatial transcriptomics study
+W16215	ex	EC6	source data for an Antarctic sea-level study
+W16216	ex	EC1	source integrity and provenance of content across language-model transformations; content provenance, no execution record of runs
+W16219	ex	EC6	reproducibility package for a guideline rule verification study
+W16220	ex	EC1	conceptual formal system for execution-verified code transformation; no recorded run evaluated
+W16221	ex	EC2	tensor container standard with C2PA-style provenance of weights; static model metadata
+W16222	ex	EC1	specification of a constitutional OS with replay and provenance invariants; conceptual, no evaluated runs
+W16224	ex	EC6	dataset for a space solar power study
+W16225	ex	EC1	scheduler design for compute fleets with provenance-typed performance numbers; no execution record of workflows or agents
+W16229	ex	EC6	frozen protocol registration before execution
+W16230	ex	EC6	frozen protocol registration before execution
+W16231	ex	EC6	datasets of LLM-generated programs and execution records from a preregistered experiment
+W16233	unsure		offensive tool against agent security wrappers including forgery of their provenance evidence chain; unclear if a record contribution
+W16234	ex	EC6	reproducibility package for a shipping decarbonization model
+W16236	unsure		R/Shiny spike-train analysis tool that records thresholds, exclusions and manual revisions as a provenance analysis record; evaluation targets detection accuracy, record may be side contribution
+W16237	ex	EC1	deterministic AI architecture preprint with knowledge provenance; no execution record contribution
+W16238	ex	EC1	marketing addendum on retrieval optimization ROI; no recorded run
+W16239	ex	EC4	sediment provenance in geochemistry, other sense
+W16241	ex	EC6	pilot registration without results
+W16242	ex	EC6	execution and integrity audit report of a preregistered simulation ensemble; deposit, not a study of the record
+W16244	unsure		poster applying the STAMPED research-object principles to reconstruct execution context and provenance of a neuroimaging analysis; check length and record contribution
+W16245	ex	EC1	essay on authority provenance for human oversight; no recorded run
+W16246	ex	EC6	software release notes of a federated analysis platform
+W16247	ex	EC6	pre-confirmatory registration without results
+W16250	ex	EC6	source code snapshot of a stem-cell AI platform
+W16252	unsure		no abstract; GNN approach to adaptive data lineage for BCBS 239 compliance, compatible with data pipeline lineage
+W16257	ex	EC6	pre-execution framework edition of a physics theory validation
+W16258	ex	EC1	replay structure inside transformer computations; model internals, no system run record
+W16259	ex	EC1	conceptual governance architecture for AI-supported systems; no recorded run
+W16260	ex	EC5	narrative survey of LLM-based program repair
+W16261	ex	EC6	benchmark artifact release for HPC memory structural priors
+W16266	ex	EC1	conceptual article on execution-realized hardware identity and attestation; no recorded run evaluated
+W16267	ex	EC1	reprint of a blog post on substrate identity; no implementation
+W16270	ex	EC6	dataset and code repository for UAV MEC offloading
+W16272	ex	EC6	reproducibility package for LoRaWAN gateway placement
+W16273	ex	EC6	hackathon demo release of an MCP transaction preflight tool
+W16274	ex	EC6	source data and code for a spiking network study
+W16275	ex	EC6	supplementary code and verification harness for a physics manuscript
+W16276	ex	EC6	supplementary data package for an equity markets synthesis
+W16277	ex	EC6	supplementary MD trajectories and scripts deposit
+W16278	ex	EC6	supplementary data deposit for a battery degradation study
+W16279	ex	EC6	supplementary data deposit (flight communication logs) for an LLM drone control article screened separately
+W16280	ex	EC6	supplementary data deposit for a rheumatoid arthritis gene study
+W16281	ex	EC6	supplementary data and audit trail deposit for a systematic review
+W16283	ex	EC6	supplementary materials for a cryptographic audit validation study
+W16284	ex	EC6	supplementary results for a CO2 loading study
+W16285	ex	EC6	supplementary software for a KIDO reanalysis
+W16286	ex	EC5	synthesis of recent preprints on runtime agent supply-chain threats
+W16287	ex	EC1	practitioner survey on reviewing AI-authored pull requests; no recorded run
+W16289	ex	EC6	supporting data and code deposit for an authority leases research note
+W16290	ex	EC6	supporting data and code for a project scheduling transformer
+W16291	ex	EC6	supporting data for an electric vessel charging study
+W16292	ex	EC6	supporting data for a wastewater model
+W16293	ex	EC6	supporting data for earthquake-cycle simulations
+W16294	ex	EC6	supporting data for a satellite container orchestration study
+W16295	ex	EC6	supporting data and code for a molecular property prediction study
+W16296	ex	EC6	supporting information document for an autonomous systems risk framework
+W16297	ex	EC6	supporting materials deposit for an MQTT test-suite failure propagation manuscript
+W16298	ex	EC6	supporting numerical data for a hull form optimization study
+W16300	ex	EC4	book on swarm robotic manufacturing; robotics sense
+W16301	ex	EC1	conceptual specification of an admissibility runtime; no recorded run evaluated
+W16303	ex	EC1	symbolic physics derivation; no recorded run in scope
+W16304	ex	EC1	methodology for temporal lattice tests of historical events; no recorded run in scope
+W16305	ex	EC6	simulated event-camera benchmark dataset
+W16306	ex	EC1	foundations of mathematics proposal; no recorded run in scope
+W16307	ex	EC6	synthetic tactile dataset sample
+W16310	ex	EC6	synthetic electricity consumption dataset
+W16311	ex	EC5	review of synthetic personas in market research
+W16312	ex	EC6	reproducibility release for a synthetic speaker study
+W16314	ex	EC3	formal semantics for promoting beliefs to authoritative knowledge in cognitive systems; knowledge provenance, no execution record
+W16318	ex	EC1	governance doctrine artifact on admissibility; no recorded run
+W16320	ex	EC1	financial execution governance doctrine baseline; no recorded run evaluated
+W16321	ex	EC6	reproducibility evidence and source release for a spiking network study
+W16322	ex	EC6	replication package for a RAG governing-claim resolution study
+W16326	ex	EC6	simulation data and code release for a target-position estimation study
+W16328	ex	EC6	tactile time series dataset
+W16330	ex	EC6	frozen pre-execution benchmark suite without results
+W16336	ex	EC6	teleoperation telemetry dataset for operator identification
+W16337	ex	EC1	reaction-diffusion numerical study; no recorded run in scope
+W16338	ex	EC1	conceptual governance architecture on provenance drift; no recorded run
+W16339	ex	EC6	code and data archive for a temporal-information article
+W16340	ex	EC3	position paper on AI memory and temporal provenance; no execution record contribution
+W16343	ex	EC1	standard for traceability of numbers in AI outputs to source data; output attribution, not a run record
+W16344	unsure		lifecycle model for agent graph runtimes separating execution and evidence, with a provenance record of certification epochs; unclear if agent runs are recorded
+W16345	ex	EC1	economics book on AI efficiency; no recorded run
+W16346	ex	EC3	perspective on authority boundaries for enterprise agents; no execution record contribution
+W16347	ex	EC1	conceptual enterprise AI architecture report; no recorded run
+W16348	ex	EC1	synthetic consciousness evaluation framework; no execution record contribution
+W16351	ex	EC1	essay on immutable governance of generative AI; no recorded run
+W16353	ex	EC1	authority provenance diagnostic for Kafka and Kubernetes configuration; infrastructure configuration, no workflow, ML, or agent run
+W16356	in		multi-agent LLM council protocol where every decision yields an immutable snapshot with dissent preserved for provenance and auditability; empirical verification on two implementations
+W16358	ex	EC4	black hole information paradox essay, other sense
+W16361	ex	EC6	earthquake catalog repository and viewer
+W16302	ex	EC6	analysis code and data deposit for a tuberculosis notification study

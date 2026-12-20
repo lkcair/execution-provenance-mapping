@@ -1,0 +1,411 @@
+id	decision	criterion	reason
+SA01000	ex	EC4	OS-level provenance for APT detection
+SA01001	unsure		provenance framework for recording human-machine collaboration in an analytic workspace; unclear whether a system run is recorded
+SA01002	ex	EC4	OS-level provenance for endpoint detection
+SA01003	ex	EC5	survey or review
+SA01004	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01005	ex	EC5	survey or review
+SA01006	ex	EC1	testing methodology, no execution record contribution
+SA01007	ex	EC3	runtime authorization gate; logs are input to gating, not a record contribution
+SA01008	unsure		audit recording each conclusion with its evidence for modular agents
+SA01009	ex	EC5	review of DataOps and MLOps
+SA01010	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01011	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01012	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01013	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01014	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01015	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01016	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01017	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01018	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01019	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01020	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01021	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01022	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01023	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01024	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01025	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01026	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01027	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01028	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01029	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01030	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01031	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01032	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01033	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01034	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01035	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01036	ex	EC5	survey or review
+SA01037	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01038	ex	EC5	survey or review
+SA01039	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01040	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01041	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01042	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01043	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01044	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01045	ex	EC5	survey or review
+SA01046	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01047	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01048	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01049	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01050	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01051	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01052	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01053	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01054	ex	EC5	survey or review
+SA01055	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01056	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01057	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01058	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01059	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01060	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01061	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01062	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01063	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01064	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01065	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01066	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01067	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01068	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01069	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01070	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01071	ex	EC5	survey or review
+SA01072	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01073	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01074	ex	EC5	survey or review
+SA01075	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01076	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01077	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01078	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01079	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01080	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01081	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01082	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01083	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01084	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01085	ex	EC2	ecosystem graph of models and assets, no runs
+SA01086	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01087	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01088	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01089	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01090	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01091	ex	EC5	survey or review
+SA01092	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01093	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01094	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01095	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01096	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01097	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01098	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01099	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01100	ex	EC5	survey or review
+SA01101	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01102	ex	EC1	continuous auditing of AI systems at organisational level, no run records
+SA01103	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01104	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01105	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01106	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01107	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01108	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01109	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01110	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01111	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01112	ex	EC2	reward reports are static documentation
+SA01113	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01114	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01115	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01116	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01117	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01118	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01119	ex	EC4	MARL environment
+SA01120	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01121	ex	EC5	survey or review
+SA01122	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01123	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01124	ex	EC5	survey or review
+SA01125	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01126	ex	EC4	aviation flight recorders
+SA01127	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01128	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01129	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01130	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01131	unsure		monitoring of AIaaS API usage for accountability; may log service executions
+SA01132	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01133	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01134	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01135	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01136	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01137	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01138	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01139	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01140	ex	EC6	regulation text
+SA01141	ex	EC6	regulation text
+SA01142	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01143	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01144	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01145	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01146	ex	EC6	regulation text
+SA01147	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01148	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01149	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01150	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01151	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01152	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01153	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01154	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01155	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01156	unsure		reconstruction of agent episodes from wiki revision history as behavioural record
+SA01157	unsure		compares agent self-reports with the tool-call action log; record use unclear
+SA01158	unsure		agent-access receipt as decision record; unclear if agent run record
+SA01159	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01160	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01161	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01162	in		signed output attestation and delegation ancestry records for multi-agent incident audit
+SA01163	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01164	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01165	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01166	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01167	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01168	unsure		Explainable Action Chains represent agent decisions as temporal chains; may be record model
+SA01169	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01170	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01171	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01172	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01173	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01174	ex	EC5	survey or review
+SA01175	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01176	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01177	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01178	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01179	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01180	ex	EC3	cryptographic proofs of policy compliance, no execution record
+SA01181	unsure		replay experiments comparing recorded tool paths of agents; record may be central
+SA01182	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01183	ex	EC5	survey or review
+SA01184	ex	EC5	survey or review
+SA01185	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01186	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01187	ex	EC3	prompt injection defence, no record contribution
+SA01188	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01189	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01190	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01191	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01192	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01193	in		cycle detection over recorded LangGraph agent trajectories for observability
+SA01194	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01195	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01196	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01197	ex	EC5	survey or review
+SA01198	ex	EC5	survey or review
+SA01199	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01200	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01201	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01202	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01203	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01204	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01205	ex	EC5	survey or review
+SA01206	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01207	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01208	ex	EC5	survey or review
+SA01209	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01210	ex	EC5	survey or review
+SA01211	ex	EC5	survey or review
+SA01212	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01213	ex	EC5	survey or review
+SA01214	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01215	ex	EC5	survey or review
+SA01216	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01217	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01218	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01219	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01220	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01221	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01222	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01223	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01224	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01225	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01226	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01227	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01228	ex	EC5	survey or review
+SA01229	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01230	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01231	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01232	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01233	ex	EC5	survey or review
+SA01234	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01235	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01236	ex	EC5	survey or review
+SA01237	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01238	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01239	ex	EC5	survey or review
+SA01240	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01241	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01242	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01243	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01244	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01245	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01246	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01247	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01248	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01249	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01250	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01251	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01252	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01253	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01254	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01255	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01256	ex	EC5	survey or review
+SA01257	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01258	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01259	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01260	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01261	ex	EC5	survey or review
+SA01262	ex	EC5	survey or review
+SA01263	unsure		title only; benchmark of observable agent instability, may use execution records
+SA01264	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01265	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01266	ex	EC5	survey or review
+SA01267	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01268	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01269	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01270	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01271	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01272	ex	EC5	survey or review
+SA01273	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01274	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01275	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01276	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01277	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01278	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01279	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01280	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01281	ex	EC5	survey or review
+SA01282	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01283	ex	EC5	survey or review
+SA01284	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01285	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01286	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01287	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01288	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01289	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01290	ex	EC6	repository page, no abstract
+SA01291	unsure		approach to reproducible DL training; may record training runs
+SA01292	ex	EC5	industrial survey of microservice tracing
+SA01293	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01294	ex	EC5	survey or review
+SA01295	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01296	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01297	ex	EC6	product page
+SA01298	ex	EC6	product page
+SA01299	ex	EC6	software page, no abstract
+SA01300	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01301	ex	EC5	survey or review
+SA01302	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01303	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01304	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01305	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01306	ex	EC5	survey or review
+SA01307	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01308	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01309	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01310	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01311	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01312	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01313	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01314	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01315	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01316	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01317	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01318	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01319	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01320	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01321	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01322	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01323	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01324	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01325	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01326	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01327	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01328	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01329	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01330	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01331	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01332	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01333	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01334	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01335	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01336	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01337	ex	EC6	regulation text
+SA01338	ex	EC6	no study
+SA01339	ex	EC6	standards body page
+SA01340	ex	EC3	prompt injection defence, no record contribution
+SA01341	ex	EC3	prompt injection defence, no record contribution
+SA01342	ex	EC3	prompt injection defence, no record contribution
+SA01343	ex	EC3	prompt injection defence, no record contribution
+SA01344	ex	EC3	prompt injection defence, no record contribution
+SA01345	ex	EC3	prompt injection defence, no record contribution
+SA01346	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01347	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01348	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01349	ex	EC3	prompt injection defence, no record contribution
+SA01350	ex	EC3	prompt injection defence, no record contribution
+SA01351	ex	EC3	prompt injection defence, no record contribution
+SA01352	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01353	ex	EC3	prompt injection defence, no record contribution
+SA01354	ex	EC3	prompt injection defence, no record contribution
+SA01355	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01356	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01357	ex	EC3	prompt injection defence, no record contribution
+SA01358	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01359	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01360	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01361	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01362	ex	EC5	survey or review
+SA01363	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01364	ex	EC3	prompt injection defence, no record contribution
+SA01365	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01366	ex	EC3	prompt injection defence, no record contribution
+SA01367	ex	EC5	survey or review
+SA01368	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01369	ex	EC5	survey or review
+SA01370	ex	EC3	prompt injection defence, no record contribution
+SA01371	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01372	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01373	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01374	ex	EC3	prompt injection defence, no record contribution
+SA01375	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01376	unsure		sandbox producing tamper-resistant evidence of model behavior for regulators
+SA01377	ex	EC3	attack generation and pre-action screening; run is not recorded as a contribution
+SA01378	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01379	in		assurance over recorded agent trajectory events with an assurance ledger
+SA01380	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01381	ex	EC3	prompt injection defence, no record contribution
+SA01382	ex	EC3	prompt injection defence, no record contribution
+SA01383	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01384	unsure		workflow-level anomaly detection over agent execution graphs; record use unclear
+SA01385	ex	EC3	prompt injection defence, no record contribution
+SA01386	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01387	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01388	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01389	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01390	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01391	ex	EC5	survey or review
+SA01392	ex	EC3	prompt injection defence using runtime state, no record contribution
+SA01393	unsure		position on system-level monitoring of LLM applications; record contribution unclear
+SA01394	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01395	ex	EC3	prompt injection defence, no record contribution
+SA01396	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01397	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01398	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01399	ex	EC3	causal discovery from event logs as input to process analysis
+SA01400	unsure		object-centric event data standard for process mining; business process execution records
+SA01401	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01402	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01403	ex	EC3	causal discovery from event logs as input to process analysis
+SA01404	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01405	ex	EC5	survey or review
+SA01406	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01407	ex	EC1	off topic: no recorded execution or record contribution in title and abstract
+SA01408	ex	EC1	title only, no sign of execution records
+SA01409	unsure		title only; event knowledge graphs for process mining of execution events

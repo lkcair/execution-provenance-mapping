@@ -1,0 +1,408 @@
+id	decision	criterion	reason
+SB01000	ex	EC1	clinical time-series imputation
+SB01001	ex	EC1	chemical polishing ML review, no run record
+SB01002	ex	EC1	vision of self-aware data pipelines, no record model
+SB01003	in		lineage aggregator for data flows at Meta
+SB01004	ex	EC3	LLM agents for data harmonization, no record
+SB01005	in		logging transformations in ML preprocessing pipelines
+SB01006	unsure		root cause from several MapReduce executions
+SB01007	ex	EC1	graph query language for NLP
+SB01008	ex	EC2	metadata repair, static metadata
+SB01009	ex	EC1	ML pipeline orchestration, no record contribution
+SB01010	ex	EC1	taxonomy and mining of pipeline issues
+SB01011	ex	EC1	data preparation pipeline design
+SB01012	ex	EC1	training set inspection in MLaaS
+SB01013	ex	EC1	autism diagnosis model
+SB01014	ex	EC1	dimensionality reduction evaluation
+SB01015	ex	EC5	review of AI ethics tools
+SB01016	ex	EC1	data augmentation semantics position
+SB01017	ex	EC2	metadata management data preparation
+SB01018	unsure		data governance in DBOS, may record provenance
+SB01019	ex	EC1	requirements engineering with AI
+SB01020	ex	EC5	review of blockchain AI security
+SB01021	ex	EC5	SoK blockchain for provenance
+SB01022	ex	EC1	forensics blockchain provenance, no executed system
+SB01023	ex	EC1	AI traffic management analysis
+SB01024	ex	EC1	healthcare AI ethics framework
+SB01025	ex	EC5	blockchain healthcare survey
+SB01026	ex	EC5	deep learning IIoT survey
+SB01027	unsure		blockchain experiment tracking for ML reproducibility
+SB01028	ex	EC2	NFT ownership of AI models
+SB01029	unsure		verifiable decentralized AI pipelines, no abstract
+SB01030	ex	EC1	workflow modeling language, no run record
+SB01031	ex	EC1	sanity checking of pipelines
+SB01032	unsure		ML experiment tracking tools empirical study
+SB01033	ex	EC1	static leakage detection in notebooks
+SB01034	ex	EC5	survey of ML asset management tools
+SB01035	unsure		ML pipeline debugging, no abstract
+SB01036	ex	EC1	documentation generation for wrangling code
+SB01037	ex	EC1	static analysis of notebooks
+SB01038	ex	EC5	trustworthy ML survey
+SB01039	unsure		inspection of preprocessing in ML pipelines
+SB01040	unsure		Flor hindsight logging materialization
+SB01041	unsure		workflow execution data management with steering
+SB01042	ex	EC1	database community opinion
+SB01043	unsure		Whole Tale executable research objects
+SB01044	ex	EC1	property graph schema optimization
+SB01045	ex	EC1	medical imaging WMS, no abstract
+SB01046	ex	EC1	experiment configuration decision support
+SB01047	ex	EC5	scanpath ML review
+SB01048	ex	EC1	polystore data linkage
+SB01049	ex	EC5	data management for ML survey
+SB01050	ex	EC1	what-if analysis practices
+SB01051	ex	EC1	code analysis of GitHub data science
+SB01052	ex	EC1	taxonomic image recognition
+SB01053	ex	EC1	notebook execution migration
+SB01054	ex	EC1	freight ML guidance
+SB01055	ex	EC1	life science workflow services, no abstract
+SB01056	ex	EC6	community summit report
+SB01057	ex	EC1	differential privacy polystores
+SB01058	ex	EC6	book
+SB01059	ex	EC6	book
+SB01060	unsure		PROV-O provenance for clinical analyses
+SB01061	ex	EC1	eDNA standards
+SB01062	unsure		PROV-O provenance for clinical analyses
+SB01063	ex	EC1	domain ML workflow challenges
+SB01064	ex	EC1	researcher survey on reproducibility
+SB01065	ex	EC1	training data transparency taxonomy
+SB01066	ex	EC1	atomic layer deposition ML
+SB01067	ex	EC6	chair description
+SB01068	ex	EC1	data transformation pipeline, no abstract
+SB01069	ex	EC1	marine image data reuse
+SB01070	ex	EC1	LLM retrieval pipeline for literature
+SB01071	ex	EC1	unsupervised ML best practices
+SB01072	ex	EC1	reproducibility of published methods
+SB01073	ex	EC1	journal reproducibility policies survey
+SB01074	ex	EC2	reporting guidelines with FAIR
+SB01075	ex	EC1	reproducibility of published methods
+SB01076	ex	EC1	assesses paper reproducibility, no run record
+SB01077	ex	EC1	human factors reproducibility framework
+SB01078	ex	EC1	food-drug ontology
+SB01079	ex	EC2	static reporting registry for ML
+SB01080	in		traceability of active learning artifacts
+SB01081	ex	EC1	pathology AI recommendations
+SB01082	ex	EC2	training dataset description standard
+SB01083	unsure		data journeys ontology from notebook workflows
+SB01084	ex	EC2	FAIR dataset of requirements
+SB01085	ex	EC1	ML reproducibility terminology
+SB01086	ex	EC1	forecasting pipeline
+SB01087	ex	EC1	declarative DL framework, no record focus
+SB01088	ex	EC1	activity recognition datasets
+SB01089	ex	EC2	FAIR for AI community
+SB01090	ex	EC2	FAIR ML pipeline guidelines
+SB01091	in		meta-model for ML experiment tracking
+SB01092	ex	EC1	HEP data science education
+SB01093	ex	EC5	cytology survey
+SB01094	ex	EC1	pathology AI deployment
+SB01095	ex	EC2	data management plan
+SB01096	ex	EC2	FAIR for AI community, no abstract
+SB01097	ex	EC1	data sharing issues
+SB01098	ex	EC1	leaf disease detection
+SB01099	ex	EC1	CPI forecasting
+SB01100	ex	EC1	trojan network detection
+SB01101	ex	EC1	mini-batch size learning
+SB01102	ex	EC1	C2PA media provenance
+SB01103	ex	EC1	video provenance deepfakes
+SB01104	unsure		integrity evidence for hybrid quantum workflows
+SB01105	ex	EC1	UAV access control
+SB01106	ex	EC5	bill of materials survey
+SB01107	unsure		auditing inference in vertical federated learning
+SB01108	ex	EC1	backdoor defense
+SB01109	ex	EC1	backdoor poisoning impact
+SB01110	ex	EC1	FL client selection
+SB01111	ex	EC5	IoT survey
+SB01112	ex	EC5	prompt engineering review
+SB01113	ex	EC1	data poisoning blockchain defense
+SB01114	ex	EC5	edge learning survey
+SB01115	ex	EC1	poisoning beam selection
+SB01116	ex	EC1	textual backdoor defense
+SB01117	ex	EC1	poisoning attacks
+SB01118	unsure		inference auditing framework for vertical FL
+SB01119	ex	EC1	sonar poisoning detection
+SB01120	ex	EC6	appendix fragment
+SB01121	ex	EC1	notebook version history study of design
+SB01122	ex	EC5	systematic review of notebooks
+SB01123	ex	EC1	notebook ML alternatives study
+SB01124	in		blockchain data-model provenance registry for FL
+SB01125	ex	EC1	ML collaboration challenges
+SB01126	ex	EC5	DL security survey
+SB01127	ex	EC1	blockchain network design space
+SB01128	ex	EC2	data bill of materials on blockchain
+SB01129	ex	EC2	lattice ensemble data curation
+SB01130	ex	EC2	lattice data grid FAIR
+SB01131	in		PROV model recorded in debris processing system
+SB01132	ex	EC1	data engineering generations
+SB01133	ex	EC1	openCypher overview
+SB01134	ex	EC1	lattice reproducibility practices
+SB01135	ex	EC1	quantum real-time execution
+SB01136	ex	EC1	quantum volume benchmark
+SB01137	ex	EC1	quantum workflow modeling
+SB01138	ex	EC1	quantum software lifecycle
+SB01139	ex	EC1	quantum hardware selection
+SB01140	ex	EC1	quantum computing humanities
+SB01141	ex	EC1	quantum humanities
+SB01142	ex	EC1	hybrid quantum orchestration architecture
+SB01143	ex	EC5	variational algorithms review
+SB01144	ex	EC1	quantum workflow modeling
+SB01145	ex	EC1	workflow model deployment
+SB01146	ex	EC1	NISQ algorithm challenges
+SB01147	ex	EC1	quantum AI challenges
+SB01148	ex	EC1	component placement in cloud
+SB01149	ex	EC1	quantum cloud potentials
+SB01150	ex	EC1	quantum data encodings
+SB01151	ex	EC1	quantum cloud platform
+SB01152	ex	EC6	API management, no abstract
+SB01153	ex	EC1	quantum workflow rewrite
+SB01154	ex	EC6	Kubernetes product reference
+SB01155	ex	EC6	Camunda product reference
+SB01156	ex	EC6	QuAntiL product reference
+SB01157	ex	EC6	Qiskit documentation
+SB01158	ex	EC1	quantum cloud engineering challenges
+SB01159	ex	EC1	quantum workflow modeling reference
+SB01160	ex	EC1	quantum patterns
+SB01161	ex	EC6	IBM roadmap
+SB01162	ex	EC1	quantum finance security
+SB01163	ex	EC5	workflow broker mapping study
+SB01164	ex	EC5	quantum security review
+SB01165	ex	EC1	quantum wireless learning
+SB01166	ex	EC1	self-adaptive quantum software
+SB01167	ex	EC5	quantum HPC survey
+SB01168	ex	EC1	quantum patterns
+SB01169	ex	EC1	UML code generation quantum
+SB01170	ex	EC5	quantum SE roadmap
+SB01171	ex	EC1	API scaffolding quantum
+SB01172	ex	EC5	quantum tools review
+SB01173	ex	EC1	experiment library for testbeds
+SB01174	ex	EC1	fog computing tradeoffs
+SB01175	ex	EC5	edge-cloud literature review
+SB01176	ex	EC1	messaging protocol comparison
+SB01177	ex	EC1	edge-cloud performance optimization
+SB01178	ex	EC5	federated IoT survey
+SB01179	ex	EC1	function execution continuum
+SB01180	ex	EC1	reproducible experiment methodology E2Clab
+SB01181	ex	EC1	anomaly detection federated
+SB01182	ex	EC5	survey of visualization provenance
+SB01183	ex	EC1	on-device federated learning
+SB01184	ex	EC6	MQTT standard reference
+SB01185	ex	EC5	smart grid IoT overview
+SB01186	ex	EC6	HPC research agenda
+SB01187	ex	EC1	testbed lessons learned
+SB01188	ex	EC1	edge federated learning
+SB01189	ex	EC1	dataset distillation edge
+SB01190	ex	EC1	E2Clab experience reproducibility
+SB01191	ex	EC5	computing continuum overview
+SB01192	ex	EC5	federated continuum overview
+SB01193	ex	EC1	experiment library multi-provider
+SB01194	ex	EC1	federated causal inference
+SB01195	ex	EC1	proteomics workflow benchmarking
+SB01196	ex	EC1	Helm chart analysis
+SB01197	unsure		metric for reproducibility of workflow execution results
+SB01198	in		RO-Crate workflow execution history in Galaxy
+SB01199	ex	EC2	metadata checklists
+SB01200	ex	EC1	unified workflow execution service
+SB01201	ex	EC1	genomic data sharing standards
+SB01202	ex	EC1	CWL portability fragment
+SB01203	ex	EC1	workflow execution across sites
+SB01204	unsure		runcrate analysis, workflow run crates
+SB01205	ex	EC6	software release StreamFlow
+SB01206	unsure		RO-Crate from Autosubmit workflow run
+SB01207	ex	EC1	trusted research environments, no abstract
+SB01208	ex	EC6	software release ro-crate-py
+SB01209	ex	EC1	Docker specification survey
+SB01210	unsure		CWLProv metadata extensions for workflow reproducibility
+SB01211	ex	EC2	Bioschemas workflow profile, static
+SB01212	unsure		workflow packaging with RO-Crate and BioCompute
+SB01213	ex	EC6	IEEE standard document
+SB01214	unsure		incident evidence and replay checks
+SB01215	ex	EC1	workflow execution API standard, no record model
+SB01216	ex	EC1	wireless benchmark toolkit
+SB01217	ex	EC3	analysis agent, no record contribution
+SB01218	ex	EC5	critical review transcriptomics
+SB01219	ex	EC2	dataset descriptor policy profile
+SB01220	ex	EC1	sketch to 3D platform
+SB01221	ex	EC2	AI-ready geoscience data roadmap
+SB01222	ex	EC1	framework for AI output to action decisions
+SB01223	unsure		RO-Crate profile documenting what was executed
+SB01224	ex	EC2	genome assembly versioning
+SB01225	ex	EC5	crop breeding review
+SB01226	ex	EC1	astronomy streaming visualization
+SB01227	ex	EC1	geoscience data framework
+SB01228	ex	EC1	protein landscape extrapolation
+SB01229	ex	EC1	quantum HPC scheduling
+SB01230	ex	EC1	climate digital twin
+SB01231	ex	EC1	cryptographic microservice execution proofs
+SB01232	unsure		WES implementation monitoring and documenting executions
+SB01233	ex	EC2	FAIR digital twins concept
+SB01234	ex	EC2	RO-Crate library synthetic biology
+SB01235	ex	EC5	protein engineering review
+SB01236	ex	EC2	FAIR workflows at HPC center
+SB01237	ex	EC1	dataset discovery
+SB01238	in		model of scientific workflow execution traces
+SB01239	in		metadata capture for HPC workflow runs
+SB01240	ex	EC5	open AI life sciences overview
+SB01241	ex	EC2	FAIR workflow services
+SB01242	ex	EC2	FAIR HPC ecosystems
+SB01243	ex	EC2	RO-Crate signposting
+SB01244	ex	EC2	Five Safes RO-Crate
+SB01245	ex	EC2	FDO interoperability abstract
+SB01246	unsure		BioCompute object documenting pipelines
+SB01247	ex	EC2	workflow registry
+SB01248	ex	EC2	FAIR principles for workflows
+SB01249	ex	EC1	RNA-seq workflow
+SB01250	ex	EC3	memory poisoning attacks
+SB01251	in		run and step evidence chain for Kubeflow
+SB01252	ex	EC1	archive image classification
+SB01253	ex	EC1	explainable AI benchmarking
+SB01254	ex	EC1	notebook code generation
+SB01255	ex	EC1	LLM transparency roadmap
+SB01256	ex	EC1	network requirements review
+SB01257	ex	EC1	pathology toolkit practices
+SB01258	unsure		workflow execution traces and generators
+SB01259	ex	EC1	microscopy DL package
+SB01260	ex	EC1	software service observability, not in scope
+SB01261	ex	EC1	workflow system project experience
+SB01262	ex	EC1	causal analysis microscopy
+SB01263	ex	EC6	W3C document overview, no abstract
+SB01264	in		I/O monitoring linked to workflow execution logs
+SB01265	ex	EC1	HPC benchmark workflow templates
+SB01266	ex	EC1	data readiness for AI
+SB01267	ex	EC1	data placement optimization
+SB01268	ex	EC5	responsible AI review
+SB01269	ex	EC1	microservice log observability
+SB01270	ex	EC1	trust in AI
+SB01271	ex	EC1	data cleaning for ML
+SB01272	ex	EC5	XAI systematic review
+SB01273	ex	EC1	LLM hypothesis generation
+SB01274	ex	EC1	AI illusions of understanding
+SB01275	ex	EC1	foundation models chapter
+SB01276	ex	EC1	conversational diagnostic AI
+SB01277	ex	EC1	olympiad geometry solver
+SB01278	ex	EC1	LLM paper feedback
+SB01279	ex	EC1	guidelines for generative AI
+SB01280	ex	EC1	AI in publishing news
+SB01281	ex	EC4	neonatal outcomes
+SB01282	ex	EC1	Twitter network dataset
+SB01283	ex	EC1	paper mills news
+SB01284	ex	EC1	hypothesis generation LM
+SB01285	ex	EC1	long text generation
+SB01286	ex	EC1	math word problem solving
+SB01287	ex	EC3	self-collaboration code generation
+SB01288	ex	EC5	ChatGPT research survey
+SB01289	ex	EC3	dialog agents for completions
+SB01290	ex	EC1	news on generative AI in science
+SB01291	ex	EC1	GPT-3 information study
+SB01292	ex	EC1	ChatGPT authorship news
+SB01293	ex	EC4	COVID cohort study
+SB01294	ex	EC1	AI writing news
+SB01295	ex	EC1	tracheal tube depth model
+SB01296	ex	EC1	gibberish papers news
+SB01297	ex	EC1	generated papers prevalence
+SB01298	ex	EC1	summarization of papers
+SB01299	ex	EC1	scholarly data platform
+SB01300	ex	EC1	AI equity in science
+SB01301	ex	EC1	Twitter handles list
+SB01302	ex	EC3	agent for case reports, no record
+SB01303	unsure		research agent binds numbers to logged runs
+SB01304	ex	EC1	LLMs in cultural analytics
+SB01305	ex	EC1	human-AI viticulture workflow
+SB01306	ex	EC3	ideation agents
+SB01307	ex	EC1	content generation system
+SB01308	ex	EC3	agentic environment for biomedicine
+SB01309	ex	EC3	autonomous recsys lab, no record
+SB01310	ex	EC1	AI review arms race
+SB01311	ex	EC3	rubric induction for research agents
+SB01312	ex	EC1	position on human-agent science
+SB01313	ex	EC3	agentic discovery in sleep data
+SB01314	ex	EC3	wireless optimization agents
+SB01315	ex	EC3	XR study authoring agents
+SB01316	ex	EC5	LLM research overview
+SB01317	ex	EC3	wireless optimization agents
+SB01318	unsure		claim ledger and evidence objects for AI research runs
+SB01319	ex	EC1	perspective on biomedical agent
+SB01320	ex	EC5	hypothesis generation survey
+SB01321	ex	EC3	literature survey agents, no abstract
+SB01322	ex	EC3	research multi-agent system
+SB01323	ex	EC1	paper feedback learning
+SB01324	ex	EC1	agent safety questionnaires
+SB01325	ex	EC1	neural activity modeling
+SB01326	ex	EC3	LLM algorithm evolution
+SB01327	ex	EC3	agent data interface
+SB01328	ex	EC5	bibliometric review
+SB01329	ex	EC1	ChatGPT prototyping case
+SB01330	ex	EC1	research question identification
+SB01331	ex	EC5	LLM pipelines review
+SB01332	ex	EC3	AI biomedical scientist agent
+SB01333	ex	EC1	LLM quantitative analysis education
+SB01334	ex	EC1	ideation judgment drift
+SB01335	ex	EC5	hypothesis generation survey
+SB01336	ex	EC1	preprint writing study
+SB01337	ex	EC3	cell segmentation agents
+SB01338	ex	EC3	research agent framework
+SB01339	ex	EC1	study population generation
+SB01340	ex	EC1	medical education AI
+SB01341	ex	EC1	clinical decision support LLM
+SB01342	ex	EC3	agents conduct research, no record
+SB01343	ex	EC1	novelty evaluation
+SB01344	ex	EC1	epidemiology automation essay
+SB01345	ex	EC5	LLM roles overview
+SB01346	ex	EC1	research idea advising
+SB01347	ex	EC1	RAG research ideas
+SB01348	ex	EC3	chip design tool agents
+SB01349	ex	EC1	benchmark of AI research tasks
+SB01350	ex	EC1	hallucination in hypotheses
+SB01351	ex	EC1	paper revision assistant
+SB01352	ex	EC1	AI social good scoping
+SB01353	ex	EC5	agentic AI survey
+SB01354	ex	EC3	collaborative research agents
+SB01355	ex	EC1	systematic review preprints
+SB01356	ex	EC1	hematology documentation LLM
+SB01357	ex	EC5	research support survey
+SB01358	ex	EC1	DeepSeek biomedical NLP
+SB01359	ex	EC5	biosecurity review
+SB01360	ex	EC1	symbolic solution evolution
+SB01361	ex	EC5	creativity overview
+SB01362	ex	EC1	social engineering AI
+SB01363	ex	EC3	autonomous biomedical research agent
+SB01364	ex	EC1	reproducibility via code reconstruction
+SB01365	ex	EC1	agent account of research, no abstract
+SB01366	ex	EC5	LLM research overview, no abstract
+SB01367	ex	EC1	hallucination in hypotheses, no abstract
+SB01368	ex	EC1	file system checker
+SB01369	ex	EC1	storage system log anomaly detection
+SB01370	ex	EC1	transformer training memory
+SB01371	ex	EC1	file system logging study
+SB01372	ex	EC1	MPI I/O trace verification
+SB01373	ex	EC1	storage failure observability benchmark
+SB01374	ex	EC1	file system log anomaly detection
+SB01375	ex	EC1	LLM training parallelism
+SB01376	ex	EC1	file system checker policies
+SB01377	ex	EC6	software entry, no abstract
+SB01378	ex	EC1	DAS data storage
+SB01379	ex	EC1	RDF primer
+SB01380	ex	EC1	trustworthy data essay
+SB01381	ex	EC6	software entry
+SB01382	ex	EC6	software entry
+SB01383	ex	EC6	software entry
+SB01384	ex	EC3	self-improving alignment
+SB01385	ex	EC3	synthetic data via agentic flows
+SB01386	ex	EC3	self-evolving agent training
+SB01387	ex	EC1	factuality benchmark
+SB01388	ex	EC1	agent framework, no record focus
+SB01389	ex	EC1	prompt optimization
+SB01390	ex	EC1	prompt engineering by LLMs
+SB01391	ex	EC1	training library
+SB01392	ex	EC3	agent training, no abstract
+SB01393	ex	EC1	agent workflow optimization
+SB01394	ex	EC3	agent memory architecture
+SB01395	ex	EC1	coding agents browsing
+SB01396	ex	EC1	AI metadata management
+SB01397	ex	EC5	dataset quality survey
+SB01398	ex	EC2	data cards static documentation
+SB01399	ex	EC1	data cascades interviews
+SB01400	ex	EC1	schema matching evaluation
+SB01401	ex	EC6	release notes
+SB01402	ex	EC6	version entry
+SB01403	ex	EC6	software release
+SB01404	ex	EC6	software entry
+SB01405	ex	EC5	data catalogs review
+SB01406	ex	EC2	DCAT vocabulary

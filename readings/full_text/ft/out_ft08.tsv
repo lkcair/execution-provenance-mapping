@@ -1,0 +1,41 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+C02930	ex	EC2	accountability of ML system life cycle (human decisions, Model Cards); no agent run																														
+C03137	ex	EC1	business-process collaboration provenance from e-mails/videos; people, not AI agents																														
+C03195	ex	EC6	no full text (publisher and repository copies blocked)																														
+C03946	ex	EC1	prospective/retrospective provenance of Python scripts; no agent system																														
+C04200	ex	EC2	RAInS ontology for ML life-cycle accountability (datasheets, model cards); no agent run																														
+C04744	ex	EC6	no full text (paywalled book chapter)																														
+C04809	ex	EC6	no full text (DOI link returns 404)																														
+C05020	ex	EC6	no full text (paywalled)																														
+C05160	ex	EC1	workflow provenance capture on edge-to-cloud; no AI agent system																														
+C05187	ex	EC6	no full text (ACM copy blocked)																														
+C05278	ex	EC1	semiring provenance for description logics; query provenance, no agent system																														
+C05404	ex	EC1	Flowcept multi-workflow scientific provenance; no LLM agent (Sec 1-5 read)																														
+C05898	ex	EC1	multi-agent system reconstructs lineage of data pipelines; provenance is of data, not of the agent run																														
+C06012	ex	EC3	Nala commitment semantics for negotiation; no execution record, model, capture or query (Sec 1-6 read)																														
+C06041	in			2024	International Conference on Evaluation of Novel Approaches to Software Engineering	conference	SE	solution	model|tool	routing|effect|lineage	names_only	declared	own_schema	none	single	files	none	none	none	accountability|debugging	post_hoc	none	no	experiment	method-renaming task on 4 Java projects (CARET assistant, GPT-3.5 agent)	yes	1	1	0.5	0.5	1	Sec 3.2 traceability model (Fig 2: messages, tasks, assistants, code fragments; bidirectional links), Sec 3.3 coordination, Sec 4 JSON save/retrieve, Sec 5 evaluation, repo github.com/caretpro/experiment	evaluation tests assistant quality on one task, not the trace; assistant model name and technology stored per interaction
+C06385	ex	EC3	proposes IDs for AI system instances; identifier scheme and attributes, no execution record model or capture																														
+C06751	ex	EC1	semiring provenance for first-order logic; no agent system																														
+C06837	ex	EC1	watermarking of LLM output text; no agent run																														
+C07573	ex	EC1	mapping PROV-O to BFO; ontology alignment with no agent system																														
+C07629	ex	EC6	no full text (publisher copy blocked)																														
+C07644	ex	EC6	no full text (preprint link returns 404)																														
+C07668	ex	EC6	no full text (IEEE, no open copy)																														
+C07711	ex	EC3	agentic defence for build pipelines; software supply chain provenance (SLSA) as input, no record of the agent run																														
+C07748	ex	EC3	legal/economic essay on agentic AI accountability; no record model or capture																														
+C08022	ex	EC3	vulnerability evaluation of tool-calling agents to false assertions; no record contribution																														
+C08040	in			2025	CoRR	preprint	AI	evaluation	benchmark|audit_attribution	calls|failure	names_only	logs_post_hoc	own_schema	none	single	files	none	content_addressing	run	audit|security|reproducibility	post_hoc	none	no	benchmark	ColludeBench-v0, 600 audited transcripts, 10k honest runs, pricing/auction/peer review, Gemini/Groq	yes	1	0.5	1	1	1	Abstract; Sec 2 auditor observables (transcripts, intervention logs, seeds, hashes); Sec 5 ColludeBench manifests with SHA-256; Sec 6 results; limitations section	borderline: object is collusion detection over run transcripts; deterministic manifests with transcript hashes make runs replayable and verifiable
+C08042	in			2025	International Journal of Advances in Signal and Image Sciences	journal	Sec	validation	capture|audit_attribution	calls|routing|lineage|check_approval	none	capture_library	own_schema	LangChain	single	stream|files	none	hash_chain|signature	event	audit|compliance|accountability	both	none	no	industrial	14 enterprise deployments, 110 participants, 1.85M logged query-response events, 20 months	no	1	0.5	1	0.5	0	Abstract; Sec 1 contributions (signed audit trail in RAG pipeline); Sec 3.1 Kafka audit streaming, hash-chained WORM log; Sec 3.3 logged fields; Sec 4 audit log completeness 99.4%	low-rigor venue; log schema described in prose only; limitations discussed briefly
+C08046	in			2025	CoRR	preprint	Sec	solution	model|audit_attribution	routing|calls|loop_retry	content_hash	declared	own_schema	none	single	files	none	none	none	audit|reproducibility	post_hoc	none	no	experiment	synthetic prefix-DAGs plus a small retrieval-summary-calculator pipeline, 20 queries	yes	1	1	0.5	1	0.5	Abstract; Sec 1 (ledger of uniforms, counts, claim types); Sec 13 experiments and replay; App G ledger schema (NDJSON) and validator; App L reproducibility; adapter id = hash of weights+config	borderline IC1: tool-use routing agents with a budgeted multi-LLM controller; the tool pipeline is not an LLM framework; replayable ledger is the record
+C08047	in			2025	CoRR	preprint	Sec	solution	model|audit_attribution	calls|memory|lineage|check_approval	versions	declared	own_schema	none	single	none	none	content_addressing	record	audit|reproducibility|security	post_hoc	none	no	none	none (evaluation plan only)	no	1	0.5	0	1	0	Sec 2 system overview; Sec 8 evidence bundles (tool schemas, args, outputs or hashes, verifier version); Sec 9 tamper-evidence by hashes and manifests; Sec 13 evaluation plan; Sec 14 limitations	design proposal without results; signing and append-only storage stated as requirements only
+C08056	ex	EC3	delegation and authorization framework (OAuth extension); audit trail only mentioned, no record model																														
+C08113	ex	EC4	paper lineage means citation lineage for experiment reproduction																														
+C08174	ex	EC3	biomedical multi-agent evidence synthesis app; logs and citations are features, record not the contribution																														
+C08211	ex	EC1	SLSA build provenance for software supply chain; no agent system																														
+C08288	ex	EC1	provenance of an ML learner explained by an LLM chatbot; provenance is not of an agent run																														
+C08323	ex	EC1	policy comments on ISO/IEC CD 24970 AI system logging for SMEs; no agent system, no study																														
+C08406	ex	EC6	no full text (IEEE, no open copy)																														
+C08452	ex	EC6	no full text (IEEE, no open copy)																														
+C08485	in			2025	arXiv only	preprint	Sec	solution	model|capture	calls|lineage|effect|check_approval	none	capture_library	own_schema	none	single	none	labeling_index	none	none	security	online	none	no	benchmark	AgentDojo suites (Workspace, Banking, Travel, Slack), several LLMs	yes	1	1	1	1	1	Abstract; Sec 1 (capabilities on every value); Sec 3-4 custom interpreter keeps data flow graph and capability tags, policies at tool calls; Sec 6 AgentDojo evaluation; limitations paragraph; github.com/google-research/camel-prompt-injection	kept under the rule for security defences that build and query an information-flow graph of the run; graph is used online for policy checks, origin tracing in UI mentioned
+C08677	ex	EC3	LLM agents analyse microservice telemetry; telemetry is input, no agent run record																														
+C08684	ex	EC6	no full text (IEEE, no open copy)																														

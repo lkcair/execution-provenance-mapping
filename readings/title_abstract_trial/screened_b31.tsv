@@ -1,0 +1,51 @@
+id	decision	criterion	reason
+N0923	unsure		logs turned into provenance traces of application decisions for explanation; unclear if runs are of a workflow/AI system
+N0924	unsure		no abstract; IVOA provenance data model for astronomical processing, compatible with title
+N0925	in		provenance capture, storage and access for astronomy processing pipelines
+N0926	in		tamper-evident audit logging of data flow and model inferences in clinical AI pipelines
+N0927	unsure		no abstract; blockchain data provenance, scope unclear
+N0928	ex	EC3	recoverability of self-modifications, no execution record contribution
+N0929	unsure		no abstract; blockchain-anchored provenance of AI training and inference
+N0930	unsure		PROV-based common provenance model for life sciences processes; process records vs specimen history unclear
+N0931	unsure		title only; EOSC-life provenance model
+N0932	unsure		ISO PROV-based provenance for specimen and data processing; poster, maybe EC6
+N0933	unsure		title only; provenance standard for life sciences
+N0934	unsure		thesis; provenance model for AI medical image processing, title only
+N0935	ex	EC1	watermark-based image provenance, no executed system record
+N0936	ex	EC1	watermark-based image provenance, no executed system record
+N0937	unsure		PROV/ISO 23494 framework recording provenance in data generation and analysis for AI development
+N0938	ex	EC1	dataset of project cards with evidence provenance tiers, no execution record
+N0939	unsure		title only; provenance debugger
+N0940	ex	EC1	database query provenance for query refinement
+N0941	ex	EC3	pipeline execution logs only as RAG knowledge for code generation
+N0942	unsure		lineage tracing of ML pipelines used for reuse; record contribution unclear
+N0943	in		DataLad framework capturing machine-actionable computational provenance of data processing
+N0944	ex	EC1	document supersedence ledger for QA, no execution record
+N0945	ex	EC6	tutorial on ML engineering agents, not record-focused
+N0946	unsure		lineage-based reuse in ML systems (same work as N0942)
+N0947	unsure		no abstract; reproducibility report on lineage tracing in ML systems
+N0948	ex	EC3	failure records in transcript used as model input, no record contribution
+N0949	ex	EC3	tool interface design study, logs only measurement
+N0950	ex	EC3	execution errors used as RL training signal
+N0951	ex	EC3	recovery-annotated trajectories used for fine-tuning
+N0952	unsure		persistent artifact-grounded analysis runs binding results to agent and step; provenance may be side contribution
+N0953	ex	EC6	tutorial on deployed agentic systems
+N0954	ex	EC1	human-subject influence experiment, no execution record
+N0955	ex	EC3	reasoning trace is internal method component, no record contribution
+N0956	ex	EC1	skills overview article, no recorded execution contribution
+N0957	ex	EC3	orchestrator, no record contribution
+N0958	ex	EC3	synthetic EHR generation with agents, no record contribution
+N0959	ex	EC2	static verification of skill manifests, no run record
+N0960	ex	EC1	black-box model derivation testing, no run record
+N0961	ex	EC5	SoK of verifiable federated learning
+N0962	ex	EC1	post-hoc fine-tuning data audit from model outputs, no execution record
+N0963	unsure		no abstract; verifiable data lineage in decentralized DAGs
+N0964	unsure		title only; fine-grained lineage for notebooks
+N0965	in		dynamic instrumentation for lineage of notebook artifacts
+N0966	in		knowledge graph platform tracking provenance of data-driven science workflows
+N0967	unsure		no abstract; provenance management for KG generation
+N0968	unsure		provenance-aware KG with computed metrics for auditable queries; run recording unclear
+N0969	unsure		provenance-aware materialisation in LLM KG construction pipeline; may be side contribution
+N0970	ex	EC1	position on agent usability, no record
+N0971	ex	EC3	question dataset from search logs, no execution record
+N0972	ex	EC3	agent performance benchmark, no record contribution

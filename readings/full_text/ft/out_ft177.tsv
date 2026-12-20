@@ -1,0 +1,25 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+C19723	in		Borderline: VSA state record with evidence pointers and audited history, used for claim-evidence traceability, but evaluated mainly as agent quality	2026	arXiv	preprint	AI	solution	agent	model	loop_retry|check_approval|failure|lineage	none	declared	own_schema	Claude Code|MCP	single	files	none	none	none	audit|debugging	online	none	no	benchmark	MLR-Bench 10-task subset, 3 backbones, 2 baselines, 4 ablations	yes	1	0.5	1	1	1	Abstract; Sec 3.2 (VSA: verification_state.yaml, evidence pointers, timestamped attributed mutations); Sec 3.4 (failure registry); Sec 4 and 5 (data-provenance diagnostic); Limitations; abstract (code URL)	Read arXiv v1 (2610.01097). Provenance is a side property; main metric is Overall score, no evaluation of the record itself.
+W00022	ex	EC6	no full text																															fetch failed: https://doi.org/10.1016/j.cageo.2019.104341 (closed access, no OA copy in OpenAlex)
+W00111	ex	EC6	no full text																															fetch failed: https://doi.org/10.1109/works51914.2020.00013 (closed, no OA copy in OpenAlex)
+W00141	ex	EC6	no full text																															fetch failed: https://zenodo.org/record/3744926 (no PDF link retrievable); deliverable ontology for SSH data lifecycle, software/data record
+W00206	ex	EC3	JOSS software summary for a Django ORM database of HPC workflow data; no run record, provenance or capture contribution																															Read JOSS PDF (2 pages)
+W00208	ex	EC6	no full text																															fetch failed: https://doi.org/10.1007/978-3-030-65775-8_10 (closed, no OA copy in OpenAlex)
+W00234	ex	EC6	no full text																															fetch failed: https://meetingorganizer.copernicus.org/EGU2020/EGU2020-19648.pdf; EGU conference abstract
+W00343	ex	EC6	no full text																															software record (CRAN package neptune), no paper
+W00550	ex	EC6	no full text																															fetch failed: https://dl.acm.org/doi/pdf/10.1145/3482968 (blocked)
+W00553	ex	EC6	no full text																															fetch failed: no legal open copy found (Semantic Scholar page only; arXiv title search returned nothing)
+W00610	ex	EC6	no full text																															book (Apress), no open copy
+W00624	ex	EC6	no full text																															book chapter (Apress), no open copy
+W00633	ex	EC6	no full text																															fetch failed: no open copy found via OpenAlex or arXiv title search
+W00784	ex	EC6	extended abstract of about 2 pages on a workflow registry with static metadata; no run record contribution																															Read UvA-DARE copy (extended abstract for special issue)
+W00838	ex	EC1	Delta Lake data versioning and time travel for tax data; no recorded execution of a system in scope, audit of data states only																															Read published version, Int J Multidisciplinary Research and Growth Evaluation 2021
+W00939	ex	EC6	no full text																															fetch failed: https://escholarship.org/content/qt2709n3mt/qt2709n3mt.pdf (blocked)
+W00981	ex	EC6	no full text																															fetch failed: https://meetingorganizer.copernicus.org/EGU21/EGU21-8458.pdf; EGU conference abstract
+W01060	ex	EC3	workflow package for GW-BSE calculations; results stored in MongoDB for reproduction but no provenance or record contribution																															Read arXiv 2210.00152
+W01062	ex	EC6	no full text																															book chapter (Media and the Mind), no open copy
+W01102	ex	EC6	no full text																															fetch failed: https://meetingorganizer.copernicus.org/EGU22/EGU22-12099.pdf; EGU conference abstract
+W01105	ex	EC6	no full text																															fetch failed: https://essopenarchive.org/doi/pdf/10.1002/essoar.10510291.1
+W01123	ex	EC6	no full text																															fetch failed: https://ijaidsml.org/index.php/ijaidsml/article/download/573/535
+W01174	ex	EC6	no full text																															fetch failed: https://www.mdpi.com/2227-7390/10/23/4499/pdf?version=1669707442
+W01179	ex	EC6	no full text																															fetch failed: https://link.springer.com/content/pdf/10.1007/s00778-022-00733-5.pdf

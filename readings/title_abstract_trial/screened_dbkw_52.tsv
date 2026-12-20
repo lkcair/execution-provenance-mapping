@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+W13552	ex	EC1	digital evidence bag title only, no run record
+W13553	unsure		data lineage strategy for warehouses and virtualization, unclear if runs recorded
+W13554	ex	EC4	gastric cancer surgery letter
+W13555	ex	EC4	public health collaboration in Africa
+W13559	ex	EC4	antibiotic resistance editorial
+W13560	ex	EC4	aneurysm hemodynamics, no abstract
+W13561	ex	EC4	river capture geomorphology, no abstract
+W13562	ex	EC1	Galaxy GUI tool development, no run record
+W13564	ex	EC1	blockchain design for 5G, no abstract
+W13565	ex	EC4	liquid level patent
+W13570	ex	EC4	relativistic electron avalanche physics
+W13571	ex	EC1	smart contracts off-chain data integrity, no abstract
+W13572	ex	EC1	multi-omics book, not a run record study
+W13573	ex	EC4	ocean sediment geology
+W13574	ex	EC4	image-guided surgery letter
+W13575	ex	EC4	neuroscience thesis on choice
+W13577	ex	EC4	adenoviral conjunctivitis
+W13578	ex	EC4	tree species parameters, no abstract
+W13579	ex	EC4	HIV and population growth
+W13580	ex	EC1	data provenance for privacy access control in social systems
+W13582	ex	EC1	French version, provenance for privacy not run records
+W13584	ex	EC4	stroke thrombectomy letter
+W13587	ex	EC4	retracted nanoparticle chemistry paper
+W13591	ex	EC4	sediment geochemistry, no abstract
+W13594	ex	EC4	medieval women libraries review
+W13598	ex	EC4	family recipe essay
+W13601	ex	EC4	JAK inhibitors ovarian cancer letter
+W13602	ex	EC4	galactic disk astronomy thesis
+W13603	ex	EC4	women primatologists essay
+W13607	ex	EC4	metaverse essay
+W13609	ex	EC4	organic matter deposition flume, no abstract
+W13610	ex	EC1	Industry 4.0 technology overview
+W13611	ex	EC4	zircon age unmixing, no abstract
+W13613	ex	EC4	beryllium dating geochronology
+W13616	ex	EC4	universal coherence equation white paper
+W13640	ex	EC4	field theory physics
+W13643	ex	EC4	black hole physics
+W13644	ex	EC4	black hole cosmology
+W13646	ex	EC4	quantum gravity physics
+W13659	ex	EC4	forensic provenance of filament material by contrastive learning
+W13661	ex	EC4	perceptual coherence model, not a computational run record
+W13663	ex	EC4	animal welfare labeling
+W13668	ex	EC4	APT detection graph model, no abstract, intrusion sense
+W13669	ex	EC4	statistical distribution paper
+W13671	ex	EC4	skin spatial transcriptomics atlas
+W13672	ex	EC4	consciousness thesis
+W13675	ex	EC4	museum exhibition review
+W13676	unsure		blockchain log of AI detector alerts for auditability, unclear if run record
+W13679	ex	EC1	derived-feature text dataset, no run record
+W13682	ex	EC4	statistical distribution paper
+W13690	ex	EC4	consciousness and simulation hypothesis
+W13692	ex	EC4	meat supply chain traceability
+W13693	unsure		blockchain traceability of federated learning model updates, side contribution unclear
+W13699	ex	EC4	Coptic encyclopedia entry
+W13706	ex	EC4	vaccine cold chain provenance
+W13708	ex	EC4	counter-UAS identification architecture
+W13711	ex	EC4	forest genomics data
+W13712	ex	EC2	scientific metadata catalog, static metadata
+W13718	ex	EC1	digital twins heritage, no abstract
+W13724	ex	EC4	inertial platform estimation
+W13728	ex	EC4	rock fracture mechanics, no abstract
+W13729	ex	EC4	6G trust modeling with blockchain, no abstract
+W13731	ex	EC4	asteroid dynamics thesis
+W13739	ex	EC4	lunar asteroid simulations
+W13740	ex	EC1	cultural heritage data retrieval pipeline, no run record
+W13741	ex	EC1	defence governance architecture, no run record of AI or workflows
+W13743	ex	EC4	paleoclimate thesis
+W13745	ex	EC4	face morph detection
+W13746	ex	EC4	paleoceanography, no abstract
+W13748	ex	EC4	IoT waste management
+W13750	ex	EC4	symbolic diffusion theory
+W13751	ex	EC4	grid toy simulation
+W13756	ex	EC4	propulsion supply chain custody
+W13757	ex	EC4	in silico virology design
+W13758	ex	EC4	in silico autoimmune therapy design
+W13778	ex	EC4	habitat connectivity analysis
+W13785	ex	EC4	APT detection autoencoder, no abstract
+W13786	ex	EC4	polychaete taxonomy
+W13787	ex	EC4	physical AI synthesis
+W13791	ex	EC1	conceptual AI training knowledge structure, no run record
+W13800	ex	EC1	EHR data quality assessment tool, no run record
+W13807	ex	EC4	digital twins and blockchain for medical IoT, no abstract
+W13808	ex	EC4	scientific fraud networks
+W13809	ex	EC4	semantic stability theory archive
+W13810	ex	EC4	licensing framework for symbolic kernel
+W13812	ex	EC4	network threat hunting, no abstract
+W13818	ex	EC4	shale geochemistry, no abstract
+W13819	ex	EC4	African ivories art history
+W13820	ex	EC1	image sonification framework, no run record model
+W13822	ex	EC4	HPC survey dataset
+W13823	unsure		runtime authorization boundary for AI actions with evidence, record role unclear
+W13825	ex	EC4	geology dating, no abstract
+W13827	ex	EC4	theatre and technology essay
+W13828	ex	EC1	ethical AI compliance protocol in finance, no abstract or run record
+W13829	ex	EC4	AI white paper manifesto
+W13833	ex	EC4	quantum entanglement theory
+W13835	ex	EC4	synthetic materials white paper
+W13841	ex	EC4	quartz defect physics
+W13843	ex	EC1	EV battery product passport, not run records
+W13845	ex	EC4	operating system distribution
+W13846	ex	EC4	threat intelligence visual analytics, no abstract
+W13847	ex	EC4	volcanic CO2 geology, no abstract
+W13854	unsure		multi-agent commerce system producing auditable coordinated plan, record role unclear
+W13861	ex	EC4	antenna calibration dataset
+W13864	ex	EC4	sovereignty index economics
+W13867	ex	EC4	porcelain plate study
+W13868	ex	EC4	literary archive entry
+W13871	ex	EC4	floor plan dataset processing
+W13885	ex	EC4	statistical method reproducibility deposit
+W13887	ex	EC4	fusion control barrier filter
+W13891	ex	EC4	glass-forming liquids physics
+W13894	ex	EC4	mathematical counterexample deposit
+W13897	ex	EC4	ecology interaction dataset
+W13900	ex	EC4	Bayesian meta-analysis method
+W13902	ex	EC4	orbital physics prediction
+W13906	ex	EC4	process ontology of physics, speculative
+W13911	ex	EC4	physics generator architecture
+W13912	ex	EC4	thermodynamic bound with code deposit
+W13916	ex	EC4	statistical test repair deposit
+W13917	ex	EC4	Bayesian BOD model data
+W13919	ex	EC1	neuro-symbolic reasoning engine, no run record contribution
+W13924	ex	EC4	P4 emulation measurement, no abstract
+W13925	ex	EC4	abstract geometric formalism
+W13929	ex	EC4	astronomy atlas program
+W13930	ex	EC4	maritime digital twin, no abstract
+W13931	ex	EC4	statistical test deposit
+W13932	ex	EC4	PINN accuracy atlas
+W13936	ex	EC4	optical clock physics
+W13938	ex	EC4	quantum hardware physics pilot
+W13939	ex	EC1	Vesta photometric analysis pipeline, no record contribution
+W13947	ex	EC4	mathematical physics programme
+W13951	unsure		theory of contact evidence built from lineage and audit rows, scope unclear
+W13955	ex	EC4	synthetic waveform dataset
+W13959	ex	EC4	field theory physics
+W13961	ex	EC4	catastrophic forgetting method
+W13965	ex	EC4	building energy surrogate adaptation
+W13967	unsure		AI governance evidence requirements incl replay integrity, record role unclear
+W13968	ex	EC4	abiogenesis chemistry
+W13972	ex	EC4	neurodevelopment framework
+W13973	ex	EC4	model distillation access for researchers
+W13976	ex	EC4	x86 assembly traces for active inference, program analysis sense
+W13977	ex	EC4	statistical power suite
+W13980	ex	EC4	regression test selection
+W13987	ex	EC4	preregistration addendum
+W13988	ex	EC4	statistical supplement, wearable sensors
+W13995	ex	EC4	flood disaster intelligence platform
+W14007	ex	EC1	music format generation by agents, no run record
+W14021	ex	EC4	epistemic logic of generative AI
+W14026	ex	EC4	synthetic risk scoring fairness audit, no abstract
+W14027	ex	EC4	automotive supply chain cybersecurity, no abstract
+W14029	unsure		AI execution assurance benchmark, unclear whether execution records are the object
+W14031	ex	EC4	search AI overview captures registry
+W14034	ex	EC4	literature review on agile governance
+W14037	ex	EC4	philosophical model-as-lineage essay
+W14056	ex	EC4	wildfire fuel map dataset
+W14059	unsure		deterministic auditable index computation pipeline with manifests, scope unclear
+W14062	ex	EC3	agent fleet governance with curated memory records, no execution record
+W14064	ex	EC4	physics research archive
+W14067	ex	EC4	maritime navigation software, robotics sense
+W14069	ex	EC4	bacterial lineage statistics tool
+W14071	ex	EC4	ceramic archaeometry
+W14072	ex	EC4	production planning optimization, no abstract
+W14074	ex	EC4	mathematical counterexample deposit
+W14076	ex	EC4	election forecasting with personas
+W14077	ex	EC1	manufacturing planning orchestration, no abstract or run record
+W14078	ex	EC4	electrical asset health index
+W14090	ex	EC4	astrophysics analysis inputs
+W14096	ex	EC1	heritage annotation pipeline, no run record contribution
+W14097	ex	EC4	model recommendation replication package
+W14098	ex	EC4	probing language models, not run records
+W14100	ex	EC1	ship turnaround prediction audit, not a run record
+W14101	ex	EC4	theoretical physics
+W14106	ex	EC4	APT detection with LLMs, no abstract, intrusion sense
+W14107	ex	EC4	numerical bug audit in a library
+W14108	ex	EC4	Lean proof compilation unit
+W14109	ex	EC4	concrete creep numerical method
+W14110	ex	EC4	gratitude app with signed ledger, no run record
+W14111	ex	EC4	traffic sign detection software
+W14120	ex	EC4	architecture science research program
+W14121	ex	EC4	stellar eclipses astronomy
+W14122	ex	EC4	hardware invariants prior-art deposit
+W14125	ex	EC4	alt-text heuristic evidence package
+W14126	ex	EC4	quantum hardware authorization experiment
+W14129	ex	EC4	authorization context replay guard test
+W14131	ex	EC4	power quality test artifacts
+W14132	ex	EC4	clinical evidence extraction software
+W14133	ex	EC4	physics mechanics framework
+W14134	ex	EC4	particle physics framework
+W14139	ex	EC1	runtime test oracles for hybrid quantum software, no run record
+W14140	ex	EC4	industrial optimization research agenda
+W14142	ex	EC4	organic synthesis AI review
+W14144	ex	EC4	livestock genomics, no abstract
+W14148	ex	EC4	personal archive index
+W14149	ex	EC4	fractal architecture planning document
+W14158	ex	EC1	astronomy datacube pipeline, no record contribution
+W14160	ex	EC4	metaphysics of spacetime
+W14162	unsure		reproducible pipeline with typed outcome ledger per stage, record side contribution
+W14164	ex	EC4	transformer attention decomposition
+W14165	ex	EC1	AI content authenticity attestation, no abstract
+W14169	in		ledger-based audit of CFD simulation runs with run log and solver identity
+W14180	ex	EC4	sovereign stability index
+W14183	ex	EC4	vehicle regulation governance
+W14188	unsure		runtime authorization evidence for AI decisions, record role unclear
+W14190	ex	EC1	materials ML tool release notes, no record contribution
+W14191	ex	EC4	fetal MRI segmentation weights
+W14194	ex	EC4	physical AGV operations data, robotics sense
+W14195	unsure		containerized re-execution audit with run logs of published AI code
+W14199	ex	EC4	radio transient triage, no abstract
+W14201	ex	EC4	mathematical frame fields
+W14204	ex	EC4	oscillator control physics
+W14206	ex	EC4	physics normalization tables
+W14207	unsure		blockchain checkpoint provenance and lineage in peer learning, side contribution
+W14223	ex	EC4	synthetic validation spec for reversibility measurand
+W14224	ex	EC4	neural network weight fingerprint philosophy
+W14235	ex	EC4	normative AI ensemble, no abstract
+W14238	ex	EC1	sovereign AI infrastructure, no abstract or run record
+W14239	ex	EC1	accountability institute, no abstract, no run record
+W14244	ex	EC4	cosmology claims
+W14252	ex	EC4	thermal network theory
+W14253	ex	EC4	modular query feasibility study
+W14255	ex	EC4	Bitcoin source code comparison
+W14256	ex	EC4	physics simulation reproducibility package
+W14257	ex	EC4	adversarial attack battery of a defense program
+W14263	ex	EC4	product life cycle supply chain blockchain
+W14265	ex	EC4	cold chain traceability, no abstract
+W14266	ex	EC4	IoT zero-trust blockchain, no abstract
+W14272	ex	EC4	molecular structure reconstruction from spectra
+W14274	ex	EC4	research edition management framework
+W14279	ex	EC4	transport mathematics
+W14282	ex	EC4	flow physics model
+W14283	ex	EC4	offline payment value provenance
+W14294	ex	EC4	number theory certificates
+W14301	unsure		governance corpus with evidence-to-repair ledger and runtime models, scope unclear
+W14302	ex	EC4	quantum chemistry dataset
+W14306	ex	EC4	RSSI localization robustness
+W14307	ex	EC4	nanotherapeutic theory
+W14309	unsure		audit of 238 run records of AI-assisted research repository
+W14310	ex	EC1	flood crossing simulation run records, no record model contribution
+W14313	ex	EC1	parliament dataset for RAG, ETL not a record contribution
+W14314	ex	EC4	constitutional physics publication
+W14316	ex	EC4	mathematical physics laboratories
+W14317	ex	EC4	theory laboratories in mathematics
+W14319	ex	EC4	theoretical physics dissertation
+W14320	ex	EC4	vulnerability path mining, no abstract
+W14323	ex	EC4	particle dynamics model
+W14324	ex	EC4	cardiovascular simulation dataset
+W14325	ex	EC4	synthetic patient cohort
+W14327	ex	EC4	survey careless responding data
+W14328	ex	EC4	stochastic simulation of depletion
+W14330	ex	EC4	consciousness test harness run
+W14331	ex	EC4	glacial avalanche geoscience data
+W14336	ex	EC4	crypto market microstructure, no abstract
+W14340	ex	EC4	causal solution module corpus
+W14345	ex	EC4	cosmology holdout sample
+W14348	ex	EC3	persistent memory for frozen LLM, no execution record
+W14350	ex	EC4	neuromorphic chip design
+W14353	ex	EC4	single-cell composition audit sampling
+W14358	ex	EC4	state recovery after compromise, no abstract
+W14359	ex	EC4	statistical certificate for language model argmax
+W14361	ex	EC4	optimization model repair
+W14363	ex	EC4	financial risk backtesting replication data
+W14365	ex	EC4	spin chain physics audit code
+W14366	ex	EC4	spin glass mathematics
+W14367	unsure		agentic math research workflow with checkpoints and observe tool, release notes only
+W14369	ex	EC2	bioactivity model bundle with static metadata
+W14371	ex	EC2	research software catalogue, static metadata
+W14372	ex	EC4	physics physiology theory
+W14374	ex	EC4	civilization engineering essay
+W14376	unsure		AI orchestration retraceability patterns in a paper corpus, scope unclear
+W14379	ex	EC4	finance rehypothecation networks, no abstract
+W14380	ex	EC4	finance rehypothecation geometry, no abstract
+W14385	ex	EC4	nursing simulation reasoning data
+W14389	ex	EC4	intellectual property economics, no abstract
+W14390	ex	EC4	semantic incompleteness theorem
+W14396	ex	EC4	atmospheric CO2 observations
+W14401	ex	EC4	robot mission admission conditions
+W14410	ex	EC4	power fault location benchmark
+W14419	ex	EC4	lunar seismic processing code
+W14423	ex	EC4	observer rendering runtime theory
+W14425	ex	EC4	liquid water structure simulation
+W14426	ex	EC4	coin game research software
+W14429	unsure		commit-time admissibility grounds for AI actions, record role unclear
+W14433	ex	EC4	smart meter communication replication package
+W14435	ex	EC4	disease framework theory
+W14441	ex	EC4	rail station evaluation
+W14442	ex	EC3	language model fabrication study, sessions only analyzed as behavior
+W14447	ex	EC4	plasma reconnection computational audit
+W14448	ex	EC4	plasma turbulence consistency checks
+W14453	ex	EC4	numerical reproducibility assessment of a hydrology paper
+W14458	ex	EC4	conformal quantile convention probes
+W14460	ex	EC4	protein complex prediction data
+W14465	ex	EC4	quantum circuit compilation
+W14477	unsure		runtime authorization versus containment with replay integrity, record role unclear
+W14493	ex	EC4	clinical search architecture, no abstract
+W14497	unsure		psychometric score integration with provenance convention per output, side contribution
+W14499	ex	EC4	threat intelligence poisoning, no abstract
+W14503	ex	EC4	commentary on corporate AI
+W14505	ex	EC4	history of mathematics corrections
+W14508	ex	EC4	mathematics framework
+W14509	ex	EC4	cosmology framework
+W14517	ex	EC4	diagnostic test statistics
+W14523	ex	EC4	mathematical physics audit
+W14525	ex	EC4	mathematical physics audit
+W14528	ex	EC4	mathematical physics audit
+W14529	ex	EC4	mathematical physics protocol
+W14530	ex	EC4	mathematical physics theorem audit
+W14531	ex	EC4	mathematical physics implementation freeze
+W14532	ex	EC4	mathematical physics diagnostic results
+W14533	ex	EC4	mathematical physics protocol
+W14534	ex	EC4	mathematical physics architecture
+W14535	ex	EC4	mathematical physics input freeze
+W14536	ex	EC4	cohomology audit mathematics
+W14537	ex	EC4	mathematical physics implementation freeze
+W14538	ex	EC4	mathematical physics protocol
+W14540	ex	EC4	mathematical physics architecture
+W14541	ex	EC4	mathematical physics protocol
+W14543	unsure		MCP control plane for agentic access with traces and logs, record role unclear
+W14544	ex	EC1	regulatory corrective action governance, no run record
+W14548	ex	EC4	binary rewriting verification
+W14552	ex	EC4	emoji symbolic encoding
+W14553	ex	EC4	symbolic archive transform registry
+W14554	ex	EC4	symbolic archive generator
+W14555	ex	EC4	lunar regolith planetary science
+W14558	ex	EC1	cross-organization governance compatibility proof, no run record
+W14559	ex	EC4	music genre classification
+W14561	ex	EC4	bearing digital twin, no abstract
+W14564	ex	EC3	externally persisted identity state for language models, memory not run record
+W14567	ex	EC1	execution identity equivalence theory, no run record model
+W14572	ex	EC4	speech codec invention
+W14573	ex	EC1	cryptographic admissibility of artifacts, supply chain sense
+W14574	ex	EC4	forensic analysis of legal document releases
+W14575	ex	EC4	canonical governance of a research corpus
+W14578	ex	EC1	ocean modeling tool release notes
+W14579	ex	EC4	avionics security, no abstract
+W14584	ex	EC4	occupational exposure index
+W14587	ex	EC4	DAO governance thesis
+W14588	ex	EC4	polarization physics
+W14590	ex	EC4	political economy critique
+W14598	ex	EC4	education study data
+W14601	ex	EC4	atmospheric ozone case study
+W14602	ex	EC4	bibliometric inequality analysis data
+W14604	ex	EC4	renewable forecasting leakage benchmark
+W14609	ex	EC4	rural settlements assessment data
+W14617	ex	EC4	quantum estimation data
+W14622	ex	EC4	phenotypic profiling data
+W14624	ex	EC4	HVAC digital twin transfer data
+W14625	ex	EC1	3D detector analysis with archived logs, no record contribution
+W14630	ex	EC4	agronomy nitrogen data
+W14640	unsure		recorded model calls and trace cases with audit cost of LLM answers
+W14644	ex	EC4	oil monitoring allocation data
+W14646	ex	EC4	explosion simulation data
+W14656	ex	EC4	hydrodynamic coefficients data
+W14659	ex	EC4	clinical cohort data resource
+W14660	ex	EC4	materials ML dataset
+W14663	ex	EC4	climate model data
+W14668	ex	EC4	marketing architectures, no abstract
+W14676	ex	EC1	synthetic enterprise audit knowledge graphs, no abstract, no run record
+W14683	ex	EC4	interorganizational information sharing dissertation
+W14689	unsure		LLM brief system with journaled attempts and offline replay of failures
+W14694	ex	EC4	collective sensemaking AI, no abstract
+W14699	ex	EC4	substance flow model compendium
+W14703	ex	EC1	palaeogenomic analysis pipeline, no record contribution
+W14713	ex	EC4	spatiotemporal vector framework
+W14716	ex	EC4	claim re-evaluation of half-life calculations
+W14717	ex	EC1	runtime authorization governance, no abstract, no run record
+W14718	ex	EC1	executive guide on runtime authorization
+W14721	ex	EC4	structural health simulator
+W14722	ex	EC4	orbital time-series analysis
+W14726	ex	EC4	scoping review protocol
+W14727	unsure		abstract unrelated to title, title on forensics of LLM evidence
+W14731	ex	EC4	geometry on aperiodic carriers
+W14732	ex	EC4	APT detection, no abstract
+W14736	ex	EC4	dynamical model stability
+W14740	ex	EC4	organisational leadership, no abstract
+W14747	ex	EC3	benchmark scores of two models, calls only used for scoring
+W14752	ex	EC4	requirements and architecture co-evolution in repositories
+W14761	ex	EC4	futures positioning terminal
+W14762	ex	EC4	driving simulation evaluation, no abstract
+W14763	ex	EC4	driver behaviour review, no abstract
+W14766	ex	EC4	test generation tool artifact
+W14769	ex	EC1	dialogue memory architecture, no abstract
+W14771	ex	EC4	economic estimate dataset
+W14778	ex	EC4	cyber-physical supervisory control
+W14779	ex	EC4	recurrent architecture experiment
+W14782	ex	EC4	robot navigation failure prediction, robotics sense
+W14790	ex	EC4	oceanography editorial
+W14792	ex	EC1	EEG preprocessing software, no record contribution
+W14795	ex	EC4	retrieval and memory architecture report
+W14797	ex	EC4	physics preprint
+W14800	ex	EC4	model generation continuity philosophy
+W14803	ex	EC1	regulatory evidence reuse governance
+W14805	ex	EC4	simulation reproducibility archive on collective intelligence
+W14807	ex	EC4	molecular spectroscopy test
+W14809	ex	EC1	privacy engineering practice, no run record
+W14815	ex	EC4	cultural heritage recognition, no abstract
+W14816	ex	EC1	enterprise AI inference governance, no run record
+W14821	unsure		EO data preservation capturing provenance of data production
+W14822	ex	EC4	dynamical trace sensitivity system
+W14823	ex	EC4	podcast episode
+W14824	ex	EC1	C2PA media authenticity podcast

@@ -1,0 +1,19 @@
+id	decision	criterion	reason
+G0194	ex	EC9	adjudicated 16/12: a legal evidentiary map of where agent traces reside; no model, capture, or query of the record is proposed or evaluated (quality 2.5)
+G1113	ex	EC3	adjudicated 16/12: per-generation logs explain the heuristic optimization outcome by concept attribution, not the execution of the agents
+G1163	keep		adjudicated 16/12: audits agent runs from their event records against authorized intent (conformance auditing, as COMPASS G2382), a compliance task rather than security detection
+G1183	ex	EC8	adjudicated 16/12: position paper whose hidden-operation logging serves billing verification of opaque LLM services (quality 1.5)
+G1668	ex	EC8	adjudicated 16/12: tracked run records serve configuration-to-metric performance analysis for model selection
+G2465	keep		adjudicated 16/12: capture and case-id correlation turn HPC scientific workflow executions into event logs; computational workflows, unlike the business event data of G6184
+G4311	keep		adjudicated 16/12: boundary taps record each pipeline layer and attribute omitted facts to the layer that lost them, attribution from the record
+G5014	keep		adjudicated 16/12: audits coding-agent runs from traces and proposes a record contract with per-action file hashes
+G5103	keep		adjudicated 16/12: defines the ToolTrace record and audits recorded tool-call traces for policy, grounding, and trajectory compliance
+G5191	keep		adjudicated 16/12: checkpoint tree with git-versioned code, and audit agents evaluated on interrogating that record (corrupted-claim benchmark, human study)
+G5196	keep		adjudicated 16/12: audits agent executions with rules over OpenTelemetry GenAI traces and maps native framework logs to spans
+G5198	ex	EC8	adjudicated 16/12: event graphs of multi-agent runs serve a safeguard against attack-induced failures (quality 2.5)
+G5355	keep		adjudicated 16/12: audit of the evidence path of an agent run recorded in PROV-DM terms, attributing verifier refusals to the stage where evidence was lost
+G5745	ex	EC3	adjudicated 16/12: replayed trajectories are input to a calibration analysis of runtime monitors, with no contribution to the record
+G5955	keep		adjudicated 16/12: evidence ledger and dependency graph with recursive invalidation are the evaluated mechanism, with auditability metrics
+G6103	keep		adjudicated 16/12: signed numerical provenance binds each reported number to execution log lines, audited through a claim ledger
+G6144	ex	EC9	adjudicated 16/12: the failureStage log is one component of a process for engineering MCP tools that agents misuse less
+G6184	ex	EC1	adjudicated 16/12: object-centric business process event data, consistent with S0134 (OCED) excluded by EC1

@@ -1,0 +1,3 @@
+id	facet	value	verdict	quote	where	note
+S0010	behaviors	routing	WRONG	together with an immediately feasible propagation route	Sec 3 (line 426)	routes are attack propagation paths, not routing decisions among agents
+S0024	behaviors	parallel	CORRECT	threads run concurrently within each step	Sec 3 design study (line 219)	storyline records concurrent analysis threads of one run

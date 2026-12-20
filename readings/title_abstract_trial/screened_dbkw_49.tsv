@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+W11658	ex	EC1	conference proceedings title, no abstract, no run record
+W11659	ex	EC1	conference proceedings title, no abstract, no run record
+W11662	ex	EC1	conference proceedings title, no abstract, no run record
+W11663	ex	EC1	conference proceedings title, no abstract, no run record
+W11664	ex	EC1	conference proceedings title, no abstract, no run record
+W11665	ex	EC1	DNN group robustness training method
+W11673	ex	EC1	adversarial robustness network architecture
+W11674	ex	EC1	robust graph node representation learning
+W11676	ex	EC1	microscopic image segmentation network
+W11677	ex	EC1	title on notebook autograding, no record focus
+W11679	ex	EC1	IoT WSN self-healing routing framework
+W11680	ex	EC5	survey of vision transformers for segmentation
+W11681	ex	EC1	brain connectivity graph network classification
+W11682	ex	EC1	electromagnetic scattering numerical method
+W11683	ex	EC1	GNN recommender model
+W11684	ex	EC1	no abstract, title unrelated to run records
+W11685	ex	EC4	geological dust provenance particle tracking simulation
+W11686	ex	EC1	neural network talent training path
+W11687	ex	EC1	magnetic bearing control design
+W11691	ex	EC1	concurrency deadlock prediction on program traces
+W11692	ex	EC1	gradual verification soundness proof
+W11693	ex	EC1	acoustics proceedings title, no abstract
+W11694	ex	EC1	acoustics proceedings title, no abstract
+W11695	ex	EC1	nanofluid molecular dynamics physics
+W11696	ex	EC1	static source code feature statistics
+W11697	ex	EC1	NAS search space for INT8 inference
+W11698	ex	EC1	soft actuator design toolbox
+W11699	ex	EC1	acoustics proceedings title, no abstract
+W11701	ex	EC1	acoustics proceedings title, no abstract
+W11702	ex	EC1	neuroevolution of spiking networks
+W11703	ex	EC1	spiking network training method
+W11704	ex	EC1	MRI diffusion reconstruction model
+W11705	ex	EC1	robot admittance control stability
+W11708	unsure		notebook data transformation analysis, possible lineage, no abstract
+W11709	ex	EC5	review of statistical software tools
+W11710	ex	EC1	title only, reachability analysis, no run record
+W11711	ex	EC1	title only, statistical software, no record focus
+W11712	ex	EC1	stereology particle size estimator
+W11713	ex	EC1	POI recommendation graph network
+W11714	ex	EC1	acoustics proceedings title, no abstract
+W11715	ex	EC1	stochastic reaction network mathematics
+W11716	ex	EC4	OS process provenance graph for APT detection
+W11717	ex	EC1	plasma chemistry composition study
+W11718	ex	EC1	audio title, no abstract
+W11719	ex	EC5	survey on domain adaptation segmentation
+W11720	ex	EC1	remote sensing change detection network
+W11721	ex	EC1	quantum circuit remapping algorithm
+W11724	ex	EC1	teaching algorithms with notebooks
+W11726	ex	EC1	1D-CNN learning behavior analysis
+W11727	ex	EC1	spiking network attention module
+W11728	ex	EC1	synaptic connectivity tensor theory
+W11729	ex	EC1	cropland land cover dataset
+W11731	ex	EC1	generative AI ethics essay
+W11732	ex	EC1	quantum spin dynamics hardness proof
+W11733	ex	EC1	notebook cloud title, no record focus
+W11734	ex	EC1	audio title, no abstract
+W11735	ex	EC1	notebook title only, no record focus
+W11736	ex	EC1	operator algebra mathematics
+W11737	ex	EC1	audio title, no abstract
+W11738	ex	EC1	RL theory high-dimensional model
+W11740	ex	EC1	hardware transient execution vulnerabilities
+W11742	ex	EC1	Jupyter analysis notebooks for calcium data, no run record
+W11743	ex	EC4	pure mathematics, zero-sum combinatorics
+W11744	ex	EC1	adversarial training method, no recorded execution
+W11745	ex	EC1	CSP verification of a scheduler runtime
+W11746	ex	EC1	formal proof checker for DNN verification
+W11748	ex	EC1	AI sustainability metrics, no execution record model
+W11749	ex	EC1	drift detector performance benchmarking
+W11751	ex	EC1	model watermark robustness
+W11752	ex	EC1	neural operator stability
+W11754	ex	EC1	choice prediction transformer
+W11755	ex	EC4	graph matching algorithm
+W11756	ex	EC1	adversarial attack detection in segmentation
+W11757	ex	EC6	no abstract, container isolation title not about run records
+W11758	ex	EC1	parameter sharing in transformers
+W11759	ex	EC4	gene regulatory network mathematics
+W11760	ex	EC1	graph neural network architecture
+W11762	ex	EC1	ChatGPT synthetic data for symptom retrieval
+W11764	ex	EC1	X-ray inspection deep learning comparison
+W11766	ex	EC1	EEG regularization method
+W11767	ex	EC1	in-context learning theory
+W11768	ex	EC6	no abstract, HPC application characterization title
+W11771	ex	EC1	transformer depth theory
+W11772	ex	EC6	no abstract, knowledge graph framework title
+W11773	ex	EC1	video QA with generated programs
+W11775	ex	EC1	MATLAB toolbox for set-based control analysis
+W11776	ex	EC1	HPC lattice Boltzmann simulation code
+W11777	ex	EC6	no abstract, statistical analysis of skills title
+W11778	ex	EC6	no abstract, extreme value Julia package
+W11779	ex	EC1	Coq mechanization of regex semantics
+W11780	ex	EC4	neuron model mathematics
+W11782	ex	EC1	neural tangent kernel theory
+W11783	ex	EC1	intrinsic dimension estimation
+W11784	ex	EC1	mechanistic interpretability circuits in LLMs
+W11785	ex	EC1	neural clothing simulation
+W11786	ex	EC6	no abstract, mechanical drive unit
+W11787	ex	EC4	vehicle platooning model
+W11788	ex	EC4	numerical analysis of Galerkin method
+W11789	ex	EC1	SGD stability theory
+W11790	ex	EC6	no abstract, audio loudness meter
+W11791	ex	EC6	no abstract, sentence classification prototype
+W11796	ex	EC6	no abstract, notebook documentation with Kaggle data, not run record
+W11797	ex	EC6	no abstract, microphone hardware
+W11798	ex	EC6	no abstract, statistical analysis of skills title
+W11799	ex	EC1	SAR despeckling network
+W11800	ex	EC1	contrastive loss for self-training
+W11801	ex	EC4	quantum physics neural ansatz
+W11802	ex	EC1	sharpness-aware minimization algorithms
+W11803	ex	EC1	neural reduced-order simulation
+W11804	ex	EC4	particle track reconstruction physics
+W11805	ex	EC1	generic overview of ML and HPC for science, no record
+W11807	ex	EC6	no abstract, HPC network simulation approximation
+W11808	ex	EC6	no abstract, acoustics
+W11809	ex	EC6	no abstract, acoustics
+W11810	ex	EC6	no abstract, acoustics
+W11811	ex	EC1	hypergraph neural network sampling
+W11812	ex	EC1	meta-learning uncertainty for MPC
+W11813	ex	EC4	chemistry of ion adsorption
+W11815	ex	EC1	adversarial purification with diffusion
+W11816	ex	EC6	no abstract, adversarial sample generation title
+W11817	ex	EC1	wave height prediction model
+W11818	ex	EC6	no abstract, studio construction
+W11819	ex	EC6	no abstract, airspace management history
+W11820	ex	EC6	no abstract, electroacoustic simulator
+W11821	ex	EC6	no abstract, acoustic diffusers
+W11822	ex	EC6	no abstract, amplifier topologies
+W11824	ex	EC6	no abstract, synthesizer editor
+W11825	ex	EC6	no abstract, DNN hyperparameter selection for emissions
+W11826	ex	EC1	neural audio codec
+W11827	ex	EC4	PDE mathematics with neural methods
+W11828	ex	EC4	neural network geometry mathematics
+W11832	ex	EC4	robot control with iLQR
+W11833	ex	EC6	no abstract, virtual acoustic modelling
+W11835	ex	EC6	no abstract, Arabic sentiment hyperparameters
+W11836	ex	EC6	no abstract, ANN training for roads
+W11837	ex	EC6	no abstract, hyperparameters for energy forecasting
+W11838	ex	EC6	no abstract, audio crossover
+W11839	ex	EC1	neural network potentials accuracy
+W11840	ex	EC1	adversarial attacks on scene flow
+W11841	ex	EC6	no abstract, audio recording authenticity, not run record
+W11842	ex	EC1	automata extraction from transformers
+W11844	ex	EC1	report automation scripts pipeline, no record contribution
+W11845	ex	EC1	earthquake simulation HPC code
+W11846	ex	EC1	graph self-training node selection
+W11847	ex	EC6	no abstract, loudspeaker acoustics
+W11848	ex	EC1	MLLM age and gender estimation comparison
+W11852	ex	EC1	robustness verification method
+W11853	ex	EC4	quantum circuit simulation theory
+W11854	ex	EC1	Rademacher complexity theory
+W11855	ex	EC6	no abstract, noise regulations
+W11857	ex	EC6	no abstract, NICAM transmissions
+W11858	ex	EC6	no abstract, WebAssembly keynote
+W11859	ex	EC1	carbon nanotube design optimization
+W11860	ex	EC1	adaptive sampling for PINNs
+W11861	ex	EC1	supervised learning of quantum circuit outputs
+W11862	ex	EC4	cell lineage tracking metric in biology
+W11863	ex	EC1	grapevine hyperspectral classification CNN
+W11865	ex	EC4	adaptive control stability
+W11866	ex	EC1	activation function design
+W11867	ex	EC1	pretrained audio representations for recommendation
+W11868	ex	EC6	no abstract, container terminal competition
+W11870	ex	EC1	link prediction in networks
+W11872	ex	EC1	causal identification theory
+W11873	ex	EC1	temperature scaling calibration
+W11874	ex	EC6	no abstract, notebook container performance title
+W11875	ex	EC4	power system contingency detection
+W11876	ex	EC1	PPG stress classification
+W11877	ex	EC6	no abstract, acoustic diffusers
+W11878	ex	EC6	no abstract, loudspeaker acoustics
+W11879	ex	EC6	no abstract, television loudness
+W11880	ex	EC4	spacecraft sensor fault detection
+W11881	ex	EC1	GA hyperparameter tuning for emotion CNN
+W11882	ex	EC1	reward over-optimization in RLHF
+W11883	ex	EC1	TEE cryptocurrency wallet incentives
+W11884	ex	EC1	photoionization emulator
+W11885	unsure		governance AI framework with provenance-aware data orchestration, record role unclear
+W11886	ex	EC1	guided wave damage detection
+W11887	ex	EC1	data-driven mechanics comparison
+W11888	ex	EC4	Koopman optimal control
+W11889	ex	EC1	MOF structure prediction
+W11890	ex	EC1	deep linear network theory
+W11892	ex	EC1	HPC training course
+W11893	ex	EC4	quantum optomechanics
+W11895	ex	EC1	FPGA LLM accelerator design
+W11896	ex	EC6	no abstract, loudspeaker design
+W11897	ex	EC4	network intrusion detection in SDN
+W11898	ex	EC1	spacecraft network state prediction
+W11899	ex	EC1	electrical load NN hyperparameter tuning
+W11903	ex	EC6	no abstract, acoustic diffusers
+W11904	ex	EC6	no abstract, acoustic recording
+W11905	ex	EC6	no abstract, electroacoustic music DSP
+W11906	ex	EC6	no abstract, spiking network training
+W11907	ex	EC1	representation distillation
+W11908	ex	EC6	no abstract, dataset of notebook code, not run records
+W11909	ex	EC1	ensemble uncertainty network
+W11911	ex	EC1	remote sensing domain adaptation
+W11912	ex	EC4	PDE neural solver
+W11913	ex	EC6	no abstract, loudspeaker DSP
+W11914	ex	EC1	PolSAR classification
+W11915	ex	EC1	graph neural network architecture
+W11916	ex	EC6	no abstract, CNN hyperparameter tuning for retinopathy
+W11918	ex	EC1	multi-task uncertainty estimation
+W11919	ex	EC1	thesis on stroke imaging and memory-efficient training
+W11920	ex	EC6	no abstract, training via subset pretraining
+W11921	ex	EC6	no abstract, feed-forward network training
+W11922	ex	EC1	cardiac image classification
+W11923	ex	EC6	no abstract, audio interfaces
+W11924	ex	EC6	no abstract, PCB electromagnetic compatibility
+W11927	ex	EC4	photonic Ising machine hardware
+W11928	ex	EC1	implicit neural representation method
+W11929	ex	EC1	hyperparameter tuning for compressor monitoring
+W11930	ex	EC6	no abstract, lung disease hyperparameter tuning
+W11931	ex	EC1	synthetic document layout generation
+W11933	unsure		no abstract, differential debugging of notebook runs may compare executions
+W11934	ex	EC4	rural mobility services
+W11935	ex	EC1	adversarial transferability
+W11936	ex	EC1	data augmentation method
+W11937	ex	EC1	scene graph neural network
+W11938	ex	EC4	biobank, biological
+W11939	ex	EC1	plasma pedestal surrogate model
+W11940	ex	EC6	no abstract, HPC for cell signaling simulations
+W11941	ex	EC1	HPC teaching platform
+W11942	ex	EC1	event data augmentation for SNN
+W11944	ex	EC6	no abstract, Scala existential containers
+W11945	ex	EC6	no abstract, multichannel sound
+W11946	ex	EC1	formal verification of circuits
+W11947	ex	EC1	face processing in CNNs
+W11949	ex	EC1	research software impact metrics, no run record
+W11950	ex	EC4	automata networks theory
+W11951	ex	EC6	no abstract, controller runtime state transfer
+W11952	ex	EC6	no abstract, dividend forecasting hyperparameters
+W11955	ex	EC4	algebra mathematics
+W11956	ex	EC1	fitness activity recognition
+W11957	ex	EC6	no abstract, drum resynthesis
+W11959	ex	EC1	flipped classroom study
+W11960	ex	EC1	flowchart understanding benchmark
+W11961	ex	EC1	transformer merging
+W11962	ex	EC4	graph theory
+W11963	ex	EC6	no abstract, microphone hardware
+W11964	ex	EC1	IIoT forecasting with hyperparameter search
+W11965	ex	EC1	mortality forecasting CNN
+W11967	ex	EC4	celestial mechanics proof
+W11968	ex	EC6	no abstract, container integration project
+W11969	ex	EC1	count regression network
+W11971	ex	EC6	no abstract, microphone noise
+W11972	ex	EC4	regression generalization theory
+W11973	ex	EC1	LLM-generated API security rules, execution only filters rules
+W11974	ex	EC1	EEG generative transformer
+W11975	ex	EC1	graph transformer architecture
+W11976	ex	EC1	discrete sampling method
+W11977	ex	EC1	editorial on AI accuracy in oil and gas
+W11979	ex	EC1	RGB-thermal scene parsing
+W11980	ex	EC4	neural control on FPGA hardware
+W11981	ex	EC1	hardware-aware GNN architecture search
+W11982	ex	EC4	calorimeter physics detector
+W11983	ex	EC1	edge computing platform comparison
+W11984	unsure		ETL optimization model with pipeline observability layer, record role unclear
+W11986	ex	EC1	pre-training effectiveness for Earth observation
+W11987	ex	EC6	no abstract, neural network textbook chapter
+W11988	ex	EC4	materials kinetic Monte Carlo
+W11989	ex	EC1	LLM code quality evaluation
+W11990	ex	EC6	no abstract, hyperparameter optimization for load forecasting
+W11992	ex	EC4	hypergraph optimization mathematics
+W11993	ex	EC6	no abstract, sound reinforcement
+W11994	ex	EC6	no abstract, immutable runtimes architecture
+W11995	ex	EC1	label noise and feature learning
+W11996	ex	EC6	no abstract, speech intelligibility acoustics
+W11997	ex	EC1	storm surge forecasting
+W11998	ex	EC6	no abstract, digital sound integrity monitoring
+W11999	ex	EC1	adversarial defense
+W12000	ex	EC1	adversarial training method
+W12001	ex	EC1	steel hardenability hyperparameter tuning
+W12002	ex	EC1	steel hardenability hyperparameter tuning
+W12003	ex	EC6	no abstract, quantum developer experience Kubernetes notebooks
+W12004	ex	EC1	speech recognition error prediction
+W12006	ex	EC1	GNN expressiveness
+W12007	ex	EC6	no abstract, control room acoustics
+W12008	ex	EC1	container rearrangement with RL
+W12009	ex	EC1	manifold learning
+W12010	ex	EC6	no abstract, inferential statistics
+W12011	ex	EC6	no abstract, interactive performance analysis for teaching
+W12012	ex	EC6	no abstract, ML in HPC simulations chapter
+W12013	ex	EC1	randomized smoothing robustness
+W12014	ex	EC6	no abstract, internet audio quality
+W12015	ex	EC6	no abstract, speech intelligibility measurement
+W12016	ex	EC6	no abstract, electromagnetic interference
+W12017	ex	EC1	hyperparameters for inverse kinematics network
+W12018	ex	EC1	generative flow network generalization
+W12021	ex	EC4	manifold learning geometry
+W12022	ex	EC1	model quantization deployment
+W12023	ex	EC1	sheaf neural networks
+W12024	ex	EC4	satellite communication resource allocation
+W12025	ex	EC1	Julia back end for Stata software
+W12026	unsure		no abstract, performance monitoring and instrumentation of notebook runs
+W12027	unsure		notebooks in cloud-native data workflows with governance and reproducibility, record role unclear
+W12028	ex	EC6	no abstract, notebooks for groundwater parameter estimation
+W12030	ex	EC1	hydrogen transport simulation model validation
+W12031	ex	EC4	algorithmic randomness mathematics
+W12032	ex	EC6	no abstract, CNN hyperparameter optimization
+W12035	ex	EC1	dataset distillation
+W12036	ex	EC4	mechanics neural networks
+W12037	ex	EC1	CT reconstruction algorithm
+W12038	ex	EC4	satellite attitude control
+W12039	ex	EC1	spiking transformer training
+W12041	ex	EC4	neural anomaly detection for cyber attacks
+W12042	ex	EC1	LLM program generation for reasoning
+W12043	ex	EC4	system identification
+W12044	ex	EC4	traffic-rule path planning with RL
+W12045	ex	EC1	speaker verification network
+W12046	ex	EC1	graph representation persistence diagrams
+W12047	ex	EC1	LLM ensemble for attribute extraction
+W12048	ex	EC1	GNN explanation with LLM
+W12049	ex	EC4	posterior sampling mathematics
+W12050	ex	EC4	optimization of delivery slots
+W12051	ex	EC4	quantum error correction
+W12052	ex	EC4	aircraft control
+W12053	ex	EC1	lossy compression of simulation data
+W12054	ex	EC1	image transformation robustness
+W12055	ex	EC1	ML for electric machine design overview
+W12056	ex	EC4	topological insulator discovery
+W12058	ex	EC6	no abstract, acoustic criteria viewpoint
+W12060	ex	EC6	no abstract, hyperparameters for intrusion detection
+W12061	ex	EC6	no abstract, statistical analysis of code
+W12062	ex	EC6	no abstract, audio mixing
+W12063	ex	EC4	wireless resource allocation
+W12064	ex	EC4	relativistic kinetic physics
+W12065	ex	EC1	neural architecture search for MCUs
+W12066	ex	EC4	heavy-ion physics simulation
+W12067	ex	EC6	no abstract, theatre sound
+W12068	ex	EC1	attention accelerator dataflow
+W12069	ex	EC1	screening platform for systematic maps, not a run record
+W12070	ex	EC1	FPGA neural network mapping
+W12072	ex	EC6	no abstract, chemical kinetic hyperparameters
+W12074	ex	EC6	no abstract, loudspeakers
+W12075	ex	EC4	numerical preconditioners
+W12076	ex	EC1	graph filtering mixture of experts
+W12077	ex	EC6	no abstract, steganography noise simulation
+W12078	ex	EC4	statistics estimator
+W12079	ex	EC6	no abstract, loudspeaker response
+W12080	ex	EC6	no abstract, public address intelligibility
+W12081	ex	EC6	no abstract, central cluster title unrelated
+W12082	ex	EC4	trading strategy statistics
+W12084	ex	EC4	VAE convergence theory
+W12085	ex	EC1	PINN generalization
+W12086	ex	EC1	Bayesian network learning algorithm hyperparameters
+W12087	ex	EC4	probabilistic Hoare logic
+W12088	ex	EC6	no abstract, hyperparameters for damage detection
+W12089	ex	EC1	GA tuning of CNN architecture
+W12090	ex	EC6	no abstract, CNN hyperparameters for MNIST
+W12091	ex	EC6	no abstract, hyperparameters for mammography
+W12092	ex	EC1	Bayesian neural network for medical images
+W12093	ex	EC1	GA hyperparameters for student adaptability
+W12095	ex	EC1	batch normalization in federated learning
+W12096	ex	EC1	binary neural networks
+W12098	ex	EC1	HPC platform comparison for classifier
+W12099	ex	EC1	distributed deep learning overview chapter
+W12101	ex	EC4	robot task and motion planning
+W12102	ex	EC4	MPPI control
+W12103	ex	EC4	quantum circuit optimization
+W12104	ex	EC1	pavement crack classification
+W12106	ex	EC4	physics-informed neural networks for differential equations
+W12107	ex	EC4	PDE operator network
+W12108	ex	EC4	quantum states with transformers
+W12109	ex	EC1	DNN accelerator pipelining hardware
+W12111	ex	EC4	gas simulation Monte Carlo method
+W12112	ex	EC6	no abstract, audio interface standards
+W12113	ex	EC4	fluid flow PDE neural networks
+W12114	ex	EC4	carbon material chemistry
+W12115	ex	EC6	no abstract, hearing loss prevalence
+W12116	ex	EC6	no abstract, workshop proceedings on containers
+W12119	ex	EC4	modal mu-calculus fairness formulae
+W12120	ex	EC1	spatio-temporal graph transfer learning
+W12121	ex	EC4	radio telescope interferometer
+W12123	ex	EC1	neural network controller verification
+W12124	ex	EC1	proven parallelization of particle methods
+W12126	ex	EC1	first-order logic cutoff verification
+W12128	ex	EC1	DNN compression survey chapter
+W12129	ex	EC6	no abstract, static quality lint for notebooks
+W12130	ex	EC4	quantum error correction simulation
+W12131	ex	EC1	software correctness quantification
+W12132	ex	EC4	quantum neural network theory
+W12133	ex	EC4	particle physics
+W12134	ex	EC1	speech classification feature
+W12135	ex	EC4	number theory
+W12137	ex	EC4	UAV formation control
+W12138	ex	EC6	no abstract, radio microphones
+W12139	ex	EC1	learning rate scheduler
+W12141	ex	EC1	Bayesian neural network inference
+W12142	ex	EC4	beamforming optimization
+W12143	ex	EC1	SGD learning theory
+W12145	ex	EC6	no abstract, proceedings volume title
+W12146	ex	EC6	no abstract, proceedings volume title
+W12147	ex	EC6	no abstract, proceedings volume title
+W12148	ex	EC6	no abstract, proceedings volume title
+W12149	ex	EC6	no abstract, proceedings volume title
+W12150	ex	EC6	no abstract, proceedings volume title
+W12151	ex	EC6	no abstract, proceedings volume title
+W12152	ex	EC6	no abstract, proceedings volume title
+W12153	ex	EC6	no abstract, proceedings volume title
+W12154	ex	EC6	no abstract, proceedings volume title

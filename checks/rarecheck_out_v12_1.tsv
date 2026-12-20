@@ -1,0 +1,97 @@
+id	facet	value	verdict	quote	where	note
+N0053	behaviors	check_approval	BORDERLINE	Approval revoked	Fig 1 and Sec 3	The record holds events such as approval revoked; the duty verdicts are computed over the record, not held in it.
+N0053	behaviors	handoff	CORRECT	The execution record T preserves these distinctions by linking messages, memory operations, tool calls and results, handoffs, and final actions.	Sec 3	Typed handoff with payload, target, delivery in the schema.
+N0053	behaviors	memory	CORRECT	linking messages, memory operations, tool calls and results, handoffs, and final actions	Sec 3	Memory operations and shared writes are recorded.
+N0079	behaviors	check_approval	CORRECT	Each round is a durable Bind → Analyze → Act → Measure → Score → Commit transaction; evidence flows back through the append-only ledger	Fig 1, Sec 3	Verdicts, validations and signed verifier outcomes are ledger content.
+N0079	behaviors	handoff	BORDERLINE	an LLM controller (the control plane), which delegates analysis, implementation, execution, QA, and verification to disposable workers	Fig 1	Delegation is a design feature; the ledger is described as rounds and evidence, delegation edges not clearly in it.
+N0079	behaviors	loop_retry	CORRECT	Each round is a durable Bind → Analyze → Act → Measure → Score → Commit transaction	Fig 1, Sec 3.2	Rounds carry round_id and generation, crash recovery re-runs identified phases.
+N0089	behaviors	check_approval	BORDERLINE	ClawMMU checks these labels whenever content enters the model’s context	Abstract	The monitor does the checking; the record is memory labels, and logging of decisions is only future work (auditing approvals).
+N0089	behaviors	memory	CORRECT	a protection layer that labels every piece of memory with its owner, scope, origins, and authority	Abstract	Labels follow memory through write, page out and reload.
+N0097	behaviors	check_approval	CORRECT	The ledger 𝑦(𝑒) records whether the proposed action executes.	Sec 3	Proposal and executed action recorded separately with the review outcome.
+N0097	behaviors	handoff	CORRECT	through explicit messages, store records, and handoffs	Sec 2/3	Message, store and handoff channels are recorded in the episode lineage.
+N0099	behaviors	check_approval	CORRECT	close-out is appended to an append-only JSONL ledger.	Sec 4	Policy gate decisions and approvals are ledgered and audited.
+N0116	behaviors	check_approval	CORRECT	Preserves the post-claim-gate decision, support ref	Sec on P4 State Gate	Gate decisions and support refs stored with claims.
+N0116	behaviors	memory	CORRECT	P4 stores each statement with its claim	Sec on P4 State Gate	Claim status carried through storage and retrieval.
+N0487	behaviors	check_approval	CORRECT	Missing required evidence causes rejection.	Sec on admission and verification	Run ledger holds verifier rejections and pair admission decisions with approved contrast.
+N0487	behaviors	handoff	BORDERLINE	Six versioned role families implement the protocol through typed	Sec 3 Table 2	Role-to-role typed outputs exist; delegation edges as such are not clearly a record element.
+N0487	behaviors	loop_retry	CORRECT	the logical train/publish/evaluate stages, retry and repair	Sec 4	Event ledger holds rounds, resume and retry per stage.
+N0487	behaviors	memory	CORRECT	An event ledger, prior results, experiment narratives, and an incident catalog preserve context across rounds.	Sec 1/3	Lesson memory and program memory persisted and read each round.
+P0070	behaviors	check_approval	CORRECT	786 merges into main had a valid non-author approval and a passing check	Abstract	The approval event and who made it is the object of the record study.
+P0077	behaviors	check_approval	CORRECT	the offline verifier checks	Abstract and Sec 3	Bundle holds policy-required evidence and verification outcome per event.
+P0077	behaviors	handoff	CORRECT	We treat agent-to-agent message events as observable work	Sec 3	Delegation-aware authorization evidence is preserved in the bundle.
+P0078	behaviors	memory	WRONG	GOD does not introduce a new policy, planner, memory architecture	Sec 3	Record holds commands and world state, not memory reads or writes.
+S0095	behaviors	check_approval	CORRECT	observation, reconciliation, and review events; and retained evidence/provenance references	Sec 3 (episode)	Service episode retains approval and review events and the decision recorded.
+S0096	behaviors	check_approval	CORRECT	invalidates that allowance after relevant logged changes	Sec 1 and VI	Approval record, dispatch validity and invalidation are logged and replayed.
+S0108	behaviors	check_approval	CORRECT	It asks whether a compact decision record can preserve the evidence	Sec 2	Receipt is a policy decision record for each access.
+S0114	behaviors	check_approval	CORRECT	banking tasks with authorization checks	Abstract	Trajectories keep permission decisions and denied proposals, audited from the trace.
+S0124	behaviors	check_approval	CORRECT	Every action and verdict is recorded	Sec 4	Guard verdicts recorded in the attested bundle.
+S0124	behaviors	handoff	BORDERLINE	an agent can distribute them among several sub-agents	Sec 3	Planner-to-sub-agent distribution is part of the setting; the bundle is not described as holding the delegation as such.
+S0127	behaviors	check_approval	CORRECT	Combining them lets the ledger record these as different	Sec 4	Ledger merges evidence from checks and guards with their outcomes.
+S0128	behaviors	handoff	CORRECT	vocations, inter-agent delegation, data flow, and system events with	Sec 2.1	Workflow graph holds delegation edges between agents from A2A and other traces.
+S0132	behaviors	check_approval	BORDERLINE	SEAgent, Policy Database/DB, Decision Engine	Sec 4 Fig 4	The decision engine allows or denies from the System View graph; the graph is the record, decisions as stored outcomes are not shown.
+S0132	behaviors	handoff	CORRECT	V = V ∪ {a2}, E = E ∪ {(a1, a2)}	Sec 4	System View adds an edge for each agent invoking another agent.
+S0140	behaviors	check_approval	BORDERLINE	runtime RIV intervention framework for moni	Sec 1	RIDAR detects and intervenes; the trajectory is input and findings are outputs, no step approval record is modelled.
+S0147	behaviors	handoff	CORRECT	sub-agent spawn, is recorded when it succeeds.	Sec 3	Trajectory schema includes sub-agent spawn events.
+S0147	behaviors	loop_retry	CORRECT	repeated failed/recovery spans	Fig 1 and Sec 3	Failed recovery, reversions and re-reads are typed spans in the trajectory.
+S0151	behaviors	handoff	CORRECT	subagent invocations, compaction boundaries, and harness injected directives	Abstract	Subagent invocations are preserved in the lossless view.
+S0151	behaviors	memory	BORDERLINE	a reflector agent reads the execution trace and updates a shared memory file.	Sec 1	Memory file is an application downstream of the trace, not memory operations recorded in the run.
+S0154	behaviors	loop_retry	CORRECT	ITERATE2 Output: In July, Iceland has very long daylight	Fig 1	Workflow executions with iterate nodes and looping category are analysed; per-iteration output identified.
+S0168	behaviors	check_approval	CORRECT	The first pathway uses a simple human approval workflow	Sec on Evaluation Pathway 1	The schema stores approval grades (True/False) per conversation as evaluation records.
+S0180	behaviors	check_approval	CORRECT	Admit(b, S) = Fresh(C, S) ∧ MaterialChainMatches(m, v, C, S)	Sec 3	Receipts, permission generation and approval are bound as recorded evidence and checked before the effect.
+S0180	behaviors	handoff	CORRECT	E4 contribution-chain handoff	Sec 5 (experiments)	Contributor records chain several native executions and actors into one publication binding, and handoff cases are tested.
+S0183	behaviors	check_approval	CORRECT	commit revalidates the exact approved request and current provider state	Abstract and Sec 3	Durable decision persisted until provider outcome is resolved.
+S0205	behaviors	check_approval	BORDERLINE	logging decisions and outcomes of the sessions	Sec 4.3	Design probe logs sessions and shows review states in a dashboard; approval outcomes are not a modelled record element.
+S0205	behaviors	memory	BORDERLINE	mid-length, cross-session Markdown memory (.md)	Appendix, run-logger	Run-logger writes session memory summaries for the developer and next session; it is derived from logs, not an agent memory operation record.
+S0226	behaviors	check_approval	CORRECT	Objects comprise task and plan records, execution activities, input and artifact versions, review	Sec on provenance model	Review records and plan approvals are objects in the package.
+S0227	behaviors	check_approval	CORRECT	The verifier first checks the A2A-envelope, event, edge, and	Sec 4	Verification outcomes returned with reason codes; human events preserved in the bundle.
+S0227	behaviors	handoff	CORRECT	It commits A2A envelopes, A2A runtime objects, business events, and typed support edges	Abstract	A2A task exchanges between agents are the committed events.
+S0228	behaviors	handoff	BORDERLINE	Kady delegates to specialists	Sec 3 and Table	The system delegates to sub-agents; the hash-chained notebook and provenance log are described around file actions, not delegation edges.
+S0228	behaviors	memory	BORDERLINE	notebook entries and conversation history	Sec 3	Notebook entries and conversation files are the record of the work; reads and writes of an agent memory store are not recorded as such.
+S0230	behaviors	check_approval	CORRECT	red-line gates that refuse non-compliant artifacts and log every refusal	Summary	Gate refusals and schema validator rejections are ledger entries.
+S0230	behaviors	handoff	BORDERLINE	cross-model role separation	Summary	Role separation is a governance control, the review cards carry provenance but the transfer of work between roles is not modelled as a record element.
+S0233	behaviors	check_approval	CORRECT	checking artifact quality, provenance completeness, and evidence suffi	Sec 3	Checkpoints record outcomes of quality, provenance and evidence checks and turn them into control signals.
+S0233	behaviors	handoff	CORRECT	contribution allocation derived from process records, artifact ownership, and handoff	Sec 7	Delegation and handoff are recorded in process records and used for contribution attribution.
+S0233	behaviors	loop_retry	CORRECT	where intermediate artifacts, failed attempts, tool executions, decision records, and evidence packages	Sec 8	Failed attempts are kept as process records for replanning.
+S0243	behaviors	check_approval	CORRECT	Each attempt records check results and acceptance or rollback.	Sec 3	Check results and accept or rollback decisions are fields of the responsibility record.
+S0243	behaviors	handoff	BORDERLINE	records support code handoff and maintenance	Sec 6	Handoff here is to human maintainers; agent-to-agent transfer is not what the record captures.
+S0243	behaviors	loop_retry	CORRECT	Each attempt records its evidence, or rollback.	Sec 3	Repair attempts logged per attempt under a recorded policy.
+S0250	behaviors	loop_retry	BORDERLINE	an agent recovers in only 30.5% of runs and never detects	Sec 1	Recovery after mistakes is annotated in studied trajectories; the study does not propose a record that identifies retries as such.
+S0257	behaviors	handoff	BORDERLINE	annotated faulty agents and error	Abstract	Dataset of MAS trajectories with faulty agent and step labels; handoff is not a recorded element in its own right.
+S0266	behaviors	loop_retry	CORRECT	the loop’s own history (diagnosis, proposed repair, gate outcomes, promotion or	Abstract and Sec 1	Each improvement iteration is events in the append-only log, replayable.
+S0266	behaviors	memory	CORRECT	When the agent’s state is a deterministic projection of an append-only event	Abstract	Agent state and memory (LongMemEval) are projections of logged events, so memory writes and reads are in the log.
+S0275	behaviors	handoff	BORDERLINE	messages, file writes, and file reads are timestamped directed edges with an associated cost	Abstract	Messages between agents are recorded as edges, but passing a task is not distinguished from ordinary messaging.
+S0275	behaviors	memory	CORRECT	file writes, and file reads are arXiv:2608.16801v1 [cs.AI] 17 Aug 2026 timestamped directed edges	Abstract and Sec 2	Reads and writes of the shared workspace files and persistent shared state are edges in the run network.
+S0280	behaviors	check_approval	BORDERLINE	No re-check (V1): No trace in our corpus	Sec 5	Failure analysis over traces notes missing checks; the record holds A2A traces and deterministic check results of the scenarios are evaluation outputs.
+S0280	behaviors	handoff	CORRECT	a2a_send_message: Sends point-to-point	Sec 3	Traces hold A2A messages and task completion submissions between agents, delegation failures are labelled from them.
+S0286	behaviors	handoff	CORRECT	Graph control	Table at Sec 2 (Observed events, Handoffs)	Runtime observed events include handoffs in the controlled topology.
+S0287	behaviors	check_approval	CORRECT	approved task 17 at commit 9b3c, but not which modules the	Sec 1	Approvals are claims bound to a code cone in the evidence graph and decay with the code.
+S0292	behaviors	check_approval	CORRECT	Completion promotes approved outputs, appends	Sec 4	Approvals, reviews and promotions are appended to the record stores.
+S0304	behaviors	check_approval	CORRECT	mutations until the user commits them, snapshots interme	Abstract and Sec 3	YoloFS stages agent mutations and snapshots them until the user commits, so review and commit outcomes are part of the filesystem record.
+S0320	behaviors	check_approval	CORRECT	the approved contract revision and its digest chain, the gold labels of the development corpus, the authorization record	Sec 3	Approval, waiver and promotion transitions are recorded and the checker verdict is tied to them.
+S0320	behaviors	loop_retry	CORRECT	309 attempt entries and 303 adapter-log records	Sec 5	Attempts are recorded against a locked denominator so that repeated retries are counted.
+S0321	behaviors	check_approval	CORRECT	A signed authorization record authenticates what a signer asserted	Abstract	Pre-execution policy decisions, denials and receipts are chained in the audit export.
+S0323	behaviors	check_approval	CORRECT	appear successful without an independently verified outcome	Abstract	Run Panorama grades outcome verification as evidence; unverified artifacts are labelled as such.
+S0326	behaviors	check_approval	BORDERLINE	so the validator blocks the release	Sec 4	Validator decisions run over the normalized event stream; the stream holds events, stored decisions are not a described record element.
+S0326	behaviors	handoff	CORRECT	E records parent, delegation, message, and tool	Sec 3	Event stream graph has delegation edges between agents.
+S0345	behaviors	loop_retry	BORDERLINE	anchors include early state-changing actions, first ignored tool errors, repeated failure patterns,	Appendix	Benchmark labels repeated failure patterns in real trajectories; retries are not a recorded construct with iteration ids.
+S0346	behaviors	check_approval	CORRECT	J = (verdict, constraints, obligations, provenance)	Sec 4	Each judgment holds the verdict, mandatory dependencies such as human approvals, and provenance, with replay verification.
+S0349	behaviors	handoff	BORDERLINE	annotating failed multi-agent trajectories via counterfactual replay	Abstract	Trajectories of multi-agent systems are labelled with responsible agent and step; handoff is not a recorded element.
+S0349	behaviors	loop_retry	BORDERLINE	AgenTracer leverages counterfactual replay, systematically replacing agent actions with oracle	Sec 3	Replays build the annotated data, but the trace itself is not modelled with retries or iterations; iteration-2 and 3 are training rounds.
+S0354	behaviors	check_approval	CORRECT	Logs (per-step records of tool calls, monitor scores, and outcomes)	Sec 1	The log holds monitor scores and gate stop or refuse decisions, and the method estimates change risk from them.
+S0354	behaviors	loop_retry	BORDERLINE	agent-risk replays logged episodes	Sec 1	Reruns are evaluation machinery over logged episodes; retry gates are among the changes analysed, not a recorded construct.
+S0354	behaviors	memory	WRONG	When agents share state S (memory,	Sec 3 (theory)	Shared state appears only as a modelling assumption; the log has tool calls, monitor scores and outcomes, not memory operations.
+S0376	behaviors	check_approval	CORRECT	A piece of evidence E is a structured record (not prose) describing the outcome of a check	Sec 4	Gate admission with evidence outcomes is the record.
+S0376	behaviors	loop_retry	CORRECT	on resume exactly one record per iteration, 0 duplicate	Sec 6 resume-integrity	Identity-keyed record per loop iteration, with resume.
+S0377	behaviors	check_approval	CORRECT	The agent that generates code cannot approve its own deployment.	Sec 4 (P4)	Graduated human approvals are gates with artifacts produced at each stage for auditability.
+S0386	behaviors	check_approval	CORRECT	records tamper-evident receipts capturing action, context, decision, and outcome for forensic reconstruction	Sec 3	Receipts hold the authorization decision and outcome.
+S0386	behaviors	handoff	BORDERLINE	Cross-Agent Multi-agent delegation and escalation Cross-agent context tracking, transitive	Table in Sec 6	Cross-agent delegation is a requirement and threat class; receipts are described by action, context, decision and outcome.
+S0394	behaviors	check_approval	CORRECT	system already records intents, reservations, actions, and outcomes	Sec 5	Assurance-scoped record keeps admission and policy authorization evidence checked by an observer.
+S0394	behaviors	loop_retry	CORRECT	Retries and external effects	Table, Sec 4	Commit ledger, effect record and idempotency key identify retries; unmatched retries are a recorded signal.
+S0402	behaviors	check_approval	CORRECT	A quorum of 3 of 5 Auctor units must independently evaluate and approve the request	Sec 4	Ethics verification and quorum approvals are logged with signed proofs.
+S0404	behaviors	loop_retry	BORDERLINE	Log shown IDs and inspection attempts.	Sec 3	Inspection attempts are logged events at decision checkpoints, not retries or loop iterations of a failed step.
+S0407	behaviors	loop_retry	CORRECT	attempt(a, ℓ) | attempt a of logical operation ℓ	Sec 3	History records attempts per logical operation; a retry is a second attempt.
+S0437	behaviors	loop_retry	BORDERLINE	feedback-driven evolution over repeated executions	Sec 3 (trace library)	Trajectories contain repeated executions as a content category; iteration is not an identified record element.
+S0458	behaviors	loop_retry	CORRECT	are determined in each labeling iteration and made available	Sec 4	Active learning iterations are recorded as traceability events.
+S0487	behaviors	check_approval	CORRECT	binds every reported number to a logged training run	Abstract	Claim-to-log binding and reviewer agents, with ledgers of experiments.
+S0487	behaviors	loop_retry	CORRECT	verified baseline, full-loop refinement, and claim-to-log binding	Sec 1	Experiment ledgers keep each refinement iteration.
+S0119	behaviors	check_approval	CORRECT	banking tasks with authorization checks	Abstract	Same text as S0114; trajectories keep permission decisions and denied proposals.

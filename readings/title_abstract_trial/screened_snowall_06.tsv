@@ -1,0 +1,411 @@
+id	decision	criterion	reason
+SA06000	unsure		publication records binding runs and artifacts to claims; may record execution of AI-assisted study
+SA06001	ex	EC1	prompt pattern catalog, no recorded execution
+SA06002	unsure		discovers agent models from event data of executed business processes; process mining, record may be side
+SA06003	ex	EC1	review of human trust in AI
+SA06004	ex	EC1	internal algorithmic audit process documents, no run records
+SA06005	ex	EC1	organizational control study, no recorded execution
+SA06006	unsure		title only: agent system event data concepts, compatible
+SA06007	ex	EC1	BPM discipline overview
+SA06008	unsure		vision of mining MAS models from event data; event records of executed systems
+SA06009	ex	EC5	SoK survey on AI agents for blockchain
+SA06010	ex	EC4	tamper-evident OS kernel audit logging, not an in-scope system
+SA06011	ex	EC3	agent interface design, performance only
+SA06012	ex	EC1	JSON canonicalization spec
+SA06013	ex	EC3	prompt injection position paper, no record
+SA06014	in		study contracts binding declared choices to recorded execution evidence of research agents
+SA06015	in		signed pre-execution decision records and offline-verifiable audit evidence for coding agents
+SA06016	ex	EC3	guardrails toolkit, no record
+SA06017	ex	EC3	hallucination mitigation, no record
+SA06018	ex	EC3	cost model of multi-agent pipelines, no record contribution
+SA06019	ex	EC3	LLM judge robustness
+SA06020	ex	EC3	prompt injection attacks on defenses
+SA06021	ex	EC5	survey of medical agents
+SA06022	ex	EC3	red-teaming training pipeline
+SA06023	ex	EC3	activation-based drift detection
+SA06024	ex	EC3	judge adversarial attacks
+SA06025	ex	EC3	guardrails position paper
+SA06026	ex	EC3	red-team game training
+SA06027	ex	EC1	LLM plugin security taxonomy, no record
+SA06028	ex	EC3	jailbreak defense, no record
+SA06029	ex	EC4	OS whole-system provenance intrusion detection
+SA06030	ex	EC1	ambiguity benchmark
+SA06031	ex	EC3	tool-use benchmark
+SA06032	ex	EC3	neuro-symbolic architecture, no record
+SA06033	ex	EC3	LLM defense evaluation title only, no record focus
+SA06034	ex	EC5	survey of finance agents
+SA06035	ex	EC3	prompt injection detection framework title only
+SA06036	ex	EC3	tool-call judge accuracy
+SA06037	ex	EC3	trajectories only as benchmark input for stealth judging
+SA06038	ex	EC5	survey of self-evolving agents
+SA06039	unsure		defense agents with typed reports and failure recording claimed attributable; record contribution unclear
+SA06040	ex	EC5	SoK security of agentic commerce
+SA06041	ex	EC3	attack evaluation of agents
+SA06042	ex	EC4	OS audit data collection via eBPF
+SA06043	ex	EC3	offensive capability of agents
+SA06044	ex	EC4	OS process provenance graph APT detection
+SA06045	ex	EC1	eBPF verifier validation
+SA06046	ex	EC1	eBPF container attacks
+SA06047	ex	EC5	survey of LLM planning
+SA06048	ex	EC3	agent learning manuals
+SA06049	in		passive runtime reconstruction of skill lifecycle from agent traces with OTLP export and evidence grades
+SA06050	ex	EC3	prompt injection platform
+SA06051	ex	EC1	threat taxonomy for MCP
+SA06052	ex	EC3	prompt injection detection in webpages
+SA06053	ex	EC3	trajectories as benchmark input for monitor timing
+SA06054	ex	EC3	drift metric by simulation, no record model
+SA06055	ex	EC3	planned tool dependency graph as defense, not a record
+SA06056	ex	EC3	security benchmark
+SA06057	ex	EC3	safety alignment data synthesis
+SA06058	ex	EC3	security benchmark
+SA06059	ex	EC3	synthetic training data pipeline
+SA06060	ex	EC3	synthetic dataset pipeline
+SA06061	ex	EC3	prompt injection benchmark
+SA06062	ex	EC1	LLM release report
+SA06063	ex	EC3	process reward model training
+SA06064	ex	EC3	agent RL training
+SA06065	ex	EC3	misevolution risk study, no record
+SA06066	ex	EC3	anti-scheming evaluation
+SA06067	ex	EC3	agent RL training
+SA06068	ex	EC3	MARL fine-tuning of LLMs
+SA06069	ex	EC3	agent RL algorithm
+SA06070	ex	EC5	book overview of foundation agents
+SA06071	ex	EC1	uncertainty quantification
+SA06072	ex	EC1	semantic file system
+SA06073	ex	EC3	agents as computational graphs for optimization, not a record
+SA06074	ex	EC1	uncertainty estimation toolkit
+SA06075	ex	EC1	DPO training method
+SA06076	ex	EC1	model release title only
+SA06077	ex	EC1	KL divergence title only
+SA06078	ex	EC5	scoping review
+SA06079	ex	EC3	trajectory prefix reward prediction
+SA06080	ex	EC3	backdoor detector over runs, no record contribution
+SA06081	ex	EC5	LLM overview
+SA06082	ex	EC1	emergent abilities
+SA06083	ex	EC4	MARL driving
+SA06084	ex	EC4	multi-agent driving control
+SA06085	ex	EC3	drug discovery agents title only, no record focus
+SA06086	ex	EC3	agent session alternation for MLE performance
+SA06087	ex	EC3	RL rollout checkpointing for training
+SA06088	unsure		runtime derives safe checkpoint/fork/restore/merge from the execution record; record is used but contribution is edit-safety algorithm
+SA06089	ex	EC3	idea graph for ideation quality, not a run record
+SA06090	ex	EC1	gradient estimation
+SA06091	ex	EC1	position on MAS terminology
+SA06092	ex	EC3	bias benchmark
+SA06093	ex	EC1	bias amplification benchmark
+SA06094	ex	EC1	causal inference library
+SA06095	ex	EC6	product page for agent IDE, title only
+SA06096	unsure		agentic recommender claims traceability and auditability of memory and tool use; may be side contribution
+SA06097	ex	EC3	evolutionary algorithm
+SA06098	ex	EC3	recommendation drift title only
+SA06099	in		semantic taint propagation through collaboration graph with workflow-level validation, information-flow graph of agent run
+SA06100	ex	EC3	injection attack
+SA06101	ex	EC3	jailbreak attack
+SA06102	ex	EC3	injection attack
+SA06103	ex	EC3	injection defense pipeline
+SA06104	ex	EC3	jailbreak attack
+SA06105	ex	EC3	MCP safety protocol and training data, no record
+SA06106	ex	EC3	jailbreak attack
+SA06107	ex	EC3	adversarial examples
+SA06108	ex	EC4	OS system auditing hardware
+SA06109	unsure		title only: Langfuse LLM observability and tracing; check whether a study or product doc
+SA06110	ex	EC3	trajectories only as input to verifier
+SA06111	ex	EC1	NL to LTL benchmark
+SA06112	ex	EC3	planning benchmark
+SA06113	ex	EC3	robot safety constraints
+SA06114	ex	EC3	factuality detection
+SA06115	ex	EC3	policy compiler title only, no record focus
+SA06116	ex	EC5	review title only
+SA06117	ex	EC1	RL training library
+SA06118	ex	EC3	runtime protocol enforcement, no record contribution
+SA06119	ex	EC3	task state influence experiment
+SA06120	ex	EC3	executable graph control framework
+SA06121	ex	EC3	RL training of negotiators
+SA06122	ex	EC3	workflow compiler for agent control
+SA06123	ex	EC5	systematic literature review
+SA06124	ex	EC1	MLOps overview title only, no record focus
+SA06125	ex	EC1	LLM evaluation non-determinism
+SA06126	ex	EC1	FL architectural patterns
+SA06127	ex	EC3	safety evaluation framework
+SA06128	ex	EC3	uncertainty propagation title only
+SA06129	ex	EC3	privacy benchmark
+SA06130	ex	EC3	privacy benchmark
+SA06131	ex	EC3	privacy benchmark
+SA06132	ex	EC3	privacy mitigation
+SA06133	ex	EC3	safety evaluation framework
+SA06134	ex	EC3	RL for contextual integrity
+SA06135	ex	EC3	privacy benchmark
+SA06136	ex	EC3	privacy benchmark
+SA06137	ex	EC3	privacy benchmark
+SA06138	ex	EC3	privacy benchmark with synthetic trajectories
+SA06139	ex	EC5	survey
+SA06140	ex	EC3	privacy law grounding
+SA06141	ex	EC3	privacy benchmark
+SA06142	ex	EC1	organization name only
+SA06143	ex	EC1	code overview title only
+SA06144	ex	EC1	document representation benchmark
+SA06145	ex	EC1	literature search method
+SA06146	ex	EC5	search strategy review
+SA06147	ex	EC1	RAG model
+SA06148	ex	EC1	document embeddings
+SA06149	ex	EC1	literature tool title only
+SA06150	ex	EC1	organization name only
+SA06151	ex	EC1	literature review tool title only
+SA06152	unsure		title only: Snakemake workflow system, reproducibility of data analysis runs
+SA06153	ex	EC1	claim verification
+SA06154	ex	EC3	self-training on trajectories
+SA06155	ex	EC3	agent benchmark
+SA06156	ex	EC1	productivity study
+SA06157	ex	EC3	position on formal methods title only, no record focus
+SA06158	ex	EC3	federated agent optimization
+SA06159	ex	EC3	self-improvement workspace
+SA06160	ex	EC3	video editing agents
+SA06161	ex	EC3	agent benchmark
+SA06162	ex	EC3	governance case study, no run record model
+SA06163	ex	EC3	budget awareness
+SA06164	ex	EC3	controller with validation memory for code agents
+SA06165	ex	EC3	red teaming evaluation
+SA06166	ex	EC3	efficiency method evaluation
+SA06167	unsure		causal attribution of communication edges to task outcome in MAS runs; unclear if over run records
+SA06168	ex	EC3	topology generation
+SA06169	ex	EC1	counterfactual prompting baselines
+SA06170	ex	EC3	tool safety guardrail model
+SA06171	ex	EC3	RL for multi-agent reasoning
+SA06172	ex	EC3	topology design, propagation analysis only
+SA06173	ex	EC3	agent planning
+SA06174	ex	EC1	experimental design survey
+SA06175	ex	EC3	agent network optimization
+SA06176	ex	EC3	function calling leaderboard title only
+SA06177	ex	EC3	agent pruning for efficiency
+SA06178	ex	EC5	comparative survey
+SA06179	ex	EC3	skill malware detection
+SA06180	ex	EC1	static skill analysis
+SA06181	ex	EC3	skills benchmark
+SA06182	ex	EC3	trajectory variance in evals, no record contribution
+SA06183	ex	EC1	static skill vulnerability scan
+SA06184	ex	EC3	agent security vulnerabilities and defenses
+SA06185	ex	EC5	literature review
+SA06186	ex	EC4	Falco datasheet, OS runtime security
+SA06187	ex	EC1	citation hosting title only
+SA06188	ex	EC1	static pre-publication skill scan title only
+SA06189	ex	EC1	misalignment reporting framework title only
+SA06190	ex	EC1	agent skills description title only
+SA06191	ex	EC4	OS attack investigation from logs
+SA06192	ex	EC4	OS attack investigation
+SA06193	ex	EC3	framework performance comparison
+SA06194	ex	EC3	coding agent performance
+SA06195	ex	EC3	training data generation
+SA06196	ex	EC3	trust in agentic SE essay, no record model
+SA06197	ex	EC3	agent safety testing
+SA06198	ex	EC1	test oracle generation
+SA06199	ex	EC3	test execution agent
+SA06200	ex	EC3	installation agent benchmark
+SA06201	ex	EC3	bug fixing agent
+SA06202	ex	EC1	unit test generation
+SA06203	ex	EC3	repair agent
+SA06204	ex	EC3	runtime values fed to LLM debugger, not a run record
+SA06205	ex	EC1	test generation prompting
+SA06206	ex	EC3	repo-level coding planner
+SA06207	ex	EC1	code edit prediction
+SA06208	ex	EC1	productivity of code completion
+SA06209	ex	EC3	Docker configuration agent title only
+SA06210	ex	EC3	code agents as testers title only
+SA06211	ex	EC3	code generation agents
+SA06212	ex	EC1	statistical test
+SA06213	unsure		workflow checkpoints as inspectable cases with fork and selective re-execution; record role unclear
+SA06214	unsure		title only: AI agent planning semantic conventions, possibly telemetry conventions
+SA06215	ex	EC3	guard agent
+SA06216	ex	EC3	content monitoring detectors
+SA06217	unsure		records committed safety decisions in auditable Decision Traces; may be side contribution
+SA06218	unsure		measures drift from prompt-response chains in operational traffic; trace-based diagnostic
+SA06219	ex	EC5	survey
+SA06220	ex	EC1	social media study
+SA06221	unsure		commit-time authorization with boundary monitor over witness signals emitted by runtimes
+SA06222	ex	EC3	benchmark noise protocol
+SA06223	ex	EC3	tool-use benchmark and training data
+SA06224	ex	EC1	numerical nondeterminism of inference
+SA06225	in		tool to visualize, inspect and compare SWE agent trajectories across runs
+SA06226	unsure		visual analytics of AutoML pipelines produced by runs; ML pipeline records
+SA06227	ex	EC3	agent for analysis title only
+SA06228	ex	EC1	semantic data systems perspective
+SA06229	ex	EC1	static taint analysis
+SA06230	ex	EC3	risk evaluation environments
+SA06231	ex	EC1	LLM output attribution to context
+SA06232	ex	EC3	risk benchmark
+SA06233	ex	EC3	injection defense
+SA06234	ex	EC3	tool benchmark
+SA06235	ex	EC3	injection benchmark
+SA06236	ex	EC3	injection dataset
+SA06237	ex	EC1	static RCE analysis
+SA06238	ex	EC3	causal diagram prompting for safety
+SA06239	ex	EC3	injection attack
+SA06240	ex	EC3	sandbox confinement, no record contribution
+SA06241	ex	EC1	policy enforcement analysis
+SA06242	ex	EC1	memory record authorization for multimodal models, no executed system record
+SA06243	ex	EC5	review of self-driving laboratories
+SA06244	ex	EC1	autonomous lab results
+SA06245	ex	EC1	plant phenotyping
+SA06246	ex	EC1	genetics title only
+SA06247	ex	EC1	vision transformer
+SA06248	ex	EC1	literature RAG model
+SA06249	ex	EC4	network side-channel
+SA06250	ex	EC4	network traffic fingerprinting
+SA06251	ex	EC4	network traffic model
+SA06252	ex	EC4	website fingerprinting
+SA06253	ex	EC1	RAG evaluation
+SA06254	ex	EC4	network traffic classification
+SA06255	ex	EC3	security benchmark
+SA06256	ex	EC4	network side-channel
+SA06257	ex	EC3	agent benchmark
+SA06258	ex	EC4	website fingerprinting
+SA06259	ex	EC4	website fingerprinting
+SA06260	ex	EC4	network traffic classification
+SA06261	ex	EC1	code generation benchmark
+SA06262	ex	EC4	network traffic classification
+SA06263	ex	EC4	website fingerprinting
+SA06264	ex	EC1	QA dataset
+SA06265	ex	EC1	dialogue dataset
+SA06266	ex	EC1	claim verification dataset
+SA06267	ex	EC1	statistics theory
+SA06268	ex	EC4	network traffic fingerprinting
+SA06269	ex	EC1	product announcement
+SA06270	ex	EC1	whitepaper news
+SA06271	ex	EC4	network flow classification
+SA06272	unsure		gateway intercepts MCP tool calls and tracks session-level context for information flow control; flow tracking may count as record
+SA06273	ex	EC3	agent benchmark title only
+SA06274	ex	EC3	agent performance
+SA06275	ex	EC3	injection detection model
+SA06276	ex	EC3	attack demonstration
+SA06277	ex	EC3	attack on MAS
+SA06278	ex	EC3	agent benchmark
+SA06279	ex	EC1	coding benchmark
+SA06280	ex	EC3	human-in-the-loop agent framework
+SA06281	ex	EC3	guardrail model
+SA06282	ex	EC3	attack on web agents
+SA06283	ex	EC5	survey
+SA06284	ex	EC3	jailbreak benchmark
+SA06285	ex	EC3	RAG attack
+SA06286	ex	EC3	safeguard model
+SA06287	ex	EC3	jailbreak
+SA06288	ex	EC3	jailbreak
+SA06289	ex	EC3	defense evaluation
+SA06290	ex	EC3	agent capability experiment
+SA06291	ex	EC1	repository title only, no record focus
+SA06292	ex	EC3	execution isolation architecture title only
+SA06293	ex	EC1	model release
+SA06294	unsure		audit of 33,000 agent trajectories with outcome matrix; audit over runs but trajectories may be only input
+SA06295	ex	EC3	safety topology reference architecture, no record model
+SA06296	ex	EC3	injection detection
+SA06297	ex	EC3	confidential coordination protocol
+SA06298	ex	EC3	firewall evaluation
+SA06299	ex	EC3	skill misevolution benchmark
+SA06300	ex	EC3	injection benchmark
+SA06301	ex	EC3	runtime authorization guard, no record contribution
+SA06302	ex	EC3	attack study
+SA06303	ex	EC3	attack framework
+SA06304	ex	EC3	AI scientist system, no record
+SA06305	ex	EC1	citation validity
+SA06306	ex	EC3	evolutionary coding agent
+SA06307	ex	EC3	AI scientist system
+SA06308	ex	EC3	capability evaluation of AI scientist
+SA06309	ex	EC3	research agent framework
+SA06310	ex	EC1	materials chemistry critique
+SA06311	ex	EC3	program search
+SA06312	ex	EC3	chemistry agent
+SA06313	ex	EC3	chemistry agent
+SA06314	unsure		RO-Crate packages research artefacts with provenance; unclear whether run records
+SA06315	unsure		title only: OpenTelemetry GenAI semantic conventions, telemetry for AI systems; possibly grey source
+SA06316	unsure		title only: data version control for ML pipelines, lineage tool
+SA06317	ex	EC3	scientific discovery agent system
+SA06318	ex	EC3	topological safety of MAS title only
+SA06319	ex	EC1	title only
+SA06320	ex	EC3	debate analysis
+SA06321	ex	EC1	anchoring bias
+SA06322	in		tamper-evident verifiable transcript data structure for LLM interaction records for forensics and compliance
+SA06323	ex	EC3	attack propagation
+SA06324	ex	EC1	formal game-theoretic responsibility, no executed record
+SA06325	ex	EC1	calibration verification theory
+SA06326	ex	EC1	ethics complexity
+SA06327	ex	EC3	jailbreak
+SA06328	ex	EC4	robot foundation model
+SA06329	ex	EC4	robot policy model
+SA06330	unsure		auditability framework with evidence types including logs for AI-integrating systems; run records may be side
+SA06331	unsure		continuous AI auditing infrastructure blueprint; unclear whether it records runs
+SA06332	ex	EC4	robot VLA model
+SA06333	ex	EC1	LLM serving memory
+SA06334	ex	EC4	robot VLA model
+SA06335	ex	EC4	robot swarm
+SA06336	ex	EC3	embodied agent skill library
+SA06337	ex	EC4	robotics grounding
+SA06338	ex	EC1	philosophy of responsibility gaps
+SA06339	ex	EC1	game theory value
+SA06340	ex	EC1	patent localization
+SA06341	ex	EC1	psychology of causal judgment
+SA06342	ex	EC1	unrelated
+SA06343	ex	EC1	hardware standard title only
+SA06344	ex	EC1	regulation text
+SA06345	ex	EC3	position on action alignment
+SA06346	ex	EC3	over-privilege benchmark
+SA06347	ex	EC3	cross-user contamination evaluation
+SA06348	ex	EC3	memory leakage evaluation
+SA06349	ex	EC3	safety benchmark
+SA06350	ex	EC3	decoding defense
+SA06351	ex	EC1	AI audit practice taxonomy, no run records
+SA06352	ex	EC3	fine-tuning safety
+SA06353	ex	EC1	software supply chain attacks
+SA06354	ex	EC3	delegation position title only
+SA06355	in		dataset of 31264 annotated real agent execution trajectories for process anomaly audit and localization
+SA06356	ex	EC3	ranking manipulation benchmark
+SA06357	ex	EC3	alignment training
+SA06358	unsure		title only: verifiable behavioral governance for agents, may record behavior
+SA06359	ex	EC3	belief dynamics modeling
+SA06360	ex	EC3	consensus dynamics analysis
+SA06361	ex	EC4	multi-agent pathfinding
+SA06362	ex	EC3	simulation library
+SA06363	ex	EC3	planning evaluation
+SA06364	ex	EC1	context attribution
+SA06365	ex	EC1	answer attribution to retrieved context
+SA06366	ex	EC1	model explanation
+SA06367	ex	EC1	model interpretability
+SA06368	ex	EC1	no content
+SA06369	ex	EC3	architecture search with replay
+SA06370	ex	EC3	harness engineering benchmark
+SA06371	ex	EC3	guardrail training
+SA06372	unsure		healthcare agent benchmark with normalized intervention trace and auditability dimension; record role unclear
+SA06373	ex	EC3	leakage benchmark
+SA06374	unsure		lifecycle checkpoints organizing post-run evidence across 6560 runs; benchmark with evidence per execution
+SA06375	ex	EC4	MARL teaming
+SA06376	ex	EC1	bioinformatics
+SA06377	ex	EC3	biomedical agent
+SA06378	ex	EC1	bioinformatics
+SA06379	ex	EC1	ML leakage survey and info sheets, no run record
+SA06380	ex	EC1	protein stability
+SA06381	ex	EC3	tool-augmented LLM
+SA06382	ex	EC1	shortcut learning
+SA06383	ex	EC1	payment protocol security
+SA06384	ex	EC1	on-chain payment measurement
+SA06385	ex	EC1	title only unrelated
+SA06386	ex	EC1	financial stability board
+SA06387	ex	EC1	management essay
+SA06388	ex	EC1	payment protocol title only
+SA06389	ex	EC1	title only unrelated
+SA06390	ex	EC1	risk management framework, no run record
+SA06391	ex	EC1	internal audit governance model
+SA06392	ex	EC3	computer-use agent training data
+SA06393	ex	EC3	agent system generation
+SA06394	ex	EC3	guardrail agent over trajectories
+SA06395	ex	EC3	LLM agents applied to process mining tasks
+SA06396	ex	EC3	process discovery algorithm, logs only as input
+SA06397	ex	EC1	title only unrelated
+SA06398	ex	EC3	agent benchmark
+SA06399	ex	EC1	LLM evaluation title only
+SA06400	ex	EC3	failure prediction, traces only as model input
+SA06401	ex	EC3	routing layer, logs only as input
+SA06402	ex	EC3	distillation
+SA06403	ex	EC5	survey
+SA06404	ex	EC1	graph anomaly detection
+SA06405	ex	EC1	graph anomaly detection
+SA06406	ex	EC1	test-time adaptation
+SA06407	ex	EC3	malicious agent detection model
+SA06408	ex	EC3	backdoor defense
+SA06409	ex	EC3	delegation format routing

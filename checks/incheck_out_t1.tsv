@@ -1,0 +1,17 @@
+id	decision	criterion	reason	quote	where
+N0032	ex	EC3	Conformal stopping gate uses run records only as scorer input.	G-CARB selects scorer evidence along observable dependencies from private sources to outgoing actions.	Abstract
+N0068	ex	EC3	Learned Markov error predictor over logs; no record contribution.	A Jump Detection mechanism identifies logic breaches by monitoring risk mutations.	Introduction
+N0089	in	IC2	Provenance descriptors with origins and revocation label agent memory derivations; position paper.	Each descriptor records the counters of all the pages its memory came from	Section 2
+N0116	in	IC2	Typed record model with provenance graph, handles, and gates over RE agent workflow, evaluated.	The provenance graph also records intermediate extraction analyst instructions.	RARE-Guard
+N0178	ex	EC3	Session graph only feeds supervised attack classifier; graph not the contribution.	encodes each agent session as a graph (tool calls as nodes, sequential and data-flow links as edges)	Abstract
+N0208	ex	EC3	Node impact scores for training and LLM attribution; trace is input.	providing a structure-aware dense re- ward for Orchestrator training	Abstract
+N0282	ex	EC3	Trace checks serve as evaluation metric for skill regressions.	The framework independently computes ground truth per run	Abstract
+N0299	ex	EC3	Empirical study of skill harm; trajectories only evidence for paired comparison.	we construct paired target/reference executions that use a no-skill or semantically matched skill	Introduction
+N0393	in	IC2	Typed admission boundary with named outcome classes makes agent failures attributable from runtime traces.	the runtime records agent admission, the first prompt, and the network block against the C2 endpoint	Evaluation
+N0594	ex	EC3	Replays validation commands to grade test adequacy; trajectory is analysis input.	captures each validation command at its exact working-tree state	Abstract
+S0087	in	IC2	Audit method over large collections of agent traces to find safety violations.	To identify safety violations, auditors often search over large sets of agent traces.	Abstract
+S0098	ex	EC3	Telemetry feeds drift detection and release policy, not a record contribution.	logs replayable telemetry, computes drift signals across semantic inputs	Introduction
+S0108	in	IC2	Signed agent-access decision receipt with integrity controls for accountability of agent requests.	a compact decision record generated at a publisher or API edge and preserved for	Abstract
+S0205	in	IC2	Run-logger captures coding-agent session events for supervision, evaluated in user study.	The run-logger captures Copilot conversations through read-only SQLite polling and preserves raw records	Implementation
+S0260	ex	EC3	Recovery decision contract; audit records are secondary to checkpoint reuse.	recoverability as a system primitive that makes reuse an explicit decision	Abstract
+S0269	ex	EC3	Hallucination benchmark judges trajectories; trace is input to metric.	we decompose trajectories into atomic actions,	Abstract

@@ -1,0 +1,231 @@
+id	decision	criterion	reason
+PR000	ex	EC3	environment and grader certification for agent benchmarks, not a run record
+PR001	ex	EC3	privacy leakage judge agent, reasoning traces only as output
+PR002	ex	EC3	benchmark evidence dependence audit, no execution record contribution
+PR003	ex	EC3	prompt injection attack via MCP, no record model
+PR004	ex	EC3	video agent distillation from teacher trajectories
+PR005	ex	EC3	context policy cost measurement for coding agents, not a record contribution
+PR006	unsure		re-verifies agent self-asserted fix claims in a multi-agent audit layer against artifacts
+PR007	ex	EC3	agent audits a web corpus, trajectories only released as data
+PR008	ex	EC3	offline verification identifiability theory, no record model
+PR009	ex	EC3	lineage-aware context for harness optimization, not provenance of runs
+PR010	ex	EC4	control theory multi-agent systems
+PR011	ex	EC3	experience memory evaluation for driving agents
+PR012	in		agent-submitted approvals recomputed from platform records and session transcripts for audit evidence
+PR013	ex	EC3	structured observation for canvas editing agents
+PR014	unsure		accountability and evidence linkage position for agentic systems, record model unclear
+PR015	ex	EC3	feeder restoration benchmark for LLM agents, no record contribution
+PR016	ex	EC4	robot motion planning with legal games
+PR017	ex	EC4	Q-learning pricing agents, not an agent system run record
+PR018	ex	EC4	active inference HVAC control
+PR019	ex	EC3	memory leakage audit of agents via paired runs, no record model
+PR020	ex	EC3	output reliability monitor for earth observation model
+PR021	ex	EC3	agent operable 3D city representation
+PR022	ex	EC3	guardrail classifier for agent actions
+PR023	ex	EC3	decision protocol for TCM benchmark, not a record
+PR024	ex	EC3	partner information study in embodied agents
+PR025	unsure		signed source records from accessibility log used to authorize Android agent actions
+PR026	ex	EC3	speculative rollouts for agentic RL speed
+PR027	ex	EC3	cost analysis of coding agent trajectories, trajectories as input
+PR028	ex	EC3	optimization agent using its own trajectory as context
+PR029	ex	EC3	memory system for manipulation policies
+PR030	ex	EC3	behavioral study of LLM agent group favoritism
+PR031	unsure		audit counting visual evidence touches from pipeline traces plus reuse certification
+PR032	ex	EC3	learns skills from telemetry logs, logs only as training input
+PR033	ex	EC4	git repository lineage and merge conflict prediction
+PR034	ex	EC4	logging code removal in software maintenance
+PR035	ex	EC3	equivalence judgment measurement for hypothesis generation
+PR036	ex	EC3	PU ranking of safety monitor alarms
+PR037	unsure		human audit of web agent trajectories with first consequential error identification
+PR038	ex	EC3	evaluation of decision models for harnesses
+PR039	ex	EC4	control theory safe controller synthesis
+PR040	ex	EC4	auditing 3D worlds, different sense of audit
+PR041	unsure		audit of evidence selection from logged agent search trajectories and probabilities
+PR042	ex	EC3	observation budgeting for agent prospective memory
+PR043	in		receipts binding claims, evidence, and execution trace for replayable tool agent audit
+PR044	ex	EC3	virtual human agent framework
+PR045	ex	EC3	deception benchmark for agent governance boards
+PR046	ex	EC3	salvage of cached sub-results under intent revision
+PR047	ex	EC3	black-box audit of agent use of logged experience, memory evaluation
+PR048	ex	EC3	world model post-training analysis
+PR049	ex	EC1	fiscal accounting framework, no executed system record
+PR050	ex	EC3	black-box reliability audit of debate distilled verifiers
+PR051	ex	EC3	context compression training for SWE agents
+PR052	ex	EC3	audit of predictor input use claims, not of agent run records
+PR053	ex	EC4	MARL observation adapters
+PR054	unsure		audit mechanism for silent failures along agent to tool interaction chains
+PR055	unsure		annotation protocol with evidence anchors over tool agent traces
+PR056	ex	EC3	theory of mind probes on negotiation transcripts
+PR057	ex	EC4	ad hoc network deployment geometry
+PR058	ex	EC1	EHR event conversion with source links, not a computational run
+PR059	ex	EC3	observation supervision for agent RL
+PR060	ex	EC3	coding of conversation turns for a reflection agent trial
+PR061	ex	EC4	detecting log file exposure in CMS plugins
+PR062	ex	EC3	earth observation agent framework with workflow memory as design element
+PR063	ex	EC4	quantum Wigner friend circuits
+PR064	ex	EC3	skill collection design audit
+PR065	ex	EC3	measurement audit of evaluation metrics, not run record contribution
+PR066	ex	EC3	update admission testing for embodied agents
+PR067	ex	EC4	game theory model selection from offline logs
+PR068	ex	EC3	eviction counterfactual audit of agent memory
+PR069	unsure		process mining agenda over event logs and action evidence for agentic systems
+PR070	unsure		executable audit of AI research agent claims from frozen run records
+PR071	ex	EC4	capture the flag game theory
+PR072	ex	EC5	survey of efficient GUI agents
+PR073	ex	EC3	world model and policy training analysis
+PR074	ex	EC3	deference pilot audit of imaging agent behaviour
+PR075	in		preserved evidence bundles with verifiable log commitments for cross-org agent workflow audit
+PR076	unsure		control room with replay and portable run packs for agent society runs
+PR077	ex	EC3	answer churn audit of retrieval QA, no run record model
+PR078	ex	EC3	medical imaging agent pipeline
+PR079	ex	EC4	discrete-event supervisory control theory
+PR080	ex	EC4	agent-based transport simulation modelling
+PR081	ex	EC3	calibration analysis over debate traces, traces only as data
+PR082	ex	EC3	evaluation of self-evolving agent methods
+PR083	ex	EC3	agentic code porting case, not provenance
+PR084	unsure		damage measured from database state diffs across repeated agent runs
+PR085	ex	EC3	search over chat logs as agent memory
+PR086	ex	EC3	self-evolving agent memories from trajectories
+PR087	unsure		point-in-time evaluation framework producing per-run audit artifacts for trading agents
+PR088	ex	EC3	self-distillation training for agents
+PR089	ex	EC3	memory update ledger for agents, not execution record
+PR090	ex	EC5	survey of language roles in embodied agents
+PR091	ex	EC3	observation budget planning for text-to-SQL agents
+PR092	ex	EC3	speculative execution for agent serving latency
+PR093	ex	EC3	safety invariants for irreversible actions, no record model
+PR094	ex	EC3	shopping agent benchmark built from user logs
+PR095	ex	EC3	validity audit of safety benchmark scores
+PR096	ex	EC3	financial model grading benchmark
+PR097	ex	EC3	causal inference agent package
+PR098	ex	EC3	red teaming CLI agents for harm
+PR099	ex	EC3	fact-checking article pipeline with citation auditing
+PR100	ex	EC3	step reward channel sensitivity, traces as input
+PR101	ex	EC3	observation compression for coding agents
+PR102	ex	EC3	observational study of coding agent run scores
+PR103	ex	EC3	agentic search for dataset discovery
+PR104	ex	EC3	retrieval assistant for battery diagnosis, traceable evidence only in the answer sense
+PR105	ex	EC3	hypothesis generation pipeline over a knowledge graph
+PR106	ex	EC4	MARL with temporal logic specifications
+PR107	unsure		LLM operator agents for process control with auditable trajectories and logbook
+PR108	ex	EC3	observation interface for computer use agents
+PR109	ex	EC3	ECG reporting agents, evidence binding is a UI feature of the report
+PR110	ex	EC3	dependency graph for document editing agents
+PR111	ex	EC3	multi-agent screening pipeline for depression prediction
+PR112	ex	EC3	demonstration format for agent planning
+PR113	ex	EC4	imitation learning of red agent policy in cyber range
+PR114	ex	EC3	hallucination profiling for legal AI
+PR115	ex	EC3	fraud detection agent
+PR116	ex	EC3	attention analysis of tool selection
+PR117	ex	EC3	audit risk scoring agents for finance
+PR118	ex	EC3	formalization quality audit for autoformalization
+PR119	ex	EC3	self-distillation training for agents
+PR120	ex	EC3	log-probability and judge signals of debate reasoning, not a record contribution
+PR121	ex	EC3	observation masking for search agents
+PR122	ex	EC4	satellite cluster reinforcement learning
+PR123	ex	EC3	document translation agent
+PR124	ex	EC3	HTML reduction evaluation for web agents
+PR125	ex	EC3	in-group trust bias study of agents
+PR126	ex	EC3	prompt compression for agents
+PR127	ex	EC4	shared RL policy for game NPCs
+PR128	ex	EC4	control theory observer design
+PR129	ex	EC3	benchmark of observation contract compliance
+PR130	ex	EC4	MARL path finding robustness
+PR131	ex	EC3	RL credit assignment for CLI agents
+PR132	ex	EC3	multi-agent reasoning framework for QA
+PR133	ex	EC3	observation granularity for web agents
+PR134	ex	EC3	self-evolving rubric policy for trading agents
+PR135	ex	EC3	meta planner training for EO agents
+PR136	ex	EC1	terms of service analysis, no executed system record
+PR137	ex	EC3	interactive EO environment and trajectory data for training
+PR138	ex	EC3	static security audit of agent skill packages
+PR139	ex	EC4	game theoretic fraud audit policies
+PR140	unsure		runtime governance monitoring agent behavior drift with statistical estimators
+PR141	ex	EC4	visual control observation adaptation
+PR142	ex	EC4	control with temporal logic and observers
+PR143	ex	EC3	next activity prediction over event logs
+PR144	ex	EC3	observation compression for terminal agents
+PR145	ex	EC1	forkable shared log for streaming data, not an execution record
+PR146	ex	EC3	prompt injection through logs benchmark
+PR147	ex	EC4	artificial life agent coupling
+PR148	ex	EC1	theoretical accountability impossibility result, no recorded system
+PR149	ex	EC3	RL tuned MLLM agent for EO
+PR150	ex	EC3	observation representation study for web agents
+PR151	unsure		replayable runtime benchmark requiring auditable structured evidence from agent episodes
+PR152	ex	EC3	tool creation agent for EO
+PR153	ex	EC3	data synthesis and benchmark repair for function calling
+PR154	ex	EC3	auditing agent for dark patterns on websites
+PR155	ex	EC3	cooperation evaluation framework and repair for agents
+PR156	ex	EC3	latent variable discovery with LLMs
+PR157	ex	EC4	distributed observers for linear systems
+PR158	ex	EC4	control with STL and observers
+PR159	ex	EC3	multi-agent smart contract auditing coordination
+PR160	ex	EC3	content analysis of an agent social network
+PR161	ex	EC3	behavior tree policy distilled from execution logs, logs as input
+PR162	ex	EC4	differentially private consensus control
+PR163	ex	EC3	pharma co-scientist with source-linked answers
+PR164	ex	EC4	MARL for connected vehicles
+PR165	ex	EC4	control theory observers
+PR166	ex	EC3	state memory design for GUI agent
+PR167	ex	EC3	auditing agent inspects fine-tuning datasets and models, no run record
+PR168	ex	EC4	scene graph simulation for embodied AI
+PR169	ex	EC3	astronomy multi-agent interpretation framework
+PR170	ex	EC3	stylized assistant for official accounts
+PR171	ex	EC4	clinical cohort study
+PR172	ex	EC4	honeypot cybersecurity log analysis
+PR173	ex	EC2	ledger-anchored agent cards and payments, static identity metadata
+PR174	ex	EC3	ophthalmic hallucination benchmark and agent workflow
+PR175	ex	EC3	model auditing agent for distribution shift, not run records
+PR176	ex	EC4	global games coordination theory
+PR177	ex	EC3	observation reduction for web agents
+PR178	ex	EC4	MARL satellite planning
+PR179	ex	EC4	human perception of RL learning
+PR180	ex	EC3	environment logs used as retrieval context for tutoring agent
+PR181	ex	EC4	security compliance audit by an agent, not run audit
+PR182	ex	EC4	MARL delayed observation training
+PR183	ex	EC4	swarm subgraph isomorphism algorithm
+PR184	ex	EC3	supervisory enforcement agents for drone safety, no record model
+PR185	ex	EC4	control theory observers
+PR186	ex	EC3	Minecraft agent policy and training dataset
+PR187	ex	EC4	attack resilient consensus control
+PR188	ex	EC4	stochastic differential game theory
+PR189	ex	EC4	model based MARL with observation loss
+PR190	ex	EC4	formation control with observers
+PR191	ex	EC4	event triggered consensus control
+PR192	ex	EC4	smartwatch intervention agent for daily procedures
+PR193	ex	EC4	adversarial attacks on RL controllers
+PR194	ex	EC4	economic agent-based model
+PR195	ex	EC4	ambient sensing companion agent
+PR196	ex	EC4	security log summarization chatbot, not an agent run record
+PR197	ex	EC4	resilient consensus geometry
+PR198	ex	EC4	fairness auditing of platforms, different sense of audit
+PR199	ex	EC4	DQN chatbot for evolving problems
+PR200	ex	EC4	artificial life finite state machines
+PR201	ex	EC4	epistemic logic complexity
+PR202	ex	EC4	ledger network simulator
+PR203	ex	EC4	motion planning with temporal logic RL
+PR204	ex	EC4	game theoretic occlusion inference
+PR205	ex	EC4	observation quantization for control
+PR206	ex	EC4	economic agent-based model calibration
+PR207	ex	EC4	positive consensus control
+PR208	ex	EC4	learning interaction kernels of particle systems
+PR209	ex	EC4	coordinated tracking control
+PR210	ex	EC4	positive consensus control
+PR211	ex	EC4	epistemic logic model checking
+PR212	ex	EC4	distributed ledger rate control economics
+PR213	ex	EC4	global games theory
+PR214	ex	EC3	assistive RL pretrained on offline behavior data
+PR215	ex	EC4	blockchain attack simulator
+PR216	ex	EC4	MDP policies for human execution
+PR217	ex	EC4	COVID transmission simulation
+PR218	ex	EC4	search engine bias audit with virtual agents
+PR219	ex	EC4	supervisory control theory
+PR220	ex	EC4	agent-based economics methodology
+PR221	ex	EC4	imitation learning copycat problem
+PR222	ex	EC4	online learning in games
+PR223	ex	EC4	adaptive synchronization control
+PR224	ex	EC4	MARL policy optimization
+PR225	ex	EC1	auditability requirements specification for a lawsuit distribution system, no run record
+PR226	ex	EC4	synchronization protocol design
+PR227	ex	EC4	multi-agent bandit theory
+PR228	in		conformance checking of event logs of multi-agent systems against nested Petri nets
+PR229	ex	EC4	distributed observer design

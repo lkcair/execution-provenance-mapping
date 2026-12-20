@@ -1,0 +1,408 @@
+id	decision	criterion	reason
+SB11000	ex	EC1	marine robot telemetry FAIR data, no workflow run
+SB11001	ex	EC1	robot conformance testing
+SB11002	ex	EC1	robotics requirements specification
+SB11003	ex	EC1	surgical robotics reproducibility position
+SB11004	ex	EC1	robot field testing experience
+SB11005	ex	EC5	systematic review of robot testing
+SB11006	ex	EC1	HRI user study replicability
+SB11007	ex	EC1	robotics simulation testing survey
+SB11008	ex	EC1	robot navigation system
+SB11009	ex	EC1	robotics testing challenges study
+SB11010	ex	EC2	FAIR principles considerations
+SB11011	ex	EC1	Alzheimer detection model, no abstract
+SB11012	ex	EC1	Alzheimer multimodal classifier
+SB11013	ex	EC1	brain tumor CNN classifier
+SB11014	ex	EC1	crowd congestion video analysis
+SB11015	ex	EC6	editorial on neuroscience reproducibility
+SB11016	ex	EC1	brain modeling simulation toolkit
+SB11017	ex	EC1	workflow composition ontology, no run record
+SB11018	ex	EC4	satellite telemetry anomaly dataset
+SB11019	ex	EC1	time series forecasting model
+SB11020	ex	EC1	workflow composition, no run record
+SB11021	ex	EC1	time series anomaly benchmark
+SB11022	ex	EC1	feature extraction library
+SB11023	ex	EC5	review of anomaly detection, no abstract
+SB11024	ex	EC3	RAG hijack attack
+SB11025	ex	EC1	LLM vulnerability probing framework
+SB11026	ex	EC3	RAG backdoor attack
+SB11027	ex	EC3	RAG privacy leakage attacks
+SB11028	ex	EC1	trust services criteria guide
+SB11029	ex	EC1	security control catalog
+SB11030	ex	EC5	bibliometric review AI enzymes
+SB11031	ex	EC1	protein function predictor
+SB11032	ex	EC1	peptide generation model
+SB11033	ex	EC5	XAI molecular design perspective
+SB11034	ex	EC1	compound protein interaction model
+SB11035	ex	EC2	Gene Ontology database update
+SB11036	ex	EC5	peptide chemical space review
+SB11037	ex	EC2	enzyme database update
+SB11038	ex	EC2	UniProt API resource
+SB11039	ex	EC2	Protein Data Bank review
+SB11040	ex	EC5	protein language model review
+SB11041	ex	EC2	InterPro database update
+SB11042	ex	EC2	PubChem database update
+SB11043	ex	EC2	STRING database update
+SB11044	ex	EC2	RefSeq database report
+SB11045	ex	EC2	PRIDE repository update
+SB11046	ex	EC2	KEGG database
+SB11047	ex	EC1	genomic data recipes tool, no run record
+SB11048	ex	EC2	Reactome knowledgebase update
+SB11049	ex	EC2	AlphaFold database update
+SB11050	ex	EC2	ChEMBL database update
+SB11051	ex	EC1	reproducibility practices guide, no record model
+SB11052	ex	EC5	review of bioinformatics workflow systems
+SB11053	ex	EC2	PANTHER knowledgebase
+SB11054	ex	EC5	review of interaction databases
+SB11055	ex	EC2	BioGRID database
+SB11056	ex	EC2	biological databases chapter, no abstract
+SB11057	ex	EC3	LLM judge rubric benchmark
+SB11058	ex	EC3	agent self-awareness benchmark
+SB11059	in		agent trajectory fingerprinting and auditing
+SB11060	ex	EC1	LLM annotation user experiment
+SB11061	ex	EC1	LLM annotation evaluation
+SB11062	ex	EC1	LLM thematic analysis framework
+SB11063	unsure		semantic annotation of process mining event logs
+SB11064	ex	EC1	dialogue act annotation standard
+SB11065	ex	EC1	policy to rule translation, no run record
+SB11066	ex	EC1	shape packing search
+SB11067	ex	EC1	AI explanation guidance, no abstract
+SB11068	ex	EC6	untitled DOI record, no abstract
+SB11069	ex	EC1	knowledge source quality ontology
+SB11070	in		per-decision event schema for ML systems
+SB11071	ex	EC1	legal experts XAI focus study
+SB11072	ex	EC1	explanation requirements typology
+SB11073	ex	EC1	copyright risk checker tool
+SB11074	ex	EC1	digital rule of law essay
+SB11075	unsure		knowledge graph of ML development metadata
+SB11076	ex	EC1	money laundering CNN with SHAP
+SB11077	ex	EC1	incident detection tool
+SB11078	ex	EC5	systematic mapping XAI ethics
+SB11079	ex	EC5	mapping study trustworthy AI manufacturing
+SB11080	ex	EC1	specifying trustworthy autonomous systems
+SB11081	ex	EC1	explanation taxonomy, no run record
+SB11082	ex	EC1	explanation typology, no run record
+SB11083	ex	EC5	XAI finance literature review
+SB11084	ex	EC4	OS-level provenance graphs
+SB11085	ex	EC1	containers for reproducibility vision
+SB11086	ex	EC1	image registration tool, no abstract
+SB11087	ex	EC1	pipeline choice effect on neuroimaging
+SB11088	ex	EC1	software release record, no abstract
+SB11089	ex	EC1	supporting data for numerical perturbation study
+SB11090	ex	EC1	CNN numerical uncertainty
+SB11091	ex	EC1	CI for neuroimaging pipeline comparison
+SB11092	ex	EC1	Monte Carlo arithmetic pipeline instability
+SB11093	ex	EC1	OS update numerical perturbation
+SB11094	ex	EC1	Monte Carlo data augmentation
+SB11095	ex	EC1	numerical instability in brain pipelines
+SB11096	ex	EC5	self-explainability literature review
+SB11097	ex	EC5	energy systems review
+SB11098	unsure		runtime provenance collection for autonomous systems
+SB11099	ex	EC6	conference citation only, no abstract
+SB11100	ex	EC2	FAIR software principles, no abstract
+SB11101	ex	EC1	physics simulation software
+SB11102	ex	EC1	simulation data compression
+SB11103	ex	EC1	solver design
+SB11104	ex	EC1	fluid dynamics numerics
+SB11105	ex	EC1	weather output visualization, no abstract
+SB11106	ex	EC1	ensemble data visualization
+SB11107	ex	EC1	weather ensemble visualization, no abstract
+SB11108	ex	EC1	hydrology model description, no abstract
+SB11109	ex	EC1	disaster statistics report
+SB11110	ex	EC1	climate scepticism essay
+SB11111	ex	EC1	what-if analysis grammar
+SB11112	ex	EC1	rainfall visual system
+SB11113	ex	EC1	time series visual analytics
+SB11114	ex	EC1	precipitation model visual analysis
+SB11115	ex	EC1	weather ensemble visualization, no abstract
+SB11116	ex	EC1	spatial time series visualization
+SB11117	ex	EC1	wildfire ensemble visualization
+SB11118	ex	EC1	urban computing perspective
+SB11119	ex	EC1	heat risk visual analytics
+SB11120	ex	EC1	ERP supply chain cybersecurity
+SB11121	ex	EC1	LLM unlearning decoding method
+SB11122	ex	EC1	LLM unlearning via model editing
+SB11123	ex	EC1	unlearning terminology position
+SB11124	ex	EC1	LLM unlearning with policy optimization
+SB11125	ex	EC1	unlearning and knowledge encoding study
+SB11126	ex	EC1	unlearning benchmark framework
+SB11127	ex	EC1	certified unlearning method
+SB11128	ex	EC1	system-aware unlearning algorithm
+SB11129	ex	EC1	unlearning under overparameterization
+SB11130	ex	EC1	unlearning reversibility analysis
+SB11131	ex	EC1	unlearning policy framework
+SB11132	ex	EC1	LLM unlearning metrics and objectives
+SB11133	ex	EC1	unlearning preference optimization
+SB11134	ex	EC1	unlearning evaluation benchmark
+SB11135	ex	EC1	exact unlearning sharded training
+SB11136	ex	EC1	textual unlearning auditing attack
+SB11137	ex	EC1	pretrained LLM unlearning benchmark
+SB11138	ex	EC1	LLM unlearning perspective
+SB11139	ex	EC1	exact unlearning in-context learning
+SB11140	ex	EC1	unlearning benchmark
+SB11141	ex	EC1	in-context unlearning method
+SB11142	ex	EC1	LLM suite with training checkpoints
+SB11143	ex	EC1	knowledge unlearning by gradient ascent
+SB11144	ex	EC1	memorization quantification
+SB11145	ex	EC1	theory of unlearning definitions
+SB11146	ex	EC1	adaptive unlearning theory
+SB11147	ex	EC1	unlearning algorithms theory
+SB11148	ex	EC1	data deletion for convex models
+SB11149	ex	EC1	prompt tuning unlearning, no abstract
+SB11150	ex	EC1	recurrent memory record omission
+SB11151	ex	EC1	building energy simulation workflow
+SB11152	ex	EC2	building data model benchmark
+SB11153	ex	EC1	exoskeleton gait therapy
+SB11154	ex	EC1	GenAI scientific discovery test
+SB11155	ex	EC1	self-driving labs human role, no abstract
+SB11156	ex	EC3	rare disease agent system, no record
+SB11157	ex	EC1	closed-loop AI chemistry, no abstract
+SB11158	ex	EC1	self-driving lab performance metrics
+SB11159	ex	EC1	wearable sensor algorithms
+SB11160	ex	EC1	clinical notes embeddings, no abstract
+SB11161	ex	EC4	patient monitoring agents and event processing
+SB11162	ex	EC1	SBOM confidentiality architecture
+SB11163	ex	EC1	TEE hardware attack
+SB11164	ex	EC1	cybersecurity ontology evaluation
+SB11165	ex	EC1	Web3 supply chain security
+SB11166	ex	EC2	SBOM audit anchoring on ledger
+SB11167	ex	EC1	verifiable computation framework
+SB11168	ex	EC5	supply chain security research directions
+SB11169	unsure		verifiable evidence collection across software lifecycle
+SB11170	ex	EC1	supply chain smell detection
+SB11171	ex	EC1	build assurance with blockchain
+SB11172	ex	EC5	supply chain security literature review
+SB11173	ex	EC2	SBOM tool accuracy
+SB11174	ex	EC2	SBOM generator correctness
+SB11175	ex	EC5	supply chain defense SoK
+SB11176	ex	EC1	XZ backdoor attack path
+SB11177	ex	EC1	credential revocation via attestation
+SB11178	ex	EC2	SBOM vulnerability assessment
+SB11179	ex	EC1	DevOps security methodology
+SB11180	ex	EC1	CI/CD tooling deployment
+SB11181	ex	EC1	CI/CD security practices
+SB11182	ex	EC1	verifiable builds experience
+SB11183	ex	EC5	DevSecOps systematic review
+SB11184	ex	EC1	DevOps security verification project
+SB11185	ex	EC1	CI/CD pipeline on Kubernetes with TEE
+SB11186	ex	EC1	TEE memory corruption
+SB11187	ex	EC1	container runtime performance
+SB11188	ex	EC1	supply chain security in CI/CD, no abstract
+SB11189	ex	EC1	CI workflow security, no abstract
+SB11190	ex	EC4	log4shell vulnerability
+SB11191	ex	EC5	DevSecOps literature review, no abstract
+SB11192	ex	EC1	blockchain diffusion, no abstract
+SB11193	ex	EC1	commit signing analysis
+SB11194	ex	EC1	code vulnerability detection, no abstract
+SB11195	ex	EC1	malicious AI models supply chain
+SB11196	ex	EC2	AI model ecosystem security discussion
+SB11197	ex	EC2	AI bill of materials guide
+SB11198	ex	EC1	model hub poisoning detection
+SB11199	ex	EC1	package poisoning detection
+SB11200	ex	EC1	NLP backdoor detection
+SB11201	ex	EC2	blockchain SBOM sharing
+SB11202	ex	EC1	software attestations spec, no abstract
+SB11203	ex	EC1	AI supply chain news item, no abstract
+SB11204	ex	EC1	model scanning tool, no abstract
+SB11205	unsure		manifest-bound release approval audit for data pipeline
+SB11206	ex	EC6	workshop summary
+SB11207	unsure		re-derivability of quantized model artifacts and build record
+SB11208	ex	EC5	healthcare AI fairness survey
+SB11209	ex	EC5	healthcare AI bias review
+SB11210	ex	EC1	clinical AI recommendations consensus
+SB11211	ex	EC5	healthcare AI ethics review
+SB11212	ex	EC5	AI bias review in radiology
+SB11213	ex	EC5	AI bias systematic review
+SB11214	ex	EC1	fairness dashboard project
+SB11215	ex	EC5	healthcare data provenance review
+SB11216	ex	EC1	healthcare AI fairness perspective
+SB11217	ex	EC5	bias systematic review
+SB11218	ex	EC1	CVD model bias study
+SB11219	ex	EC1	ML robustness measures
+SB11220	ex	EC1	pulse oximetry cohort study
+SB11221	ex	EC1	health AI regulation analysis
+SB11222	ex	EC1	CDSS explainability normative analysis
+SB11223	ex	EC1	fairness toolkit, no abstract
+SB11224	ex	EC1	health IT regulation news, no abstract
+SB11225	ex	EC1	healthcare AI impacts report, no abstract
+SB11226	ex	EC6	conference proceedings, no abstract
+SB11227	unsure		health coach architecture with audit of response production
+SB11228	ex	EC1	bias in generated code
+SB11229	ex	EC1	asset administration platform, no abstract
+SB11230	ex	EC1	graph database, no abstract
+SB11231	ex	EC1	manufacturing decision support, no abstract
+SB11232	ex	EC5	knowledge graph survey, no abstract
+SB11233	ex	EC1	production systems reference architecture, no abstract
+SB11234	ex	EC1	manufacturing systems report, no abstract
+SB11235	ex	EC5	ISA-95 literature review, no abstract
+SB11236	ex	EC6	product documentation, no abstract
+SB11237	ex	EC5	data catalog multivocal review
+SB11238	ex	EC5	data mesh metadata review
+SB11239	ex	EC1	financial data lake architecture
+SB11240	ex	EC5	literature review of data architectures
+SB11241	ex	EC1	data mesh governance
+SB11242	ex	EC1	data mesh governance concepts
+SB11243	ex	EC5	data mesh gray literature review
+SB11244	ex	EC5	warehouse to lakehouse review
+SB11245	ex	EC5	stream processing survey
+SB11246	ex	EC5	data lake state of the art
+SB11247	ex	EC1	data mesh book, no abstract
+SB11248	ex	EC1	lakehouse platform, no abstract
+SB11249	ex	EC1	data mesh concepts, no abstract
+SB11250	ex	EC1	table storage system, no abstract
+SB11251	ex	EC1	multimodal data quality classifier
+SB11252	ex	EC1	format and output diversity
+SB11253	ex	EC1	synthetic text evaluation
+SB11254	ex	EC1	energy simulation CI/CD framework
+SB11255	ex	EC2	SBOM minimum elements
+SB11256	ex	EC1	coding agent write admission control
+SB11257	unsure		AI scientist failure detection using trace logs
+SB11258	ex	EC3	algorithm engineering benchmark
+SB11259	ex	EC3	scientific discovery agent benchmark
+SB11260	ex	EC1	world model evaluation metrics
+SB11261	ex	EC3	open-ended task selection
+SB11262	ex	EC1	open-ended RL algorithm
+SB11263	unsure		research agent credit attribution and harness replay
+SB11264	ex	EC1	rollback framework for confidential cloud apps
+SB11265	unsure		LLM action runtime with undo and confinement
+SB11266	ex	EC1	controller synthesis update
+SB11267	ex	EC1	live synthesis logic
+SB11268	ex	EC1	controller dynamic update
+SB11269	ex	EC1	attribution of generated code to training data
+SB11270	ex	EC1	blockchain certificates, no abstract
+SB11271	ex	EC1	protocol draft, no abstract
+SB11272	ex	EC1	communications ontology, no abstract
+SB11273	ex	EC1	foundational ontology
+SB11274	ex	EC1	XAI open problems manifesto
+SB11275	ex	EC1	ML governance pattern
+SB11276	ex	EC1	explanation integration for analytics
+SB11277	ex	EC1	XAI consistency process
+SB11278	ex	EC5	XAI evaluation survey
+SB11279	ex	EC1	XAI library
+SB11280	ex	EC5	survey of visual dataset bias
+SB11281	ex	EC1	class activation maps
+SB11282	ex	EC1	XAI explanation evaluation
+SB11283	ex	EC1	XAI terminology framework
+SB11284	ex	EC1	interpretability library
+SB11285	ex	EC1	threshold tuning tool
+SB11286	ex	EC1	Bayesian post hoc explanations
+SB11287	ex	EC1	Grad-CAM variant
+SB11288	ex	EC1	mixup augmentation
+SB11289	ex	EC1	class activation map method
+SB11290	ex	EC1	explanations in decision support, no abstract
+SB11291	ex	EC1	Stack Overflow mining of vision APIs
+SB11292	ex	EC1	medical image attention, no abstract
+SB11293	ex	EC1	schizophrenia detection, no abstract
+SB11294	ex	EC3	MCP-based RAG for edge
+SB11295	ex	EC5	telehealth architecture review
+SB11296	ex	EC1	explainability as a service in cloud
+SB11297	ex	EC1	model IP protection
+SB11298	ex	EC1	interactive explanation system architecture
+SB11299	ex	EC1	explainable video classification architecture
+SB11300	ex	EC1	video transformer adversarial attack
+SB11301	ex	EC5	EV range prediction review
+SB11302	ex	EC5	XAI plant health survey, no abstract
+SB11303	ex	EC1	spatio-temporal explanation of vision services
+SB11304	ex	EC1	XAI technique orchestration service
+SB11305	ex	EC1	sleep stage network, no abstract
+SB11306	ex	EC1	deep learning optimization theory
+SB11307	ex	EC1	video model attribution method
+SB11308	unsure		service-call provenance traces with non-repudiation in decision support
+SB11309	ex	EC1	health document provenance on blockchain
+SB11310	ex	EC1	news on retracted study data
+SB11311	ex	EC1	news on study data concerns
+SB11312	ex	EC1	persistent identifier policy, no abstract
+SB11313	ex	EC2	fermentation experiment metadata standard
+SB11314	ex	EC1	sign language recognizer, no abstract
+SB11315	ex	EC1	synthetic biology AI overview
+SB11316	ex	EC1	health data curation project
+SB11317	ex	EC1	FAIR life science recommendations
+SB11318	ex	EC1	data management plan lessons
+SB11319	ex	EC2	FAIR toolbox for life science
+SB11320	ex	EC1	pharma data mesh, no abstract
+SB11321	ex	EC1	quantum paper reproducibility survey
+SB11322	ex	EC1	quantum CT formulations
+SB11323	ex	EC1	quantum computation certification
+SB11324	ex	EC1	quantum device stability
+SB11325	ex	EC1	quantum circuit reproducibility bound
+SB11326	ex	EC1	quantum processor, no abstract
+SB11327	ex	EC1	quantum imaging exposition
+SB11328	ex	EC1	quantum device selection
+SB11329	ex	EC1	quantum ML reproducibility vs noise
+SB11330	ex	EC1	qubit time-varying channels
+SB11331	ex	EC1	quantum UML profile
+SB11332	ex	EC1	qubit relaxation dynamics
+SB11333	ex	EC1	PRISMA reporting guideline
+SB11334	ex	EC1	quantum software lifecycle
+SB11335	ex	EC1	quantum compiler
+SB11336	ex	EC1	crosstalk mitigation
+SB11337	ex	EC1	quantum optimization algorithm
+SB11338	ex	EC5	quantum computing survey
+SB11339	ex	EC5	quantum architectures systematic review
+SB11340	ex	EC1	smart city dataflow service, no record focus
+SB11341	in		ontology and provenance for script workflows
+SB11342	ex	EC1	simulation data compression workflow
+SB11343	ex	EC1	epidemiological PDE model
+SB11344	ex	EC1	code dependency package, no abstract
+SB11345	ex	EC1	geoscience reproducibility, no abstract
+SB11346	ex	EC1	training data attribution
+SB11347	ex	EC1	LLM data transformation system
+SB11348	ex	EC1	query repair
+SB11349	ex	EC1	data cleaning optimizer
+SB11350	ex	EC6	tutorial on data errors in ML
+SB11351	ex	EC1	data quality validation model
+SB11352	ex	EC1	query repair for constraints
+SB11353	in		notebook execution tracing for data science
+SB11354	ex	EC1	data quality optimizer vision
+SB11355	ex	EC1	human-AI interaction primitives
+SB11356	ex	EC1	multi-model training scheduler
+SB11357	ex	EC1	data pipeline evolution requirements
+SB11358	unsure		static data source dependency map for ML models
+SB11359	unsure		static data source dependency map for ML models
+SB11360	unsure		recording ethical decisions and audits in ML practice
+SB11361	ex	EC1	MLOps interview study
+SB11362	ex	EC1	Shapley data debugging over pipelines
+SB11363	ex	EC1	transfer learning model search
+SB11364	ex	EC1	training data bias explanations
+SB11365	ex	EC1	AutoML library, no abstract
+SB11366	ex	EC2	model zoo static metadata format
+SB11367	unsure		observability for ML pipelines, no abstract
+SB11368	ex	EC1	research software roadmap
+SB11369	ex	EC4	PROV for metrology traceability
+SB11370	ex	EC1	floating-point reproducibility study
+SB11371	ex	EC2	environmental model metadata schema, no abstract
+SB11372	ex	EC1	FAIRification framework
+SB11373	ex	EC5	scientific workflow scheduling review
+SB11374	ex	EC5	data strategy for AI review
+SB11375	ex	EC1	proof of work versus stake
+SB11376	ex	EC1	Ethereum gas war analysis
+SB11377	ex	EC1	blockchain performance evaluation
+SB11378	ex	EC1	CMIP6 data distribution
+SB11379	ex	EC2	repository trust principles
+SB11380	ex	EC1	Earth system evaluation tool, no run record
+SB11381	ex	EC1	blockchain database data integrity
+SB11382	ex	EC1	link rot in datasets, no abstract
+SB11383	in		digest commitments for compound AI workflow verification
+SB11384	ex	EC1	cross-domain data transfer attestation
+SB11385	unsure		provenance-aware GenAI trust framework with audit trails
+SB11386	ex	EC5	IoT security review
+SB11387	ex	EC1	static pipeline extraction from notebooks
+SB11388	ex	EC1	agentic pipeline execution engine
+SB11389	ex	EC1	AutoML pipeline cost selection
+SB11390	ex	EC1	data cleaning pipeline search
+SB11391	ex	EC1	AI data analysis system
+SB11392	ex	EC1	model search optimization
+SB11393	ex	EC1	graph fault tolerance, no abstract
+SB11394	ex	EC1	matrix compression for pipelines
+SB11395	ex	EC1	LLM pipeline generation
+SB11396	ex	EC1	temporal GNN training cache
+SB11397	unsure		recovering data transformations for ML pipeline traceability
+SB11398	ex	EC1	pipeline execution optimization
+SB11399	ex	EC1	image storage format
+SB11400	ex	EC1	notebook live migration
+SB11401	ex	EC1	temporal GNN training, no abstract
+SB11402	ex	EC1	durable ML state checkpointing
+SB11403	ex	EC1	image mask queries
+SB11404	ex	EC1	feature transformation parallelism
+SB11405	ex	EC1	matrix redundancy elimination
+SB11406	ex	EC1	transfer learning optimization

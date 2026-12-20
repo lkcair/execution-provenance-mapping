@@ -1,0 +1,451 @@
+id	decision	criterion	reason
+C09260	ex	EC3	execution traces only feed policy optimization
+C09272	ex	EC3	task trajectories used as procedural memory
+C09274	ex	EC4	MARL reward design
+C09276	ex	EC3	agents learn from past outcomes, no record contribution
+C09282	ex	EC1	telecom network troubleshooting, not agent run record
+C09286	ex	EC3	lifelong learning benchmark, score only
+C09288	ex	EC4	software traceability issue-commit links
+C09294	ex	EC3	protein prediction agent, no record contribution
+C09295	ex	EC3	interaction traces used for user simulation evaluation
+C09296	ex	EC3	drug discovery multi-agent framework, no record contribution
+C09297	unsure		assay toolkit emphasizing auditable process traces
+C09301	ex	EC3	game decision framework
+C09302	ex	EC3	tabular interpretation perspective
+C09305	ex	EC3	NLG code generation by agents
+C09310	unsure		LLM-agent pipeline externalizing reasoning into auditable artifacts
+C09322	ex	EC3	agent modeling with LLM, no record
+C09325	ex	EC3	competitor discovery agent benchmark
+C09328	ex	EC3	blackboard data discovery
+C09330	ex	EC1	Kubernetes troubleshooting, not a recorded agent run
+C09335	ex	EC3	semiconductor LLM framework
+C09358	ex	EC4	MARL protocol emergence
+C09359	ex	EC5	review of LLMOps/AgentOps
+C09376	ex	EC3	vulnerability class, trace tampering only a stage
+C09377	unsure		benchmarking framework with built-in provenance capture
+C09386	ex	EC3	medical agent collaboration
+C09390	ex	EC4	archaeological provenance
+C09392	ex	EC4	art provenance research
+C09394	ex	EC4	geological provenance
+C09398	unsure		runtime verification and enforcement of SOP for agents
+C09402	ex	EC3	traces as feedback for agent optimization
+C09403	ex	EC3	market environment for agent behavior, no record contribution
+C09415	ex	EC3	cyber defense agents
+C09432	ex	EC3	KC graph learning
+C09433	ex	EC3	defense filtering pipeline
+C09434	ex	EC3	financial forecasting MAS
+C09451	unsure		auditable decision flows in clinical reasoning agents
+C09459	ex	EC3	memory attack
+C09465	ex	EC3	reflective memory
+C09486	ex	EC4	artefact provenance research
+C09493	in		provenance tracking of agent call decisions via dependence graph
+C09494	ex	EC3	hallucination benchmark
+C09524	ex	EC3	moral alignment training
+C09538	unsure		multi-agent workflow failure modes in contact centers
+C09541	ex	EC5	survey
+C09544	unsure		orchestration protocol with auditability per interaction
+C09545	ex	EC3	pentest agents
+C09554	ex	EC3	triage system, auditable only claimed
+C09559	ex	EC3	empirical agent capability study
+C09569	ex	EC3	stakeholder governance layer, no run record
+C09583	ex	EC3	BIM retrieval agent
+C09584	ex	EC3	embodied navigation training
+C09602	ex	EC1	NFT provenance of content, no executed run
+C09605	ex	EC3	LLM judge benchmarking
+C09608	ex	EC4	philosophical
+C09612	unsure		formal norm-governed multi-agent process, abstract truncated
+C09643	ex	EC3	black-box agent federation
+C09645	in		PROV-O provenance of document analysis workflows
+C09647	ex	EC1	archival records
+C09659	unsure		title: provenance-aware workflow protocol for HPC, no abstract
+C09671	ex	EC3	clinical note agent
+C09681	ex	EC3	prompt injection defense
+C09688	ex	EC1	RCA of cloud systems, not of agent run
+C09702	ex	EC3	coordination framework, monitoring only internal
+C09704	ex	EC3	physiology simulator
+C09706	ex	EC4	OS provenance intrusion detection
+C09714	ex	EC3	multi-agent task framework
+C09716	ex	EC3	failed patch outputs analyzed, no execution record contribution
+C09727	ex	EC3	QA agent
+C09728	ex	EC4	OS audit-log provenance graphs for APT detection
+C09733	ex	EC3	retrieval method
+C09734	ex	EC3	pathology agent
+C09767	ex	EC3	robot navigation VLM
+C09768	ex	EC3	game benchmark
+C09776	in		fine-grained training provenance tracking of ML model updates
+C09777	ex	EC3	game agent
+C09782	unsure		access control with comprehensive audit logging for agents
+C09796	ex	EC3	memory update
+C09797	ex	EC5	preliminary review
+C09804	ex	EC3	proactive safety monitoring, no record model
+C09818	unsure		conceptual architecture for auditability of financial decision agents
+C09839	ex	EC4	OS provenance graph intrusion detection
+C09842	unsure		title: provenance for Lattice QCD workflows, no abstract
+C09843	in		provenance graph capture and integration in SciML multi-workflows
+C09844	ex	EC4	OS provenance graph APT detection
+C09846	in		provenance tracking in large-scale ML training
+C09848	unsure		title: provenance as ML requirement, no abstract
+C09856	ex	EC3	runtime safety enforcement
+C09859	ex	EC4	geological provenance
+C09867	ex	EC4	archaeological provenance
+C09868	ex	EC3	simulation agent
+C09877	ex	EC3	failure case analysis, no record contribution
+C09881	ex	EC3	task planning
+C09887	ex	EC3	Bayesian optimization
+C09902	ex	EC3	power grid dispatching
+C09905	ex	EC3	failure recovery routing
+C09914	ex	EC3	RL training of agents
+C09915	ex	EC4	MARL
+C09921	ex	EC3	relationship simulator
+C09923	ex	EC3	position on organizational principles, no record model
+C09931	ex	EC3	reproducibility study of a paper, no record contribution
+C09933	ex	EC3	medical dialogue framework
+C09934	ex	EC3	enterprise agent system
+C09943	ex	EC5	survey
+C09947	ex	EC3	position on failures and governance, no record model
+C09950	ex	EC3	Byzantine reliability study
+C09954	ex	EC3	bias study
+C09964	ex	EC5	review
+C09970	ex	EC4	archaeological provenance
+C09979	ex	EC3	risk analysis report
+C09998	ex	EC3	RL training
+C10002	ex	EC3	prompt rule encoding analysis
+C10006	unsure		failure analysis over execution traces, decisive deviations
+C10020	ex	EC4	MARL
+C10021	ex	EC3	pretraining
+C10031	ex	EC3	retrieval benchmark
+C10034	ex	EC3	RAG
+C10036	ex	EC3	traces only feed prompt evolution
+C10054	unsure		governance agent auditing tool invocations and inter-agent messages
+C10061	ex	EC3	firmware generation
+C10068	ex	EC3	robot planning
+C10075	ex	EC3	trajectories as in-context examples
+C10095	unsure		sentinel agents maintaining audit records
+C10096	in		graph-based anomaly detection over MAS execution graph
+C10102	ex	EC3	credit assignment pricing
+C10104	unsure		tracing agentic workflow exceptions to root causes
+C10113	in		provenance capture for simulation studies
+C10120	ex	EC3	misinformation simulation
+C10121	ex	EC3	position on simulation
+C10129	ex	EC4	static program slicing
+C10141	ex	EC3	strategy game agents
+C10151	unsure		ML pipeline web tool returning provenance metadata per prediction
+C10155	ex	EC3	spatial biology agent
+C10172	ex	EC6	newsletter
+C10183	ex	EC3	runtime supervision for efficiency
+C10188	ex	EC3	information extraction framework
+C10189	ex	EC3	MAS limitation concept
+C10190	ex	EC3	time-series agent, auditability only claimed
+C10204	ex	EC5	survey
+C10215	ex	EC3	training data synthesis
+C10226	ex	EC3	collective reasoning benchmark
+C10231	ex	EC6	abstract-only blurb
+C10232	ex	EC3	graph learning agent
+C10237	ex	EC3	fault localization study of code, not of run
+C10261	ex	EC3	test-time adaptation
+C10265	ex	EC3	information extraction
+C10267	ex	EC4	system provenance threat detection
+C10279	ex	EC2	agent directory with static metadata
+C10284	unsure		framework including provenance tracking for AI-driven research
+C10290	ex	EC3	reproduction benchmark scores
+C10298	ex	EC3	collaboration evaluation
+C10306	ex	EC3	execution primitive for reliability
+C10321	ex	EC5	review
+C10322	ex	EC5	review
+C10329	unsure		policy-bounded agent governance with provenance capture
+C10330	ex	EC5	narrative review
+C10338	ex	EC5	review
+C10341	ex	EC5	survey
+C10345	ex	EC1	microservice RCA, not of agent run
+C10351	ex	EC5	systematic audit of studies
+C10354	ex	EC4	user experience theory
+C10367	unsure		semantic provenance project for data science pipelines
+C10378	unsure		AI-native media pipelines with provenance governance
+C10379	ex	EC3	trust vulnerability study
+C10404	ex	EC3	training dataset
+C10405	ex	EC3	tool merging
+C10408	in		traceable LLM task execution archived with provenance metadata via LDN
+C10420	unsure		HIPAA-compliant agentic framework, audit mechanisms possible
+C10422	ex	EC3	benchmarking playground
+C10441	ex	EC3	benchmark
+C10445	ex	EC3	embodied planning
+C10447	unsure		accountability and explainability mechanisms for agentic outputs
+C10449	ex	EC5	survey
+C10454	ex	EC5	survey
+C10455	ex	EC3	clinical knowledge extension
+C10456	ex	EC3	legal reasoning
+C10491	ex	EC4	system log provenance APT detection
+C10495	ex	EC3	training environment
+C10496	ex	EC4	MARL
+C10497	ex	EC4	knowledge tracing sense
+C10511	ex	EC3	explainability framework, no record model
+C10515	ex	EC1	citation provenance of information
+C10518	ex	EC3	confidential computing for agents
+C10521	ex	EC3	governance study
+C10532	in		W3C PROV for ML lifecycle provenance in Neo4j
+C10533	ex	EC3	test-time scaling
+C10539	ex	EC3	UAV mission planning
+C10562	ex	EC3	debate framework
+C10574	ex	EC5	survey
+C10575	ex	EC1	database query provenance
+C10584	ex	EC3	RL training
+C10588	ex	EC4	cell lineage
+C10594	unsure		blockchain auditable record of agent workflow collaboration
+C10596	unsure		human-centered verification of agent failures
+C10607	ex	EC3	world model learning
+C10608	ex	EC3	world model learning
+C10615	ex	EC3	self-improvement
+C10619	ex	EC3	tree search
+C10636	ex	EC5	review
+C10640	ex	EC3	human experiment
+C10649	ex	EC3	credit signals for training
+C10656	ex	EC3	RL exploration failure analysis
+C10667	in		workflow provenance with RO-Crate in climate workflow manager
+C10676	in		provenance tracking for ML training runs
+C10677	in		multi-level provenance management for climate workflows
+C10684	ex	EC4	MARL
+C10691	ex	EC4	manuscript provenance
+C10856	ex	EC3	requirements compliance agents
+C10980	in		W3C PROV capture from model fusion workflows
+C11029	ex	EC3	code generation, requirement traceability
+C11036	ex	EC3	empirical agent repair study, trajectories only analyzed for behavior
+C11040	ex	EC3	judgment misalignment study
+C11089	ex	EC3	simulation data for decision model
+C11097	ex	EC3	network remediation agents
+C11119	ex	EC3	diabetes agent
+C11123	ex	EC5	field guide review
+C11142	ex	EC3	message audit theory for hallucination
+C11147	ex	EC3	GraphRAG for diagrams
+C11164	ex	EC5	catalogue from literature of metrics
+C11172	ex	EC3	coding agent comparison
+C11185	ex	EC3	harness learning
+C11196	ex	EC3	drug discovery demo
+C11205	ex	EC3	governance framework for coding agent
+C11212	unsure		multi-agent proof workflow with explicit provenance
+C11219	ex	EC1	data lineage graphs of assets, no executed run
+C11223	unsure		blockchain log of agent operations for audit
+C11228	ex	EC3	query-sequence defense for ML service
+C11229	ex	EC4	physical goods provenance
+C11231	unsure		governance with provenance for AI-generated pipeline artifacts
+C11233	unsure		governance layer with traceability for agentic digital twin
+C11242	ex	EC3	fault diagnosis agents
+C11243	unsure		HIPAA architecture with immutable audit trails
+C11244	ex	EC3	tool qualification assistant
+C11249	ex	EC3	kinetic theory
+C11257	unsure		agent-assisted study with rule-output provenance rows
+C11260	ex	EC5	replication package of evidence map
+C11261	unsure		title: provenance-aware materials workflows toolkit, no abstract
+C11264	unsure		governance with structured audit schema for agents
+C11268	ex	EC3	methane analysis agents
+C11275	unsure		ML forecasting pipeline with provenance tracking
+C11280	unsure		fusion simulation multi-agent system with provenance among controls
+C11282	ex	EC3	claim verification agents
+C11287	unsure		agents with decision log and provenance management
+C11298	ex	EC1	microservice failure diagnosis benchmark, not of agent run
+C11299	unsure		action interception with auditable evidence records
+C11302	ex	EC1	software citation metadata consistency
+C11304	ex	EC3	concept mapping workflow
+C11306	ex	EC3	agent memory integrity calculus
+C11309	ex	EC3	domain agent transformation
+C11311	ex	EC3	persistent AI scientist fleet
+C11314	unsure		decision auditability in agentic RAG for CRM
+C11317	unsure		governance architecture with provenance of memory and approvals
+C11318	ex	EC3	cost-savings analysis agent
+C11330	unsure		provenance and generation conditions of AI-generated content by agents
+C11333	unsure		attestation of LLM agent execution
+C11334	ex	EC3	tutoring prototype
+C11340	in		query engine over agent traces
+C11341	ex	EC5	review
+C11342	ex	EC3	retrieval architecture
+C11349	ex	EC3	literature synthesis pipeline, no record contribution
+C11350	unsure		reproducible data pipeline with provenance capture
+C11356	unsure		thesis on monitoring framework for agent behaviour
+C11357	ex	EC3	behavioral health simulation
+C11359	unsure		position on agent trajectories and ecosystems
+C11363	unsure		credit pipeline with tamper-proof audit logging
+C11364	ex	EC3	security lifecycle model, no run record
+C11374	ex	EC4	brick provenance
+C11381	ex	EC5	survey
+C11396	ex	EC5	SoK survey
+C11397	ex	EC3	deep research memory
+C11401	ex	EC3	defect taxonomy
+C11409	ex	EC3	robustness evaluation framework
+C11417	unsure		delegation governance profile with evidence and attestation records
+C11418	unsure		governance with decision traces, abstract does not show record contribution
+C11419	ex	EC3	trustworthiness evaluation framework
+C11422	ex	EC3	GraphRAG platform
+C11427	unsure		title: PROV-aligned metamodel for ML pipeline provenance, no abstract
+C11440	ex	EC2	static declaration schema for agents
+C11446	ex	EC3	abliteration effects
+C11449	ex	EC3	vulnerability detection
+C11450	ex	EC3	knowledge harness
+C11453	ex	EC3	clinical extraction
+C11465	ex	EC3	runtime enforcement artifact package
+C11487	ex	EC3	traces repurposed as training tasks
+C11490	unsure		provenance-bounded runtime authorization of acquired resources
+C11491	ex	EC3	action chunking
+C11493	ex	EC3	robot policy learning
+C11494	ex	EC3	runtime action validation
+C11501	ex	EC3	memory leak measure
+C11507	ex	EC3	harness adaptation
+C11514	unsure		graph organizing execution evidence and its provenance
+C11518	ex	EC3	memory admission
+C11525	ex	EC3	pest diagnosis
+C11528	ex	EC3	context compaction
+C11533	unsure		adjudication of provenance of scientific agent goal changes
+C11543	in		agent assurance evidence plane: action-path reconstruction from execution evidence
+C11544	ex	EC3	security inference
+C11550	ex	EC3	experience consolidation
+C11561	unsure		auditable process-aware evaluation of multi-agent runs
+C11563	ex	EC3	UAV framework
+C11565	in		provenance and lineage model for human-AI workflows
+C11566	ex	EC3	skill testing
+C11596	in		dataset of agent traces with execution metadata for failure diagnosis
+C11601	ex	EC3	feedback loop framework
+C11602	ex	EC2	identity naming scheme
+C11608	unsure		agent memory layer with verifiable provenance
+C11612	ex	EC3	usage-control security framework
+C11615	ex	EC5	practitioner systematization
+C11623	unsure		behavioral failure detectors over agent traces, deployed across frameworks
+C11629	ex	EC3	belief state
+C11635	ex	EC3	tool registry bias
+C11636	in		provenance capture tool for agentic and pipeline workflows
+C11640	unsure		research graph architecture preserving provenance for agent swarms
+C11641	unsure		campaign agent with explicit state records and provenance-aware progression
+C11642	ex	EC1	microservice incident response
+C11645	ex	EC3	context omission
+C11654	unsure		governed runtime with auditability for tool-using agents
+C11657	unsure		audit protocol and trajectory-failure vocabulary
+C11658	unsure		evaluates entire execution trace to locate failure source
+C11659	ex	EC3	memory architecture
+C11663	in		records tool responses and replays agent runs with injected faults
+C11666	ex	EC3	evaluation infrastructure
+C11671	ex	EC3	release engineering for agents
+C11673	in		PROV-O corpus of LLM agent executions
+C11675	unsure		DAG of agent executions with error propagation tracking
+C11676	ex	EC3	fairness benchmark
+C11678	unsure		failure detection and root-cause modules over agent runs
+C11679	ex	EC3	network side-channel defense
+C11685	unsure		control plane with append-only audit log and tool-call proxy
+C11704	ex	EC3	underwriting architecture
+C11710	ex	EC3	structural design agent
+C11722	ex	EC6	workshop description
+C11735	ex	EC3	maintenance agents
+C11754	ex	EC3	robot control agent
+C11762	ex	EC3	perspective on synthetic genomics
+C11765	ex	EC3	governance behavioral argument
+C11773	ex	EC5	scoping review
+C11798	ex	EC3	tracing used only for workload characterization
+C11801	ex	EC3	ethics essay
+C11802	ex	EC3	safety mechanisms
+C11804	ex	EC3	legal advisor
+C11821	ex	EC3	RAG pipeline optimization
+C11825	unsure		multi-level evaluation over agent traces
+C11826	ex	EC1	cloud intrusion investigation
+C11827	ex	EC3	code reasoning prompting
+C11839	unsure		data cleaning agent with provenance logging
+C11840	unsure		position on agentic repair of data pipeline failures
+C11848	ex	EC3	EEG pipeline synthesis
+C11849	ex	EC5	survey
+C11850	ex	EC3	insurance architecture
+C11851	ex	EC3	compliance benchmark
+C11854	ex	EC3	ecosystem mapping pipeline
+C11870	ex	EC3	clinical prediction
+C11873	ex	EC2	static lineage metadata scanning of BI assets
+C11890	ex	EC3	RAG for maritime data
+C11891	ex	EC1	SaaS telemetry observability, not agent/workflow run
+C11892	ex	EC3	recommender memory
+C11893	ex	EC3	reward modeling
+C11898	ex	EC3	simulation code construction
+C11901	ex	EC3	incident analysis, no record model
+C11904	unsure		simulation modeling workflow with provenance tracking
+C11914	ex	EC3	title: video generation planning
+C11927	ex	EC3	text-to-SQL leaderboard
+C11938	ex	EC3	debate framework
+C11946	unsure		instrumented communication channels in multi-agent runs
+C11950	ex	EC3	architectural smell detection
+C11955	ex	EC3	behavioral watermarking
+C11957	unsure		governed MCP framework with auditability
+C11966	ex	EC3	topic modeling workflow
+C11968	ex	EC3	benchmark scores
+C11971	ex	EC3	robustness evaluation
+C11975	in		execution-provenance framework with PROV bundles for agent logs
+C11976	unsure		unpublished deposit draft of AgentPROV corpora
+C11977	unsure		unpublished deposit draft of AgentPROV corpora
+C11978	unsure		unpublished deposit draft of AgentPROV corpora
+C11979	unsure		unpublished deposit draft of AgentPROV corpora
+C11980	unsure		unpublished deposit draft of AgentPROV corpora
+C11981	unsure		unpublished deposit draft of AgentPROV corpus
+C11982	unsure		unpublished deposit draft of AgentPROV corpus
+C11984	ex	EC3	backdoor attack
+C11988	ex	EC3	collaboration awareness
+C11990	unsure		gateway enforcement with tamper-evident audit trail, record-style abstract
+C11994	ex	EC3	tool permission mitigation
+C11995	ex	EC2	static security BOM
+C11997	ex	EC3	agent building methodology
+C11998	ex	EC3	PL agenda essay, no concrete record model
+C12004	ex	EC3	red-teaming case studies
+C12005	ex	EC3	governance essay
+C12007	ex	EC3	theory of mind principles
+C12013	ex	EC3	security benchmark
+C12016	ex	EC3	serving system
+C12020	ex	EC3	pentest defense
+C12027	ex	EC3	memory management defense
+C12028	ex	EC4	commit tracing SZZ
+C12033	unsure		identifying model behind agent from execution traces, provenance of agents
+C12038	unsure		EventLog representation of agent trajectories for training and auditing
+C12041	ex	EC3	navigation
+C12043	unsure		AgenticOps framework with observability for edge-cloud agents
+C12044	unsure		gateway capturing agent interactions across runtimes into data pool
+C12047	ex	EC3	red-teaming
+C12049	ex	EC3	maze benchmark
+C12051	unsure		governance control plane with lineage and audit-ready evidence
+C12062	ex	EC3	agricultural reasoning
+C12063	ex	EC3	error-corrective graph for planning
+C12075	ex	EC3	code translation agent
+C12078	ex	EC5	review
+C12086	ex	EC3	datacenter orchestrator
+C12088	ex	EC3	book chapter overview
+C12113	ex	EC3	integrative framework, no record model
+C12116	ex	EC3	capital markets analysis
+C12117	unsure		agent runtime OS design with provenance
+C12134	unsure		audit trails for AI systems architecture
+C12147	ex	EC3	governance reference architecture
+C12163	ex	EC3	linguistic adaptation study
+C12166	ex	EC6	workshop description
+C12172	ex	EC3	manipulation defense landscape
+C12173	ex	EC1	AI-generated image detection
+C12188	ex	EC4	data provenance sense in social critique
+C12196	unsure		annotation workflow system with provenance tracking
+C12206	ex	EC3	BPM education framework
+C12207	unsure		data governance agents with lineage tracking
+C12214	ex	EC3	water network agents
+C12216	ex	EC3	reproduction benchmark
+C12226	ex	EC3	title: code reproducibility study, no abstract
+C12250	ex	EC3	governance language specification
+C12257	unsure		agent identity protocol with provenance-oriented completion records
+C12276	ex	EC2	DOI identity of algorithms, static metadata
+C12280	ex	EC2	dataset documentation critique
+C12285	ex	EC3	alloy design agents
+C12291	ex	EC1	dataset row sources, no executed system
+C12292	ex	EC5	survey
+C12304	ex	EC3	structural analysis agents
+C12308	unsure		identifying which agent stage caused error, traceable reasoning
+C12332	unsure		short essay on audit trail of analytical decisions
+C12334	unsure		artifact-based agent framework recording re-executable transformations
+C12337	unsure		versioned auditable release of LLM-assisted review pipeline
+C12338	ex	EC3	clinical agent
+C12339	ex	EC3	red-teaming agents
+C12342	ex	EC3	clinical data governance agents
+C12346	ex	EC3	smart contract generation, provenance metadata incidental
+C12352	ex	EC3	event-driven architecture for agents
+C12353	in		evidence claim model for agentic process logs and records
+C12357	ex	EC3	explanation layer
+C12361	ex	EC1	cloud observability RCA, not agent/workflow run
+C12364	ex	EC3	fault diagnosis
+C12366	ex	EC3	rule violation study
+C12367	ex	EC3	carbon intensity agent
+C12368	ex	EC3	drone interface
+C12372	ex	EC3	lead intelligence
+C12374	ex	EC3	discharge assessment
+C12375	ex	EC3	MIoT agents

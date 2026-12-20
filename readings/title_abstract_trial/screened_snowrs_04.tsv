@@ -1,0 +1,386 @@
+id	decision	criterion	reason
+SA04000	unsure		notification delivery architecture; abstract mentions post-facto explainability of failures, unclear whether a run record is a contribution
+SA04002	ex	EC1	Dreamer RL algorithm, no execution record
+SA04004	ex	EC3	LLM routing trained on judged comparisons, no record contribution
+SA04005	ex	EC3	multi-verifier test-time compute, no record contribution
+SA04006	ex	EC3	multi-agent LLM design framework, no record contribution
+SA04007	ex	EC5	survey of LLM agents for software engineering
+SA04008	ex	EC1	MC benchmark for LLM evaluation, no executed system record
+SA04009	ex	EC1	fault localization in code, no execution record of a system in scope
+SA04010	ex	EC3	self-debugging prompting method, no record contribution
+SA04011	ex	EC1	code review automation, no execution record
+SA04012	ex	EC6	API pricing page, not a study
+SA04013	ex	EC3	no abstract; title is agents refining ML pipelines, no record contribution evident
+SA04014	ex	EC6	news item, not a study
+SA04015	ex	EC6	news item, not a study
+SA04016	ex	EC6	news item, not a study
+SA04017	ex	EC1	reading comprehension dataset, no execution record
+SA04018	ex	EC1	deployment platform contracts for agent containers, no execution record contribution
+SA04019	unsure		multi-agent workflow governance with auditable linkage, sign-off and traceability of artifacts; record may be central
+SA04020	ex	EC3	homogenization metrics of MAS behavior, no record model or audit method
+SA04021	ex	EC3	multi-agent debate evaluation, no record contribution
+SA04022	ex	EC3	math research agent architecture, no record contribution
+SA04023	ex	EC1	dataset of MCP repositories, no execution record
+SA04024	ex	EC3	multi-agent validate and refine framework, no record contribution
+SA04025	ex	EC1	parents study on chatbot moderation, no execution record
+SA04026	ex	EC2	LLM utility taxonomy, no run record
+SA04027	ex	EC3	Confident RAG accuracy method, no record contribution
+SA04029	ex	EC3	multi-turn LLM performance simulation, no record contribution
+SA04030	ex	EC5	systematic review of RAG and reasoning
+SA04031	ex	EC3	judge benchmark, no record contribution
+SA04032	ex	EC5	survey of LLM reasoning
+SA04033	ex	EC3	search benchmark scoring, no record contribution
+SA04034	ex	EC5	survey of agent evaluation
+SA04035	ex	EC3	judge benchmark, no record contribution
+SA04036	ex	EC3	tool documentation fuzzing, no record or audit contribution
+SA04037	ex	EC3	embodied QA agent and benchmark, no record contribution
+SA04038	ex	EC3	LLM judge for code correctness, no record contribution
+SA04039	ex	EC5	survey of LLM event log analysis
+SA04040	ex	EC3	LLM judge training, no record contribution
+SA04041	ex	EC3	agent trajectories used for training, no record contribution
+SA04042	ex	EC3	long-context benchmark, no record contribution
+SA04043	ex	EC3	evaluator LLM, no record contribution
+SA04044	ex	EC3	benchmark of error patterns in LLM tool-use outputs, scores outputs not execution records
+SA04045	ex	EC3	agent action generation framework, no record contribution
+SA04046	ex	EC3	adversarial attack on agents, no record or audit contribution
+SA04047	ex	EC3	uncertainty estimation evaluation, no record contribution
+SA04048	ex	EC3	audit of SWE-bench instances and patches, a dataset quality study not an execution record method
+SA04049	ex	EC3	planning benchmark, no record contribution
+SA04050	ex	EC3	judge rationale training, no record contribution
+SA04051	ex	EC3	judge bias quantification, no record contribution
+SA04052	ex	EC3	reward model data, no record contribution
+SA04053	ex	EC3	agent preference optimization training, no record contribution
+SA04054	ex	EC3	LLM judge reliability evaluation, no record contribution
+SA04055	ex	EC3	GUI agent distraction evaluation, no record contribution
+SA04056	ex	EC3	trajectory synthesis for training, no record contribution
+SA04057	ex	EC3	attack on agents, no record or audit contribution
+SA04058	ex	EC1	retrieval benchmark, no execution record
+SA04059	ex	EC1	long-context benchmark, no execution record
+SA04060	ex	EC1	long-context benchmark, no execution record
+SA04061	ex	EC3	agent benchmark scored by end state, no record contribution
+SA04062	ex	EC2	benchmark design framework, no run record
+SA04063	ex	EC3	LM evaluation benchmark, no record contribution
+SA04064	ex	EC3	agent game benchmark, no record contribution
+SA04065	ex	EC1	paraphrase span detection, no execution record
+SA04066	ex	EC3	evaluator LM, no record contribution
+SA04067	ex	EC1	retrieval benchmark, no execution record
+SA04068	ex	EC1	code generation benchmark, no execution record
+SA04069	ex	EC3	judge checklist framework, no record contribution
+SA04070	ex	EC3	dialogue benchmark, no record contribution
+SA04071	ex	EC3	multimodal judge benchmark, no record contribution
+SA04072	ex	EC3	AIOS vision paper, no record model proposed
+SA04073	ex	EC3	judge fine-tuning, no record contribution
+SA04074	ex	EC3	web agent state-space exploration, no record contribution
+SA04075	ex	EC3	agent architecture benchmark, no record contribution
+SA04076	ex	EC3	LLM evaluation protocol, no record contribution
+SA04077	ex	EC1	graph understanding evaluation, no execution record
+SA04078	ex	EC1	argument quality scoring, no execution record
+SA04079	ex	EC1	program synthesis benchmark, no execution record
+SA04080	ex	EC1	NLU benchmarking position, no execution record
+SA04081	ex	EC1	MT metric references, no execution record
+SA04082	ex	EC6	vendor announcement, not a study
+SA04083	ex	EC3	no abstract; ML agent benchmark scored on outcomes, no record contribution evident
+SA04084	ex	EC6	vendor announcement, not a study
+SA04086	ex	EC6	product documentation or blog, not a study
+SA04087	ex	EC1	no abstract; LLM benchmark, no execution record
+SA04088	ex	EC6	vendor announcement, not a study
+SA04089	ex	EC1	no abstract; metric analysis, no execution record
+SA04091	unsure		taxonomy and automated detection of boundary-violating actions in coding agent runs; may be an audit method over action records
+SA04093	unsure		labels failed agent trajectories by first signal to separate failure types; failure attribution over runs may be a contribution
+SA04094	ex	EC3	trajectory-level behavior metrics for epistemic humility, scoring not record or audit method
+SA04096	ex	EC3	step-level credit from self-diagnosis used as training signal
+SA04097	ex	EC3	self-designed evaluators and memory, no record contribution
+SA04098	ex	EC3	trajectories used as input for trait features, no record contribution
+SA04100	ex	EC3	controller benchmark, no record contribution
+SA04101	unsure		benchmark of 681 real agent trajectories for execution verification; may be audit over run records or only judge input
+SA04102	ex	EC3	attack surface analysis of multi-agent pipelines, traces only input
+SA04103	ex	EC3	stress testing search agents, no record contribution
+SA04104	ex	EC3	taxonomy of desirable agent behaviors from rules and interviews, no record
+SA04105	ex	EC3	belief dynamics model, no record contribution
+SA04106	unsure		dataset of process-level error critiques located within agent trajectories; may count as failure attribution dataset
+SA04107	ex	EC3	evidence-gap checker used as reward, no record contribution
+SA04108	ex	EC3	AI adoption index and capability benchmark, no record contribution
+SA04110	ex	EC3	taxonomy of desirable agent behaviors from rules, no record
+SA04111	ex	EC3	multi-agent flowsheet generation system, no record contribution
+SA04112	ex	EC3	Java issue resolution agent, no record contribution
+SA04113	unsure		taxonomy of misbehaviors from production agent trajectories plus a system that observes trajectories; monitoring of runs may be the contribution
+SA04114	ex	EC3	position on SE agent reasoning state, no record model
+SA04115	ex	EC3	graph-guided investigation agent, no record contribution
+SA04116	ex	EC3	failure taxonomy of model outputs on benchmarks, not execution records of a system
+SA04117	ex	EC3	taxonomy of desirable agent behavior, no record
+SA04118	ex	EC5	survey of agentic issue resolution
+SA04120	ex	EC3	tool call repair by reflection, no record contribution
+SA04121	ex	EC3	inference-time process reward model, no record contribution
+SA04122	ex	EC5	survey of agentic programming
+SA04123	ex	EC5	survey of agent communication security
+SA04124	ex	EC5	survey of code reasoning
+SA04125	unsure		metrics and multi-label attribution of failures over agent trajectories across benchmarks; failure attribution over runs may be a contribution
+SA04127	ex	EC3	model-written evaluations, no record contribution
+SA04128	ex	EC1	AI alignment philosophy, no execution record
+SA04129	ex	EC3	audit of RAG disclosure with probes on system states, not an execution record method
+SA04130	ex	EC5	survey of zero-knowledge verifiable ML
+SA04131	ex	EC3	long-horizon agent benchmark, no record contribution
+SA04132	ex	EC3	zero-knowledge proofs of inference correctness, a proof system not an execution record model
+SA04133	ex	EC3	optimistic fraud proofs for on-chain inference, not an execution record model
+SA04134	ex	EC6	no abstract and title uninformative, not a study
+SA04135	ex	EC6	product announcement, not a study
+SA04136	ex	EC6	no abstract; product or blog item on TEE agents, not a study
+SA04137	ex	EC6	vendor announcement, not a study
+SA04138	ex	EC6	product announcement, not a study
+SA04139	ex	EC1	no abstract; title unrelated to executed systems
+SA04140	ex	EC1	no abstract; legal arbitration topic
+SA04141	ex	EC1	no abstract; legal topic
+SA04142	ex	EC1	no abstract; VM performance, no execution record
+SA04143	ex	EC3	prompt optimizer reflecting on trajectories, no record contribution
+SA04144	ex	EC3	prompt evolution, no record contribution
+SA04145	ex	EC3	swarm benchmark, no record contribution
+SA04146	ex	EC3	self-backtracking reasoning, no record contribution
+SA04147	ex	EC3	multi-agent design optimization, no record contribution
+SA04148	ex	EC3	reasoning step error benchmark, no execution record
+SA04149	ex	EC3	agent collaboration platform, no record contribution
+SA04150	ex	EC3	financial multi-agent system, no record contribution
+SA04151	ex	EC3	faithfulness monitor on decoding signals, no execution record model
+SA04152	ex	EC5	survey of LLM agent paradigms
+SA04153	ex	EC3	medical multi-agent framework, no record contribution
+SA04154	ex	EC3	error detection benchmark on responses, not execution records
+SA04155	ex	EC3	tool-use agent, no record contribution
+SA04156	ex	EC3	ML experimentation agent benchmark scored by outcomes, no record contribution
+SA04157	ex	EC3	text generation metric, no record contribution
+SA04158	ex	EC1	essay on liberalism
+SA04159	ex	EC1	list of review board members
+SA04160	ex	EC1	data-to-text error annotation, no execution record
+SA04162	ex	EC3	embodied web agent benchmark, no record contribution
+SA04163	ex	EC3	safety monitors inside an AI scientist, no record model or audit trail
+SA04164	ex	EC1	static code analysis of agent defects, no execution record
+SA04165	ex	EC3	memory management for LLMs, no record contribution
+SA04166	ex	EC3	prompting framework, no record contribution
+SA04167	ex	EC3	web shopping environment, no record contribution
+SA04168	ex	EC3	simulator for embodied agents, no record contribution
+SA04169	ex	EC3	banking agent benchmark, no record contribution
+SA04170	ex	EC3	pre-execution hallucinated tool call detector, no record contribution
+SA04171	ex	EC3	error recovery benchmark, no record contribution
+SA04172	ex	EC3	harness self-evolution using traces as input, no record contribution
+SA04173	ex	EC3	decision model delegation, no record contribution
+SA04174	ex	EC3	multi-developer agent systems scaling, no record contribution
+SA04176	ex	EC3	RL progress signal, no record contribution
+SA04177	ex	EC3	deep research harness with shared workspace for state, no run provenance model
+SA04178	ex	EC1	video storytelling generation, no execution record
+SA04179	ex	EC3	trajectory-level evaluation criteria, no record model or audit method
+SA04180	ex	EC3	failure recovery layer with lesson playbook, no record contribution
+SA04181	ex	EC3	reward shaping for RL, no record contribution
+SA04182	ex	EC3	context policy learned from trajectories, no record contribution
+SA04183	ex	EC3	tool-agent repair search, no record contribution
+SA04185	ex	EC3	ROS agent planning mechanism, no record contribution
+SA04186	unsure		runtime monitoring of web agents from observable trajectories with key-step error labels; observability over run records may be the contribution
+SA04187	ex	EC3	uncertainty signals for failure prediction, no record contribution
+SA04189	ex	EC3	reflection training, no record contribution
+SA04190	in		root-cause localization over computer-use agent trajectories with taxonomy and annotated failed-trajectory benchmark
+SA04192	ex	EC3	output format experiment on coding agents, no record contribution
+SA04193	ex	EC3	red-teaming concept discovery, trajectories only input
+SA04194	ex	EC3	harness optimization from failure trajectories, no record contribution
+SA04195	ex	EC3	bug study of multimodal agent implementations from issue reports, no run record contribution
+SA04196	ex	EC3	multi-agent platform with logic auditor over outputs, not an execution record model
+SA04197	ex	EC3	agent OS abstractions position, no record model
+SA04198	ex	EC3	real-time validation for MAS efficiency, no record contribution
+SA04199	ex	EC3	on-device MAS architecture, no record contribution
+SA04200	ex	EC3	agent workflow reliability evaluation, no record contribution
+SA04201	ex	EC1	deepfake spectrogram forensics, no execution record
+SA04202	ex	EC3	tool retrieval planning, no record contribution
+SA04204	ex	EC3	social reasoning framework, no record contribution
+SA04205	ex	EC3	user simulation toolkit for evaluation, no record contribution
+SA04207	ex	EC3	online error cascade monitor with rollback, no record model or audit method
+SA04208	ex	EC3	multi-model reasoning framework, no record contribution
+SA04209	ex	EC3	GUI agent recovery benchmark and data synthesis, no record contribution
+SA04210	ex	EC3	skill library self-improvement, no record contribution
+SA04211	unsure		longitudinal agent benchmark using temporal dependency graphs and counterfactual probes to diagnose where failures arise in the memory pipeline; may be failure attribution over runs
+SA04213	ex	EC3	reasoning guidance, no record contribution
+SA04214	ex	EC3	compiling workflows into weights, no record contribution
+SA04215	ex	EC3	analysis of inter-agent messages to improve performance, no record model or audit method
+SA04216	ex	EC3	formal retry model, no record contribution
+SA04217	ex	EC3	taxonomy of LLM application failure modes with general observability remarks, no record model
+SA04218	ex	EC3	activation steering, no record contribution
+SA04219	ex	EC5	survey of agent memory mechanisms
+SA04220	ex	EC3	evolutionary search agent training, no record contribution
+SA04221	ex	EC3	network procedure execution by agents, no record contribution
+SA04222	ex	EC3	multi-agent vulnerability detection, no record contribution
+SA04223	ex	EC3	agent benchmark for network configuration, no record contribution
+SA04224	ex	EC3	agent decision verifier calibrated on trajectory features, judge-style, no record model
+SA04225	ex	EC3	trajectory topology used to select training data, no record contribution
+SA04226	ex	EC3	tool orchestration method, no record contribution
+SA04227	ex	EC3	test-time refinement controller, no record contribution
+SA04228	ex	EC3	steering vectors, no record contribution
+SA04229	ex	EC3	prospective reflection using trajectories as input, no record contribution
+SA04230	ex	EC3	semantic gate blocking risky actions, no record model
+SA04231	ex	EC3	premise governance position for decision making, no run record model
+SA04233	ex	EC1	training stability analysis, no execution record
+SA04234	ex	EC3	uncertainty control for agents, no record contribution
+SA04235	ex	EC3	calendar agent benchmark and RL, no record contribution
+SA04236	ex	EC3	agentic fuzzing, no record contribution
+SA04237	ex	EC1	temporal reasoning benchmark, no execution record
+SA04238	ex	EC3	no abstract; agentic GraphRAG system, title shows no record contribution
+SA04239	ex	EC5	survey of reward models
+SA04240	ex	EC3	process reward training, no record contribution
+SA04241	ex	EC3	GUI agent training, no record contribution
+SA04242	ex	EC5	survey of LLM-as-a-judge
+SA04243	ex	EC3	judge benchmark, no record contribution
+SA04244	ex	EC1	memory recall evaluation, no execution record
+SA04245	ex	EC3	adaptive team building for agents, no record contribution
+SA04246	ex	EC3	self-correction analysis, no record contribution
+SA04247	ex	EC5	review of hyper-parameter optimization
+SA04248	ex	EC3	no abstract; hyperparameter optimization method, no record contribution evident
+SA04249	ex	EC3	reasoning alignment measure in multi-agent LLMs, no record contribution
+SA04250	ex	EC3	requirement quality assessor, no record contribution
+SA04251	ex	EC1	defect library and static contract checker for GUI agent tooling, no execution record
+SA04252	ex	EC3	credit assignment for RL, no record contribution
+SA04254	ex	EC3	compositional strength of models via Shapley, no record contribution
+SA04255	ex	EC3	benchmark of judges deciding trajectory success, trajectories only input to judges
+SA04256	ex	EC3	active feedback learning, no record contribution
+SA04257	ex	EC3	collusion study and distillation mitigation, no record contribution
+SA04258	ex	EC3	failure attribution used only to adapt training rewards, no record contribution
+SA04259	unsure		paired-replay corpus of agent compaction boundaries re-executed from recorded prefix state; replay of agent runs may be the contribution
+SA04260	ex	EC3	steering monitor trained on counterfactual continuations, no record model
+SA04261	unsure		analysis of 1,229 execution trajectories and a protocol requiring tools to return process evidence for verification; may be capture of evidence records
+SA04264	ex	EC3	voice agent training with spec, no record contribution
+SA04265	ex	EC3	compression prompt adaptation, no record contribution
+SA04266	ex	EC1	root cause analysis for microservice metrics with causal models, not agent, workflow or ML pipeline runs
+SA04267	ex	EC3	agentic meta-reasoning harness, no record contribution
+SA04268	ex	EC3	withdrawal benchmark, no record contribution
+SA04269	ex	EC3	leaderboard comparability theory, no record contribution
+SA04270	ex	EC3	production evaluation and improvement harness using simulation, no record model
+SA04271	ex	EC3	self-healing peer review for agents, no record contribution
+SA04272	ex	EC3	rare disease multi-agent system with hallucination auditing module, no record model
+SA04273	ex	EC3	memory evolution architecture using execution evidence for self-improvement, no record contribution
+SA04274	ex	EC3	document VQA agent, no record contribution
+SA04275	in		instrument representing each multi-agent coding run as a temporal network of messages and file reads and writes, applied to 1902 runs
+SA04276	ex	EC3	variance decomposition of benchmark scores, traces only input
+SA04277	unsure		time-aligned multi-layer traces with labels for affected layer, responsible actor and causal mechanism; benchmark for attribution but injected drift in a human-AI-controller loop
+SA04278	ex	EC3	trace-derived diagnoses used to revise MAS design, no record contribution
+SA04279	ex	EC1	mechanistic jailbreak study, no execution record
+SA04280	ex	EC3	memory architecture search, no record contribution
+SA04281	ex	EC1	audio-visual metric, no execution record
+SA04282	ex	EC1	attribution of completions to fine-tuning data, not execution records
+SA04283	ex	EC3	fuzzing agent frameworks, no record contribution
+SA04285	ex	EC1	fault localization on a vehicle platform from server logs, not an agent or workflow run record contribution
+SA04286	ex	EC3	automated robust agent design, no record contribution
+SA04287	ex	EC3	skill refinement, no record contribution
+SA04288	ex	EC3	context management for MAS, no record contribution
+SA04289	ex	EC3	multi-agent orchestration for reasoning, no record contribution
+SA04290	ex	EC3	position on agentic AI and AGI, no record model
+SA04291	ex	EC3	workspace optimization harness, no record contribution
+SA04292	ex	EC3	competition retrospective, leaderboard analysis, no record model
+SA04293	ex	EC1	token-level attribution for model failures, not execution records
+SA04294	ex	EC3	user intervention study using interaction logs as data, no record model
+SA04295	ex	EC3	game character control architecture, no record contribution
+SA04296	ex	EC3	multi-agent RAG evolving orchestration, no record contribution
+SA04297	ex	EC1	video generation caching, no execution record
+SA04298	ex	EC1	specification synthesis, no execution record
+SA04299	ex	EC3	MARL training of LLM collaboration, no record contribution
+SA04301	ex	EC1	debugging tabular logs of generic systems with GNN, not agent, workflow or ML runs
+SA04302	ex	EC3	failure-driven workflow optimization, traces only input
+SA04303	ex	EC3	co-learning framework, no record contribution
+SA04304	ex	EC3	MCP agent benchmark with error analysis, no record or attribution method
+SA04305	unsure		railway data governance MAS with a failure attribution phase; abstract too thin to tell whether runs are recorded and attributed
+SA04306	ex	EC3	computer-use agent system, no record contribution
+SA04307	ex	EC3	failure mode observation in robot agent teams, no record model
+SA04308	ex	EC3	position on agent communication medium, no record model
+SA04309	ex	EC3	workflow generation by evolution, no record contribution
+SA04310	ex	EC3	SRE agents with safety spec, no record contribution
+SA04311	ex	EC1	backdoor attack on model merging, no execution record
+SA04312	ex	EC3	execution reliability checks, no record contribution
+SA04313	ex	EC3	no abstract; LLM as a judge title, no record contribution evident
+SA04314	ex	EC1	test-time compute theory, no execution record
+SA04315	ex	EC3	human-swarm LLM control benchmark, no record contribution
+SA04316	ex	EC3	multi-agent Minecraft benchmark, no record contribution
+SA04317	ex	EC3	human-agent communication challenges, no record model
+SA04318	ex	EC3	specifications position for LLM systems, no record model
+SA04319	ex	EC3	AI agents conducting research, no record contribution
+SA04320	ex	EC3	data science multi-agent framework, no record contribution
+SA04321	ex	EC3	MAS training, no record contribution
+SA04322	ex	EC3	verifier Q-learning, no record contribution
+SA04323	ex	EC1	test generation benchmark, no execution record
+SA04324	ex	EC1	code model technical report, no execution record
+SA04325	ex	EC3	multi-agent reasoning validator, no record contribution
+SA04326	ex	EC3	workflow induction memory for agents, no record contribution
+SA04327	ex	EC3	software engineering agent system, no record contribution
+SA04328	ex	EC3	multi-agent benchmark, no record contribution
+SA04329	ex	EC3	agent execution benchmark scored by state tests, no record contribution
+SA04330	ex	EC3	legibility training, no record contribution
+SA04331	ex	EC5	survey of LLM evaluation
+SA04332	ex	EC4	MARL policy training
+SA04333	ex	EC3	state-machine workflow for task solving, no record contribution
+SA04334	ex	EC5	survey of LLM security and privacy
+SA04335	ex	EC3	peer review collaboration for reasoning, no record contribution
+SA04336	ex	EC3	coordination benchmark, no record contribution
+SA04337	ex	EC5	survey of trustworthiness evaluation
+SA04338	ex	EC3	RL from unit test feedback, no record contribution
+SA04339	ex	EC3	LLM augmenter system, no record contribution
+SA04340	ex	EC3	self-verification reasoning, no record contribution
+SA04341	ex	EC4	MARL communication policy training
+SA04342	ex	EC4	MARL policy training
+SA04343	ex	EC1	no abstract; knowledge base question answering, no execution record
+SA04344	ex	EC6	no abstract and title uninformative, not a study
+SA04345	ex	EC3	no abstract; vision paper on LLM multi-agent software engineering, no record model evident
+SA04346	ex	EC3	no abstract; scaling laws of compound inference, no record contribution evident
+SA04347	ex	EC4	mechanical failure analysis of a truck axle
+SA04348	ex	EC3	no abstract; inference scaling with verifiers, no record contribution evident
+SA04349	ex	EC6	no abstract and fragmentary title, not a study
+SA04350	ex	EC6	no abstract and uninformative title, not a study
+SA04351	ex	EC3	multi-agent learning platform, no record contribution
+SA04352	ex	EC3	trajectory-conditioned refiner for MAS design, traces only input
+SA04353	ex	EC3	conceptual authorization guardrail for agent commits, no run record model
+SA04354	ex	EC3	relay collaboration for reasoning, no record contribution
+SA04355	ex	EC3	taxonomy of delegation failures from Reddit posts, no record model
+SA04356	ex	EC5	survey of satellite intelligence
+SA04357	ex	EC3	inbox coordination primitive, no record contribution
+SA04358	ex	EC3	workflow synthesis training, no record contribution
+SA04359	ex	EC3	autoformalization application, no record contribution
+SA04360	ex	EC3	schema conformance failure taxonomy of model responses, no execution record model
+SA04361	ex	EC3	negotiation trust study, no record contribution
+SA04362	ex	EC3	parallel agent merging theory, no record contribution
+SA04363	ex	EC3	multi-agent scaling evaluation, no record contribution
+SA04364	ex	EC3	resource attribution for repair performance, not an execution record method
+SA04365	ex	EC3	local LLM agent evaluation protocol, no record contribution
+SA04366	ex	EC3	credit assignment for skill evolution, no record contribution
+SA04367	ex	EC1	argument graph verification, no execution record
+SA04368	ex	EC3	agent execution harness design and evaluation, record is incidental
+SA04369	ex	EC3	message passing router, no record contribution
+SA04370	ex	EC3	distributed MAS training, no record contribution
+SA04371	ex	EC1	static contract study of LLM call sites, no execution record
+SA04372	ex	EC3	agent swarm framework, no record contribution
+SA04373	ex	EC3	test-time compute bias, no record contribution
+SA04374	ex	EC3	clinical note extraction pipeline, no record contribution
+SA04375	ex	EC4	statistical physics model of agent opinion dynamics, no execution record
+SA04376	ex	EC3	forgetting in discovery agents, no record contribution
+SA04377	unsure		failure taxonomy derived from 2,500 recorded agent-to-agent runs and traces; failure analysis over run records may be central
+SA04378	ex	EC3	reply usability measure, no record contribution
+SA04379	ex	EC3	coordination configuration framework, no record contribution
+SA04380	ex	EC3	collaboration training rewards, no record contribution
+SA04381	ex	EC3	limitation generation agents, no record contribution
+SA04382	ex	EC3	coding agent for training throughput tuning, no record contribution
+SA04383	ex	EC3	communication prompt optimization, no record contribution
+SA04384	ex	EC3	belief communication theory, no record contribution
+SA04385	ex	EC3	responsibility-aware credit for RL training, no record contribution
+SA04386	ex	EC3	shared datastore coordination for MAS, no record model for provenance or audit
+SA04387	ex	EC3	activation steering for roles, no record contribution
+SA04388	ex	EC3	persona recasting from transcripts, no record contribution
+SA04389	ex	EC3	geospatial agent and benchmarks, no record contribution
+SA04390	ex	EC3	analysis of self-modification gains, no record model or audit method
+SA04391	ex	EC3	consultation controller, no record contribution
+SA04392	unsure		large-scale analysis of failure modes in agentic data science pipelines plus a test suite for methodological failures such as leakage; audit over pipeline runs may be a contribution
+SA04393	ex	EC3	orchestration framework with hindsight feedback, no record contribution
+SA04394	unsure		experience paper on an LLM-agent porting pipeline emitting reproducible and auditable port recipes; record of pipeline runs may be a side contribution
+SA04395	ex	EC3	position on software quality in AI-assisted development, no record model
+SA04396	ex	EC3	policy repair agent, no record contribution
+SA04397	ex	EC3	fault injection study of agent behavior, no record model or audit method
+SA04398	ex	EC1	verification complexity theory, no execution record
+SA04399	ex	EC3	agentic coding workflow with gates, no record model
+SA04400	unsure		hierarchy of trajectory abstractions linked to original trajectories by measurement functions; analysis method over agent run records, unclear if a record model
+SA04401	ex	EC3	position on uncertainty in GenAI systems, no record model
+SA04402	ex	EC3	artifact communication protocol for coordination, no record model for provenance
+SA04403	ex	EC3	stylised reliability model, no record contribution
+SA04404	ex	EC3	inference hardware evaluation framework, no record contribution
+SA04405	ex	EC3	gated critique, no record contribution
+SA04406	ex	EC3	modeling language for MAS architectural design, not an execution record model
+SA04407	ex	EC3	failure prediction evaluation, runs only input to predictors
+SA04408	ex	EC3	principal-agent formulation for wealth management, no record model
+SA04409	ex	EC3	expert pruning, no record contribution

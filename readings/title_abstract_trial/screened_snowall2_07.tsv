@@ -1,0 +1,408 @@
+id	decision	criterion	reason
+SB07000	ex	EC1	brain tractography algorithm
+SB07001	ex	EC1	AI research reporting transparency commentary
+SB07002	ex	EC1	neuroimaging dataset, no run record contribution
+SB07003	ex	EC1	brain functional gradients study
+SB07004	ex	EC1	HPC system description
+SB07005	ex	EC1	ABCD cohort study overview
+SB07006	ex	EC5	neuroimaging meta-analysis review
+SB07007	ex	EC6	editorial on neuroimaging AI
+SB07008	ex	EC1	white matter shape analysis
+SB07009	ex	EC1	neuroanatomy finding using cloud apps
+SB07010	ex	EC1	multimodal biomarker model
+SB07011	ex	EC5	systematic review protocol Alzheimer
+SB07012	ex	EC1	brain meta-analysis tool
+SB07013	ex	EC1	medical imaging data preparation
+SB07014	ex	EC1	white matter bundle classifier
+SB07015	ex	EC6	software release notes, no abstract
+SB07016	ex	EC6	workshop proceedings on reporting
+SB07017	ex	EC1	MRI data sharing platform title
+SB07018	ex	EC1	emissions estimation cloud system
+SB07019	ex	EC1	neuroscience data governance
+SB07020	ex	EC1	screen time and white matter study
+SB07021	ex	EC1	federated neuroimaging platform, no run record
+SB07022	ex	EC1	IoT workflow orchestration title, no record shown
+SB07023	ex	EC1	container sharing for reproducibility, no run record
+SB07024	ex	EC5	tractography parallelization review
+SB07025	ex	EC1	tract segmentation benchmark
+SB07026	ex	EC1	dense longitudinal scanning rules
+SB07027	unsure		multi-agent neuroimaging workbench, unclear if runs recorded
+SB07028	unsure		executable workflow recipes capture steps and parameters
+SB07029	unsure		MEG pipeline with detailed logging, side contribution
+SB07030	ex	EC1	neuro AI training resources
+SB07031	ex	EC1	neuroimaging education notebooks
+SB07032	ex	EC1	white matter tracts and networks
+SB07033	ex	EC1	retinotopic brain wiring
+SB07034	ex	EC1	MRI quality control protocol
+SB07035	ex	EC1	federated neuroimaging platform
+SB07036	ex	EC1	ultra-high field fMRI primer
+SB07037	ex	EC1	model brain alignment benchmark
+SB07038	ex	EC1	neuroimaging data contextualization
+SB07039	ex	EC1	author data request analysis
+SB07040	ex	EC1	diffusion MRI preprocessing communication
+SB07041	ex	EC1	diabetes neural processes, title only
+SB07042	ex	EC5	Cam-CAN study review
+SB07043	ex	EC5	hypergraph learning survey
+SB07044	ex	EC5	pediatric brain MRI review
+SB07045	ex	EC1	frontal attention lesion mapping
+SB07046	ex	EC1	neuroscience data management platform
+SB07047	ex	EC5	review of executable publishing
+SB07048	ex	EC1	stimulation and connectivity language model
+SB07049	ex	EC5	dense longitudinal neuroimaging review
+SB07050	ex	EC1	tractography grand challenges roadmap
+SB07051	ex	EC1	Neurodesk open data access
+SB07052	ex	EC1	Neurodesk containers for publishing
+SB07053	ex	EC1	superior longitudinal anatomy
+SB07054	ex	EC1	scientific infrastructure perspective
+SB07055	ex	EC1	reproducing neuroscience results manually
+SB07056	ex	EC1	tractography platform title
+SB07057	ex	EC5	review of analytical flexibility platforms
+SB07058	ex	EC1	neuroscience education cloud course
+SB07059	ex	EC1	open science guides
+SB07060	ex	EC1	open neuroimaging practice guide
+SB07061	ex	EC1	essay on brain mapping reproducibility
+SB07062	ex	EC1	modeling platform features, no run record
+SB07063	ex	EC5	resting state fMRI review
+SB07064	ex	EC5	MRI pipelines review
+SB07065	ex	EC1	containers and archives for reproducible figures
+SB07066	ex	EC1	Nigerian MRI dataset
+SB07067	ex	EC5	MRI reproducibility cookbook review
+SB07068	ex	EC1	African brain data FAIR survey
+SB07069	ex	EC5	multi-site harmonization review
+SB07070	ex	EC1	Alzheimer diagnosis model
+SB07071	ex	EC1	MRIcron visualization tool history
+SB07072	ex	EC1	data sharing ecosystem analysis
+SB07073	ex	EC5	tractography visualization survey
+SB07074	ex	EC1	high b-value tractography
+SB07075	ex	EC1	visual deficits registered report
+SB07076	ex	EC1	browser neuroimaging AI app
+SB07077	ex	EC1	PET to BIDS converter title
+SB07078	ex	EC5	MRI database review
+SB07079	ex	EC1	neuroimaging software package and survey
+SB07080	ex	EC1	diversity inclusion in neuroimaging
+SB07081	ex	EC1	concussion prognostic model
+SB07082	ex	EC1	research cloud infrastructure
+SB07083	ex	EC1	white matter predicts learning
+SB07084	ex	EC5	tractometry review
+SB07085	ex	EC1	EEG neural network architecture
+SB07086	ex	EC1	computing platforms title, no record
+SB07087	ex	EC1	brain age motion reliability
+SB07088	ex	EC2	EM imaging metadata standards
+SB07089	ex	EC6	editorial on data sharing
+SB07090	ex	EC1	socioeconomic status brain volumes
+SB07091	ex	EC1	gut microbiota rat study
+SB07092	ex	EC1	gut microbiota mouse study
+SB07093	ex	EC6	illustrations, no abstract
+SB07094	ex	EC1	heart failure microbiota study
+SB07095	ex	EC1	SSR marker tool
+SB07096	ex	EC5	image profiling review
+SB07097	ex	EC5	vaginal microbiota review
+SB07098	ex	EC5	metagenomics narrative review
+SB07099	ex	EC1	intercropping soil microbiota, title only
+SB07100	ex	EC1	plant virus study, title only
+SB07101	ex	EC1	microbiome engraftment plugin
+SB07102	ex	EC1	preeclampsia gut flora
+SB07103	ex	EC1	phage mouse model
+SB07104	ex	EC1	gut microbiota stress mice
+SB07105	ex	EC1	composting microbiome
+SB07106	ex	EC1	milk microbiota sequencing
+SB07107	ex	EC1	brain rhythm analysis pipeline
+SB07108	ex	EC2	neurophysiology data standard
+SB07109	unsure		benchmark workflow records data and metadata of runs
+SB07110	unsure		notebook workflow semantic descriptions, unclear run record
+SB07111	ex	EC1	graph visualization library
+SB07112	ex	EC1	federated tuning clustering
+SB07113	ex	EC1	open data symposium report
+SB07114	in		trace-based comparison of script executions
+SB07115	ex	EC1	notebook code visualization, no run record
+SB07116	ex	EC1	notebooks position piece
+SB07117	ex	EC3	corpus analysis of notebooks and pipelines
+SB07118	unsure		data diffs across exploratory analysis steps
+SB07119	ex	EC1	visualization operators library
+SB07120	unsure		notebook session forking and backtracking of states
+SB07121	ex	EC6	news feature, no abstract
+SB07122	ex	EC1	embedding visual exploration
+SB07123	ex	EC1	cancer mutation distribution
+SB07124	ex	EC1	art print comparison
+SB07125	ex	EC5	retrospective literature analysis of data science work
+SB07126	ex	EC5	systematic review of comparative layouts
+SB07127	unsure		notebook execution order reconstruction and instrumentation
+SB07128	unsure		ML data version iteration vs performance
+SB07129	ex	EC1	visualization code evolution
+SB07130	ex	EC1	plotting library
+SB07131	ex	EC6	blog post
+SB07132	ex	EC1	notebook code stage profiling
+SB07133	unsure		agent activity linked to notebook cells
+SB07134	unsure		analysis history map in exploratory analysis
+SB07135	ex	EC3	user interaction logs used for intent classification
+SB07136	ex	EC1	interview study on debugging
+SB07137	ex	EC3	notebooks retrieved for generation
+SB07138	ex	EC1	knowledge graph tours for law
+SB07139	ex	EC1	visualization in animation
+SB07140	ex	EC1	NLP teaching case study
+SB07141	ex	EC1	auditing image generator outputs interface
+SB07142	ex	EC1	feature selection visualization
+SB07143	ex	EC1	user interaction provenance in visual analysis
+SB07144	unsure		notebook code and data state versioning
+SB07145	ex	EC1	visualization for human-centered AI
+SB07146	ex	EC1	wheat seed classification
+SB07147	unsure		version control of ML model changes
+SB07148	ex	EC1	evasive attack on edge models
+SB07149	ex	EC1	model merging for edge memory
+SB07150	ex	EC1	program capture for transformation
+SB07151	ex	EC1	mixture of experts language model
+SB07152	ex	EC1	language model beliefs
+SB07153	in		instrumentation of ML deployment execution
+SB07154	ex	EC1	model editing method
+SB07155	ex	EC1	robustness to input perturbations
+SB07156	ex	EC1	bias-term fine-tuning
+SB07157	ex	EC1	knowledge editing method
+SB07158	unsure		DVC pipeline versioning empirical study
+SB07159	ex	EC1	sparse transformer scaling
+SB07160	ex	EC1	text corpus for language models
+SB07161	ex	EC1	parameter-efficient transfer method
+SB07162	ex	EC1	delta compression of network versions
+SB07163	ex	EC3	assertions over model outputs for monitoring
+SB07164	ex	EC1	transformer serving title
+SB07165	ex	EC1	model porting title
+SB07166	ex	EC1	notebook visualization tools survey
+SB07167	ex	EC6	correction notice
+SB07168	ex	EC1	physician payment policy
+SB07169	ex	EC1	embeddings essay
+SB07170	ex	EC1	telemedicine trial protocol
+SB07171	ex	EC5	stigma thematic synthesis
+SB07172	ex	EC1	Medicare spending variation
+SB07173	ex	EC1	case manager qualitative study
+SB07174	ex	EC1	pharmacist stigma survey
+SB07175	ex	EC1	uncertain database queries
+SB07176	ex	EC1	health policy paper
+SB07177	ex	EC1	substance use stigma concept
+SB07178	ex	EC5	health literacy systematic review
+SB07179	ex	EC1	telemedicine framework
+SB07180	ex	EC1	inpatient opioid statistics
+SB07181	ex	EC1	reproducibility talk reflections
+SB07182	ex	EC1	stigma interviews
+SB07183	ex	EC1	health literacy study
+SB07184	ex	EC1	document clustering improvement
+SB07185	ex	EC1	UMAP breast cancer title only
+SB07186	ex	EC2	data documentation title, static metadata
+SB07187	ex	EC6	model hub page
+SB07188	unsure		notebook breadcrumbs title, possibly execution history
+SB07189	ex	EC1	topic modeling clustering
+SB07190	ex	EC6	library repository page
+SB07191	ex	EC1	LLM adoption viewpoint in clinics
+SB07192	ex	EC1	addiction program evaluation
+SB07193	ex	EC1	opioid women cross-sectional study
+SB07194	ex	EC1	telemedicine qualitative study
+SB07195	ex	EC1	survey schema integration tool
+SB07196	ex	EC1	NLP on clinical notes
+SB07197	ex	EC5	verifiable computing schemes survey
+SB07198	unsure		workflow instance rewinding and re-execution, record unclear
+SB07199	unsure		traceable blockchain process execution, time measures
+SB07200	ex	EC2	dataset versioning nomenclature
+SB07201	ex	EC1	knowledge graph construction ecosystem
+SB07202	ex	EC1	FAIR cost-benefit framework
+SB07203	ex	EC2	metadata templates for FAIR
+SB07204	ex	EC2	research software FAIR assessment
+SB07205	ex	EC1	FAIRification dataset selection
+SB07206	ex	EC5	FAIR and quality review
+SB07207	ex	EC5	drug discovery knowledge graph review
+SB07208	ex	EC1	workflow manager perspective, no abstract
+SB07209	ex	EC1	ML reproducibility publication standards
+SB07210	ex	EC2	ML validation reporting recommendations
+SB07211	ex	EC5	biomedical dataset review
+SB07212	ex	EC1	drug target knowledgebase
+SB07213	ex	EC5	biomedical knowledge graph review
+SB07214	ex	EC1	community pipelines framework, no run record
+SB07215	ex	EC1	reproducibility recommendations
+SB07216	ex	EC1	palliative care continuity
+SB07217	unsure		ML pipeline instrumentation for issue detection
+SB07218	ex	EC3	past pipelines used for recommendation
+SB07219	unsure		ML pipeline variant execution analysis with extracted plans
+SB07220	unsure		ML pipeline what-if variants via pipeline patches
+SB07221	ex	EC1	data cleaning and AutoML study
+SB07222	ex	EC1	responsible data management agenda
+SB07223	unsure		data traceability for responsible AI title
+SB07224	unsure		ML pipeline intermediates reconstruction and query title
+SB07225	unsure		screening ML pipelines title, possible lineage
+SB07226	ex	EC1	model unlearning selection
+SB07227	ex	EC1	data-centric AI education
+SB07228	ex	EC4	MARL training data screening
+SB07229	ex	EC1	static pipeline extraction, no execution
+SB07230	ex	EC1	model optimization visualization tool
+SB07231	ex	EC1	model compression interviews
+SB07232	ex	EC5	VIS4ML survey
+SB07233	ex	EC1	context-specific model evaluation
+SB07234	ex	EC1	translation model prioritization
+SB07235	ex	EC1	LLM pruning
+SB07236	ex	EC5	efficient NLP survey
+SB07237	ex	EC1	model size trends
+SB07238	ex	EC1	interactive pruning tool
+SB07239	ex	EC1	vision transformer compression
+SB07240	ex	EC1	ML interface composition framework
+SB07241	ex	EC1	embedding comparison tool
+SB07242	ex	EC1	CNN comparison visual analytics
+SB07243	ex	EC5	efficient deep learning survey
+SB07244	ex	EC1	AutoML model comparison interface
+SB07245	ex	EC5	quantization survey
+SB07246	ex	EC1	pruning effects evaluation
+SB07247	ex	EC5	AutoML review
+SB07248	ex	EC1	bias in compressed models
+SB07249	ex	EC1	pruning visual analytics
+SB07250	ex	EC5	visual analytics for ML survey
+SB07251	ex	EC1	fairness accuracy tradeoff
+SB07252	ex	EC1	classifier results comparison tool
+SB07253	ex	EC5	model compression survey
+SB07254	ex	EC1	pruning retraining comparison
+SB07255	ex	EC1	model size and training efficiency
+SB07256	ex	EC5	compression survey title
+SB07257	ex	EC1	structured sparse training
+SB07258	ex	EC6	product blog post
+SB07259	ex	EC1	activity recognition network
+SB07260	ex	EC3	RAG configuration results explored visually
+SB07261	ex	EC1	federated learning communication
+SB07262	ex	EC1	federated meta-learning edge
+SB07263	ex	EC1	LLM concept visualization
+SB07264	ex	EC1	unlearning method comparison
+SB07265	ex	EC1	glaucoma model compression
+SB07266	ex	EC1	LLM compression method
+SB07267	ex	EC1	poultry detection compression
+SB07268	ex	EC1	animation state framework
+SB07269	ex	EC1	concept alignment methodology
+SB07270	ex	EC1	compression title, no abstract
+SB07271	ex	EC1	detector saliency explanation
+SB07272	unsure		experiment graph storing executed ML workloads
+SB07273	ex	EC6	dataset listing page
+SB07274	unsure		data debugger title, possible pipeline lineage
+SB07275	ex	EC5	urban visual analytics toolkit landscape
+SB07276	ex	EC5	urban visual analytics survey
+SB07277	ex	EC1	visual analytics challenges agenda
+SB07278	ex	EC1	urban visualization toolkit
+SB07279	ex	EC5	urban data science survey
+SB07280	ex	EC1	interview study of geospatial users
+SB07281	ex	EC1	visualization collaboration interviews
+SB07282	ex	EC5	urban visual analytics survey
+SB07283	ex	EC5	open source urban tools overview
+SB07284	ex	EC1	3D urban visualization comparison
+SB07285	ex	EC5	urban visual analytics survey
+SB07286	ex	EC1	urban sound exploration framework
+SB07287	ex	EC1	accessibility visualization interviews
+SB07288	ex	EC1	weather and walking, title only
+SB07289	ex	EC1	fair city planning tool
+SB07290	ex	EC1	visual analytics critique interviews
+SB07291	ex	EC1	sidewalk segmentation
+SB07292	ex	EC5	street imagery review
+SB07293	ex	EC1	FAIR geovisualization concepts
+SB07294	ex	EC1	urban design platform
+SB07295	ex	EC1	genomics visualization grammar
+SB07296	ex	EC1	disability data gaps
+SB07297	ex	EC1	urban microclimate case study
+SB07298	ex	EC5	spatio-temporal systems survey
+SB07299	ex	EC1	urban big data policy
+SB07300	ex	EC1	traffic congestion visual analytics
+SB07301	ex	EC1	property value model
+SB07302	ex	EC1	street image exploration
+SB07303	ex	EC1	air pollution visual analytics
+SB07304	ex	EC6	news item, no abstract
+SB07305	ex	EC1	participatory visualization design title
+SB07306	ex	EC1	chart revision dataset
+SB07307	ex	EC1	urban visualization toolkit
+SB07308	ex	EC1	drainage visual analytics
+SB07309	ex	EC1	neural field urban views
+SB07310	ex	EC1	urban autoencoder features
+SB07311	ex	EC1	street visualization grammar
+SB07312	ex	EC1	visual analytics building blocks
+SB07313	ex	EC1	gait analytics framework
+SB07314	ex	EC1	private federated learning
+SB07315	ex	EC1	vertical federated learning
+SB07316	ex	EC1	federated matrix factorization
+SB07317	ex	EC1	federated averaging privacy
+SB07318	ex	EC1	training data debugging federated
+SB07319	ex	EC1	federated boosting system
+SB07320	ex	EC1	gradient inversion attack
+SB07321	ex	EC1	private ADMM algorithm
+SB07322	ex	EC1	gradient inversion attack
+SB07323	ex	EC1	interpretable prediction model
+SB07324	ex	EC6	legal commentary book
+SB07325	ex	EC1	federated learning framework title
+SB07326	unsure		auditable certificates for federated training, no abstract
+SB07327	ex	EC5	poisoning attack survey
+SB07328	ex	EC1	backdoor attack
+SB07329	ex	EC1	backdoor defence clustering
+SB07330	ex	EC1	Jupyter case studies without run record
+SB07331	ex	EC1	reproducibility terminology
+SB07332	ex	EC1	telescope workflow performance run
+SB07333	ex	EC6	news piece, no abstract
+SB07334	ex	EC6	resource identification note
+SB07335	ex	EC5	reproducible drug discovery review
+SB07336	ex	EC1	numerical solver reproducibility
+SB07337	ex	EC6	software component record
+SB07338	unsure		blockchain for reproducible science title
+SB07339	ex	EC6	initiative note, no abstract
+SB07340	ex	EC1	curriculum title, no run record
+SB07341	ex	EC1	blockchain KYC access control
+SB07342	ex	EC1	blockchain AI training incentives
+SB07343	ex	EC5	decentralized AI systematization
+SB07344	ex	EC1	responsible decentralized intelligence concepts
+SB07345	ex	EC1	blockchain AIGC ownership
+SB07346	ex	EC1	NFT incentive model
+SB07347	ex	EC1	distributed LLM inference
+SB07348	ex	EC1	zero-knowledge questionnaire verification
+SB07349	ex	EC1	copyright-safe training method
+SB07350	ex	EC1	decentralized LLM design
+SB07351	ex	EC1	code model IP assessment title
+SB07352	ex	EC1	blockchain copyright scheme
+SB07353	ex	EC1	responsible AI patterns
+SB07354	ex	EC5	blockchain data sharing survey
+SB07355	ex	EC1	smart contract language
+SB07356	ex	EC1	copyright protection generative models
+SB07357	ex	EC1	decentralized federated learning
+SB07358	ex	EC1	responsible AI pattern catalogue
+SB07359	ex	EC5	zero-knowledge proofs overview
+SB07360	ex	EC1	NFT copyright claims
+SB07361	ex	EC1	image copyright blockchain
+SB07362	ex	EC1	token ecosystem analysis
+SB07363	ex	EC1	smart contract protocol theory
+SB07364	ex	EC1	synthetic data for retrieval
+SB07365	ex	EC5	blockchain governance systematization
+SB07366	ex	EC5	text generation survey
+SB07367	ex	EC1	global copyright blockchain
+SB07368	ex	EC1	circuit copyright encryption
+SB07369	ex	EC1	homomorphic encryption on Ethereum
+SB07370	ex	EC5	NFT overview report
+SB07371	ex	EC5	blockchain governance review
+SB07372	ex	EC5	AI and blockchain review
+SB07373	unsure		verifiable record of training run for ownership proof
+SB07374	ex	EC1	searchable encryption scheme
+SB07375	ex	EC1	behavioral use licensing
+SB07376	ex	EC1	consensus mechanism by training
+SB07377	ex	EC1	blockchain data management edge
+SB07378	ex	EC5	blockchain and ML survey
+SB07379	ex	EC1	federated unlearning blockchain title
+SB07380	ex	EC5	blockchain ML survey
+SB07381	ex	EC1	LLM scaling training study
+SB07382	ex	EC1	essay title, no abstract
+SB07383	ex	EC1	code copyright blockchain title
+SB07384	ex	EC1	clinical data graph and blockchain title
+SB07385	ex	EC5	data protection survey
+SB07386	ex	EC2	dataset licensing ledger, static registration
+SB07387	ex	EC5	AI and ledger systematic review
+SB07388	ex	EC1	privacy planning abstraction
+SB07389	ex	EC1	quantum circuit watermarking
+SB07390	ex	EC1	model fingerprint authentication
+SB07391	unsure		proof of training run chained for ownership
+SB07392	ex	EC1	blockchain distributed training coordination
+SB07393	ex	EC5	copyright generative AI survey
+SB07394	ex	EC1	container start time dataset
+SB07395	ex	EC3	container launch trace used for algorithm
+SB07396	ex	EC1	multiscale workflow infrastructure
+SB07397	ex	EC1	workflow engine on Kubernetes
+SB07398	ex	EC1	container performance study
+SB07399	ex	EC1	unprivileged container builds
+SB07400	ex	EC1	container orchestration on HPC
+SB07401	ex	EC1	containers for reproducibility discussion
+SB07402	ex	EC1	Kubeflow pipeline deployment
+SB07403	ex	EC1	workflow autoscaling title
+SB07404	ex	EC1	HPC analytics framework
+SB07405	ex	EC6	special section preface
+SB07406	ex	EC5	real-time containers survey

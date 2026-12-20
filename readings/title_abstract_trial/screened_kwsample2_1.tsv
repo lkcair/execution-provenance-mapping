@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C12079	ex	EC1	legal analysis of AI incident corpus, no run record
+W13472	ex	EC4	supply chain goods provenance on blockchain
+C06382	ex	EC3	Byzantine robustness method, no record contribution
+W10016	ex	EC4	mathematics preprint
+W02317	ex	EC4	statistical physics lecture notes
+W15051	ex	EC4	geometric game engine substrate
+C16450	ex	EC3	active inference digital twins, no record
+C13289	ex	EC3	judge bias audit uses traces as input
+C06620	ex	EC3	multi-LLM QA method
+W09384	ex	EC1	TEE drone inspection, no run provenance
+C13767	ex	EC5	architecture review article
+C08655	ex	EC3	mental health safety evaluation framework
+C13813	ex	EC3	study data with transcripts, not record contribution
+W06545	ex	EC1	persona extraction, no executed run record
+W07875	ex	EC4	philosophy text
+C18348	ex	EC3	agent benchmark of task completion
+W06717	ex	EC4	transmission line design code
+C05131	ex	EC4	thermogravimetry machine learning prediction
+C15216	unsure		LangGraph multi-agent governance, audit unclear
+W11080	ex	EC1	GNN fairness algorithm
+W01189	ex	EC1	machine unlearning comparison, no run record
+C18203	ex	EC1	study of workflow specification files, not runs
+C08403	ex	EC4	business ethics theory
+C06404	ex	EC4	economics incentive design
+W09843	ex	EC4	port berth dataset
+W03679	ex	EC1	livestock blockchain architectures, no run record
+W07527	ex	EC1	legal metrology LLM risk, title only
+C07587	ex	EC5	survey of retrieval architectures
+C05615	ex	EC1	fog IoT observability overhead, not in scope
+C05934	ex	EC3	dialogue agent tuning via self talk
+C07615	unsure		MCP LLM framework, reasoning opacity verifiable
+C10334	ex	EC3	LLM debate simulation of incivility
+C02459	ex	EC4	porphyrin chemistry synthesis
+C02680	ex	EC4	policy gradient baselines
+C12486	ex	EC3	agentic infotainment testing framework
+W02858	ex	EC1	health data harmonisation platform, no run record
+C01923	ex	EC4	robot 3D reconstruction
+C03025	ex	EC4	energy game theory
+C06823	ex	EC4	contract theory
+C17368	unsure		agent activity visibility and policy enforcement
+W14209	ex	EC4	mathematical framework, provenance only metaphor
+C09202	ex	EC4	aerial base station MADRL optimisation
+W02590	ex	EC3	vulnerability detector explanation evaluation
+C06663	ex	EC3	ReAct prompting sensitivity analysis
+C03259	ex	EC4	trading RL agent
+C08121	ex	EC4	networked MARL policy training
+W07929	ex	EC1	adversarial ML attacks, no run record
+W02188	ex	EC4	mesh segmentation
+W00484	ex	EC4	lane detection network
+C03100	in		ProvDeploy provenance capture containers HPC
+W12040	ex	EC4	humanoid robot RL
+C04828	ex	EC4	carbon dots chemistry
+C01177	ex	EC4	multi-agent control theory
+C03033	ex	EC4	tumour on chip biology
+C10666	ex	EC3	deception benchmark for LLM agents
+C15354	ex	EC3	conceptual failure mode typology
+C05321	ex	EC4	SERS drug detection chemistry
+C08200	ex	EC3	multi-agent jailbreak attack method
+W03644	ex	EC6	decision letter, no study
+C12307	ex	EC3	agentic diagnosis system, explanations only
+C04982	ex	EC4	extracellular vesicle drug delivery
+C02646	ex	EC4	RL recommendation environment estimation
+C08060	ex	EC3	discovery benchmark of agent capability
+C01850	ex	EC4	animal olfactory navigation
+W10808	ex	EC4	loudspeaker audio
+C11150	ex	EC3	agent permission policy, no record
+W11076	ex	EC4	Hindi Tamil question answering
+C00835	ex	EC4	membrane chemistry
+W12202	ex	EC4	studio acoustics
+C12973	ex	EC3	procedure-aware benchmark scoring of trajectories
+C01086	ex	EC4	UAV reinforcement learning
+W01308	ex	EC4	brain age network
+C07247	unsure		no title or abstract available
+C09603	ex	EC3	nutrition QA multi-agent router
+W12769	ex	EC4	GNN training acceleration
+W01842	ex	EC4	cardiac MRI orientation
+C17162	ex	EC3	red teaming agents protocol
+C06252	ex	EC4	evolutionary algorithm runtime analysis
+W02069	ex	EC4	medical segmentation active learning
+C07096	ex	EC3	RAG conflict knowledge study
+W00810	ex	EC4	classifier trustworthiness loss
+C00665	ex	EC4	human robot trust study
+C10849	unsure		no title or abstract available
+C00248	ex	EC1	RL algorithm framework, no run record
+C11321	unsure		agentic hospital workflow with staged governance
+C13452	ex	EC3	cognitive security formal theory
+C18914	ex	EC4	mathematical transform theorems
+C06836	ex	EC1	training data attribution for LLMs
+W06305	ex	EC4	log-end image dataset
+W13215	ex	EC4	dynamic pricing theory
+C15152	ex	EC4	robot manipulation policy
+C02170	ex	EC4	laser welding metallurgy
+C01606	ex	EC4	climate model sensitivity
+C00478	ex	EC4	virus isolates biology
+W01898	ex	EC1	data ethics chapter, title only
+W16403	ex	EC4	geomorphology physics
+C02070	ex	EC4	bank chatbot engagement survey
+C05115	ex	EC4	atmospheric chemistry
+C03156	ex	EC4	robot team coordination
+C18978	ex	EC3	behavior trace benchmark for simulation
+C02346	ex	EC4	rodent colony health monitoring
+W15205	ex	EC4	speculative poster book
+C00783	ex	EC6	front matter, no study
+C08993	ex	EC4	nanoparticle chemistry
+W05733	ex	EC4	imaging analysis code deposit
+W10624	ex	EC1	architecture method library idea
+C05667	ex	EC4	multi-agent path finding testing
+W10008	ex	EC4	ivory spectroscopy
+C18519	unsure		agentic operating model chapter, title only
+C01309	ex	EC4	electrochemical sensor
+W15410	ex	EC4	clinical phenotype code deposit
+W02246	ex	EC4	optimal transport distances
+W09237	ex	EC4	forest remote sensing data
+C08852	ex	EC3	learning theory for language feedback
+C06668	ex	EC4	UAV pursuit RL
+C08619	ex	EC3	agent cost efficiency study
+C13933	unsure		ontology based security analysis for AI systems
+C18217	ex	EC3	parallel agent coordination efficiency
+C02655	ex	EC4	corporate audit committee
+W01073	ex	EC4	optimization algorithm
+C02973	ex	EC4	plant disease extracts
+C01260	ex	EC4	food packaging materials
+C03679	ex	EC6	book introduction chapter, no study
+W08873	ex	EC1	risk taxonomy traceability, no executed system
+C18249	unsure		data agent artifact validity and dependency tracking
+W16025	ex	EC4	FPGA filter optimisation reproducibility package
+C08372	ex	EC4	DRL control method
+C09321	ex	EC3	LLM agent social simulation
+W12441	ex	EC4	programming language generics
+C13440	ex	EC3	agentic troubleshooting ecosystem concept
+C03691	ex	EC4	knowledge graph simulation sampling
+C02908	ex	EC4	medicinal chemistry
+C16867	ex	EC4	personal album benchmark
+W11229	ex	EC4	neural implicit surfaces
+C07047	unsure		OpenTelemetry specification chapter, scope unclear
+C19700	ex	EC3	AI tool telemetry used for productivity economics
+W10674	ex	EC4	algebraic topology
+C04401	ex	EC4	ultrasound lesion tracking
+C07960	ex	EC4	safety ontology of technical systems
+C06898	ex	EC4	mobile cognitive agent sensor perception
+W11660	ex	EC4	acoustics proceedings volume
+C02703	ex	EC4	human robot assembly planning
+W06653	ex	EC1	AI chat research protocol, no execution record
+W03881	ex	EC4	statistical learning theory
+W10170	ex	EC1	notebook pdf conversion tip
+C08814	ex	EC3	fault diagnosis multi-agent workflow generation
+C06795	ex	EC4	edge computing offloading
+W00393	ex	EC1	provenance for cloud authentication, not a run record
+C02200	ex	EC4	robot RL
+C06896	ex	EC4	wastewater membrane review
+C16857	unsure		local LLM agent proposal governance, logging unclear
+W03900	ex	EC2	geospatial output dataset with static metadata
+C00853	ex	EC4	cell biology
+C08882	ex	EC1	defamation legal risk, title only
+C01354	ex	EC4	cement material measurement
+W06914	ex	EC4	logit measurement mathematics
+C15964	in		LLM observability OpenTelemetry prompt tracing
+C02790	unsure		RL episode recording and replay ecosystem
+C15349	unsure		edge multi-agent orchestration, logging unclear
+C13096	ex	EC4	education AI interviews
+W03001	ex	EC4	notebook of literary text
+W10793	ex	EC4	GPU combustion code performance
+C19714	ex	EC3	agent skill evolving method
+C19514	ex	EC3	multi-robot communication attacks
+W14407	ex	EC4	glycan modelling archive
+C04830	ex	EC4	nanoparticle reactor
+C09792	ex	EC3	telemetry used to filter suggestions
+W05909	unsure		marine VRE reproducible workflows, provenance unclear
+C03419	ex	EC4	RL sparse rewards
+C08844	ex	EC4	knowledge graph foundation model
+W08370	ex	EC1	satellite data framework, no run record
+W02403	ex	EC6	conference day listing
+C08374	ex	EC4	LLM RL latent actions
+C09687	ex	EC3	LangGraph workflow framework, title only
+C01223	ex	EC4	nanoparticle chemistry
+C02099	ex	EC4	dye chemistry
+C12836	ex	EC4	tutoring retrieval
+W05991	ex	EC4	physics simulation archive
+C04603	ex	EC4	power grid control
+W05790	ex	EC4	surgery cohort study
+W15762	ex	EC4	philosophy protocols
+C11099	in		computer-use agent traceability and audit
+C14856	ex	EC1	essay on agentic data science workflows
+C12730	ex	EC3	agentic analysis workflow, title only
+C09169	ex	EC4	nanotube extraction chemistry
+C02905	ex	EC4	antibacterial microbiology
+C17284	ex	EC3	trading strategy code benchmark
+W04603	ex	EC2	chemical measurement dataset
+W01634	ex	EC4	optimization method
+W02976	ex	EC4	neural DAE learning
+C03997	ex	EC4	text game RL
+C17712	ex	EC3	coding agent benchmark
+W11926	ex	EC4	forward-forward learning
+W03966	unsure		seismic data workflow with origination citations script
+C12850	ex	EC3	agentic HLS benchmark
+W08502	ex	EC1	R package for data synchronisation, title only
+W01671	ex	EC4	coarse-grained molecular modelling
+W12982	ex	EC4	marine litter source attribution
+C02632	ex	EC4	blockchain anti-counterfeit goods
+C00920	ex	EC1	radiology AI workflow practicalities
+C00153	ex	EC1	JaCaMo judgment aggregation specification
+W03258	ex	EC4	pottery LIBS imaging
+C17298	ex	EC3	GraphRAG citation traceability
+C09555	ex	EC3	agent RDF extraction from web pages
+C16300	unsure		wire format for agent memory operations with review
+C02147	ex	EC4	traffic engineering DRL
+C19048	ex	EC3	trajectory selector for search agents
+C17945	ex	EC3	telemetry condensation as LLM input
+C05040	ex	EC4	pesticide soil fate tracing
+C00692	ex	EC4	nanoparticle review
+W11829	ex	EC4	solar image anomaly classifier
+W09699	ex	EC1	quantum result assurance, no run provenance
+W00714	ex	EC4	hardware backdoor attack
+C08444	unsure		error propagation across AI pipeline stages
+C07221	unsure		no title or abstract available
+C07215	unsure		no title or abstract available
+C19255	ex	EC4	museum object provenance
+C05894	ex	EC3	agent workflow optimisation general claims
+W07337	ex	EC4	combinatorial mathematics
+C03994	ex	EC1	ontology access control, title only
+C09938	ex	EC3	knowledge graph guided agent path planning
+C04718	ex	EC4	RL penetration testing agent
+W00580	unsure		climate indices tool implements provenance information
+W00413	ex	EC4	object detection loss
+W16002	ex	EC4	ecology reproducibility package
+C05827	ex	EC3	LLM specification repair evaluation
+C04513	ex	EC4	biomedical imaging agents
+W10709	ex	EC1	teaching notebooks, title only
+C09178	ex	EC6	book introduction chapter, no study
+W05191	ex	EC1	state validation protocol, no run record
+W11562	ex	EC1	HPC simulation data reconstruction, title only
+C07144	unsure		no title or abstract available
+C17283	ex	EC3	agent output quality verification, title only
+W11235	ex	EC4	software process survey
+C17672	unsure		agent runtime ROS framework, audit unclear
+W13446	ex	EC4	cardiology correspondence
+C18175	unsure		agent control plane with intent justifications
+C10931	ex	EC4	beef supply traceability blockchain
+C04391	ex	EC4	financial audit economics
+W06379	ex	EC3	experience report using coding assistants on HPC
+W13893	ex	EC4	mathematics counterexample deposit
+C11517	ex	EC3	trading multi-agent framework
+C04242	unsure		no title or abstract available
+C02169	ex	EC4	hydrogel chemistry
+W03059	ex	EC4	motion prediction transformer
+W16453	ex	EC4	speculative physics essay
+C19100	ex	EC1	persona vector tracing in pretraining
+C10997	unsure		agentic pentest with evidence tracking and approval
+C08469	ex	EC4	POMDP inference model
+C00566	ex	EC4	RL financial market simulation
+C07271	unsure		no title or abstract available
+W13870	ex	EC4	cyber security theory assessment record
+C05849	ex	EC4	chemical forensics attribution
+C01430	ex	EC4	air traffic optimisation
+W06133	ex	EC4	polymer property prediction
+C00843	ex	EC4	nanoparticle hyperthermia
+C03304	ex	EC4	colitis pharmacology
+C15787	ex	EC3	cryptographic exploitation agent
+W12646	ex	EC4	statistical model checking HPC
+C08636	ex	EC3	chemistry agent generating workflows
+C01165	ex	EC4	medical ontology database chapter
+W00073	ex	EC4	5G security survey
+W06920	unsure		eye-tracking AI software with deterministic provenance
+W01360	ex	EC4	iris GAN leakage
+C18718	ex	EC1	legal agentic commerce discussion
+C13389	ex	EC3	clinical agent benchmark
+W02324	ex	EC4	quantum statistics
+W10958	ex	EC4	adversarial training method
+W05341	ex	EC1	AutoML retraining triggers, no run record
+W04091	ex	EC4	land cover study
+C06976	ex	EC4	ethnopharmacology
+C13628	in		agent action evidence record for insurance
+W03251	unsure		scientific workflow failures, title only
+W13208	ex	EC4	satellite spoofing attack
+C04480	ex	EC3	automatic agent generation framework
+W13010	ex	EC4	visual odometry DSP
+W11399	ex	EC4	iris database
+W10254	ex	EC4	particle simulation HPC
+W12601	ex	EC6	proceedings front volume
+W00090	ex	EC4	virus origin biodiversity
+C06641	ex	EC4	neurodegeneration review
+C18878	ex	EC3	vision of LLM agents for optical networks
+W06716	ex	EC4	poultry digital twins, title only
+C05118	ex	EC4	POMDP learning theory
+W09812	ex	EC4	network intrusion flow dataset
+C06351	ex	EC4	narrative empathy analysis
+C05656	ex	EC4	agent-based water modelling
+C14735	ex	EC1	flow cytometry gating toolbox
+W11098	ex	EC4	hearing personal account
+C06350	ex	EC4	clinicogenomics data stewardship
+C14357	unsure		enterprise GenAI platform production architecture
+C02102	ex	EC4	medicinal chemistry
+C03472	ex	EC4	image captioning
+C07998	ex	EC1	agentic architecture comparison, no records
+W09164	unsure		spec-driven AI epistemic control architecture
+W05730	ex	EC4	turbulence analysis code deposit
+W00346	ex	EC4	hardware attack on networks
+C16453	ex	EC3	Minecraft collaboration benchmark
+W08950	ex	EC1	scholarly integrity guidance
+C03036	ex	EC4	UAV jamming RL
+C03938	ex	EC3	RL policy explainer
+C06003	ex	EC4	museum object provenance
+W09632	ex	EC4	genetic reference library
+C09520	ex	EC4	nutrition review
+C13793	ex	EC1	security risk analysis, no record
+C11007	ex	EC1	Matrix server tracing, not in scope systems
+C15286	ex	EC3	clinical world model framework
+W11725	ex	EC1	teaching groundwater notebooks
+W03399	unsure		hydrology workflow framework for reproducibility
+W04462	ex	EC1	media proof-of-origin, not run provenance
+C00444	ex	EC4	neuroscience pharmacology
+C01380	ex	EC4	epidemic modelling
+C04787	ex	EC4	nanomaterial therapy
+C04405	ex	EC1	edge AI book, title only
+W15334	ex	EC4	archaeology petrography
+C05058	ex	EC4	MDP sensor selection
+C17596	ex	EC3	retrosynthesis planning agent
+W10169	ex	EC4	contrastive learning theory
+C04942	ex	EC4	MARL world model
+W07996	ex	EC4	forensics practitioner perspectives
+C17848	ex	EC3	computer-use agent security defence, no record
+W13221	ex	EC4	neural representation activation
+C12052	unsure		alpha mining preserves how candidates were produced
+W03131	ex	EC4	image watermarking
+C06285	ex	EC3	LLM spacecraft control fine-tuning
+C05113	ex	EC1	pharmaceutical blockchain audit trail, not a run
+C10632	ex	EC3	trading agent benchmark
+C14411	ex	EC3	penetration testing multi-agent architecture
+C19036	ex	EC3	code translation efficiency benchmark
+W01198	ex	EC4	defect prediction deep learning
+C10564	ex	EC4	cancer genetics review
+C09262	ex	EC4	cyber defense POMDP
+C17270	ex	EC3	pun translation multi-agent
+W00159	ex	EC4	beam tracking
+C12780	ex	EC3	LLM judge rubric framework
+W03118	ex	EC4	sediment segmentation
+C00594	ex	EC4	disinfection method
+C07307	unsure		no title or abstract available
+W10653	ex	EC4	fractional differential equations
+C00172	ex	EC4	clinical case report
+W10712	ex	EC4	noisy label learning
+W10108	ex	EC4	intrusion detection datasets
+C03325	ex	EC1	Julia language HPC
+W03247	ex	EC5	deep learning survey
+C06547	ex	EC4	meta-RL world model
+C05663	ex	EC1	IoT database audit for privacy law
+C02650	ex	EC4	cancer xenograft
+C05728	ex	EC4	image sensor review
+C18616	unsure		agent pipeline longitudinal token and governance log analysis
+W10785	ex	EC4	DNN watermarking
+C03741	ex	EC4	course knowledge graph
+W02966	ex	EC4	conformal prediction
+W11409	ex	EC4	group theory
+C00741	ex	EC4	education history
+C04767	ex	EC4	chemosensor detection
+C15445	ex	EC3	human agent research framework, title only
+C10140	ex	EC3	multimodal social learning agents
+W15414	ex	EC3	novelty measurement of models
+C14520	ex	EC4	dementia care agent-based model
+W04473	ex	EC4	zircon characterization
+C01760	ex	EC4	finance numerical scheme
+C10722	unsure		no title or abstract available
+W11390	ex	EC4	quantized text generation
+C13957	ex	EC4	pedagogical ontology
+W00521	ex	EC4	slang linguistics
+C05854	ex	EC4	location trajectory tracing
+C03484	ex	EC4	vehicular offloading DRL
+C00855	ex	EC4	melanocyte spheroids biology
+W12597	ex	EC4	robot imitation learning
+C01738	ex	EC4	MXene sponge materials
+W03470	ex	EC5	healthcare AI literature review
+C15990	ex	EC5	survey of web automation agents
+C08039	ex	EC4	financial audit automation chapter
+C13248	ex	EC1	causal tracing of model internals
+W14173	ex	EC1	optimisation selector learning, title only
+W00642	ex	EC4	quantum dot control overview
+C01343	ex	EC6	placeholder title, no content
+W03692	ex	EC4	dataset distillation
+C03977	ex	EC4	RL curriculum
+W10645	ex	EC4	molecular neural network
+W10888	ex	EC1	notebooks in education case study
+C17638	ex	EC1	agentic procurement risk chapter
+C13420	ex	EC3	skill search engine
+C16421	unsure		process provenance of human AI creative works
+W00535	ex	EC4	ransomware classification
+C05215	ex	EC4	continual RL
+C06524	ex	EC4	sensor trace reasoning
+W11143	ex	EC4	text classification distillation
+C02408	ex	EC4	wetland sludge chemistry
+C15028	ex	EC3	vulnerability localisation study
+C13093	ex	EC3	security operations LLM agent
+C14190	ex	EC4	voice response system
+W02994	ex	EC1	Airflow ETL migration, no record contribution
+W03732	in		workflow performance tracing instrumentation PerfFlowAspect
+W01685	ex	EC6	no title or abstract, notebooks of ethnology
+C07477	ex	EC3	anomaly diagnosis agent framework
+C05327	ex	EC4	molecular sensing optics
+W13201	ex	EC4	IoT network RL
+C02659	ex	EC4	nanoparticle stroke therapy
+C12835	ex	EC2	static skill capability verification

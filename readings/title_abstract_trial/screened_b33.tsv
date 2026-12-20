@@ -1,0 +1,331 @@
+id	decision	criterion	reason
+W13314	ex	EC1	predicting information source on social media, no executed system record
+W13315	ex	EC4	biological motion perception model (French), provenance in another sense
+W13316	unsure		CNNProv: W3C PROV capture of CNN training runs; dissertation likely in Portuguese, check IC4
+W13318	ex	EC4	pigment provenance spectroscopy
+W13319	ex	EC6	doctrinal commentary on identity ontology, no study of recorded runs
+W13322	unsure		thesis with dataflow inspection supporting provenance and debugging of analytics runs; check record contribution
+W13327	unsure		dissertation on real-time provenance tracking of data-parallel computations and cross-layer traces; check scope
+W13330	ex	EC6	editorial
+W13331	ex	EC4	geology teaching, sediment provenance
+W13336	ex	EC4	French book on urbanism and games, provenance as origin
+W13337	ex	EC4	seismicity model
+W13338	unsure		ProvDeploy: provenance capture services for scientific scripts in HPC containers; dissertation likely in Portuguese, check IC4
+W13339	unsure		provExplainR: compares PROV of script executions to diagnose changed outputs; may be package description only
+W13340	ex	EC1	IoT device discovery
+W13341	ex	EC1	container image signing, software supply-chain provenance
+W13343	unsure		execution-rooted provenance and lineage for AI systems identity; conceptual, check whether runs are recorded
+W13348	ex	EC4	seed provenance in wheat
+W13355	in		PROV-O application and interface to record building energy simulation processes
+W13356	ex	EC1	sea ice biogeochemistry model development, no execution record
+W13358	ex	EC5	review chapter on blockchain for 5G IoT
+W13359	ex	EC1	blockchain in energy markets
+W13365	ex	EC6	institutional activity report in French
+W13371	ex	EC4	agricultural trade economics in French, provenance as origin
+W13374	ex	EC1	metadata prediction from publications
+W13375	ex	EC1	static data lineage analysis of Java code, no recorded run
+W13376	ex	EC4	archaeological gaming set, provenance of artefacts
+W13377	ex	EC1	green supply chain management survey study
+W13379	ex	EC4	sediment particle provenance physics
+W13380	ex	EC4	image ethics chapter
+W13382	ex	EC1	blockchain in energy markets book chapter
+W13383	ex	EC4	space plasma physics thesis in French
+W13385	ex	EC4	amphora contents, archaeological provenance
+W13387	ex	EC6	climate model output data deposit, not a study
+W13388	ex	EC1	power system controller design
+W13389	ex	EC4	geological deposit provenance
+W13391	unsure		provDebugR: debugging R scripts from PROV-JSON of executions; may be package description only
+W13392	ex	EC6	simulation dataset deposit with label metadata
+W13394	ex	EC4	archaeology thesis on ceramic provenance
+W13395	ex	EC4	lunar sample provenance replication data
+W13396	ex	EC4	plant provenances in agronomy
+W13397	ex	EC6	robot navigation simulation dataset deposit, not a study
+W13399	ex	EC4	food provenance bio-tracers
+W13400	ex	EC4	archaeological statues
+W13401	unsure		AiiDA-Spirit plugin; AiiDA records provenance DAG of calculations, record may be side contribution
+W13403	in		bueno framework collecting provenance of benchmark runs for reproducibility
+W13410	ex	EC4	seed provenance in wheat
+W13412	ex	EC6	book review in music
+W13415	ex	EC4	manuscript provenance
+W13417	ex	EC4	cultural heritage materials science
+W13419	unsure		payment transaction retry-lineage tracking and evidence store for reconciliation; check if in scope as business workflow record
+W13422	ex	EC4	seed provenance in forestry
+W13423	ex	EC4	artwork attribution with CNN, art provenance
+W13427	ex	EC6	book review
+W13428	ex	EC4	shrimp SNP provenance, no abstract
+W13429	ex	EC1	digital specimen data infrastructure architecture, provenance of data objects
+W13431	ex	EC1	spectral reconstruction camera benchmark
+W13432	ex	EC4	sediment provenance fingerprinting
+W13433	ex	EC4	sedimentary geochemistry
+W13435	ex	EC4	archaeological pottery provenance
+W13436	ex	EC4	archaeological pottery provenance
+W13439	ex	EC6	minitrack introduction
+W13443	ex	EC6	program overview of Earth system digital twins
+W13445	ex	EC1	blockchain in agriculture
+W13449	ex	EC6	provenance graph data deposit for a paper
+W13451	ex	EC4	tree provenances, no abstract
+W13452	ex	EC4	archaeological artefacts
+W13453	unsure		decentralized AI model sharing with ledger-anchored model provenance and update attestation; record may be side contribution
+W13454	in		PROV patterns for social simulation studies incl. simulation experiment execution, web provenance tool
+W13462	ex	EC1	computational literature analysis of BPM research
+W13463	ex	EC1	why- and how-provenance of queries, no abstract
+W13464	ex	EC4	painting provenance knowledge graph
+W13466	ex	EC1	RDF model for clinical reports classifier
+W13469	ex	EC6	book review
+W13476	ex	EC4	cheese microbiology
+W13477	ex	EC4	tick abundance simulator in French
+W13481	ex	EC6	lecture abstract on research data platform
+W13482	ex	EC1	soil carbon mapping transparency, provenance as prominence
+W13487	ex	EC6	spectroscopy dataset deposit
+W13488	ex	EC6	spectroscopy dataset deposit
+W13489	ex	EC6	simulated spectroscopy dataset deposit
+W13490	ex	EC4	museum silver catalogue
+W13492	ex	EC1	conceptual governance of web data acquisition, provenance of acquired data
+W13493	ex	EC4	turbofan aerodynamics thesis in French
+W13494	ex	EC4	river capture geomorphology
+W13499	unsure		conceptual AI augmentation architecture with provenance-linked accountability and traceability invariants; check record model
+W13503	in		PACE captures provenance and timing data of climate simulation runs on supercomputers
+W13504	ex	EC1	provenance-driven trust for vehicular networks, no abstract
+W13508	ex	EC1	sensor network data provenance compression, no abstract
+W13509	ex	EC4	dust provenance geochemistry
+W13511	ex	EC4	dust provenance in ice cores
+W13514	ex	EC4	microarchitectural attacks thesis in French
+W13515	ex	EC4	sediment provenance
+W13516	ex	EC4	sedimentary provenance simulation
+W13521	ex	EC5	systematic review of GNN attack path prediction
+W13523	ex	EC4	aeolian sediment provenance, no abstract
+W13524	ex	EC6	project overview of AI platform for marine science
+W13526	ex	EC4	archaeological artefact provenance classification
+W13527	ex	EC1	IoT health analytics with blockchain data integrity
+W13528	unsure		no abstract; data lineage management system for database repair and simulation, check whether runs are recorded
+W13529	ex	EC3	event logs used only to measure business process simulation model quality
+W13530	unsure		no abstract; provenance management system for research data in HPC systems, title compatible
+W13533	ex	EC1	AI-assisted evaluation framework for ERP systems; telemetry of ERP software, not an in-scope run record
+W13535	ex	EC4	gold supply-chain traceability via blockchain
+W13537	ex	EC1	digital forensics of data on recycled storage media
+W13538	ex	EC6	author response in peer review record
+W13539	ex	EC4	egg provenance classification
+W13543	ex	EC4	art provenance research
+W13549	ex	EC6	project deliverable on decentralized data governance and data provenance
+W13550	ex	EC6	decision letter in peer review record
+W13551	ex	EC4	OS audit-log provenance graphs for APT detection
+W13556	ex	EC4	Mars organic matter thesis in French
+W13557	ex	EC1	robust clustering algorithm
+W13558	ex	EC1	knowledge graph of structural diagnosis phenomena, provenance of observations
+W13563	ex	EC1	software execution environment for reproducibility, no run record
+W13566	ex	EC6	conference booklet in French
+W13567	ex	EC4	OS audit and application log provenance for attack investigation
+W13568	ex	EC4	art museum provenance research
+W13569	ex	EC2	routing benchmark repository with provenance metadata
+W13576	ex	EC4	cell biology modeling thesis
+W13581	ex	EC4	cultural heritage law
+W13583	ex	EC2	radio sky model package with provenance metadata
+W13585	ex	EC4	dust provenance in ice cores
+W13586	ex	EC6	reproducibility dataset deposit for telemetry overhead study
+W13588	ex	EC6	retraction notice
+W13589	ex	EC6	retraction notice
+W13590	ex	EC6	peer review record
+W13592	ex	EC1	package build provenance and CI reproducibility for climate models, no run record model
+W13593	ex	EC4	APT detection on OS provenance graphs, no abstract
+W13595	ex	EC1	blockchain scaling architectures
+W13596	ex	EC1	blockchain for smart homes and supply chains
+W13597	ex	EC4	Mars organic matter thesis in French
+W13599	ex	EC4	medieval artefact provenance
+W13600	ex	EC1	audio-driven cosmological simulation with token provenance
+W13604	ex	EC4	seed provenance in forestry
+W13606	ex	EC4	history of machine translation
+W13608	ex	EC1	when-provenance semiring for streaming queries, query provenance
+W13612	ex	EC4	forest provenance trials
+W13614	ex	EC1	media evidence provenance for deepfake auditing
+W13615	ex	EC4	Korean Confucian texts
+W13617	ex	EC4	physics theory preprint, provenance as republication note
+W13618	ex	EC4	physics theory preprint, provenance as republication note
+W13619	ex	EC4	physics theory preprint, provenance as republication note
+W13620	ex	EC4	physics theory preprint, provenance as republication note
+W13621	ex	EC4	math preprint, provenance as republication note
+W13622	ex	EC4	physics theory preprint, provenance as republication note
+W13623	ex	EC4	physics theory preprint, provenance as republication note
+W13624	ex	EC4	biophysics preprint, provenance as republication note
+W13625	ex	EC4	math preprint, provenance as republication note
+W13626	ex	EC4	biophysics preprint, provenance as republication note
+W13627	ex	EC4	physics theory preprint, provenance as republication note
+W13628	ex	EC4	RFT theory preprint, provenance as republication note
+W13629	ex	EC4	RFT theory preprint, provenance as republication note
+W13630	ex	EC4	RFT theory preprint, provenance as republication note
+W13631	ex	EC4	RFT theory preprint, provenance as republication note
+W13632	ex	EC4	RFT theory preprint, provenance as republication note
+W13633	ex	EC4	RFT theory preprint, provenance as republication note
+W13634	ex	EC4	RFT theory preprint, provenance as republication note
+W13635	ex	EC4	RFT theory preprint, provenance as republication note
+W13636	ex	EC4	RFT theory preprint, provenance as republication note
+W13637	ex	EC4	RFT theory preprint, provenance as republication note
+W13638	ex	EC4	RFT theory preprint, provenance as republication note
+W13639	ex	EC4	RFT theory preprint, provenance as republication note
+W13641	ex	EC4	RFT theory preprint, provenance as republication note
+W13642	ex	EC4	RFT theory preprint, provenance as republication note
+W13645	ex	EC4	RFT theory preprint, provenance as republication note
+W13647	ex	EC4	RFT theory preprint, provenance as republication note
+W13648	ex	EC4	RFT theory preprint, provenance as republication note
+W13649	ex	EC4	RFT theory preprint, provenance as republication note
+W13650	ex	EC4	RFT theory preprint, provenance as republication note
+W13651	ex	EC4	RFT theory preprint, provenance as republication note
+W13652	ex	EC4	RFT theory preprint, provenance as republication note
+W13653	ex	EC4	RFT theory preprint, provenance as republication note
+W13654	ex	EC4	RFT theory preprint, provenance as republication note
+W13655	ex	EC4	RFT theory preprint, provenance as republication note
+W13656	ex	EC4	RFT theory preprint, provenance as republication note
+W13657	ex	EC4	RFT theory preprint, provenance as republication note
+W13658	ex	EC1	cultural heritage 3D platform with chatbot
+W13660	ex	EC5	literature review on deepfakes
+W13662	ex	EC1	algebraic note on agency with attestable memory, no recorded run
+W13664	ex	EC4	philosophy of simulation hypothesis
+W13665	ex	EC4	drug supply-chain traceability via blockchain
+W13666	ex	EC4	landscape evolution model, sediment provenance
+W13667	unsure		autonomous cognitive agent architecture with provenance-aware memory, causal tracing and audit; record may be side contribution
+W13670	ex	EC1	privacy compliance framework for cloud-native systems, data lineage and audit logs not of in-scope runs
+W13673	ex	EC1	RAG poisoning defence via source provenance attribution
+W13674	unsure		simulation orchestration framework with PostgreSQL simulation provenance tracking; record may be side contribution
+W13677	ex	EC1	knowledge graphs for interoperability, blockchain data provenance
+W13678	unsure		no abstract; data provenance collection framework for HPC I/O workloads, title compatible
+W13680	ex	EC4	medieval manuscript analysis
+W13681	ex	EC1	agentic data protection; data lineage of enterprise assets, not of agent runs
+W13683	unsure		reproducible MMM pipeline with manifest-based artefact tracking for re-run and audit plus LLM layer with provenance tags; check record contribution
+W13684	ex	EC1	governance framework for democracy
+W13685	ex	EC1	authority continuity model for distributed authorization, no in-scope run record
+W13686	unsure		Proof-of-Continuity causal chain of execution steps for AI agent tool calls; authorization model, check whether execution record is modeled
+W13687	ex	EC1	AI co-design narrative, no execution record study
+W13688	ex	EC4	ransomware containment architecture
+W13689	ex	EC6	project deliverable on uncertainty quantification
+W13691	ex	EC4	product supply-chain provenance with blockchain and IoT
+W13694	ex	EC4	archaeological ceramics
+W13695	ex	EC4	APT provenance tracing, no abstract
+W13696	ex	EC6	Turkish text on LLM-supported nutrition protocol
+W13697	ex	EC1	governance framework for AI-enabled institutions, no execution record
+W13698	ex	EC1	governance framework for AI-enabled institutions, no execution record (same as W13697)
+W13700	ex	EC6	cloud telemetry dataset deposit, not a study
+W13701	ex	EC6	validation suite package for a metric
+W13702	ex	EC4	Byzantine relics
+W13703	unsure		dynamic dependence graphs of program execution for fine-grained provenance of visualisation outputs; check if in-scope script runs
+W13704	ex	EC1	neurodegenerative support framework
+W13705	ex	EC1	theoretical security intelligence paradigm
+W13707	ex	EC1	blockchain digital twins in healthcare chapter
+W13709	ex	EC4	archaeological VR experience
+W13710	ex	EC3	personal AI architecture; provenance only as memory feature
+W13713	unsure		federated learning with blockchain logging of model updates as audit trail; record may be side contribution
+W13714	ex	EC4	system provenance dependency graph for malicious websites, no abstract
+W13715	ex	EC4	cinnabar provenance isotopes
+W13716	ex	EC4	meteorite provenance
+W13717	ex	EC4	prebiotic evolution simulation, lineage in biological sense
+W13719	ex	EC1	national cyber-defence doctrine
+W13720	ex	EC5	systematic review of DLT in manufacturing
+W13721	ex	EC4	APT detection on OS audit-log provenance graphs
+W13722	ex	EC1	provenance storage and query in RDF stores, query provenance
+W13723	ex	EC1	quantum simulation with on-chain logging
+W13725	ex	EC6	reproducibility artifact deposit
+W13726	ex	EC1	legal analysis of synthetic data
+W13727	ex	EC1	explainable GNN for fraud detection
+W13730	ex	EC4	species distribution modeling, provenance of occurrence data
+W13732	unsure		scientific platform capturing a complete reproducible trace of analysis runs for re-execution and governance; showcase, check length and record detail
+W13733	ex	EC4	VR heritage experience
+W13734	ex	EC4	provenance-based OS intrusion detection explanation, no abstract
+W13735	ex	EC1	training-data attribution to network parameters
+W13736	ex	EC1	protocol release note with version lineage
+W13737	ex	EC4	robot motion planning dissertation deposit
+W13738	ex	EC1	policy piece on malicious AI swarms
+W13742	ex	EC1	hypothesis record with code artifacts
+W13744	ex	EC4	APT detection on kernel-log provenance graphs
+W13747	ex	EC1	blockchain and AI integration literature synthesis
+W13749	ex	EC1	training-data knowledge maps for interpretability, output attribution to training data
+W13752	ex	EC4	sediment provenance landscape modeling thesis
+W13753	ex	EC4	sediment provenance
+W13754	ex	EC1	legal and regulatory approaches to personal information security
+W13755	ex	EC4	music spatialization thesis in French
+W13759	ex	EC4	shale gas geology
+W13760	ex	EC6	metadata package deposit
+W13761	ex	EC6	metadata package deposit
+W13762	ex	EC6	metadata package deposit
+W13763	ex	EC6	metadata package deposit
+W13764	ex	EC6	metadata package deposit
+W13765	ex	EC6	metadata package deposit
+W13766	ex	EC6	metadata package deposit
+W13767	ex	EC6	metadata package deposit
+W13768	ex	EC6	metadata package deposit
+W13769	ex	EC6	metadata package deposit
+W13770	ex	EC6	metadata package deposit
+W13771	ex	EC6	metadata package deposit
+W13772	ex	EC6	metadata package deposit
+W13773	ex	EC1	metaverse crypto platform, digital asset provenance
+W13774	ex	EC1	epistemic audit protocols for chat outputs, no agent or workflow run record
+W13775	unsure		AAS operator modeling with JADE multi-agent orchestration and provenance of actions; record may be side contribution
+W13776	ex	EC6	docking dataset deposit
+W13777	ex	EC1	cryptographic provenance of 3D motion assets
+W13779	ex	EC6	materials screening dataset deposit with screening provenance
+W13780	ex	EC1	cloud seismic monitoring operations; provenance of code and infrastructure in version control
+W13781	ex	EC6	CFD geometry dataset deposit
+W13782	ex	EC6	computational research package deposit
+W13783	ex	EC1	physics roadmap release note
+W13784	ex	EC4	music spatialization thesis in French
+W13788	ex	EC1	quantum fluid dynamics research initiative
+W13789	ex	EC1	quantum fluid dynamics research initiative
+W13790	ex	EC1	identity continuity authorization model for distributed execution, obsolete draft
+W13792	ex	EC1	prompt artifact format specification, no agent or workflow run record
+W13793	unsure		no abstract; Provena 2.0 provenance in operational reef modelling, title compatible
+W13794	ex	EC1	software supply-chain release provenance gates
+W13795	ex	EC4	OS provenance graph capture for intrusion detection
+W13796	ex	EC4	complexity theory, semantic provenance in Turing machines
+W13797	ex	EC1	simulation results summary under NDA
+W13798	unsure		ESMValTool records W3C PROV of Earth system model analysis runs; record may be side contribution of tool talk
+W13799	ex	EC6	replication dataset deposit
+W13801	ex	EC4	zooplankton collection provenance
+W13802	unsure		analysis reproducibility platform creating complete records of analyses used for data governance; position-like, check record contribution
+W13803	ex	EC1	governance of AI misinformation, content watermarking and model provenance
+W13804	in		TVB-Trace: data lineage graph and algorithm decision chain over AI lifecycle with blockchain anchoring, evaluated
+W13805	ex	EC6	spectroscopy dataset deposit
+W13806	ex	EC6	scoping review in French
+W13811	ex	EC1	IoT-blockchain security analysis
+W13813	ex	EC1	zeta-zero computational instrument; per-run certificate incidental, no record contribution
+W13814	ex	EC4	tree provenance forest modelling
+W13815	ex	EC6	reproducibility package deposit
+W13816	ex	EC6	hackathon outputs report
+W13817	ex	EC1	software supply-chain security framework
+W13821	ex	EC6	source code deposit
+W13824	ex	EC4	archaeological glass and porcelain
+W13826	ex	EC4	artefact provenance
+W13831	ex	EC1	intelligent process automation impact on ISMS, review and survey
+W13832	ex	EC6	procedural annex deposit for physics framework
+W13834	unsure		hash-chained execution receipts for automated institutional decisions; grey framework, check in-scope system and record model
+W13836	ex	EC5	narrative synthesis on fake news
+W13837	ex	EC4	physics theory
+W13838	in		multi-agent compliance AI for finance with DLT audit trail of evidence and decisions enabling replay, provenance checks and failure attribution
+W13839	ex	EC6	theory package release note
+W13840	ex	EC5	systematic literature review on NFT digital twins
+W13842	ex	EC1	glossary of a resonance model framework
+W13844	ex	EC1	hallucination detection engine with provenance seals on claims
+W13848	ex	EC4	dust provenance paleoclimate
+W13849	unsure		zero-trust MCP agent architecture with provenance checks and tamper-resistant audit logs; record may be side contribution
+W13850	ex	EC4	anomaly detection on OS provenance graphs, no abstract
+W13851	ex	EC4	espionage documentation in criminal procedure
+W13853	unsure		AssuranceMesh artefact: provenance binding of agent-proposed repository changes across MCP/A2A workflows; artefact deposit, check manuscript
+W13855	ex	EC6	benchmark replay data deposit for vector search
+W13856	unsure		dataset of JSONL action trajectories with cause/effect predicates from LLM agent society runs, metric tracing quests to recorded provenance; deposit, check record focus
+W13857	ex	EC1	philosophy of human and AI reality distinctions
+W13858	ex	EC6	driving simulation dataset deposit
+W13859	ex	EC1	perovskite device simulation, parameter provenance grading
+W13860	unsure		GeoSeal evidence package: enforcement binding LLM agent effects to authorization with raw execution traces; artefact deposit, check record contribution
+W13862	ex	EC6	static data-mesh lineage graph dataset deposit
+W13863	ex	EC6	channel estimation dataset deposit
+W13865	ex	EC1	navigation map of a document archive
+W13866	ex	EC6	simulation dataset deposit
+W13869	ex	EC4	sculpture provenance
+W13872	ex	EC6	observational dataset deposit
+W13873	ex	EC6	simulation preprint package
+W13874	ex	EC1	deprecated theory record on AI architecture
+W13875	ex	EC1	deprecated theory record on protein structure
+W13876	ex	EC1	deprecated theory record on chess engine
+W13877	ex	EC6	call for papers duplicate deposit
+W13878	ex	EC6	superseded software description stub
+W13879	ex	EC6	superseded software description stub
+W13880	ex	EC6	superseded software description stub
+W13881	ex	EC4	exoplanet candidate research note
+W13882	ex	EC1	quantum noise image benchmark
+W13883	ex	EC1	blockchain anchoring of equipment data provenance

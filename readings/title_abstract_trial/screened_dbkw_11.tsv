@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C04619	ex	EC4	MARL bus holding control
+C04620	ex	EC4	DRL robot path planning
+C04621	ex	EC4	DRL satellite link planning
+C04622	ex	EC4	multi-agent perimeter monitoring, robotics
+C04623	ex	EC4	degrowth agri-food social science
+C04624	ex	EC4	multiagent actor-critic vehicular networks
+C04625	ex	EC1	OWL ontology for HRC mixed reality, no run record
+C04626	ex	EC4	cancer biology
+C04627	ex	EC4	clinical dermatology study
+C04628	ex	EC4	underwater optical communication
+C04629	ex	EC4	chemistry fluorescent probes
+C04630	ex	EC4	pharmaceutical tablet
+C04631	ex	EC4	circuit design with RL
+C04632	ex	EC4	medicinal chemistry
+C04633	ex	EC4	waste traceability mobile app
+C04634	ex	EC4	organic chemistry
+C04635	ex	EC4	human chatbot relationships
+C04636	ex	EC1	microservice infrastructure observability
+C04637	ex	EC4	RL attack detection in EV charging
+C04638	ex	EC4	microbiology Legionella
+C04639	ex	EC4	fungal biofilm microbiology
+C04640	ex	EC4	polonium detection review
+C04641	ex	EC4	analytical chemistry copper
+C04642	ex	EC4	analytical chemistry copper
+C04643	ex	EC4	recycled polypropylene materials
+C04644	ex	EC4	LC-MS bioanalysis
+C04645	ex	EC4	gene edited cell therapy
+C04646	ex	EC4	gut microbiota in vitro model
+C04647	ex	EC1	reporting guidelines for GenAI use in papers
+C04648	ex	EC4	differentially private Kalman filter
+C04649	ex	EC4	knowledge tracing in education
+C04650	ex	EC4	auction design economics
+C04651	ex	EC1	precision soil management framework
+C04652	ex	EC5	systematic review of public administration
+C04653	ex	EC1	title on generative AI dilemmas, no record
+C04654	ex	EC4	Alzheimer mouse neuroscience
+C04655	ex	EC4	natural product chemistry
+C04658	ex	EC4	control of multi-agent systems under DoS
+C04659	ex	EC4	MARL link scheduling
+C04660	ex	EC4	distributed state estimation control
+C04661	ex	EC4	distributed optimization theory
+C04662	ex	EC4	MARL traffic engineering SDN
+C04663	ex	EC4	MARL EV charging scheduling
+C04664	ex	EC4	decentralized MARL algorithm
+C04665	ex	EC4	police complaints economics
+C04666	ex	EC4	responsibility in HCI philosophy
+C04667	ex	EC4	offline RL theory
+C04671	ex	EC4	game balancing player modeling
+C04672	ex	EC4	clinical case report
+C04673	ex	EC4	bank expansion economics
+C04674	ex	EC4	temporal plan controllability
+C04675	ex	EC4	financial RL market environments
+C04676	ex	EC4	distributed online optimization
+C04677	ex	EC4	MARL communication scheduling
+C04679	ex	EC4	neuroevolution multi-agent environments
+C04680	ex	EC4	electrochemical sensor chemistry
+C04681	ex	EC4	pharmaceutical fluorimetry
+C04682	ex	EC1	edge-cloud scheduling framework
+C04683	ex	EC6	journal editorial
+C04684	ex	EC6	editorial board listing
+C04685	ex	EC6	editorial on blockchain trusted info systems
+C04687	ex	EC4	dendrimer drug chemistry
+C04688	ex	EC4	recommender opinion polarization model
+C04689	ex	EC4	hydrogel dermal filler
+C04690	ex	EC4	teamwork intervention agent Minecraft
+C04691	ex	EC4	multimodal sentiment analysis
+C04693	ex	EC4	open-world RL agent learning
+C04694	ex	EC4	quantum reinforcement learning
+C04695	ex	EC4	tumor spheroid model
+C04696	ex	EC4	RL theory delayed observations
+C04697	ex	EC4	judgment aggregation social choice
+C04698	ex	EC4	chemical nerve agent decontamination
+C04699	ex	EC4	meta-RL collective exploration
+C04700	ex	EC4	MARL emergent communication wireless
+C04701	ex	EC4	oral nicotine review
+C04702	ex	EC1	knowledge graph review emotion analysis
+C04705	ex	EC4	endometrial receptivity medicine
+C04706	ex	EC4	genetic lineage tracing biology
+C04707	ex	EC4	MARL satellite link planning
+C04708	ex	EC4	liposome cancer therapy
+C04709	ex	EC4	synthetic biology probiotics
+C04710	ex	EC1	adversarial attacks on biomedical ML performance
+C04711	ex	EC4	VR police training
+C04712	ex	EC4	immunotherapy sociology
+C04713	ex	EC1	AI oversight governance, no run record
+C04714	ex	EC4	visual RL generalization
+C04715	ex	EC4	veterinary outbreak source tracing
+C04717	ex	EC4	AI safety side effects planning
+C04719	ex	EC4	routing problem transformer
+C04721	ex	EC4	genetic toxicology sequencing
+C04722	ex	EC4	multi-agent shared query understanding
+C04723	ex	EC1	AI ethics interviews
+C04724	ex	EC4	ELSI of virtual agents in healthcare
+C04727	ex	EC1	knowledge graph evaluation, no run record
+C04728	ex	EC4	antimicrobial stewardship clinical
+C04729	ex	EC4	active feature acquisition evaluation
+C04730	ex	EC4	consensus Kalman filtering
+C04732	ex	EC5	bibliometric analysis of audit opinion research
+C04733	ex	EC4	decentralized multitask learning
+C04734	ex	EC6	excerpt from book
+C04735	ex	EC4	exosome nanotechnology review
+C04736	ex	EC1	explainable AI in oncology, no run record
+C04737	ex	EC4	interpretable policy learning from behavior
+C04738	ex	EC4	deep Q-learning Snake game
+C04739	ex	EC1	ChatGPT ethics benchmark, no run record
+C04740	ex	EC4	anaesthesia carbon footprint interviews
+C04741	ex	EC4	federated learning depression detection
+C04742	ex	EC1	LLM knowledge graph generation from text
+C04743	ex	EC1	physics and ontology with AI
+C04745	ex	EC5	bibliometric analysis economics
+C04746	ex	EC1	logging statement generation, not run records
+C04747	ex	EC4	propolis natural products
+C04748	ex	EC4	code-tracing education questions
+C04749	ex	EC4	ChatGPT adoption education survey
+C04750	ex	EC1	public health ontology extension
+C04751	ex	EC4	economic growth theory AI
+C04755	ex	EC4	electrochemical sensor nanoparticles
+C04756	ex	EC4	world model backbones RL
+C04757	ex	EC4	multi-agent POMDP planning
+C04758	unsure		title only, failure prediction on scientific workflow runs
+C04759	ex	EC4	latent graph recovery POMDP
+C04760	ex	EC4	water purification chemistry
+C04761	ex	EC4	nanoparticle review
+C04763	ex	EC4	federated DRL edge caching
+C04764	ex	EC4	federated RL EV charging
+C04765	ex	EC4	federated RL V2X resources
+C04766	ex	EC4	stem cell fertility mice
+C04768	ex	EC4	stochastic games theory
+C04769	ex	EC4	multi-agent control tracking
+C04770	ex	EC4	SERS chemical sensor
+C04771	ex	EC4	MARL fog load balancing
+C04772	ex	EC4	bacterium remediation soil
+C04773	ex	EC4	scale inhibitor chemistry
+C04774	ex	EC5	review of food outbreaks
+C04775	ex	EC4	offline RL autonomous driving
+C04776	ex	EC4	water chlorination chemistry
+C04777	ex	EC4	multi-agent formation control
+C04778	ex	EC1	foundation models cancer biology review
+C04779	ex	EC4	MARL exploration
+C04780	ex	EC1	title only, MLOps tooling without record focus
+C04781	ex	EC1	title only, sentience frameworks
+C04783	ex	EC4	neuromorphic robotics review
+C04785	ex	EC4	Buddhist epistemology and AI
+C04786	ex	EC4	electrochemical sensors review
+C04788	ex	EC4	online strategic classification theory
+C04789	ex	EC4	medical imaging angiography
+C04790	ex	EC4	nanoparticle radiotherapy
+C04791	ex	EC4	game-theoretic motion planning
+C04792	ex	EC4	pharmaceutical chromatography
+C04793	ex	EC4	large-scale MARL method
+C04794	ex	EC4	ethnography fisher couples
+C04795	ex	EC4	gene amplification biology
+C04796	ex	EC4	multi-agent synchronization control
+C04797	ex	EC4	organisation selection for multi-agent systems
+C04798	ex	EC1	title only, generative AI form
+C04799	ex	EC1	title only, generative AI personalities
+C04801	ex	EC4	enzyme immobilization chemistry
+C04802	ex	EC4	brucellosis genomics
+C04804	ex	EC4	landslide geophysics
+C04805	ex	EC1	title only, git workflow for data-centric AI development
+C04806	ex	EC4	goal-oriented communications Dec-POMDP
+C04807	ex	EC4	travel agents adoption study
+C04808	ex	EC4	gold nanocluster sensors review
+C04810	ex	EC1	enhancement attacks biomedical ML, title only
+C04811	ex	EC4	multi-agent air mobility games
+C04812	ex	EC5	survey of GNN intrusion detection
+C04813	ex	EC4	green industrial policy economics
+C04814	ex	EC4	analytical chemistry microextraction
+C04815	ex	EC4	nanoparticle green synthesis
+C04816	ex	EC4	nanoparticle green synthesis
+C04817	ex	EC4	safe RL from demonstrations
+C04818	ex	EC4	water treatment RL prediction
+C04819	ex	EC4	PCOS drug docking
+C04820	ex	EC4	Markov game learning theory
+C04822	ex	EC4	breast cancer heterogeneity
+C04823	ex	EC4	gastric cancer pathology
+C04824	ex	EC4	MARL communication learning
+C04825	ex	EC4	heterogeneous multi-robot RL
+C04826	ex	EC4	MOF chemical sensor
+C04827	ex	EC4	hierarchical imitation learning
+C04829	ex	EC4	imaging target tracking
+C04831	ex	EC4	steganography video sharing
+C04832	ex	EC4	RL radio astronomy hints
+C04833	ex	EC4	chatbot humanness perception
+C04834	unsure		title only, OpenTelemetry observability, unclear if agent or workflow runs
+C04835	ex	EC4	AI trust in human teammates
+C04836	ex	EC4	philosophy of control and action
+C04837	ex	EC4	virology review
+C04838	ex	EC4	iron reduction metallurgy
+C04839	ex	EC4	geochronology hydrothermal
+C04840	ex	EC4	ZnO materials synthesis
+C04841	ex	EC4	RL hyperparameter tuning
+C04842	ex	EC4	antibacterial lysins
+C04843	ex	EC4	contagion cascade inference
+C04845	ex	EC4	participatory governance sociology
+C04846	ex	EC4	lung cancer immunotherapy
+C04847	ex	EC4	antimicrobial resistance review
+C04848	ex	EC4	swarm robot Fokker-Planck model
+C04849	ex	EC4	COVID agent-based epidemic simulation
+C04850	ex	EC4	battery cathode chemistry
+C04851	ex	EC1	SARS-CoV-2 sequencing platform evaluation, no record focus
+C04852	ex	EC4	game AI deep RL
+C04853	ex	EC4	UAV swarm LoRa ROS communication
+C04854	ex	EC4	multi-agent path finding
+C04855	ex	EC4	robot navigation RL
+C04856	ex	EC4	role-playing agent personality evaluation
+C04857	ex	EC4	human-AI teaming preference RL
+C04858	ex	EC4	bone scaffold materials
+C04859	ex	EC4	robotic assembly sim-to-real
+C04860	ex	EC5	survey of human intent inference
+C04861	ex	EC4	sports player location imputation
+C04862	ex	EC4	Parkinson rat model
+C04863	ex	EC4	isotope tracing in rice
+C04864	ex	EC4	LLM social cognition influence
+C04865	ex	EC4	adversarial perturbation face manipulation
+C04866	ex	EC4	electrocatalysis chemistry
+C04867	ex	EC4	LLM character chatbot for artists
+C04869	ex	EC4	MARL robot maintenance scheduling
+C04870	ex	EC1	legal authorship of AI-generated works
+C04871	ex	EC1	energy systems ontology, no run record
+C04872	ex	EC4	RL TCP congestion control
+C04873	ex	EC4	multi-agent path planning DRL
+C04874	ex	EC1	intent dialogue system, reasoning path display only
+C04878	ex	EC4	HER2 pathology reproducibility
+C04879	ex	EC4	HER2 pathology interobserver study
+C04882	ex	EC4	digital literacy ethnography
+C04883	ex	EC4	bladder cancer MRI review
+C04884	ex	EC4	graph exploration RL curiosity
+C04885	ex	EC1	AI journalism ontology framework
+C04886	ex	EC4	multi-agent imitation learning
+C04887	ex	EC4	electricity market clearing
+C04888	ex	EC4	capillary microextraction chemistry
+C04889	ex	EC4	IoT protocol performance
+C04890	ex	EC3	LLM re-ranking agent for search
+C04891	ex	EC4	MARL environments in JAX
+C04892	ex	EC4	building energy system optimization
+C04893	ex	EC4	MADRL traffic signal control
+C04894	ex	EC3	clustering anonymous agent state-action pairs
+C04895	ex	EC4	MCTS opponent models games
+C04896	ex	EC4	knowledge diffusion social networks
+C04897	ex	EC5	knowledge graph survey
+C04898	ex	EC4	software agents knowledge management overview
+C04899	ex	EC4	ad hoc teamwork reasoning
+C04900	ex	EC4	Koopman regression
+C04901	ex	EC4	probiotics Salmonella mice
+C04902	ex	EC1	multimodal instruction tuning dataset
+C04904	ex	EC4	OS system call traces anomaly detection
+C04905	ex	EC1	large knowledge model perspective
+C04906	ex	EC1	LLM StarCraft benchmark, no record contribution
+C04907	ex	EC4	RL latent exploration
+C04908	ex	EC5	ontology in information science overview
+C04909	ex	EC4	battery cathode chemistry
+C04910	ex	EC4	francophone literature study
+C04911	ex	EC4	driver model active inference
+C04912	ex	EC4	hindsight experience replay RL
+C04913	ex	EC4	mean field MARL
+C04914	ex	EC4	MARL traffic signal control
+C04915	ex	EC4	adversary behavior modeling
+C04916	ex	EC4	MARL value decomposition
+C04918	ex	EC4	MARL reward machines
+C04919	ex	EC4	MAS learned stigmergic communication
+C04920	ex	EC4	embodied agent perception learning
+C04921	ex	EC4	offline RL influencing humans
+C04922	ex	EC4	MARL UAV routing
+C04923	ex	EC3	language model for agents, no record
+C04925	ex	EC4	bioprinting CT tracking
+C04926	ex	EC4	RL visual navigation
+C04927	ex	EC4	sustainability science framework
+C04928	ex	EC4	multi-robot coordination bandit
+C04930	ex	EC4	receptor structural biology
+C04931	ex	EC4	Alzheimer neuroscience update
+C04932	ex	EC4	corneal burn nanoparticle therapy
+C04933	unsure		LLM root cause attribution over microservice traces and logs, system scope unclear
+C04934	ex	EC4	RL benchmark for LLMs
+C04935	ex	EC4	MARL Dec-POMDP method
+C04936	ex	EC4	climate adaptation governance
+C04937	ex	EC4	physical chemistry solvation
+C04938	ex	EC4	imitation learning locomotion benchmark
+C04939	ex	EC4	LTLf planning synthesis
+C04940	ex	EC4	RL game agent Rocket League
+C04941	ex	EC5	lymphatic mapping meta-analysis
+C04943	ex	EC1	sociology of algorithms essay
+C04944	ex	EC4	motion capture ML modelling
+C04945	ex	EC1	title only, digital twin development framework
+C04947	ex	EC4	plant disease biocontrol
+C04948	ex	EC4	MARL adaptive mobile UI
+C04949	ex	EC4	MARL variable speed limits
+C04951	ex	EC4	epistemic logic foundations
+C04952	ex	EC4	oral history sexual violence
+C04954	ex	EC4	financial audit and governance
+C04955	ex	EC4	supramolecular chemistry
+C04956	ex	EC4	medication errors hospital
+C04957	ex	EC4	memory benchmark for RL agents
+C04958	ex	EC4	vision-language navigation
+C04959	ex	EC4	MRSA metabolism microbiology
+C04960	ex	EC4	SERS nanozyme detection
+C04961	ex	EC4	microfluidic nanoparticle production
+C04962	ex	EC4	organ-on-chip immunotherapy
+C04963	ex	EC4	microRNA thyroid biomarkers
+C04964	unsure		title only, mining agent-based business process models from logs
+C04965	ex	EC4	epidemic modeling commentary
+C04966	ex	EC4	quality-diversity multi-agent learning
+C04967	ex	EC4	multi-robot apprenticeship learning
+C04972	ex	EC4	POMDP motion planning
+C04974	ex	EC1	digital twin conceptual model
+C04977	ex	EC4	robot task planning theory of mind
+C04978	ex	EC4	robot manipulation world models
+C04979	ex	EC4	chemical sensor transistor
+C04980	ex	EC5	toxoplasmosis meta-analysis
+C04981	ex	EC4	molecular imaging medicine
+C04983	ex	EC4	wound healing zinc
+C04984	ex	EC4	fluorescent sensor chemistry
+C04985	ex	EC4	IoT hydroponics
+C04986	ex	EC1	title only, resource-aware monitoring, no run record
+C04987	ex	EC4	cardiovascular protein review
+C04989	ex	EC4	MADRL container resource allocation
+C04990	ex	EC4	multi-agent air combat
+C04991	ex	EC4	MADRL satellite offloading
+C04993	ex	EC4	MADRL satellite offloading
+C04994	ex	EC4	MADRL IoT resource allocation
+C04995	ex	EC4	MADRL UAV user association
+C04996	ex	EC4	MARL platoon coordination
+C04997	ex	EC4	MADRL vessel communication
+C04998	ex	EC4	MADRL edge computing robots
+C04999	ex	EC4	multi-UAV area coverage RL
+C05000	ex	EC4	multi-agent RL survival environment
+C05002	ex	EC4	MARL traffic signal communication
+C05003	ex	EC4	MARL job shop scheduling
+C05004	ex	EC4	multi-agent data mining supplier selection
+C05005	ex	EC4	platelet aggregation lab study
+C05006	ex	EC4	DRL data center resource allocation
+C05008	ex	EC4	opinion dynamics model
+C05009	ex	EC4	multi-robot path planning
+C05010	ex	EC4	multi-task RL control
+C05011	ex	EC4	multi-UAV air combat RL
+C05012	ex	EC4	strategic logic verification
+C05013	ex	EC4	multi-view RL
+C05014	ex	EC4	MADRL vehicular metaverse
+C05015	ex	EC4	multiagent path finding DRL
+C05016	ex	EC4	digital literacy education
+C05017	ex	EC4	voice activity prediction model
+C05018	ex	EC4	DQN UAS traffic planning
+C05019	ex	EC4	MADRL vehicular avatar migration
+C05021	ex	EC4	national accounts from transactions
+C05022	ex	EC4	quantum RL car navigation
+C05023	ex	EC4	gaslighting entrepreneurship sociology
+C05024	ex	EC4	stroke nanoparticles
+C05025	ex	EC4	cancer nanocatalyst therapy
+C05026	ex	EC4	nephroprotection rat study
+C05027	ex	EC4	neural world models vision
+C05028	ex	EC4	neuroevolution cyber defense agents
+C05029	ex	EC4	UAV robot 3D reconstruction
+C05030	ex	EC4	neutron activation chemistry
+C05031	ex	EC4	medicinal chemistry oxindoles
+C05032	ex	EC4	schizophrenia treatment roundtable
+C05033	ex	EC5	gynecological cancer therapy review
+C05034	ex	EC4	industrial policy economics
+C05035	ex	EC4	seed oil extraction food
+C05036	ex	EC1	agentic AI in oncology vision, no run record
+C05037	ex	EC4	quantum feedback control
+C05038	ex	EC4	multi-agent learning dynamics theory
+C05039	ex	EC4	modal description logic
+C05041	ex	EC4	neuroscience viral tracers
+C05042	ex	EC4	normal saline review
+C05043	ex	EC4	speech corpus
+C05044	ex	EC4	colorectal cancer glycans
+C05045	ex	EC4	tumor imaging peptide
+C05047	ex	EC4	observability of stochastic graphs, control
+C05050	ex	EC4	network control observability
+C05051	ex	EC4	RL POMDP ODE
+C05052	ex	EC3	offline MARL datasets, not execution records
+C05053	ex	EC4	MARL centralized critics
+C05054	ex	EC4	POSG value functions
+C05057	ex	EC1	title only, stream runtime verification
+C05059	ex	EC4	epidemic agent-based simulation
+C05060	ex	EC4	emergent communication MARL
+C05061	ex	EC4	cancer aneuploidy biology
+C05062	ex	EC4	online continual learning
+C05063	ex	EC4	control barrier multi-agent navigation
+C05064	ex	EC4	POMDP planning
+C05066	ex	EC1	title only, ontology for XAI in tyre engineering
+C05067	ex	EC1	title only, smart home ontology and rule execution
+C05068	ex	EC4	surveillance biometric ontology
+C05069	ex	EC2	title only, physics ontology for biology
+C05070	ex	EC1	ontology validation of cancer registry data
+C05071	ex	EC1	delegation enforcement ontology in cloud
+C05072	ex	EC1	title only, ontology explanations of neural networks
+C05074	ex	EC4	ontology concept recognition from literature
+C05075	ex	EC4	chemical vapor fluorescent sensor
+C05076	ex	EC4	Minecraft goal-conditioned RL
+C05077	unsure		title only, OpenTelemetry fundamentals, unclear if agent or workflow runs
+C05078	ex	EC4	econophysics conscious agents essay
+C05079	ex	EC4	adversarial attacks on RL
+C05082	ex	EC4	MADRL virtual power plants
+C05083	ex	EC4	Kalman filter consensus
+C05084	ex	EC4	mean-field portfolio game
+C05085	ex	EC4	DRL EV charging scheduling
+C05086	ex	EC4	DRL microgrid scheduling
+C05087	ex	EC4	multi-agent path finding GNN
+C05088	ex	EC4	fetal medicine

@@ -1,0 +1,5 @@
+id	decision	criterion	reason
+C10695	ex	EC9	first and blind second full-text readings agree (ft/out_ft213, pass6/out_F): the replayable session event stream is one feature of message middleware whose contribution and evaluation concern delivery reliability, crash recovery, and scalability
+C13652	ex	EC8	first and blind second full-text readings agree (ft/out_ft213, pass6/out_F): turn-level traces serve as stress-test data for comparing conversational agent architectures
+W03732	ex	EC8	first and blind second full-text readings agree (ft/out_ft213, pass6/out_F): workflow traces of timing, processor, and memory use serve performance profiling
+P0077	ex	EC7	duplicate of R0149: the same study (arXiv 2608.28542, same authors), whose journal version (Journal of Information Security and Applications) is classified

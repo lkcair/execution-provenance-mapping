@@ -1,0 +1,7 @@
+id	decision	criterion	reason	quote	where
+S0482	in	IC2	Captures and reorganizes HPC workflow run event and I/O metadata into task objects.	developing software to collect metadata annotations for workflows run on HPC systems	Abstract
+S0527	ex	EC2	Zero-knowledge proofs bind a committed model bundle, not recorded runs.	the proofs attest to a property of the artifact bundle bound by H(M ), not to a property of the running production service	5.4.4 Deployment Integrity Gap
+S0643	in	IC2	Workflow engine automatically records executed processes as a provenance graph.	automatically store the full provenance of executed workflows	I Introduction
+S0699	in	IC2	Simulation workflow runs recorded as interlinked records forming a knowledge graph.	These records are interlinked to indicate information flow and form an ontology-based knowledge graph.	Abstract
+S0703	ex	EC3	Compares workflow tools; provenance is one requirement among ten.	a selection of different WfMSs is compared with respect to these requirements	Abstract
+S0723	in	IC2	Shows trace logs enable auditing AI scientist workflow failures.	access to trace logs and code from the full automated workflow enables far more effective detection of such failures than examining the final paper alone	Abstract

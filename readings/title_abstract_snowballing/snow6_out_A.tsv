@@ -1,0 +1,27 @@
+R0176	ex	IC1	Position paper on LLM interpretability; no workflow, pipeline, or agent execution records.
+R0177	ex	IC1	Benchmark of long-term conversational memory; no execution records of a workflow or agent.
+R0178	ex	IC1	Multimodal LLM dashboard onboarding assistant with a user study; no execution records.
+R0179	ex	IC2	Agentic presentation assistant for live analysis; contribution is interaction, not the execution record.
+R0180	ex	IC1	Human-AI referential uncertainty in a puzzle task; no execution record studied.
+R0181	ex	IC1	Co-design of tactile display with conversational agent for blind users; no execution records.
+R0182	ex	IC1	Collaborative workspace storing human activity traces; not records of a computational execution.
+R0183	ex	IC1	Authoring toolkit for augmented scholarly articles; no execution records.
+R0184	ex	IC2	Reusable notebook widgets library; contribution is interactive visualization, not the execution record.
+R0185	ex	IC1	Visualizing discussions on data visualizations; comments, not execution records.
+R0186	ex	IC1	Documenting meetings with cursor gestures and LLM; not a computational execution record.
+R0187	ex	IC1	Evaluates code LLMs on long range dependencies; no execution records.
+R0188	ex	IC2	Intent scaffolding and prompt linting for notebook analysis; intent rules, not execution record modeling.
+R0189	ex	IC1	Interactive guided tours for dashboard onboarding; no execution records.
+R0190	ex	IC2	Interview and survey study of data scientists using LLM assistants; no record contribution.
+R0191	unsure		Analytic provenance (data coverage, interaction history) shown to analysts; unclear if it is an execution record.
+R0192	ex	IC2	Survey of LLM agent evaluation methods; secondary study, no record contribution.
+R0193	ex	IC1	Diagnostic metrics for RAG systems; no workflow or agent execution records.
+R0194	ex	IC2	Survey of multi-turn conversational agent evaluation; secondary and not about execution records.
+R0195	ex	IC2	Benchmark for enterprise agentic planning with success rates; no record contribution.
+R0196	ex	IC2	Survey of benchmarks for LLM agent evaluation; secondary study, no record contribution.
+R0197	ex	IC1	RAG benchmark of enterprise documents; no execution records.
+R0198	ex	IC2	Library comparing multi-agent frameworks on benchmark scores; abstract shows no record capture.
+R0199	unsure		Agent evaluation with automated error analysis and diagnosis; unclear whether it works from execution traces.
+R0200	ex	IC2	User simulator for agent evaluation; contribution is simulation, not execution record.
+R0201	unsure		Measurement system for agents linking execution status to traces and resource records to diagnose failures.
+R0202	ex	IC2	Empirical study of evaluation harness issues on GitHub; issue classification, not execution records.

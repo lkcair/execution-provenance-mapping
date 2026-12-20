@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C18498	ex	EC1	credit scoring data quality and bias, no run record
+C18501	ex	EC4	minimum spanning tree on financial market sectors
+C18502	ex	EC1	philosophical theory of human subjecthood
+C18503	ex	EC1	legal essay on proof and provenance of digital facts
+C18504	ex	EC1	cognition architecture synthesis, no execution record
+C18509	ex	EC1	no abstract, pathology agentic workflows in practice
+C18510	ex	EC4	genealogy of generative art
+C18511	ex	EC1	no abstract, delegated refusal in consumer finance
+C18512	ex	EC1	authority ontology, no run record
+C18513	ex	EC1	behavioral scale for agency, no record of runs
+C18514	ex	EC1	legal essay on agentic liability cascade
+C18515	ex	EC1	governance framework with guardrails, no record model
+C18516	ex	EC1	book on enterprise agent architecture and governance
+C18518	ex	EC3	defense training effect on agent competence
+C18523	unsure		tool mediation gateway security, logging unclear
+C18524	unsure		no abstract, backward tracking may be provenance tracing
+C18525	ex	EC1	governance control architecture, no record model
+C18526	ex	EC3	safety evaluation of tool-enabled agents
+C18529	ex	EC1	agent communication protocol with ledger, not run record
+C18534	ex	EC1	higher education framework
+C18535	unsure		compliance gap between claimed and actual agent actions, remedy infrastructure
+C18539	unsure		assessment architecture with shared computational context, record role unclear
+C18540	ex	EC1	theoretical bound on shared world models
+C18542	unsure		observability platform producing evidence for agent governance
+C18545	ex	EC1	agentic inequality conceptual framework
+C18546	ex	EC3	POMDP formulation of agentic search
+C18547	ex	EC1	no abstract, context pruning for cost
+C18550	ex	EC1	cyber threat landscape analysis
+C18552	ex	EC1	no abstract, multi-agent decomposition effectiveness
+C18554	ex	EC3	statistical audit of product decisions, not run record
+C18555	ex	EC4	game theory of delegation and accountability
+C18556	ex	EC1	philosophical argument on responsibility gap
+C18559	ex	EC1	reflexive case study of AI-assisted research
+C18560	ex	EC3	benchmark scoring confound
+C18561	ex	EC5	systematic review of AI coding security
+C18562	ex	EC1	platform engineering essay
+C18563	ex	EC1	epistemic standard for agent messages
+C18567	ex	EC1	no abstract, data context for enterprise agents
+C18568	ex	EC1	cost economics of agentic workflows
+C18569	ex	EC1	no abstract, agentic AI in procurement
+C18570	ex	EC1	source-level comparison of agent harness architectures
+C18571	ex	EC1	clinical GenAI adoption perspective
+C18572	ex	EC1	no abstract, ethics ontology of co-consciousness
+C18574	ex	EC4	observability of health information behavior, not system runs
+C18575	ex	EC3	review of coordination architecture experiment
+C18577	ex	EC4	epidemic agent-based model with LLM agents
+C18578	ex	EC1	governance layer argument against dataset anchoring
+C18579	ex	EC4	citizen audit institution for democracy
+C18581	unsure		failure register over agent pipeline executions
+C18582	ex	EC1	AI regulation policy comparison
+C18583	ex	EC1	legal analysis of AI Act rights
+C18584	ex	EC1	legal and ethical analysis of autonomous weapons
+C18585	ex	EC1	no abstract, AI Act article commentary
+C18587	ex	EC1	cognitive atrophy and oversight essay
+C18588	unsure		multi-agent security staff with explicit evidence models
+C18589	unsure		semantic model linking evidence, execution records, and effects
+C18591	ex	EC1	no abstract, automation to agentic intelligence
+C18592	unsure		execution-time control layer, decision logging unclear
+C18594	ex	EC1	no abstract, expertise pipeline essay
+C18595	ex	EC4	cognitive sovereignty and recommender systems
+C18596	ex	EC3	jailbreak attack using fabricated diary text
+C18597	ex	EC1	healthcare AI ethics framework
+C18600	ex	EC1	serving runtime exposing model fleet as one model
+C18601	ex	EC1	student work ownership and oral defense
+C18602	ex	EC3	empirical study of prompt refinement fidelity
+C18604	ex	EC1	no abstract, future of agentic AI
+C18605	ex	EC1	no abstract, agentic AI in healthcare
+C18606	ex	EC3	tool contract integrity for injection defence gate
+C18607	ex	EC1	quantum software semantic genome
+C18608	ex	EC1	fuzzy signal alphabet theory for AI agent
+C18610	ex	EC1	software measurement foundations reflection
+C18617	ex	EC1	CVE patch history for vulnerability detection
+C18618	ex	EC1	practitioner book on agentic AI
+C18619	ex	EC1	provenance-controlled human corpus policy
+C18620	ex	EC1	maturity scoring for human layer accountability
+C18621	ex	EC1	no abstract, hypercomputational ontology of economics
+C18622	ex	EC1	legal critique of AI Act oversight article
+C18623	ex	EC4	review of AI in VFX animation workflows
+C18624	unsure		agentic data plane with out-of-band metadata, audit role unclear
+C18625	ex	EC1	theory of eliciting latent knowledge
+C18626	unsure		no abstract, reasoning traces title
+C18627	ex	EC1	institutional economics of prohibition and AI regulation
+C18628	ex	EC1	organizational capability durability of agents
+C18629	ex	EC1	economics of AI and robotics
+C18630	ex	EC1	controlled agentic AI for small companies
+C18633	ex	EC1	internet of physical AI agents vision
+C18634	ex	EC3	harness design and post-training of agents
+C18635	unsure		auditability gap in human-AI authorship, evidence levels
+C18636	ex	EC4	sacred knowledge vocabulary, not system runs
+C18637	ex	EC1	risk accounting and admission control for agent effects
+C18639	ex	EC1	agent labor market design with settlement
+C18641	ex	EC1	no abstract, agent speed on novices and experts
+C18642	ex	EC3	self-evolving codebase loop with agent testing
+C18643	unsure		reference architecture recording what agent relied on at action
+C18645	ex	EC5	systematization of prompt injection threats
+C18646	unsure		agent-native research artifacts preserving exploration process
+C18647	ex	EC1	legal analysis of stopping agentic AI
+C18649	ex	EC3	poisoning attack on agents
+C18651	ex	EC1	essay on limits of artificial agency
+C18653	unsure		ledger-mediated multi-agent coordination protocol, action record
+C18656	unsure		forensic audit method over preserved AI interaction transcripts
+C18657	ex	EC1	self-published audit agent with cryptographic identity, no record model
+C18663	unsure		MCP enterprise governance architecture, audit role unclear
+C18664	ex	EC3	ablation of verifier stage in security agent
+C18666	ex	EC3	timing analysis of agent posts to separate human influence
+C18668	ex	EC1	agent interaction protocol standard
+C18669	ex	EC1	whistleblowing research proposal
+C18672	ex	EC3	measurement noise in curiosity instrumentation
+C18673	ex	EC1	stylized model of human effort scaling
+C18674	ex	EC1	knowledge graph provenance for queries, not run record
+C18677	unsure		observability manifest for operational evidence reliance
+C18678	ex	EC1	machine-actionable data access policies
+C18683	ex	EC1	facilities fault ontology
+C18685	ex	EC1	no abstract, philosophy of judgment
+C18687	ex	EC4	photography ontology and genealogy
+C18688	ex	EC1	orchestration abstraction argument
+C18689	ex	EC1	multi-agent orchestration architecture and protocols
+C18692	ex	EC1	organizational behavior of agent collectives
+C18693	ex	EC1	organizational AI adoption framework
+C18694	ex	EC1	management theory of AI agents in firms
+C18695	ex	EC1	benchmark overfitting argument for LLM workflows
+C18698	ex	EC1	philosophy of AI large models
+C18699	ex	EC1	no abstract, self-driving laboratories overview
+C18700	ex	EC1	conversational AI tutors design
+C18701	ex	EC1	enterprise AI security governance reference architecture
+C18702	ex	EC1	self-paced learning with AI essay
+C18703	ex	EC3	game benchmark for agent decision making
+C18705	ex	EC1	enterprise predictive intelligence architecture
+C18706	ex	EC3	cost of memory-poisoning defenses
+C18708	ex	EC1	no abstract, proxy metrics in agentic AI
+C18709	ex	EC1	no abstract, cyberism philosophy
+C18710	ex	EC4	no abstract, activation tracing inside LLM internals
+C18711	ex	EC1	conceptual framework for AI-assisted research
+C18712	ex	EC3	learning control updates from past agent executions
+C18713	ex	EC1	legal analysis of right to explanation
+C18714	ex	EC1	review of agentic AI in banking
+C18716	ex	EC3	content analysis of agent social posts
+C18719	unsure		no abstract, role of logs in LLM systems
+C18722	ex	EC1	provenance of scholarly text for LLMs, not runs
+C18725	ex	EC1	podcast buyer guide to agent platforms
+C18726	unsure		execution architecture with governance receipts and continuity graphs
+C18728	ex	EC1	no abstract, instability in agentic systems
+C18731	ex	EC4	drug pipeline review, pharma sense
+C18732	unsure		ghost agent dispatch never executed, detection via execution evidence
+C18734	unsure		constitutional framework with lineage and replay primitives
+C18735	ex	EC1	no abstract, sovereign identity thesis
+C18737	ex	EC5	survey of LLM agent evaluation
+C18738	ex	EC1	no abstract, generic AI audit steps
+C18741	unsure		AI Act traceability needing independent evidence infrastructure
+C18743	unsure		evidence about multi-agent coordination, non-technical paper
+C18746	ex	EC1	multi-agent systems resource optimization
+C18747	ex	EC1	autotelic agency philosophy
+C18748	ex	EC1	no abstract, agentic procurement architecture
+C18749	unsure		no abstract, chain-of-thought trace dynamics for failures
+C18753	ex	EC1	no abstract, agents as teammates
+C18754	ex	EC1	corporate finance adoption framework
+C18755	ex	EC4	Lacanian analysis of AI
+C18760	ex	EC1	governance of AI output interpretation drift
+C18761	ex	EC1	market commentary on agent security gap
+C18762	ex	EC1	web analytics under agent traffic
+C18763	ex	EC4	venom biomedicine review
+C18766	unsure		no abstract, verifiable accountability framework for agent mistakes
+C18767	ex	EC1	real estate record representation model
+C18769	ex	EC1	podcast on virtual AI diplomats
+C18775	ex	EC3	simulation study of stress and cooperation
+C18776	ex	EC1	no abstract, belief revision law for LLM inference
+C18777	ex	EC1	no abstract, agentic procurement theory
+C18778	ex	EC1	no abstract, theoretical foundations of agentic AI
+C18780	ex	EC2	no abstract, evaluation documentation card
+C18787	ex	EC3	graph store of exploit findings for pentest agent reasoning
+C18788	ex	EC1	streaming video reasoning model
+C18789	ex	EC3	action space expansion technique
+C18790	ex	EC3	entity-centered memory for agents
+C18792	unsure		no abstract, structural profiling of reasoning traces
+C18794	ex	EC3	benchmark of simulated discussion realism
+C18795	ex	EC1	no abstract, AI threat landscape
+C18796	ex	EC3	agent security benchmark sensitivity
+C18797	ex	EC1	vulnerability detection reasoning framework
+C18798	ex	EC3	runtime enforcement security evaluation
+C18800	ex	EC3	gaze-aligned user simulators
+C18801	ex	EC1	agentic inference scheduling system
+C18802	ex	EC1	text steganography post-training
+C18803	unsure		auditable multi-agent scientist with traceable evidence
+C18807	ex	EC3	reliability of LLM judges for research agents
+C18808	ex	EC1	no abstract, evidence assembly for agents
+C18809	ex	EC4	causal tracing in model internals
+C18810	ex	EC3	time series agent benchmark
+C18811	ex	EC3	multi-turn time series benchmark
+C18812	ex	EC3	hypothesis refinement game with agents
+C18813	ex	EC1	role-locked clinical dialogue generation
+C18816	ex	EC1	epistemic correction architecture proposal
+C18818	ex	EC1	position on teaching agents to hack
+C18820	ex	EC1	theory of agenthood
+C18821	ex	EC3	topology optimization agent framework
+C18822	ex	EC1	context sharing token efficiency measurement
+C18823	ex	EC1	cache coherence for agent synchronization
+C18824	ex	EC5	survey of token economics
+C18828	unsure		transparent proxy keeping session history as typed graph
+C18829	ex	EC3	token consumption analysis of agent execution logs
+C18830	ex	EC1	bitemporal memory contradiction operators
+C18833	ex	EC1	tool schema gating to cut token overhead
+C18835	ex	EC3	tool specification safety degradation
+C18837	ex	EC1	no abstract, tool using LLMs
+C18844	ex	EC3	post-training for tool trialing
+C18847	ex	EC3	tool authorization defence against injection
+C18851	ex	EC1	drug discovery evolutionary agent framework
+C18853	ex	EC1	no abstract, tools and environments for agents
+C18854	ex	EC1	healthcare agent platform overview chapter
+C18855	ex	EC1	programming education multi-role agents
+C18857	ex	EC3	synthetic tool-calling dialogue generation
+C18858	ex	EC1	agentic document chunking for RAG
+C18859	ex	EC1	agent operating system design
+C18862	ex	EC1	no abstract, topological governance and contagion modelling
+C18863	unsure		runtime governance with verifiable transaction state objects
+C18865	ex	EC1	LLM social simulation topology
+C18870	ex	EC1	retrieval-augmented reasoning on scientific corpus
+C18871	ex	EC1	embedded agent reference architecture
+C18873	ex	EC1	theory of hierarchical agent memory
+C18874	ex	EC1	geometric theory of multi-agent drift
+C18875	ex	EC1	agent-native infrastructure for construction knowledge
+C18876	ex	EC1	task-oriented communication for hierarchical planning
+C18877	ex	EC3	variation of agent responses across deployment choices
+C18880	ex	EC5	review of AI in higher education
+C18881	ex	EC1	RAG system for nutrition evidence
+C18889	ex	EC1	no abstract, search for verifier-spending workflows
+C18890	ex	EC1	agentic O-RAN network control
+C18896	ex	EC1	agent framework for 6G networks
+C18897	ex	EC1	no abstract, robot navigation architecture
+C18900	ex	EC5	annotation review of published agentic SE experiments
+C18905	unsure		workflow management and knowledge graph interoperability in materials science
+C18908	ex	EC3	instruction files and agentic pull request outcomes
+C18911	ex	EC3	prompt injection attack strategy distillation
+C18912	ex	EC1	multi-agent environmental anomaly detection
+C18915	ex	EC1	safety of LLMs for science
+C18917	ex	EC5	systematic review of agent safety verification
+C18918	ex	EC3	state-based agent evaluation benchmark
+C18920	ex	EC1	OS-style security of agents
+C18921	ex	EC1	physical task agent feasibility
+C18923	ex	EC1	machine-to-machine governance requirements synthesis
+C18926	ex	EC1	long-horizon ML engineering agent
+C18928	ex	EC5	systematization of agents and blockchain trust
+C18929	ex	EC3	healthcare agent benchmark protocol
+C18934	ex	EC1	AI regulation governance framework
+C18936	ex	EC1	software visualization retrospective
+C18942	ex	EC1	agent-first web redesign
+C18943	ex	EC1	LLM orchestration for transcriptomics analysis
+C18945	ex	EC1	land administration model for GeoAI
+C18946	unsure		social science research toolchain with reproducibility support
+C18947	ex	EC1	no abstract, sustainability reporting ontology
+C18950	ex	EC1	LLM crowdsourced GUI testing
+C18953	ex	EC1	no abstract, geospatial co-scientist agents
+C18954	ex	EC3	virtual cell reasoning agent
+C18955	ex	EC1	no abstract, personal health knowledge graphs
+C18956	ex	EC1	image anonymization agents
+C18957	ex	EC1	declarative agent composition model
+C18958	ex	EC1	no abstract, roles in LLM multi-agent engineering
+C18962	ex	EC4	no abstract, knowledge tracing in education
+C18963	ex	EC1	medical imaging code generation agents
+C18964	ex	EC1	heritage digital twin position
+C18966	ex	EC5	systematic review of AI in requirements engineering
+C18967	ex	EC1	German, architecture semantic mapping across frameworks, no run record
+C18973	ex	EC1	no abstract, RAG on knowledge graph
+C18979	ex	EC1	fetal ultrasound multi-agent interpretation
+C18980	ex	EC3	post-training local security agent
+C18982	ex	EC1	post-ASR correction agent
+C18984	ex	EC1	no abstract, role-based requirements agents
+C18985	ex	EC1	security issues in logging code, not run records
+C18988	ex	EC1	semantic agent communication networks vision
+C18989	ex	EC4	no abstract, spatial trace in robotics VLMs
+C18990	ex	EC1	no abstract, theatre migrants knowledge graph
+C18992	ex	EC1	agentic RAG for data integration
+C18993	ex	EC1	no abstract, information flow semantics for building optimization
+C18994	ex	EC1	no abstract, decision support with MCDA
+C18995	ex	EC3	irregular time series QA benchmark
+C18996	ex	EC1	intent-based network architecture vision
+C18997	ex	EC4	no abstract, tracing LLM circuits internals
+C19000	ex	EC3	no abstract, trace-conditioned uncertainty estimate
+C19005	unsure		no abstract, transcript as forensic surface for dialogue trace mutation
+C19007	ex	EC3	no abstract, spatial reasoning framework
+C19009	ex	EC3	no abstract, trace-based distillation for training
+C19010	ex	EC4	no abstract, tutoring model transfer
+C19011	ex	EC4	no abstract, social bot detection
+C19030	ex	EC1	governance of GenAI co-design in education, no run record model
+C19032	ex	EC3	no abstract, reasoning curriculum for tool retrieval
+C19034	ex	EC1	no abstract, oncology LLM enhancement
+C19044	ex	EC3	no abstract, chain-of-thought evaluation
+C19049	ex	EC3	no abstract, safety patch learning from trajectories
+C19053	ex	EC3	turn-level reward assignment for post-training
+C19054	ex	EC1	no abstract, energy forecasting with LLMs
+C19074	ex	EC1	no abstract, LLM analysis of microservice traces, not workflow or agent
+C19075	ex	EC3	no abstract, predicting uptake from interaction traces
+C19076	ex	EC4	no abstract, LLM pruning by gradient trace
+C19079	ex	EC3	no abstract, routing using traces for cost
+C19081	ex	EC4	no abstract, social competence in LLMs
+C19082	ex	EC3	no abstract, reasoning reliability benchmark
+C19091	ex	EC4	no abstract, tracing edits in model weights
+C19092	ex	EC4	no abstract, audio grounding in model internals
+C19093	ex	EC4	no abstract, computation density in model internals
+C19094	ex	EC4	policy process tracing on agent identifier law
+C19096	ex	EC1	no abstract, tracing outputs to training data
+C19097	ex	EC4	no abstract, logit trajectories across layers
+C19098	ex	EC4	no abstract, sycophancy mechanisms in model internals
+C19099	ex	EC4	no abstract, moral foundations in LLMs
+C19101	ex	EC4	no abstract, pharmacological knowledge in LLMs
+C19103	ex	EC4	no abstract, relational recall in LLMs
+C19105	ex	EC4	no abstract, stereotypes in multilingual LLMs
+C19106	ex	EC4	no abstract, temporal flow in video LLMs
+C19108	ex	EC4	no abstract, intrinsic dimension of representations
+C19111	ex	EC3	no abstract, consistency verification for math reasoning
+C19112	ex	EC4	no abstract, human-like reasoning emergence
+C19115	ex	EC4	no abstract, visual object tracking
+C19116	ex	EC4	no abstract, energy transition dataset of firms
+C19117	ex	EC3	no abstract, Belarusian capability evals
+C19118	ex	EC1	legal conflict of trade secrets and transparency
+C19122	ex	EC3	observable control policies by reinforcement learning
+C19123	ex	EC3	training small LLM multi-agent policies
+C19125	ex	EC4	no abstract, network switch telemetry for training flows
+C19132	ex	EC4	theory of introspection in transformers
+C19134	unsure		no abstract, trajectory-level integrity monitoring of LLM service
+C19138	ex	EC1	manifesto on governed multi-agent compilation pipeline
+C19139	ex	EC1	no abstract, social work theory of agent certification
+C19140	ex	EC4	no abstract, transcoder tracing in VLM internals
+C19142	ex	EC4	no abstract, trajectory prediction network
+C19144	ex	EC1	healthcare simulation ontology review
+C19145	ex	EC4	multipath congestion control
+C19147	ex	EC1	no abstract, enterprise cybersecurity agents
+C19149	ex	EC1	mission control agent architecture
+C19152	ex	EC1	HR reskilling framework
+C19153	ex	EC3	cost of English-forced inter-agent communication
+C19154	ex	EC3	hidden state memory module
+C19157	ex	EC1	legal analysis of AI Act transparency duties
+C19158	ex	EC2	training data transparency and copyright, static
+C19163	unsure		agentic seismic data workflow with execution graph and reproducibility
+C19165	ex	EC1	archive of human-LLM dialogue, not a run record model
+C19175	ex	EC3	attack on agent lifecycle hooks
+C19176	ex	EC1	mathematical theory of machine memory
+C19177	ex	EC3	agent skill generation framework
+C19178	unsure		audit trails for generative AI enterprise reporting
+C19180	ex	EC1	attack surface synthesis for agents
+C19184	unsure		clinical AI trust infrastructure with audit trails and provenance
+C19186	ex	EC3	identity spoofing attack on orchestrators
+C19187	ex	EC1	mathematical theory of source reputation
+C19193	ex	EC3	text-to-SQL agent reinforcement learning
+C19194	unsure		decentralized verification of multi-agent reasoning with DAG records
+C19195	ex	EC1	no abstract, privacy-preserving LLM applications
+C19199	ex	EC3	trading agent consensus method
+C19201	ex	EC1	architectural boundaries position for agent security
+C19202	ex	EC1	no abstract, synthetic data for PKG systems
+C19206	ex	EC3	authenticated tool content for agents
+C19208	ex	EC1	vision of trustworthy AI software engineers
+C19209	ex	EC1	agent information security overview
+C19211	ex	EC4	intrusion detection for medical IoT
+C19212	ex	EC1	network orchestration trust architecture
+C19213	ex	EC4	driver takeover companion AI
+C19214	ex	EC5	scoping review of XAI in pavement engineering
+C19215	ex	EC1	search and rescue multi-agent architecture thesis
+C19216	ex	EC1	no abstract, trustworthy data-centric agents
+C19222	ex	EC4	threat report TTP extraction agents
+C19223	ex	EC4	UAV IoT trust architecture
+C19224	ex	EC1	machine learning library for agents
+C19227	ex	EC3	tool-call cache for agent post-training
+C19228	ex	EC3	deep research report benchmark
+C19229	ex	EC3	privilege separation pattern for injection defence
+C19230	unsure		agentic dashboard twin with state and possible provenance
+C19233	ex	EC4	UAV trajectory and offloading optimization
+C19235	ex	EC4	antenna array optimization
+C19237	ex	EC1	provenance of retrieved answers in enterprise QA, not run record
+C19239	ex	EC1	provenance of AI-generated content, not execution
+C19240	ex	EC4	UAV road feature databases
+C19241	ex	EC3	uncertainty gating for trading agents
+C19242	ex	EC4	UAV task allocation by graph RL
+C19244	ex	EC1	medical diagnosis agents with evidence chain reasoning
+C19245	ex	EC3	exploit synthesis harness
+C19251	ex	EC3	uncertainty quantification for agents
+C19252	ex	EC1	no abstract, trust modelling for misinformation detection
+C19254	ex	EC1	no abstract, unchaotic agents
+C19256	ex	EC1	workflow-based business model of AI integration
+C19257	ex	EC4	chemical fingerprint provenance of timber
+C19259	ex	EC5	literature review of AI agents
+C19260	ex	EC3	cross-session attack on agent skill artifacts
+C19261	ex	EC4	no abstract, generic audit concepts
+C19265	ex	EC3	agent memory utility and poisoning trade-offs
+C19266	ex	EC3	security of vibe-coded applications
+C19267	ex	EC3	challenges of generative optimization loops
+C19268	ex	EC1	global trends foresight synthesis
+C19269	ex	EC4	no abstract, causal tracing of stance in model internals
+C19272	ex	EC3	recovery benchmark for tool agents
+C19273	ex	EC4	art restitution history in French
+C19274	ex	EC4	hydrogel paramagnetism
+C19275	ex	EC4	AI animation art project
+C19276	ex	EC4	no abstract, isotopic forensic sourcing of hair
+C19277	ex	EC3	unified agent benchmark evaluation framework
+C19278	ex	EC3	multimodal browsing agent data construction
+C19280	ex	EC1	cross-device agent state management
+C19283	ex	EC1	biomedical knowledge graph construction
+C19285	ex	EC1	merge operator for compound LLM systems
+C19286	ex	EC4	universal basic income equilibrium
+C19287	ex	EC1	agent constitution document
+C19288	ex	EC4	pollutant sensing with quantum contacts
+C19291	ex	EC3	STM agent harness for experiments

@@ -1,0 +1,274 @@
+id	decision	criterion	reason
+C07312	ex	EC1	no recorded execution of a computational system: An Audit and Analysis of LLM-Assisted Health
+C07313	ex	EC6	proceedings, thesis proposal, tutorial, or non-primary form: Governing AI Proactively: Cooperative Models of Anticipation
+C07314	ex	EC5	survey, review, or study audit: AI Governance in the Context of the
+C07315	ex	EC1	no recorded execution of a computational system: The AI Power Disparity Index: Toward a
+C07316	ex	EC1	no recorded execution of a computational system: Dead Zone of Accountability: Why Social Claims
+C07317	ex	EC2	static documentation or metadata: TechOps: Technical Documentation Templates for the AI
+C07318	ex	EC1	no recorded execution of a computational system: Disability Across Cultures: A Human-Centered Audit of
+C07319	ex	EC4	other sense or unrelated to run records: Auditing and Validating Fairness and Ethics in
+C07320	ex	EC1	no recorded execution of a computational system: PRAC3 (Privacy, Reputation, Accountability, Consent, Credit, Compensation):
+C07321	ex	EC4	other sense or unrelated to run records: A Multidimensional Approach to Ethical AI Auditing
+C07323	ex	EC1	no recorded execution of a computational system: Achieving Socio-Economic Parity through the Lens of
+C07324	ex	EC1	no recorded execution of a computational system: Gender Trouble in Language Models: An Empirical
+C07325	ex	EC1	no recorded execution of a computational system: A Toolkit for Compliance, a Toolkit for
+C07326	ex	EC1	no recorded execution of a computational system: Vulnerability in the EU AI Act: building
+C07327	ex	EC2	static documentation or metadata: Historical Methods for AI Evaluations, Assessments, and
+C07328	ex	EC1	no recorded execution of a computational system: Investigating Youth AI Auditing
+C07329	ex	EC1	no recorded execution of a computational system: Red Teaming AI Policy: A Taxonomy of
+C07330	ex	EC3	traces or outputs only input or evaluation: What's Pulling the Strings? Evaluating Integrity and
+C07331	unsure		execution trace analysis for compliance auditing of agents: Poster: Towards Intelligent Assurance for Autonomous AI
+C07332	ex	EC1	software logs, no workflow or agent run record: Poster: GLog: Self-Evolving Log Anomaly Type Prediction
+C07336	ex	EC1	no recorded execution of a computational system: Make a Feint to the East While
+C07340	ex	EC1	no recorded execution of a computational system: 'I Know You Are Discriminatory!': Automated Substantiating
+C07341	ex	EC1	no recorded execution of a computational system: WeAudit: Scaffolding User Auditors and AI Practitioners
+C07342	ex	EC1	no recorded execution of a computational system: Learning AI Auditing: A Case Study of
+C07343	ex	EC1	no recorded execution of a computational system: Poet-Weaver: Reflecting on Communication Failure in Personal
+C07374	ex	EC6	proceedings, thesis proposal, tutorial, or non-primary form: Anais do XIX Workshop-Escola de Sistemas de
+C07375	ex	EC1	no recorded execution of a computational system: Desenvolvendo um Sistema Multi-Agentes para Pesquisa Científica
+C07437	ex	EC4	other sense or unrelated to run records: Diversity-Oriented Testing for Competitive Game Agent via
+C07438	ex	EC1	no recorded execution of a computational system: Hydra-Reviewer: A Holistic Multi-Agent System for Automatic
+C07439	ex	EC4	other sense or unrelated to run records: Recovering Traceability Links Between Code and Documentation:
+C07441	ex	EC3	traces or outputs only input or evaluation: AMACollision: An advanced framework for testing autonomous
+C07442	ex	EC4	other sense or unrelated to run records: MAS4DT: A novel proposal for developing Digital
+C07443	ex	EC4	other sense or unrelated to run records: MPCA: Constructing the APTs provenance graphs through
+C07444	ex	EC4	other sense or unrelated to run records: A multi-agent architecture for context sources integration
+C07445	ex	EC4	other sense or unrelated to run records: Multi-agent deep reinforcement learning based multi-task partial
+C07446	ex	EC4	other sense or unrelated to run records: Service migration with edge collaboration: Multi-agent deep
+C10692	ex	EC1	software logs, no workflow or agent run record: Predicting Intermittent Job Failure Categories for Diagnosis
+C10693	ex	EC1	no recorded execution of a computational system: DePro: Understanding the Role of LLMs in
+C10694	unsure		batch failure localization, record use unclear: Aloha: Localizing Batch Failures in Large-scale Cloud
+C10695	unsure		replayable event streams for multi-agent sessions: RocketMQ-A2A: Reliable Session-Level Replayable Event Streams for
+C10696	ex	EC1	no recorded execution of a computational system: ViBR: Automated Bug Replay from Video-Based Reports
+C10697	ex	EC4	other sense or unrelated to run records: Failure-Based Testing for Deep Reinforcement Learning Agents
+C10698	ex	EC1	no recorded execution of a computational system: Debugging Engine Enhanced by Prior Knowledge: Can
+C10699	ex	EC1	no recorded execution of a computational system: Unveiling AI-Driven Web Applications: Insights into Characteristics,
+C10700	ex	EC1	no recorded execution of a computational system: Beyond Translation Accuracy: Addressing False Failures in
+C10701	ex	EC1	no recorded execution of a computational system: Accountable Agents in Software Engineering: An Analysis
+C10702	ex	EC1	no recorded execution of a computational system: Configuration Quality Failures in LLM-Generated GitHub Actions
+C10704	ex	EC1	no recorded execution of a computational system: Ontology-Enhanced Knowledge Graph Completion Using Large Language
+C10705	ex	EC1	no recorded execution of a computational system: Large Language Models Assisting Ontology Evaluation
+C10707	ex	EC1	no recorded execution of a computational system: Language Models as Ontology Encoders
+C10708	ex	EC1	no recorded execution of a computational system: Ontology Population Using LLMs: Which Factors Matter?
+C10709	ex	EC1	no recorded execution of a computational system: Using Off-the-Shelf LLMs to Query Enterprise Data
+C10710	ex	EC1	no recorded execution of a computational system: AI Risk Management for System Design: An
+C10711	ex	EC1	no recorded execution of a computational system: Energy Domain Ontology Matching with Large Language
+C10712	ex	EC1	no recorded execution of a computational system: Large Language Models as Booster in Pattern-Based
+C10713	ex	EC1	no recorded execution of a computational system: Testbed for Evaluating LLMs on Concept Naming
+C10714	ex	EC1	no recorded execution of a computational system: Leveraging Large Language Models for Ontology Requirements
+C10736	ex	EC3	traces or outputs only input or evaluation: XGUARD: A Graded Benchmark for Evaluating Safety
+C10737	ex	EC3	traces or outputs only input or evaluation: Faithful Serum: Mitigating the Faithfulness Gap in
+C10738	ex	EC1	no recorded execution of a computational system: From Query to Logic: Ontology-Driven Multi-Hop Reasoning
+C10739	unsure		failure attribution over agent runs: Where Did It Go Wrong? Capability-Oriented Failure
+C10740	ex	EC3	traces or outputs only input or evaluation: CiteGuard: Faithful Citation Attribution for LLMs via
+C10741	ex	EC1	no recorded execution of a computational system: Policy Compliance of User Requests in Natural
+C10742	ex	EC1	no recorded execution of a computational system: Auditing LLM Responses to Harmful Stereotypes Targeting
+C10743	ex	EC3	traces or outputs only input or evaluation: Escaping the Echo Trap: On Credit Assignment
+C10744	ex	EC1	no recorded execution of a computational system: A Scalable Entity-Based Framework for Auditing Bias
+C10745	ex	EC1	no recorded execution of a computational system: Media-to-Insights: A Multi-Agent AI System for Continuous
+C10746	ex	EC3	traces or outputs only input or evaluation: FOREVER: Forgetting Curve-Inspired Memory Replay for Language
+C10747	ex	EC1	no recorded execution of a computational system: The Model Agreed, But Didn’t Learn: Diagnosing
+C10748	ex	EC3	traces or outputs only input or evaluation: Failures are Treasures: Constructing a Pedagogical Bridge
+C10749	ex	EC1	no recorded execution of a computational system: Lost in Diffusion: Uncovering Hallucination Patterns and
+C10750	unsure		capture and replay of AI-assisted programming interactions: RECAP: An End-to-End Platform for Capturing, Replaying,
+C10751	ex	EC1	no recorded execution of a computational system: Who Gets Which Message? Auditing Demographic Bias
+C10752	ex	EC1	no recorded execution of a computational system: IDP Accelerator: Agentic Document Intelligence from Extraction
+C10753	ex	EC1	no recorded execution of a computational system: AUDITA: A New Dataset to Audit Humans
+C10754	ex	EC4	other sense or unrelated to run records: The Confident Liar: Diagnosing Multi-Agent Debate with
+C10755	ex	EC1	no recorded execution of a computational system: ODL-TempLLM: Ontology-Guided and Description Logic-Reasoned Temporal Reasoning
+C10756	ex	EC4	other sense or unrelated to run records: Synergizing Stylometrics with Semantics: Dual-Path Framework for
+C10757	ex	EC1	no recorded execution of a computational system: Detecting What Queries Seek: Steering LLM Safety
+C10758	ex	EC4	other sense or unrelated to run records: Explainable Disentangled Representation Learning for Generalizable Authorship
+C10759	ex	EC1	no recorded execution of a computational system: GrAInS: Gradient-based Attribution for Inference-Time Steering of
+C10760	ex	EC6	proceedings, thesis proposal, tutorial, or non-primary form: Thesis Proposal: Toward a Human-Centered and Perspective-Aware
+C10762	unsure		reporting standard for reproducible LLM pipeline runs: ReproEvalCard: A Reporting Standard for Reproducible Evaluation
+C10763	ex	EC1	no recorded execution of a computational system: Talent or Luck? Evaluating Attribution Bias in
+C10764	ex	EC3	traces or outputs only input or evaluation: A Self-Evolving LLM Agent Framework for Role-Based
+C10765	ex	EC3	traces or outputs only input or evaluation: FAMA: Failure-Aware Meta-Agentic Framework for Open-Source LLMs
+C10766	ex	EC5	survey, review, or study audit: Attribution, Citation, and Quotation: A Survey of
+C10767	ex	EC3	traces or outputs only input or evaluation: Failure makes the agent stronger: Enhancing Accuracy
+C10768	ex	EC3	traces or outputs only input or evaluation: Mistake Notebook Learning: Batch-Clustered Failures for Training-Free
+C10769	ex	EC1	no recorded execution of a computational system: Know Your Place: Diagnosing Implicit Social Adaptation
+C10770	ex	EC3	traces or outputs only input or evaluation: DEFT: Demystifying VLN Failures via a Unified
+C10771	ex	EC4	other sense or unrelated to run records: From Heads to Neurons: Causal Attribution and
+C10772	ex	EC4	other sense or unrelated to run records: RShield: A User-level Traceable Backdoor Watermark for
+C10773	ex	EC3	traces or outputs only input or evaluation: AutoMonitor-Bench: Evaluating the Reliability of LLM-Based Misbehavior
+C10774	unsure		attribution analysis of agentic workflow runs: Attribution-Based Analysis and Optimization of Modular Agentic
+C10775	ex	EC1	no recorded execution of a computational system: Too Good to be Bad: On the
+C10776	ex	EC1	no recorded execution of a computational system: AEGIS: A Holistic Benchmark for Evaluating Forensic
+C10777	ex	EC3	traces or outputs only input or evaluation: CRPS: Curriculum Replay via Progressive Suffixes from
+C10778	ex	EC1	no recorded execution of a computational system: Copyright Detective: A Forensic System to Evidence
+C10779	ex	EC4	other sense or unrelated to run records: From Signal Degradation to Computation Collapse: Uncovering
+C10780	ex	EC1	no recorded execution of a computational system: Memorization, Emergence, and Explaining Reversal Failures: A
+C10781	ex	EC3	traces or outputs only input or evaluation: Dissecting Failure Dynamics in Large Language Model
+C10782	ex	EC3	traces or outputs only input or evaluation: Decomposition-Enhanced Training for Post-Hoc Attributions in Language
+C10783	ex	EC1	no recorded execution of a computational system: Jailbreaks as Inference-Time Alignment: A Framework for
+C10784	ex	EC1	no recorded execution of a computational system: Say It Another Way: Auditing LLMs with
+C10785	ex	EC3	traces or outputs only input or evaluation: Wikontic: Constructing Wikidata-Aligned, Ontology-Aware Knowledge Graphs with
+C10786	ex	EC1	no recorded execution of a computational system: Better Call CLAUSE: A Discrepancy Benchmark for
+C10787	ex	EC1	no recorded execution of a computational system: Auditing Language Model Unlearning via Information Decomposition
+C10788	ex	EC6	proceedings, thesis proposal, tutorial, or non-primary form: Thesis proposal: COGNILENS: Analyzing Cognitive Decline in
+C10789	ex	EC1	no recorded execution of a computational system: Large Language Models as Oracles for Ontology
+C10790	ex	EC3	traces or outputs only input or evaluation: Deconstructing Instruction-Following: A New Benchmark for Granular
+C10791	ex	EC3	traces or outputs only input or evaluation: Attribution-Guided Multi-Object Hallucination and Bias Detection in
+C10792	ex	EC4	other sense or unrelated to run records: DAMASHA: Detecting AI in Mixed Adversarial Texts
+C10793	ex	EC1	no recorded execution of a computational system: TextMineX: Data, Evaluation Framework and Ontology-guided LLM
+C10794	ex	EC4	other sense or unrelated to run records: Unplugged Activities on Machine Learning and Their
+C10795	ex	EC1	no recorded execution of a computational system: Does Question Really Matter? The Attribution of
+C10796	ex	EC1	no recorded execution of a computational system: Failures to Surface Harmful Contents in Video
+C10797	ex	EC1	no recorded execution of a computational system: VSPO: Validating Semantic Pitfalls in Ontology via
+C10798	ex	EC4	other sense or unrelated to run records: Optimally Auditing Adversarial Agents
+C10800	ex	EC3	traces or outputs only input or evaluation: How Can You Tell if Your Large
+C10801	ex	EC4	other sense or unrelated to run records: Stabilizing Cross-Modal Bidirectional Attribution: Few-Shot Adversarial Prompt
+C10802	unsure		failure localization in multi-agent run: Failure Localization in Multi-Agent Code Generation via
+C10803	ex	EC1	no recorded execution of a computational system: Control Illusion: The Failure of Instruction Hierarchies
+C10804	ex	EC1	software logs, no workflow or agent run record: Scalable and Efficient Large-Scale Log Analysis with
+C10805	ex	EC1	no recorded execution of a computational system: From Chaos to Clarity: A Knowledge Graph-Driven
+C10806	ex	EC1	no recorded execution of a computational system: Reducing Alert Fatigue Through AI Ranking: A
+C10807	ex	EC4	other sense or unrelated to run records: ARGH-Mark: Anchor-Synchronized Watermarking with Hamming Correction for
+C10808	ex	EC4	other sense or unrelated to run records: Uncovering Pretraining Code in LLMs: A Syntax-Aware
+C10809	ex	EC4	other sense or unrelated to run records: AI-Driven Marine Robotics: Emerging Trends in Underwater
+C10810	ex	EC4	other sense or unrelated to run records: AntiDote: Bi-level Adversarial Training for Tamper-Resistant LLMs
+C10811	ex	EC1	no recorded execution of a computational system: Machine Learning for Sustainable Rice Production: Region-Scale
+C10812	ex	EC1	no recorded execution of a computational system: A Tale of Two Identities: An Ethical
+C10813	ex	EC4	other sense or unrelated to run records: AEDR: Training-Free AI-Generated Image Attribution via Autoencoder
+C10814	ex	EC1	no recorded execution of a computational system: VitalDiagnosis: AI-Driven Ecosystem for 24/7 Vital Monitoring
+C10815	ex	EC3	traces or outputs only input or evaluation: Attack the Messages, Not the Agents: A
+C10816	ex	EC1	software logs, no workflow or agent run record: MicLog: Towards Accurate and Efficient LLM-based Log
+C10817	ex	EC6	proceedings, thesis proposal, tutorial, or non-primary form: Toward Controllable and Trustworthy LLM Reasoning: From
+C10818	ex	EC3	traces or outputs only input or evaluation: Self-Refine Learning in LLM Multi-Agent Systems for
+C10819	ex	EC3	traces or outputs only input or evaluation: StressEval: Failure-Driven Dynamic Benchmarking for Knowledge-Intensive Reasoning
+C10820	ex	EC1	no recorded execution of a computational system: Anti-Slavery Intelligence (ASI): An AI-Powered Tool for
+C10821	ex	EC4	other sense or unrelated to run records: Sustainable Intelligence for the Wild: Democratizing Ecological
+C10822	ex	EC3	traces or outputs only input or evaluation: Ontology-Aware LLMs for Human-Usable Knowledge Graph Systems
+C10823	ex	EC3	traces or outputs only input or evaluation: Responsibility in Multi-Agent Sequential Decision-Making: Comparing Human
+C10824	ex	EC6	proceedings, thesis proposal, tutorial, or non-primary form: Toward Trustworthy Foundation Models: Mitigating OOD Failure
+C10825	ex	EC1	no recorded execution of a computational system: SteelAgent: An LLM-Orchestrated System for Physics-Informed Steel
+C10826	ex	EC1	no recorded execution of a computational system: White-Hat Testing for the Ballot Box: A
+C10827	ex	EC3	traces or outputs only input or evaluation: THGAgents: Traceable Biomedical Hypothesis Generation via Dynamic
+C10828	ex	EC1	no recorded execution of a computational system: Beyond “Made with AI”: Visualizing Provenance Density
+C10829	ex	EC4	other sense or unrelated to run records: Diversified Experience Replay for Multi-agent Reinforcement Learning
+C10830	ex	EC1	no recorded execution of a computational system: Explainable AI for Cancer Drug Response Prediction:
+C10831	ex	EC1	no recorded execution of a computational system: Whose Name Comes Up? II: Benchmarking and
+C10832	ex	EC3	traces or outputs only input or evaluation: CryptoAnalystBench: Failures in Multi-Tool Long-Form LLM Analysis
+C10833	ex	EC4	other sense or unrelated to run records: TamperBench : Systematically Stress-Testing LLM Safety Under
+C10834	ex	EC2	static documentation or metadata: Permissive-Washing in the Open AI Supply Chain:
+C10835	ex	EC1	no recorded execution of a computational system: Silent Failures in Federated Personalization of Foundation
+C10836	ex	EC1	no recorded execution of a computational system: Towards Auditing AI Systems in the Wild
+C10837	ex	EC6	proceedings, thesis proposal, tutorial, or non-primary form: Evidencing LLM Misuse: A Hands-on Forensic Tutorial
+C10838	ex	EC3	traces or outputs only input or evaluation: Beyond Goodhart's Law: A Dynamic Benchmark for
+C10839	ex	EC4	other sense or unrelated to run records: QueryGym: A Toolkit for Reproducible LLM-Based Query
+C10840	ex	EC4	other sense or unrelated to run records: Campaign-2-PT-RAG: LLM-Guided Semantic Product Type Attribution for
+C10841	ex	EC3	traces or outputs only input or evaluation: TRACE: Trajectory-Aware Comprehensive Evaluation for Deep Research
+C10842	ex	EC3	traces or outputs only input or evaluation: Traceable Latent Variable Discovery Based on Multi-Agent
+C10843	ex	EC1	no recorded execution of a computational system: PaperDebugger: A Plugin-Based Multi-Agent System for In-Editor
+C10845	ex	EC1	software logs, no workflow or agent run record: Smart Eye: LLM-Guided Proposer-Verifier Framework for Industrial-Scale
+C10846	ex	EC3	traces or outputs only input or evaluation: ORKG Properties Ontology Consolidated: LLM-Driven Refinement of
+C10847	ex	EC1	software logs, no workflow or agent run record: VarParser: Unleashing the Neglected Power of Variables
+C10851	ex	EC3	traces or outputs only input or evaluation: An Interpretable Agentic Framework for Multimodal Hate
+C10852	ex	EC5	survey, review, or study audit: Multimodal Deployment Risks in Manufacturing AI: A
+C10854	ex	EC1	no recorded execution of a computational system: DiagHW: A Compact LLM for Hardware Failure
+C10855	ex	EC4	other sense or unrelated to run records: A Livestock Monitoring System and Machine Learning
+C10857	ex	EC1	software logs, no workflow or agent run record: LLM Meets ML: Data-efficient Anomaly Detection on
+C10858	ex	EC1	software logs, no workflow or agent run record: AdaptiveLog: An Adaptive Log Analysis Framework with
+C10859	ex	EC1	software logs, no workflow or agent run record: An Empirical Study on Language Models for
+C10860	ex	EC5	survey, review, or study audit: A Survey on Failure Analysis and Fault
+C10861	ex	EC5	survey, review, or study audit: An audit of machine learning experiments on
+C10862	ex	EC1	no recorded execution of a computational system: LegiCode: A blockchain-legal LLM framework for real-time
+C10863	ex	EC1	software logs, no workflow or agent run record: LogGen: Integrating traditional model and LLM with
+C10864	ex	EC1	software logs, no workflow or agent run record: On the use of machine learning for
+C10865	ex	EC5	survey, review, or study audit: Microservice logs analysis employing AI: A systematic
+C10866	ex	EC1	software logs, no workflow or agent run record: SCULP: An unsupervised LLM-based log parser with
+C10867	ex	EC1	software logs, no workflow or agent run record: LogNER: Enhancing log semantics with LLM-driven entity
+C10868	ex	EC1	no recorded execution of a computational system: Automatic multi-language analysis of SOLID compliance via
+C10870	ex	EC1	no recorded execution of a computational system: An empirical investigation of Large Language Models
+C10871	ex	EC1	no recorded execution of a computational system: AI in control: Rethinking cybersecurity compliance and
+C10872	ex	EC1	no recorded execution of a computational system: C-PASS: An organization-centric framework for Compliance and
+C10873	ex	EC1	no recorded execution of a computational system: Explainability and compliance in AI tools for
+C10874	unsure		monitors and conformance checking over event logs: Architecting software monitors for control-flow anomaly detection
+C10875	ex	EC1	no recorded execution of a computational system: AI Act high-risk AI compliance challenge and
+C10876	ex	EC4	other sense or unrelated to run records: Synergistic enhancement of requirement-to-code traceability: A framework
+C10877	ex	EC4	other sense or unrelated to run records: Real-time AI-powered monitoring for energy-efficient scheduling in
+C10878	ex	EC4	other sense or unrelated to run records: Ensuring real-time perception continuity in embodied AI
+C10879	ex	EC3	traces or outputs only input or evaluation: Extended NeOn-GPT: Advancing LLM-Powered Ontology Learning Through
+C10880	ex	EC2	static documentation or metadata: Quality Assessment of Public Summary of Training
+C10881	ex	EC1	no recorded execution of a computational system: The Accountability Paradox: How Platform API Restrictions
+C10882	ex	EC1	no recorded execution of a computational system: BengaliMoralBench: A Benchmark for Auditing Moral Reasoning
+C10883	ex	EC1	no recorded execution of a computational system: FairTree: Subgroup Fairness Auditing of Machine Learning
+C10884	ex	EC1	no recorded execution of a computational system: Auditing LLM Responses in a Complex Policy
+C10885	ex	EC1	no recorded execution of a computational system: Everyday Auditing of TikTok's Generative AI Manga
+C10886	ex	EC1	no recorded execution of a computational system: Using predictive multiplicity to measure individual performance
+C10887	ex	EC1	no recorded execution of a computational system: How Researchers Navigate Accountability, Transparency, and Trust
+C10888	ex	EC1	software logs, no workflow or agent run record: Do Language Models Pass the Bechdel Test?
+C10889	ex	EC1	no recorded execution of a computational system: Compounding Disadvantage: Auditing Intersectional Bias in LLM-Generated
+C10890	ex	EC5	survey, review, or study audit: Who are the Humans in HCAI? Systematic
+C10891	ex	EC1	no recorded execution of a computational system: CoAX: Cognitive-Oriented Attribution eXplanation User Model of
+C10892	ex	EC1	no recorded execution of a computational system: Generating the Modal Worker: A Cross-Model Audit
+C10893	ex	EC1	no recorded execution of a computational system: Auditing a Robotic System for the AI
+C10894	ex	EC6	proceedings, thesis proposal, tutorial, or non-primary form: Safety Theater in Anthropomorphic AI: Why We
+C10895	ex	EC1	no recorded execution of a computational system: Is your AI Model Accurate Enough? The
+C10896	ex	EC3	traces or outputs only input or evaluation: Characterizing Delusional Spirals through Human-LLM Chat Logs
+C10897	ex	EC1	no recorded execution of a computational system: The Explainability Relay: Aligning Technical Standards with
+C10898	ex	EC1	no recorded execution of a computational system: Auditing LLM-Governed Social Robots with Culture-Specific Moral
+C10899	ex	EC1	no recorded execution of a computational system: Don't Trust the Process: When Verifiability Undermines
+C10900	ex	EC1	no recorded execution of a computational system: Push and Pushback in Contesting AI: Demands
+C10901	ex	EC1	no recorded execution of a computational system: “CHAT WITH ME below as if I
+C10902	ex	EC1	no recorded execution of a computational system: Accountability Challenges in AI-Automated Life Cycle Assessments
+C10903	ex	EC1	no recorded execution of a computational system: The Stability Trap: Evaluating the Reliability of
+C10904	ex	EC1	no recorded execution of a computational system: A Neuro-Symbolic Framework for Legal Accountability in
+C10905	ex	EC1	no recorded execution of a computational system: The Due Process Deficit: Auditing AI Governance
+C10907	ex	EC1	no recorded execution of a computational system: Reckoning with the Political Economy of AI:
+C10908	ex	EC3	traces or outputs only input or evaluation: A Human-Centric Framework for Data Attribution in
+C10910	ex	EC4	other sense or unrelated to run records: Hijacking Large Audio-Language Models via Context-Agnostic and
+C10911	ex	EC1	no recorded execution of a computational system: Navigating Developers' Quagmire: LLM-Enabled Privacy Compliance Analysis
+C10912	ex	EC1	no recorded execution of a computational system: SpecAuditor: Generating Audit Specifications for LLM-Driven Bug
+C10913	ex	EC4	other sense or unrelated to run records: FLEXMark: Evaluating Watermark Robustness and Attribution Reliability
+C10914	ex	EC4	other sense or unrelated to run records: Recovering and Rehosting Mobile Local LLM Conversations
+C10915	ex	EC4	other sense or unrelated to run records: PromptCOS: Towards Content-Only System Prompt Copyright Auditing
+C10920	ex	EC1	no recorded execution of a computational system: Beyond Bias Detection: Community Auditors and Normative
+C10921	ex	EC1	no recorded execution of a computational system: RECOVER: Designing a Large Language Model-based Remote
+C10933	ex	EC1	no recorded execution of a computational system: Da Avaliação Estática à Auditoria Contínua: o
+C10952	ex	EC6	proceedings, thesis proposal, tutorial, or non-primary form: Anais do XX Workshop-Escola de Sistemas de
+C10953	ex	EC6	proceedings, thesis proposal, tutorial, or non-primary form: Agentes de Inteligência Artificial Aplicados à Saúde:
+C10973	ex	EC6	proceedings, thesis proposal, tutorial, or non-primary form: Agentes Inteligentes para Configuração de Redes de
+C11045	ex	EC4	other sense or unrelated to run records: SCG-Agent: A Scheduler-Driven Code Generation Framework with
+C11046	ex	EC4	other sense or unrelated to run records: The Power of Small LLMs: A Multi-Agent
+C11047	ex	EC4	other sense or unrelated to run records: AdaCoder: An Adaptive Planning and Multi-Agent Framework
+C11048	ex	EC4	other sense or unrelated to run records: ConfuScope: A Multi-Agent Framework via Hybrid Search
+C11049	ex	EC5	survey, review, or study audit: Agentic Recommender Systems: A Systematic Literature Review
+C11050	ex	EC4	other sense or unrelated to run records: MAGen: Multi-agent smart contract generation with automated
+C11051	ex	EC4	other sense or unrelated to run records: Classifier or prompt: A case study on
+C11052	ex	EC1	no recorded execution of a computational system: GateLens: A reasoning-enhanced LLM agent for automotive
+C11053	ex	EC4	other sense or unrelated to run records: Multi-agent deep reinforcement learning for penetration testing
+C11054	ex	EC4	other sense or unrelated to run records: Many hands make light work: An LLM-based
+C11056	ex	EC1	no recorded execution of a computational system: An accountability evaluation model for systems-of-information systems
+C11057	ex	EC4	other sense or unrelated to run records: Artifact validity under varying agent configurations in
+C11058	ex	EC4	other sense or unrelated to run records: iCoder: A multi agent software development platform
+C11059	ex	EC4	other sense or unrelated to run records: DevNous: An LLM-based multi-agent system for grounding
+C11060	ex	EC5	survey, review, or study audit: A focused survey of code agent security:
+C11061	ex	EC4	other sense or unrelated to run records: MACO: Multi-agent collaborative optimization for unit test
+C11062	ex	EC4	other sense or unrelated to run records: On separation, connection, and clustering: A multi-systems
+C11063	ex	EC4	other sense or unrelated to run records: Hi-MAD: A Hierarchical Multi-Agent DRL framework for
+C11064	ex	EC4	other sense or unrelated to run records: UCD-LLM: A use case diagram requirement modeling
+C11065	ex	EC4	other sense or unrelated to run records: kAPR: A coverage-guided, context-aware agent for automated
+C11066	ex	EC4	other sense or unrelated to run records: ConAgent: Agent-based concolic testing to generate test
+C11067	ex	EC1	no recorded execution of a computational system: The hands behind the agents: Understanding practitioner
+C11068	ex	EC1	no recorded execution of a computational system: A Neuro-Symbolic framework for trustworthy agentic AI
+C11069	ex	EC4	other sense or unrelated to run records: Barriers and enablers for traceability and federation
+C11070	ex	EC4	other sense or unrelated to run records: CLIProv: A contrastive log-to-intelligence multimodal approach for
+C11071	ex	EC4	other sense or unrelated to run records: Distribution-invariance in agent-based spatial simulations
+C11072	ex	EC4	other sense or unrelated to run records: TAP: Distributed team assignment in heterogeneous multi-agent
+C11073	ex	EC4	other sense or unrelated to run records: EntShare: Adaptive entropy balancing for multi-agent reinforcement
+C11074	ex	EC4	other sense or unrelated to run records: Distributed scalable multi-agent reinforcement learning with intrinsic-episodic
+C11075	ex	EC4	other sense or unrelated to run records: Enhancing multi-agent train control systems with permissioned
+C11076	ex	EC4	other sense or unrelated to run records: A modular multi-agent pipeline framework for large-scale
+C11077	ex	EC4	other sense or unrelated to run records: IRL-D3QN: An intelligent multi-agent learning framework for
+C11078	ex	EC4	other sense or unrelated to run records: Cooperative Task Offloading Strategy for Vehicular Edge
+C11079	ex	EC4	other sense or unrelated to run records: Dual-agent adaptive vision transformer: Towards human-inspired efficient
+C11080	ex	EC4	other sense or unrelated to run records: Adaptive distributed multi-objective collaborative traffic signal control
+C11081	ex	EC4	other sense or unrelated to run records: A swarm intelligence enabled multi-agent reinforcement learning
+C11082	ex	EC4	other sense or unrelated to run records: CyberRAG: An agentic RAG cyber attack classification
+C11083	ex	EC1	no recorded execution of a computational system: Model context protocol-based agentic react large language
+C11084	ex	EC4	other sense or unrelated to run records: AWTO: A latency-optimized task offloading scheme for
+C11085	ex	EC4	other sense or unrelated to run records: Multi-blockchain traceability architecture for minimizing bogus data
+C11086	ex	EC4	other sense or unrelated to run records: A novel host-based intrusion detection approach leveraging

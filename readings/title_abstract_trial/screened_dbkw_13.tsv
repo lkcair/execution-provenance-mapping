@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C05556	ex	EC6	no title or abstract in record
+C05557	ex	EC6	no title or abstract in record
+C05558	ex	EC6	no title or abstract in record
+C05559	ex	EC6	no title or abstract in record
+C05560	ex	EC6	no title or abstract in record
+C05561	ex	EC6	no title or abstract in record
+C05562	ex	EC6	no title or abstract in record
+C05563	ex	EC6	no title or abstract in record
+C05564	ex	EC6	no title or abstract in record
+C05565	ex	EC6	no title or abstract in record
+C05566	ex	EC6	no title or abstract in record
+C05567	ex	EC6	no title or abstract in record
+C05569	ex	EC6	no title or abstract in record
+C05570	ex	EC6	no title or abstract in record
+C05571	ex	EC6	no title or abstract in record
+C05572	ex	EC6	no title or abstract in record
+C05573	ex	EC6	no title or abstract in record
+C05574	ex	EC6	no title or abstract in record
+C05575	ex	EC6	no title or abstract in record
+C05576	ex	EC6	no title or abstract in record
+C05578	ex	EC6	no title or abstract in record
+C05579	ex	EC6	no title or abstract in record
+C05580	ex	EC6	no title or abstract in record
+C05581	ex	EC6	no title or abstract in record
+C05582	ex	EC6	no title or abstract in record
+C05583	ex	EC6	no title or abstract in record
+C05584	ex	EC6	no title or abstract in record
+C05585	ex	EC6	no title or abstract in record
+C05586	ex	EC6	no title or abstract in record
+C05587	ex	EC6	no title or abstract in record
+C05588	ex	EC6	no title or abstract in record
+C05589	ex	EC6	no title or abstract in record
+C05590	ex	EC6	no title or abstract in record
+C05591	ex	EC6	no title or abstract in record
+C05593	ex	EC6	no title or abstract in record
+C05594	ex	EC6	no title or abstract in record
+C05595	ex	EC6	no title or abstract in record
+C05596	ex	EC6	no title or abstract in record
+C05597	ex	EC6	no title or abstract in record
+C05598	ex	EC6	no title or abstract in record
+C05599	ex	EC6	no title or abstract in record
+C05600	ex	EC6	no title or abstract in record
+C05601	ex	EC6	no title or abstract in record
+C05602	ex	EC6	no title or abstract in record
+C05603	ex	EC6	no title or abstract in record
+C05604	ex	EC6	no title or abstract in record
+C05605	ex	EC6	no title or abstract in record
+C05606	ex	EC6	no title or abstract in record
+C05607	ex	EC6	no title or abstract in record
+C05608	ex	EC6	no title or abstract in record
+C05609	ex	EC6	no title or abstract in record
+C05610	ex	EC6	no title or abstract in record
+C05611	ex	EC6	no title or abstract in record
+C05612	ex	EC1	BDI middleware for embedded agents, no run record
+C05613	ex	EC4	test traceability tool for configurable systems
+C05614	ex	EC1	blockchain reverse logistics of pharma waste
+C05616	ex	EC1	microservice observability performance comparison, not workflow or agent runs
+C05617	ex	EC1	microservice monitoring and fault diagnosis, no workflow or agent run
+C05618	unsure		IT change management audit, unclear whether execution logs are recorded
+C05620	ex	EC1	smart contracts for commodity contracts
+C05621	ex	EC1	audit tool for public drug purchase prices
+C05622	ex	EC1	payroll audit trail against federal databases
+C05623	ex	EC4	multi-agent simulation of staff turnover
+C05624	ex	EC1	EV energy data management model, no run record
+C05626	ex	EC4	embedded BDI agent communication extension
+C05627	ex	EC4	ethical automata translated to BDI agents
+C05628	ex	EC4	ethical agent simulation in NetLogo
+C05629	ex	EC4	embedded cognitive agents for fire detection
+C05630	ex	EC4	embedded BDI agents for landslide monitoring
+C05631	ex	EC5	systematic mapping on RL for autonomous vehicles
+C05632	ex	EC6	no title or abstract in record
+C05634	ex	EC6	no title or abstract in record
+C05635	ex	EC1	philosophical responsibility attribution for autonomous machines
+C05636	ex	EC4	nursing teacher professional development review
+C05637	ex	EC1	AI ethics and non-human agents essay
+C05638	ex	EC4	parallel plan selection in Jason agents
+C05639	ex	EC4	ethical machines via multi-agent systems
+C05640	ex	EC4	NetLogo reinforcement learning extension refactoring
+C05641	ex	EC4	normative MAS for manufacturing control
+C05642	ex	EC4	air traffic multi-agent simulation
+C05643	ex	EC4	IDE evaluation for embedded MAS
+C05644	ex	EC4	facial recognition of kidney disease
+C05645	ex	EC4	NetLogo stadium evacuation simulation
+C05646	ex	EC4	artist portfolio web platform
+C05647	ex	EC4	multi-agent power restoration simulation
+C05648	ex	EC5	rapid review of patient data software features
+C05649	unsure		PROV-DM metamodel for data provenance in information systems, run link unclear
+C05650	ex	EC4	agent-based epidemic simulator performance
+C05651	ex	EC4	multi-robot planning with MAS
+C05652	ex	EC4	GAMA simulation tutorial
+C05653	ex	EC4	bandit false feedback attacks
+C05654	ex	EC1	GPT assistant for game learning analytics data modeling
+C05655	ex	EC4	game-playing agent for Don't Starve
+C05657	ex	EC4	trust in emotional virtual agents
+C05658	ex	EC4	profiling dengue agent-based simulation
+C05659	ex	EC4	malware analysis agent, not a run record
+C05660	ex	EC1	ML anomaly detection in infrastructure observability
+C05661	unsure		continuous monitoring of deployed ML models, record role unclear
+C05662	unsure		simulated event logs for process mining of business processes
+C05664	unsure		accountability in systems-of-systems business processes, record role unclear
+C05665	ex	EC4	pursuit-evasion game algorithm
+C05666	ex	EC4	context-dependent policy learning for agents
+C05668	ex	EC6	no title or abstract in record
+C05669	ex	EC1	model transformation languages empirical study
+C05670	ex	EC6	no title or abstract in record
+C05671	ex	EC6	no title or abstract in record
+C05672	ex	EC6	no title or abstract in record
+C05673	ex	EC6	no title or abstract in record
+C05674	ex	EC6	no title or abstract in record
+C05675	ex	EC6	no title or abstract in record
+C05676	ex	EC4	nanonetwork for tumor tracing
+C05677	ex	EC3	AI scientist benchmark tests, no run record
+C05678	ex	EC4	agent-based financial market model
+C05679	ex	EC4	history of Portuguese expansion in Italy
+C05680	ex	EC2	ontology development for industrial decision systems, no run
+C05681	ex	EC4	dopamine colorimetric detection
+C05682	ex	EC1	EU and Colorado AI Act legal comparison
+C05683	ex	EC4	DRL agent for microRTS
+C05684	ex	EC4	agent factorization in multiagent learning
+C05685	ex	EC4	monoclonal antibody review
+C05686	ex	EC4	nanoparticle antibacterial review
+C05687	ex	EC4	digoxin pharmacology review
+C05688	ex	EC1	provenance of editorial changes in knowledge organization systems, no executed system
+C05689	ex	EC3	conversational agent for metabolomics KG, no run record
+C05690	unsure		root cause diagnosis in multiagent systems, no abstract
+C05692	ex	EC4	multi-robot coverage planning
+C05693	ex	EC4	AR and gaze human-robot collaboration
+C05694	ex	EC4	plant epigenetics
+C05695	unsure		knowledge graph ontologies of data flows in self-driving lab cycles
+C05696	ex	EC4	MARL for emergency vehicle passage
+C05698	ex	EC4	fuzzy cognitive map extension
+C05699	ex	EC4	MARL policy optimization surrogate
+C05700	ex	EC4	GNN path planning for robots
+C05701	ex	EC4	nanostructure electrochemical sensing
+C05702	ex	EC4	bilingual reading conversational agent study
+C05703	ex	EC4	quantum-accessible RL agent
+C05704	ex	EC3	multi-agent AI search engine design
+C05706	ex	EC4	MAPPO resource allocation in UAV MEC
+C05707	ex	EC4	swarm cooperative transport
+C05708	ex	EC4	property rights mechanism design
+C05710	ex	EC3	LLM agents for cycling safety information
+C05711	ex	EC1	multi-agent KG construction from text, title shows no record focus
+C05712	ex	EC4	multi-agent market model of AI traders
+C05713	ex	EC4	multi-agent rollout for traffic control
+C05714	ex	EC4	MARL with social roles
+C05715	ex	EC4	EV charging demand agent model
+C05716	ex	EC4	neuro-symbolic MARL decision making
+C05717	ex	EC4	OS memory malware detection
+C05718	ex	EC4	electrochemical biosensor
+C05719	ex	EC4	fluorescent probe for methimazole
+C05720	ex	EC4	evidence fusion for collective decisions
+C05721	ex	EC4	knowledge graph foundation model
+C05723	ex	EC4	chitosan nanoparticle synthesis
+C05724	ex	EC4	bacterial outbreak epidemiology
+C05725	ex	EC2	reference architecture for LLM deployment, no run record
+C05726	ex	EC4	electrochemical biosensor review
+C05727	ex	EC5	review of multi-agent pathfinding solvers
+C05729	ex	EC4	photocatalyst synthesis review
+C05730	ex	EC4	afterglow chemiluminophore imaging
+C05731	ex	EC1	AI automation in ERP, no run record
+C05734	ex	EC1	AI legislation methodology, no executed system
+C05735	ex	EC5	survey of communicating MADRL
+C05737	ex	EC5	survey of knowledge organization systems
+C05738	ex	EC5	survey of LLM-based multi-agent systems
+C05739	ex	EC5	survey of DRL for autonomous driving
+C05740	ex	EC5	systematic review of knowledge tracing and LLMs
+C05742	ex	EC4	cloud multi-agent energy saving information system
+C05743	ex	EC1	text watermark for LLM output tracing
+C05745	ex	EC4	epistemic ability logic
+C05746	ex	EC3	social intelligence test for LLM agents
+C05747	unsure		ML pipeline cloud platform replacing manual logging, may capture provenance
+C05748	ex	EC4	RL agent for penetration testing
+C05749	ex	EC1	black-box audit of TikTok recommendation bias
+C05750	ex	EC4	public governance accountability theory
+C05752	ex	EC4	actinomycetes pest control
+C05753	ex	EC3	active inference for LLM agent adaptation
+C05754	ex	EC4	robotic inspection with DRL
+C05755	ex	EC4	cache policy DRL in cellular networks
+C05756	ex	EC4	MARL beamforming codebook
+C05757	ex	EC3	AI agents for adaptive questionnaires
+C05758	ex	EC1	legal accountability of generative AI in judiciary
+C05759	ex	EC4	diffusion motion prediction driving
+C05760	unsure		title on adopting OpenTelemetry, no abstract
+C05761	ex	EC4	AI in agriculture, no abstract
+C05762	ex	EC5	review of LLMs in NLP
+C05763	ex	EC4	injectable hydrogel imaging review
+C05764	ex	EC4	microfluidic nanoparticle review
+C05765	ex	EC4	DRL firebreak placement
+C05766	ex	EC5	SLAM survey
+C05767	ex	EC4	magnetic nanoparticle MRI review
+C05769	ex	EC3	LLM agents shaping personality
+C05770	ex	EC4	SERS substrate fabrication
+C05771	ex	EC4	age of information MARL scheduling
+C05772	ex	EC4	early childhood education critique
+C05774	ex	EC4	MARL cooperative driving
+C05775	ex	EC5	literature review of agent-based oncology models
+C05776	ex	EC4	RL anomaly thresholding
+C05777	ex	EC4	epidemic agent-based mobility model
+C05779	ex	EC3	web agent design principles, no run record
+C05781	ex	EC3	agentic research assistant framework
+C05782	ex	EC1	title only, agentic workflows, no record focus
+C05784	in		visual analysis of LLM agent execution events
+C05785	ex	EC4	MARL correlated policy factorization
+C05787	ex	EC3	LLM web agent baseline
+C05790	ex	EC1	title only, agents in software development
+C05793	ex	EC4	agristartup entrepreneurship
+C05794	ex	EC1	AI Act and ECB financial supervision law
+C05795	ex	EC3	agent benchmark evaluation practices, cost and accuracy
+C05796	ex	EC4	AI synthetic performance ethics for actors
+C05797	ex	EC1	overview of LLM agent platforms, no record
+C05799	ex	EC1	AI Act governance of algorithmic trading
+C05800	ex	EC4	AI in radiology sponsored piece
+C05801	ex	EC2	ISO 42001 certification, no run record
+C05802	ex	EC1	EU AI Act legal analysis
+C05803	ex	EC4	AI text detector accuracy
+C05804	ex	EC1	architectural design workflow, no record focus
+C05807	ex	EC3	AI scheduling for distributed ML workflows, no record
+C05808	ex	EC4	edge learning defect detection
+C05809	ex	EC4	teachable tutor agent, model tracing
+C05810	ex	EC4	cardioprotection in rats
+C05812	ex	EC4	immunofluorescent assay
+C05813	ex	EC4	network connectivity control
+C05814	ex	EC5	survey of algorithmic contract theory
+C05815	ex	EC5	review of algorithmic discrimination and US law
+C05816	ex	EC4	bandit alignment theory
+C05817	ex	EC4	process tracing in interview research
+C05818	ex	EC3	attacker LLM agent probes memorization
+C05819	ex	EC4	antimicrobial nanomaterials
+C05820	ex	EC4	epidemic agent-based model Greece
+C05821	ex	EC4	emotional persuasion agent model
+C05822	ex	EC1	EU AI Act ecosystem, title only
+C05823	ex	EC1	data mesh for construction procurement
+C05824	ex	EC2	domain ontology methodology for AI knowledge management, no run
+C05825	ex	EC4	clinical audit of cisplatin hydration
+C05828	ex	EC4	database course ontology
+C05829	ex	EC4	infant communication development
+C05830	ex	EC4	network slicing security architecture
+C05832	ex	EC4	multi-UAV data collection RL
+C05833	ex	EC2	ontology of value awareness concepts, no run
+C05834	ex	EC2	cybersecurity ontology for AI systems, no run record
+C05835	ex	EC4	group utility decision model
+C05837	ex	EC1	EU AI Act legal study, title only
+C05839	ex	EC3	Android agent benchmark with reward signals, no record focus
+C05840	ex	EC4	animal infection models
+C05841	ex	EC4	climate rainfall attribution
+C05842	ex	EC4	nanoparticles anti-dengue
+C05843	ex	EC4	GLP-1 review
+C05844	ex	EC4	silver nanoparticle anticancer
+C05845	ex	EC4	food pathogen PCR
+C05846	ex	EC4	plant extract antimicrobial
+C05848	unsure		prompt programming language with runtime, tracing role not visible
+C05850	ex	EC3	LLM agent resume screening
+C05851	ex	EC1	overview of MAS applications
+C05852	ex	EC3	bandit routing among LLMs for QA
+C05855	ex	EC4	cancer metastasis pharmacology
+C05857	ex	EC4	robot cognition position
+C05858	ex	EC1	title only, general intelligence
+C05859	ex	EC1	AI in legislative process, title only
+C05860	ex	EC4	AI drug repurposing
+C05861	ex	EC4	game-playing AI agent
+C05862	ex	EC4	AI in agriculture
+C05863	ex	EC4	AI in soil science
+C05864	ex	EC4	LLM agent society social contract simulation
+C05865	ex	EC4	VR embodied agent social influence
+C05866	ex	EC4	quantum control with RL
+C05867	ex	EC4	selenium nanoparticles
+C05868	ex	EC3	AgentEval uses logs only as input to utility judge
+C05869	ex	EC4	farmer attitude survey
+C05870	ex	EC3	benchmark of LLM agents on help desk tasks
+C05872	ex	EC3	adversarial tuning multi-agent RAG
+C05873	ex	EC4	MARL service restoration in grids
+C05875	ex	EC4	audio logging of long audio
+C05876	unsure		audit trails in cloud-based auditing, system scope unclear
+C05879	ex	EC1	title only, web apps with AI services
+C05880	ex	EC5	taxonomy of AI for software engineering
+C05881	ex	EC3	LLM GUI testing agent
+C05882	ex	EC3	web agent intent discovery
+C05884	ex	EC3	autonomous program repair agent
+C05886	ex	EC3	agent guidelines from offline experience
+C05887	ex	EC4	neuronal network disease inference
+C05888	ex	EC1	LLM knowledge graph construction
+C05889	ex	EC4	microfluidic lipid nanoparticle production
+C05890	ex	EC3	LLM-driven soap opera testing
+C05891	ex	EC1	title only, data engineering workflow automation with AI
+C05893	ex	EC3	HR workflow orchestration agents, no record
+C05895	ex	EC1	title only, claims processing workflows
+C05899	ex	EC3	LLM agents for microscopy and benchmark
+C05901	ex	EC4	RL spacecraft operations
+C05902	ex	EC3	penetration testing agent benchmark
+C05903	ex	EC3	language agent training gym for science
+C05904	ex	EC4	RL context length theory
+C05905	ex	EC4	RL batch job scheduling
+C05906	ex	EC4	Bayesian trust in sensor fusion
+C05907	ex	EC4	bearing-only location algorithms
+C05908	ex	EC4	neural relational inference
+C05910	ex	EC3	workflow generation benchmark for LLMs
+C05911	ex	EC4	bergamot anti-inflammatory
+C05912	ex	EC1	human-machine centaur design guideline
+C05913	ex	EC1	democratic control of AI, no record
+C05914	ex	EC4	MARL expert demonstrations
+C05915	ex	EC4	MARL state inference diffusion
+C05916	ex	EC4	RL exploration with unobservable rewards
+C05917	ex	EC4	knowledge tracing cold start
+C05918	ex	EC1	responsible AI among firms, title only
+C05919	ex	EC1	AI governance framework, no run record
+C05920	ex	EC4	dueling bandit theory
+C05921	ex	EC1	title only, cheminformatics tools and workflows
+C05923	ex	EC4	grassland field trial
+C05924	ex	EC4	agricultural biomonitoring
+C05925	ex	EC4	protein chemistry review
+C05926	ex	EC4	selenium nanoparticles cancer
+C05927	ex	EC1	title only, blockchain for multi-robot systems
+C05928	ex	EC1	blockchain provenance of medical records, not execution
+C05929	ex	EC1	agricultural supply chain traceability blockchain
+C05930	ex	EC1	food supply chain provenance claims
+C05931	ex	EC1	construction material provenance, not execution
+C05932	ex	EC3	blockchain federated learning for medical research
+C05933	unsure		blockchain provenance for AI model audits, run record unclear
+C05935	ex	EC4	boron wound healing review
+C05937	ex	EC3	function calls to extend LLMs
+C05938	ex	EC4	stochastic game planning
+C05939	ex	EC3	cost-effective LLM agents for ML tasks
+C05941	ex	EC4	autocatalytic network theory of AI
+C05942	ex	EC3	persona in conversational agents, title only
+C05943	ex	EC1	book chapter on LlamaIndex chatbots
+C05944	ex	EC1	book on conversational applications
+C05945	ex	EC6	book on building LLM applications
+C05946	ex	EC4	equitable public model objective
+C05947	ex	EC4	RL pricing collusion simulation
+C05948	ex	EC4	phototherapy nanocomposite
+C05949	ex	EC3	generative agents in economic experiments
+C05950	ex	EC3	graph learning for LLM agent planning
+C05951	ex	EC3	LLM agents in driving games
+C05952	ex	EC3	behavioral evaluation of LLM agents
+C05953	ex	EC4	ultrasound contrast agent
+C05955	ex	EC1	AI liability directive legal analysis
+C05956	ex	EC3	multi-agent system for ethical AI development
+C05957	ex	EC4	cannabidiol review
+C05959	unsure		ethnographic audit trails for AI development practices
+C05961	ex	EC4	carbon dot anticounterfeiting
+C05963	ex	EC4	carvacrol review
+C05964	ex	EC4	causal tracing in LLM internals
+C05965	ex	EC4	cell ontology transcriptome model
+C05966	ex	EC4	genetic programming variant
+C05968	ex	EC4	SERS meningitis diagnosis
+C05969	ex	EC3	LLM agents for research idea generation
+C05970	ex	EC4	long-context transformer serving cost
+C05971	ex	EC4	forest canopy disturbance attribution
+C05972	ex	EC1	book chapter, marketing automation
+C05973	ex	EC1	book chapter, team workflow augmentation
+C05974	ex	EC4	groundwater nanoparticles
+C05975	ex	EC4	barley seed microbiota origin tracing
+C05976	ex	EC4	causal inference physics
+C05977	ex	EC3	LLM-assisted debugger
+C05978	ex	EC4	ChatGPT clinical guideline comparison
+C05979	ex	EC4	MCL-1 inhibitor chemistry
+C05980	ex	EC4	theranostic nanoparticle review
+C05981	ex	EC1	title only, choosing an LLM
+C05984	ex	EC3	diffusion model library for decision making
+C05985	ex	EC4	clay minerals climate
+C05986	ex	EC4	ddPCR sepsis diagnosis
+C05987	ex	EC4	macrophage immunotherapy review
+C05988	ex	EC4	affective signals in interactive RL
+C05989	ex	EC3	agentic AI and DevOps for financial automation, no record
+C05990	ex	EC4	knowledge tracing cold start
+C05991	ex	EC4	cancer drug co-delivery
+C05992	ex	EC3	repo-level code generation agent
+C05993	ex	EC4	multi-agent world models in RL
+C05994	ex	EC4	cognitive models of theory of mind
+C05996	ex	EC4	nerve agent probe chemistry
+C05997	ex	EC4	cancer immunotherapy history
+C05998	ex	EC4	nonprofit collaboration econometrics
+C05999	ex	EC4	MAPPO satellite caching
+C06000	ex	EC3	human-agent collaboration gym
+C06001	ex	EC4	formation control safety
+C06002	ex	EC4	multi-UUV DRL decision making
+C06004	ex	EC4	symbol emergence hypothesis
+C06005	ex	EC4	LLM agents for mixed-autonomy traffic
+C06006	ex	EC4	fluorescence depth sensing
+C06008	ex	EC4	embodied agent world models
+C06009	ex	EC1	commentary on EU AI Act article 47
+C06010	ex	EC3	LLM agents filtering YouTube comments
+C06011	ex	EC3	library generation benchmark for agents
+C06013	ex	EC4	MARL cruise control
+C06014	ex	EC4	mechanistic tracing in language models
+C06015	ex	EC4	rotavirus genomics
+C06016	ex	EC4	knowledge graph query embeddings
+C06017	ex	EC4	automata goals in RL
+C06019	ex	EC4	UAV swarm communication SAC
+C06020	ex	EC4	trajectory tracking DQN-MPC
+C06021	ex	EC4	conceptual injustice philosophy
+C06022	ex	EC1	title only, conclusion chapter
+C06023	ex	EC3	LLM calibration via multi-agent deliberation
+C06024	ex	EC4	dialogue state tracking confidence
+C06027	ex	EC4	tumor therapy control model
+C06028	ex	EC4	chance-constrained POMDP planning
+C06029	ex	EC4	robot sociality ethnography
+C06030	ex	EC4	LLM agent social simulation
+C06031	ex	EC4	customer contact complexity model
+C06032	ex	EC4	contest design theory

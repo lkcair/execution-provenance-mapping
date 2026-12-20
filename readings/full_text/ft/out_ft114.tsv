@@ -1,0 +1,10 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+C12294	ex	EC3	Safety incident case study; system logs used only as evidence for forensic analysis, no record model, capture, or audit mechanism contributed. Read full text (arXiv v1 preprint).																															
+W02359	ex	EC3	Interview study of data management and provenance practices in medical data integration centers; no record model, capture, or execution record contributed. Read PMC full text.																															
+C15131	ex	EC6	no full text (SSRN behind bot check, not circumvented)																															
+C09488	ex	EC3	Goal-level chatbot evaluation with LLM judges and failure taxonomy over dialog logs; logs only as input, no record model, capture, or storage contributed. Read arXiv v1.																															
+C02325	ex	EC6	no full text (ACM paywalled; repository page has no file). Also a performance-analysis topic.																															
+W05266	ex	EC1	Blockchain registry of data-stream deliveries and self-reported derivative registrations; no recorded execution of an ML pipeline, evaluated by simulation (Hardhat). Borderline: dataset-to-model lineage. Read arXiv 2609.07641.																															
+W14866	ex	EC6	Zenodo dataset record of a single protein-design run, not a study; no method or evaluation. Read record description.																															
+W08297	ex	EC3	QSAR modeling framework; provenance (seeds, versions, checksums) is an incidental feature, contribution is modeling. Read publisher HTML full text.																															
+W11002	ex	EC3	Containerized workflow builder for reproducible image analysis; no execution record, provenance, or log contribution. Read full text.																															

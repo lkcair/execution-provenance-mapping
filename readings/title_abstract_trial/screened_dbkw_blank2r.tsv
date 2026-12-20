@@ -1,0 +1,274 @@
+id	decision	criterion	reason
+C07312	ex	EC1	audit of jailbreak outputs, no run record
+C07313	ex	EC1	cooperative AI governance, no execution record
+C07314	ex	EC5	bibliometric review of AI Act governance
+C07315	ex	EC1	power index of AI actors
+C07316	ex	EC1	accountability for research claims, not runs
+C07317	ex	EC2	static documentation templates for AI Act
+C07318	ex	EC1	audit of LLM ableism judgments
+C07319	ex	EC1	fairness audit of ML, no run record
+C07320	ex	EC1	voice actor interviews and consent framework
+C07321	ex	EC1	ethics audit tool of model properties, no runs
+C07323	ex	EC1	title only, socio-economic parity policy
+C07324	ex	EC1	title only, gender audit of language models
+C07325	ex	EC1	title only, EU AI Act justice toolkit
+C07326	ex	EC1	title only, legal interpretation of vulnerability
+C07327	ex	EC1	title only, historical audit methods
+C07328	ex	EC1	title only, youth auditing of AI bias
+C07329	ex	EC1	title only, AI policy taxonomy
+C07330	unsure		title only, attribution in training and inference
+C07331	unsure		poster, execution trace compliance auditing of agents
+C07332	ex	EC1	title only, log anomaly prediction of systems
+C07336	ex	EC1	title only, attack on LLM code auditors
+C07340	ex	EC1	individual fairness audit by querying samples
+C07341	ex	EC1	user auditing of generative AI outputs
+C07342	ex	EC1	teen bias audit of image model
+C07343	ex	EC1	chat plugin for communication reflection
+C07374	ex	EC6	workshop proceedings volume
+C07375	ex	EC1	title only, LangGraph research agent build
+C07437	ex	EC4	title only, game agent testing with MARL
+C07438	ex	EC1	title only, code review comment generation
+C07439	ex	EC4	title only, code documentation traceability links
+C07441	ex	EC4	title only, autonomous vehicle adversarial testing
+C07442	ex	EC1	title only, digital twin agent development
+C07443	ex	EC4	title only, APT provenance graphs of OS
+C07444	ex	EC1	title only, smart city agent architecture
+C07445	ex	EC4	title only, MARL computation offloading
+C07446	ex	EC4	title only, MARL service migration
+C10692	unsure		title only, CI job failure diagnosis
+C10693	ex	EC1	title only, LLM debugging of contest code
+C10694	unsure		title only, batch failure localization with agent
+C10695	unsure		title only, replayable event streams for agents
+C10696	ex	EC1	bug replay from screen videos, no provenance
+C10697	ex	EC1	test generation for DRL agents
+C10698	ex	EC1	debugging knowledge base for repair
+C10699	ex	EC1	marketplace study of AI plugins
+C10700	ex	EC1	title only, code translation false failures
+C10701	ex	EC1	title only, terms of service analysis
+C10702	ex	EC1	title only, config quality of generated workflows
+C10704	ex	EC1	title only, ontology completion with LLMs
+C10705	ex	EC1	title only, ontology evaluation with LLMs
+C10707	ex	EC1	title only, ontology encoders
+C10708	ex	EC1	title only, ontology population with LLMs
+C10709	ex	EC1	title only, querying enterprise data via ontologies
+C10710	ex	EC1	title only, AI risk ontology for design
+C10711	ex	EC1	title only, ontology matching energy domain
+C10712	ex	EC1	title only, ontology transformation patterns
+C10713	ex	EC1	title only, concept naming testbed
+C10714	ex	EC1	title only, ontology requirements engineering
+C10736	ex	EC1	safety benchmark on extremist content
+C10737	ex	EC1	explanation faithfulness, model attribution
+C10738	ex	EC1	ontology-driven multi-hop reasoning
+C10739	unsure		title only, failure attribution for agents
+C10740	ex	EC1	title only, citation attribution for generated text
+C10741	ex	EC1	title only, request policy compliance
+C10742	ex	EC1	title only, stereotype output audit
+C10743	ex	EC1	title only, credit assignment in self-reflection
+C10744	ex	EC1	title only, entity bias auditing
+C10745	ex	EC1	title only, media monitoring agent system
+C10746	ex	EC1	title only, continual learning memory replay
+C10747	ex	EC1	title only, surface compliance diagnosis
+C10748	ex	EC1	title only, strategy distillation from failures
+C10749	ex	EC1	title only, diffusion LLM hallucination study
+C10750	unsure		title only, capture and replay of AI programming interactions
+C10751	ex	EC1	title only, demographic bias audit of text
+C10752	ex	EC1	title only, document intelligence compliance validation
+C10753	ex	EC1	title only, audio QA dataset
+C10754	ex	EC1	title only, debate diagnosis with logprobs
+C10755	ex	EC1	title only, ontology-guided temporal reasoning
+C10756	ex	EC1	title only, LLM text authorship detection
+C10757	ex	EC1	title only, safety steering by activations
+C10758	ex	EC1	title only, authorship attribution of text
+C10759	ex	EC1	title only, gradient attribution steering
+C10760	ex	EC6	thesis proposal on evaluation and alignment
+C10762	unsure		title only, reproducibility reporting for LLM pipelines
+C10763	ex	EC1	title only, attribution bias in LLMs
+C10764	ex	EC1	title only, norm compliance agent framework
+C10765	ex	EC1	title only, failure-aware agent framework
+C10766	ex	EC5	title only, survey of evidence-based generation
+C10767	ex	EC1	title only, reflection for tool use accuracy
+C10768	ex	EC1	title only, failure notebook for agent adaptation
+C10769	ex	EC1	title only, social adaptation failures of LLMs
+C10770	unsure		title only, explaining navigation agent failures
+C10771	ex	EC1	title only, neuron attribution in VLMs
+C10772	ex	EC1	title only, backdoor watermark for embeddings
+C10773	ex	EC1	title only, benchmark of misbehavior monitors
+C10774	unsure		title only, attribution analysis of agentic workflows
+C10775	ex	EC1	title only, villain role-play failure
+C10776	ex	EC1	title only, forensics of AI-generated images
+C10777	ex	EC1	title only, curriculum replay for agent training
+C10778	ex	EC1	title only, copyright leakage evidence in outputs
+C10779	ex	EC1	title only, quantization failure modes
+C10780	ex	EC1	title only, reversal failure study
+C10781	ex	EC1	title only, reasoning failure dynamics
+C10782	ex	EC1	title only, post-hoc text attribution training
+C10783	ex	EC1	title only, jailbreak safety framework
+C10784	ex	EC1	title only, paraphrase audit of LLMs
+C10785	ex	EC1	title only, knowledge graph construction
+C10786	ex	EC1	title only, legal reasoning audit benchmark
+C10787	ex	EC1	title only, unlearning audit
+C10788	ex	EC6	thesis proposal on cognitive decline
+C10789	ex	EC1	title only, ontology alignment with LLMs
+C10790	ex	EC1	title only, instruction following benchmark
+C10791	ex	EC1	title only, hallucination detection in VLMs
+C10792	ex	EC1	title only, AI text detection
+C10793	ex	EC1	title only, mine action text pipeline
+C10794	ex	EC1	children mental state attribution activities
+C10795	ex	EC1	answer bias in MCQA evaluation
+C10796	ex	EC1	VideoLLM harmful content omission attacks
+C10797	ex	EC1	ontology pitfall competency questions
+C10798	ex	EC4	economic audit game, agents are strategic players
+C10800	ex	EC1	bias audit of LLM outputs
+C10801	ex	EC1	adversarial prompt tuning for VLMs
+C10802	in		failure localization in multi-agent runs, benchmark
+C10803	ex	EC1	instruction hierarchy evaluation
+C10804	ex	EC1	LLM log analytics for IT support tickets
+C10805	ex	EC1	unlearning audit dataset generation
+C10806	ex	EC1	public health data monitoring system
+C10807	ex	EC1	text watermark attribution
+C10808	ex	EC1	training data membership inference
+C10809	ex	EC1	marine robotics perception trends
+C10810	ex	EC1	tamper-resistant LLM training
+C10811	ex	EC1	rice farming satellite classification
+C10812	ex	EC1	audit of generated personas
+C10813	ex	EC1	generated image origin attribution
+C10814	ex	EC1	wearable health monitoring with LLM
+C10815	ex	EC1	message tampering attack on agents
+C10816	ex	EC1	log parsing of software system logs
+C10817	ex	EC6	talk abstract on reasoning failures
+C10818	ex	EC1	norm compliance learning of agents
+C10819	ex	EC1	failure-driven benchmark synthesis
+C10820	ex	EC1	statement compliance analysis tool
+C10821	ex	EC1	edge ecological monitoring agents
+C10822	ex	EC1	ontology-aware KG verbalization
+C10823	ex	EC1	human judgments of game responsibility
+C10824	ex	EC1	OOD robustness of foundation models
+C10825	ex	EC1	steel property prediction, tool calls incidental
+C10826	ex	EC1	election chatbot output audit
+C10827	ex	EC1	hypothesis generation agents, KG traceability
+C10828	ex	EC1	claim density interface for text
+C10829	ex	EC4	title only, MARL experience replay
+C10830	ex	EC1	title only, drug response explainability
+C10831	ex	EC1	title only, scholar recommendation audit
+C10832	ex	EC1	title only, benchmark of analysis failures
+C10833	ex	EC1	title only, safety tampering benchmark
+C10834	ex	EC2	title only, license audit of models and datasets
+C10835	ex	EC1	title only, federated personalization failures
+C10836	ex	EC1	title only, auditing AI systems generally
+C10837	ex	EC6	title only, forensic tutorial
+C10838	ex	EC1	title only, compliance benchmark for agents
+C10839	ex	EC1	title only, query reformulation toolkit
+C10840	ex	EC1	title only, product type attribution
+C10841	unsure		title only, trajectory-aware evaluation of research agents
+C10842	ex	EC1	title only, latent variable discovery agents
+C10843	ex	EC1	title only, academic writing plugin
+C10845	ex	EC1	title only, log anomaly detection
+C10846	ex	EC1	title only, ontology refinement
+C10847	ex	EC1	title only, log parsing variables
+C10851	ex	EC1	title only, hate video analysis agents
+C10852	ex	EC5	title only, survey of manufacturing AI failures
+C10854	ex	EC1	title only, hardware failure diagnosis model
+C10855	ex	EC1	title only, livestock monitoring
+C10857	ex	EC1	anomaly detection on software logs
+C10858	ex	EC1	LLM and SLM log analysis cost tradeoff
+C10859	ex	EC1	generating log statements in test code
+C10860	ex	EC5	survey of failure analysis and fault injection
+C10861	unsure		title only, audit of ML experiments
+C10862	ex	EC1	title only, legal smart contract generation
+C10863	ex	EC1	title only, log statement generation
+C10864	ex	EC1	title only, CI failure prediction by ML
+C10865	ex	EC5	title only, literature review of log analysis
+C10866	ex	EC1	title only, log parser
+C10867	ex	EC1	title only, log entity recognition
+C10868	ex	EC1	title only, SOLID compliance of code
+C10870	ex	EC1	title only, accessibility compliance testing
+C10871	ex	EC1	title only, cybersecurity compliance rethink
+C10872	ex	EC1	title only, penalty assessment with LLMs
+C10873	ex	EC1	title only, practitioner survey on explainability
+C10874	unsure		title only, conformance checking monitors of execution
+C10875	ex	EC1	title only, AI Act case study
+C10876	ex	EC4	title only, requirement to code traceability
+C10877	ex	EC1	title only, energy scheduling monitoring
+C10878	ex	EC1	title only, vehicle vision architecture
+C10879	ex	EC1	ontology learning pipeline with LLMs
+C10880	ex	EC2	title only, training content summaries
+C10881	ex	EC1	title only, API restrictions and transparency
+C10882	ex	EC1	title only, moral reasoning benchmark
+C10883	ex	EC1	title only, subgroup fairness auditing
+C10884	ex	EC1	title only, abortion law response audit
+C10885	ex	EC1	title only, manga filter audit by users
+C10886	ex	EC1	title only, predictive multiplicity metric
+C10887	ex	EC1	title only, researcher think-aloud study
+C10888	ex	EC1	title only, screenplay gender bias audit
+C10889	ex	EC1	title only, intersectional bias audit
+C10890	ex	EC5	title only, systematic review of demographics
+C10891	ex	EC1	title only, user model of explanations
+C10892	ex	EC1	title only, persona bias audit
+C10893	ex	EC1	title only, robot AI Act audit
+C10894	ex	EC1	title only, safety narratives argument
+C10895	ex	EC1	title only, accuracy and AI Act choices
+C10896	ex	EC1	title only, chat log analysis of delusions
+C10897	ex	EC1	title only, explainability standards and AI Act
+C10898	ex	EC1	title only, social robot moral audit
+C10899	ex	EC1	title only, verifiability and accountability argument
+C10900	ex	EC1	title only, contesting AI accountability demands
+C10901	ex	EC1	title only, chatbot audit for survivors
+C10902	ex	EC1	title only, accountability in automated LCA
+C10903	ex	EC1	title only, instruction adherence auditing reliability
+C10904	ex	EC1	title only, legal accountability framework
+C10905	ex	EC1	title only, governance audit in education
+C10907	ex	EC1	title only, political economy of AI
+C10908	ex	EC1	title only, data attribution framework
+C10910	ex	EC1	title only, audio prompt injection attack
+C10911	ex	EC1	title only, SDK privacy compliance analysis
+C10912	ex	EC1	title only, audit specs for bug detection
+C10913	ex	EC1	title only, watermark attribution robustness
+C10914	ex	EC1	title only, memory forensics of phone LLM chats
+C10915	ex	EC1	title only, system prompt copyright auditing
+C10920	ex	EC1	citizen fairness evaluation of decision systems
+C10921	ex	EC1	remote patient monitoring system design
+C10933	ex	EC1	title only, clinical AI audit on evolving data
+C10952	ex	EC6	workshop proceedings volume
+C10953	ex	EC1	title only, health agents course text
+C10973	ex	EC1	title only, network configuration agents course
+C11045	ex	EC1	title only, code generation framework
+C11046	ex	EC1	title only, small LLM code generation
+C11047	ex	EC1	title only, function-level code generation
+C11048	ex	EC1	title only, package confusion detection
+C11049	ex	EC5	title only, systematic review of recommenders
+C11050	ex	EC1	title only, smart contract generation
+C11051	ex	EC4	title only, legal requirements traceability
+C11052	ex	EC1	title only, release analytics agent
+C11053	ex	EC4	title only, MARL penetration testing
+C11054	ex	EC1	title only, malicious package detection
+C11056	unsure		title only, accountability evaluation model for systems
+C11057	ex	EC1	title only, artifact validity across agent configs
+C11058	ex	EC1	title only, software development platform
+C11059	ex	EC1	title only, project management agent system
+C11060	ex	EC5	title only, survey of code agent security
+C11061	ex	EC1	title only, unit test generation
+C11062	ex	EC1	title only, agent-based modeling of developers
+C11063	ex	EC4	title only, MADRL for IoT resilience
+C11064	ex	EC1	title only, use case diagram generation
+C11065	ex	EC1	title only, kernel bug repair agent
+C11066	ex	EC1	title only, concolic testing agent
+C11067	ex	EC1	title only, practitioner challenges with frameworks
+C11068	ex	EC1	title only, code review agent framework
+C11069	ex	EC4	title only, digital twin model traceability
+C11070	ex	EC4	title only, threat detection provenance of OS logs
+C11071	ex	EC1	title only, agent-based simulation invariance
+C11072	ex	EC4	title only, team assignment multi-agent
+C11073	ex	EC4	title only, MARL entropy balancing
+C11074	ex	EC4	title only, MARL exploration
+C11075	ex	EC1	title only, train control blockchain
+C11076	ex	EC1	title only, code translation pipeline
+C11077	ex	EC4	title only, MARL spectrum management
+C11078	ex	EC4	title only, MARL task offloading
+C11079	ex	EC4	title only, cooperative RL vision transformer
+C11080	ex	EC4	title only, MARL traffic signal control
+C11081	ex	EC4	title only, MARL offloading blockchain
+C11082	ex	EC1	title only, attack classification RAG tool
+C11083	ex	EC1	title only, traffic signal agent case study
+C11084	ex	EC1	title only, offloading for agentic workflows
+C11085	ex	EC1	title only, blockchain traceability insider threat
+C11086	ex	EC4	title only, host intrusion detection audit logs

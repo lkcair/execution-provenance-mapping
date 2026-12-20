@@ -1,0 +1,41 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W00222	in		meets IC1-IC4 on full text	2020	bioRxiv (published in Neuroinformatics 2021)	journal	other	solution	workflow	model|tool|capture|store_query	calls|lineage	content_hash	capture_library|declared	ontology_other	Apache Spark|Nipype|Kubernetes|Stardog|MongoDB|MinIO	several	document|graph_db|files	recursive_query	content_addressing	record	reproducibility|audit	post_hoc	none	no	case_study	2 use cases (HCTSA time-series analysis of NICU data on Spark; neuroimaging with Nipype); Spark, Nipype, container jobs	yes	1	1	1	0.5	1	Intro 1; Related Work 2; Methods 1-5 (layers, Object/Metadata/Compute/Evidence Graph services, SHA256 check, Stardog PATH query); Use Cases 1-2; Conclusion	authors: Levinson, Niestroy, Al Manir, Fairchild, Lake, Moorman, Clark; venue: Neuroinformatics 2021 (bioRxiv 2020 version read); EVI ontology extends PROV; limits mostly future work (Dataverse transfer, PID resolution)
+W01589	ex	EC6	no full text (paywalled IEEE, no open copy)																															
+W01603	ex	EC6	no full text (publisher PDF refused (bot check 403), no other open copy)																															
+W01642	ex	EC6	no full text (Zenodo copy refused (bot check 403))																															
+W01643	ex	EC6	no full text (paywalled, no open copy)																															
+W01645	ex	EC6	no full text (no link)																															
+W01667	ex	EC6	no full text (paywalled ACM, no open copy)																															
+W01700	ex	EC6	no full text (Zenodo record refused (bot check 403), not on Unpaywall)																															
+W01701	ex	EC1	data governance framework for redundancy and quality; lineage named as one tool, no recorded execution record or model (read abstract, framework, case studies, conclusion)																															
+W03163	ex	EC6	software record, no paper																															
+W03168	ex	EC6	no full text (Wiley PDF refused (bot check 403))																															
+W03186	ex	EC6	no full text (paywalled IEEE, no open copy)																															
+W03192	in		meets IC1-IC4 on full text	2024	Journal of Informatics Education and Research	journal	other	solution	ml_pipeline	model|guideline	calls|lineage|loop_retry|failure|accountability	content_hash	declared	own_schema	MLflow|Kubeflow|DVC|ZenML	several	none	none	content_addressing	run	reproducibility|audit|compliance|observability	both	none	no	industrial	survey of 250 practitioners; self-reported pre/post from 89 organisations; feature comparison with 4 MLOps platforms; no pipeline runs analysed	no	1	0.5	0	1	0	Abstract; Sec III (five layers, L1 lineage DAG, L2 content-addressable run IDs, L4 audit logs); Sec IV-V survey; Sec V-H pre/post; V-I benchmark; VI-C limitations	authors: Goyal; venue: JIER 2024; governance spec, evaluation is practitioner self-report, not real runs; borderline IC2
+W03194	ex	EC6	no full text (paywalled IEEE, no open copy)																															
+W03195	ex	EC6	no full text (publisher and PMC copies refused (bot check 403))																															
+W03197	ex	EC6	no full text (EGU conference abstract only, under 2 pages)																															
+W03198	ex	EC6	no full text (OSTI link unreachable, no other open copy)																															
+W03203	in		meets IC1-IC4 on full text	2024	IFIP Networking Conference	conference	other	solution	workflow|ml_pipeline	model|tool	calls|lineage|parallel	versions	declared	own_schema	Elsa Workflows|Knative|MinIO|Kubernetes	single	files	none	none	none	reproducibility|compliance	post_hoc	none	no	example	1 smart-agriculture ML workflow of 4 nodes on a prototype	no	1	0.5	0.5	0.5	0	Sec I; Sec III (SFDO metadata model, MRS, nodes, workflows, lineage by default); Sec IV prototype; Sec V	authors: Andreou, Osmolovskiy, Hadjidemetriou, Fdida; venue: IFIP Networking 2024; preliminary design, lineage/provenance is one trust pillar, trust index naive; borderline IC2
+W03213	ex	EC6	no full text (RUG repository PDF refused (bot check 403))																															
+W03214	ex	EC6	no full text (publisher page only, no PDF)																															
+W03218	ex	EC6	no full text (data/workflow record without paper text)																															
+W03221	ex	EC6	no full text (paywalled, no open copy)																															
+W03223	ex	EC6	no full text (EGU conference abstract only, under 2 pages)																															
+W03233	ex	EC6	no full text (ScienceDirect refused (bot check 403))																															
+W03249	ex	EC6	no full text (EGU conference abstract only, under 2 pages)																															
+W03271	ex	EC6	abstract-only meeting abstract (ECS), no full text																															
+W03284	ex	EC6	no full text (Springer returned no PDF, no other open copy)																															
+W04152	in		meets IC1-IC4 on full text	2025	arXiv	preprint	AI	solution	workflow	model|audit_attribution|guideline	calls|check_approval|lineage|accountability	content_hash	declared	own_schema	none	single	none	none	merkle|signature	run	audit|compliance|accountability	post_hoc	counterfactual	yes	none	design study; Monte Carlo simulator and pre-registered pilot plan only, no runs	no	1	1	0	1	0	Abstract; Sec 1-1.1; Sec 8 provenance manifests (Merkle); Sec 9 signed answer receipts (COSE/JOSE); D.9 limits; Conclusion	authors: Le Ray; venue: arXiv 2510.19877 (Oct 2025); RAG answer pipeline with signed receipts per answer; targets unvalidated by author statement
+W04156	ex	EC5	self-declared review of uncertainty quantification for materials GNNs; no record model																															
+W04157	ex	EC6	no full text (paywalled IEEE, no open copy)																															
+W04161	ex	EC6	no full text (paywalled IEEE, no open copy)																															
+W04167	in		meets IC1-IC4 on full text	2025	International Journal of Scientific Research in Science, Engineering and Technology	journal	SW	solution	workflow	model|integration|store_query	calls|lineage	none	logs_post_hoc	prov_o	none	several	triple_store	rules_on_demand	none	none	audit|compliance|debugging	post_hoc	none	no	example	1 hypothetical retail data-warehouse scenario, no runs	no	1	0.5	0	0.5	0	Abstract; Sec 3-8 (four stages: provenance capture, semantic enrichment, graph reasoning, predictive inference); Sec 9 case study; Conclusion	authors: Seetala; venue: IJSRSET 2025; conceptual, scenario is illustrative; borderline IC3; capture value is as described, not implemented
+W04213	ex	EC1	clinical data governance architecture; lineage and audit logs are generic components with cited industry figures, no execution record of a workflow, pipeline or agent is modeled or evaluated																															
+W04225	ex	EC6	no full text (figshare record refused/not on Unpaywall)																															
+W04226	ex	EC6	no full text (ACM refused (bot check 403))																															
+W04931	ex	EC6	no full text (Zenodo record refused (bot check 403))																															
+W04934	ex	EC6	no full text (OSF record, no open text retrievable)																															
+W04966	ex	EC6	platform overview of Databricks, Unity Catalog and MLflow capabilities; product-documentation style, no study design, method or evaluation																															
+W04974	ex	EC6	no full text (Zenodo record refused (bot check 403))																															
+W04975	ex	EC6	no full text (Zenodo record refused (bot check 403))																															

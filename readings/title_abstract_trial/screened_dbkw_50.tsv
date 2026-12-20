@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+W12155	ex	EC1	control theory residues, no executed system record
+W12156	ex	EC1	low-precision neural network training method
+W12158	ex	EC1	graph neural network propagation method
+W12159	ex	EC1	hyperparameter warm-start meta-learning
+W12160	ex	EC1	peer review note on optimization paper, no abstract
+W12161	ex	EC1	emotion recognition graph model
+W12162	ex	EC1	RISC-V HPC workshop notice, no abstract
+W12163	ex	EC1	robust variable selection statistics
+W12165	ex	EC1	neural image compression latents
+W12167	ex	EC1	RL policy pruning with model checking
+W12168	ex	EC1	graph convolution architecture
+W12169	ex	EC1	MRI reconstruction network
+W12170	ex	EC4	gravitino scattering physics
+W12171	ex	EC1	notebook computing tutorial title, no abstract, no record focus
+W12172	ex	EC1	privacy-preserving inference title, no abstract
+W12175	ex	EC6	no abstract, title unrelated
+W12176	ex	EC1	surgical tool segmentation challenge
+W12177	ex	EC1	clustering method
+W12178	ex	EC1	self-supervised 3D structure learning
+W12179	ex	EC1	vision transformer regularizer
+W12180	ex	EC1	persistent homology shape statistics
+W12182	ex	EC1	quantum nuclear simulation
+W12183	ex	EC1	quantum algorithm simulation title, no abstract
+W12186	ex	EC1	caption generation pipeline for brands
+W12187	ex	EC4	robotic arm flight software, telemetry sense
+W12188	ex	EC1	physics-informed network for black holes
+W12189	ex	EC6	no abstract, acoustics title
+W12190	ex	EC6	no abstract, headphone limiters title
+W12191	ex	EC6	no abstract, arena sound title
+W12192	ex	EC1	spiking neural network perception
+W12193	ex	EC4	PDE trajectory stabilization math
+W12194	ex	EC1	stacking as accelerated gradient descent
+W12197	ex	EC1	quantum network model theft defence
+W12198	ex	EC1	spatio-temporal convolution model
+W12199	ex	EC1	layer attention architecture
+W12200	ex	EC4	commutative algebra
+W12201	ex	EC1	LLM event reasoning method
+W12204	ex	EC6	no abstract, room acoustics title
+W12205	ex	EC1	medical segmentation network
+W12206	ex	EC6	no abstract, audio synthesis title
+W12207	ex	EC1	JavaScript tail call optimization, no run record
+W12208	ex	EC6	no title or abstract in record
+W12210	ex	EC1	confidentiality in cloud neural network training
+W12211	ex	EC1	scene graph neural network for 3D vision
+W12212	ex	EC1	pure mathematics on relaxed area
+W12214	ex	EC6	no title or abstract in record
+W12215	ex	EC6	no title or abstract in record
+W12217	ex	EC1	astrophysics simulation data dissemination platform, no run record
+W12218	ex	EC1	hyperparameters of neural network turbulence model
+W12219	ex	EC6	no title or abstract in record
+W12220	ex	EC6	no title or abstract in record
+W12221	ex	EC1	MHD simulation code description
+W12223	ex	EC6	no title or abstract in record
+W12224	ex	EC1	smart contract runtime verification
+W12225	ex	EC1	line graph transformation theory for GNNs
+W12226	ex	EC6	no title or abstract in record
+W12227	ex	EC6	no title or abstract in record
+W12229	ex	EC1	age of information in remote inference scheduling
+W12230	ex	EC1	qubit reset in quantum error correction
+W12231	ex	EC6	no title or abstract in record
+W12232	ex	EC6	no title or abstract in record
+W12233	ex	EC1	LLM generation of metamorphic test relations
+W12234	ex	EC1	graph foundation model for personalization
+W12235	ex	EC6	no title or abstract in record
+W12236	ex	EC1	robust attention for semantic segmentation
+W12237	ex	EC1	theory of DNN interaction dynamics
+W12241	ex	EC6	no title or abstract in record
+W12242	ex	EC6	no title or abstract in record
+W12243	ex	EC1	OpenMP speedup of neural network training
+W12244	ex	EC1	safety controller transfer with barrier certificates
+W12245	ex	EC1	fuzzing guided by traces of vulnerable binaries
+W12246	ex	EC1	statistical theory of in-context learning
+W12247	ex	EC1	tutorial on QUBO transformations
+W12248	ex	EC1	JWST instrument simulations, no run record
+W12249	ex	EC6	no title or abstract in record
+W12250	ex	EC1	theory of DNN interaction learning phases
+W12251	ex	EC6	no abstract, title is code cell recommendation not records
+W12252	ex	EC6	no title or abstract in record
+W12253	ex	EC1	code audit tools applied to firmware security
+W12255	ex	EC6	no abstract, title is notebook security not run records
+W12256	ex	EC1	convergence theory of ResNet training
+W12257	ex	EC1	detection of poisoned training examples
+W12258	ex	EC1	mock-based environment specs for formal verification
+W12260	ex	EC1	swarm optimization of neural network hyperparameters
+W12261	ex	EC1	variable selection for Naive Bayes
+W12262	ex	EC1	RNN training variation method
+W12263	ex	EC1	VC dimension bounds for GNNs
+W12265	ex	EC1	symbolic execution path search for bugs
+W12266	ex	EC1	voice commands for Jupyter notebooks
+W12267	ex	EC1	3D reconstruction with Voronoi tessellation
+W12268	ex	EC1	Weisfeiler Leman equivariant learning theory
+W12269	ex	EC1	wildfire prediction with CNN transfer learning
+W12270	ex	EC1	Zernike polynomial calculator package
+W12271	ex	EC4	IoT intrusion detection zero-watermarking thesis, data packet provenance not workflow runs
+W12274	ex	EC1	3D pyramidal CNN for video features
+W12275	ex	EC6	no abstract, title is survival analysis software not records
+W12276	ex	EC6	no abstract, title is point pattern R package not records
+W12277	ex	EC1	quantized encoder ASIC for image classification
+W12278	ex	EC1	RRAM accelerator weight reordering
+W12281	ex	EC1	hypergraph conjecture counterexample
+W12282	ex	EC1	no abstract, title is sustainable generative AI and HPC not records
+W12284	ex	EC1	flat and sharp minima generalisation study
+W12285	ex	EC1	pure mathematics equivariant recognition
+W12286	ex	EC1	numerical method for KdV equations
+W12289	ex	EC4	landslide disaster case, other sense
+W12291	ex	EC1	quadrotor attitude control law
+W12292	ex	EC1	convergence theory of graph generative models
+W12294	ex	EC1	neural network based digital signature scheme
+W12297	ex	EC1	program logic for resource usage bounds
+W12298	ex	EC1	homology theory of neural representations
+W12299	ex	EC1	LLM crossword clue solving system
+W12300	ex	EC1	data quality framework for university master data
+W12301	ex	EC1	RAG extraction of neural modules from code
+W12302	ex	EC1	reinforcement learning for container stacking
+W12304	ex	EC1	quantum network simulator scalability study
+W12305	ex	EC1	diffusion model image denoising
+W12306	ex	EC1	whitening optimizer for network training
+W12308	ex	EC1	review of statistical software in health research, no run records
+W12309	ex	EC1	loss landscape of equivariant networks
+W12310	ex	EC1	no abstract, title is notebook similarity for grading not run records
+W12311	ex	EC1	containerized NEMO workflow performance and portability, no run record contribution
+W12312	ex	EC1	scene coordinate regression for visual localization
+W12313	ex	EC6	no abstract, title is PDB search in notebooks not records
+W12314	ex	EC6	no abstract, title is docking in notebooks not records
+W12315	ex	EC1	ENSO diagnostics workflow and notebooks, no record contribution
+W12316	ex	EC6	no abstract, title is information leakage statistics not records
+W12317	ex	EC1	differentially private SGD method
+W12318	ex	EC1	health data authentication and access control framework
+W12319	ex	EC1	adaptive neural network topology method
+W12320	ex	EC1	INR pruning and densification training
+W12321	ex	EC1	graph anomaly detection method
+W12325	ex	EC1	NIST metrology program overview
+W12327	ex	EC6	no abstract, title is optimizer energy efficiency not records
+W12328	ex	EC1	neural network constrained control of flat systems
+W12329	ex	EC1	evolutionary RL for dialogue policy
+W12330	ex	EC1	performance and energy of compiled Python
+W12332	ex	EC1	qubit mapping branch and bound
+W12333	ex	EC1	maintenance support for neural networks interview study
+W12335	ex	EC1	multi-omics classification decision framework
+W12337	ex	EC6	no abstract, title is hyperparameter forecasting accuracy not records
+W12338	ex	EC1	analytic federated meta-learning method
+W12339	ex	EC1	AR headset safety user study
+W12340	ex	EC6	no abstract, title is CFD solver HPC not records
+W12341	ex	EC6	no abstract, title is genetic algorithm hyperparameters not records
+W12342	ex	EC1	approximation bounds for neural networks
+W12343	ex	EC1	stochastic heat equation numerics
+W12346	ex	EC1	structured gradient optimizer
+W12347	ex	EC1	CNN and brain alignment study
+W12348	ex	EC1	attestable software builds, supply-chain attestation
+W12349	ex	EC6	no abstract, title is CNN hyperparameter tuning for soil imaging not records
+W12350	ex	EC1	tabular transformer feature effects
+W12351	ex	EC6	no abstract, title is validation-free ensemble training not records
+W12353	ex	EC6	no abstract, title is supply chain authentication not run records
+W12358	in		blockchain-audited federated learning with on-chain provenance of data and model updates
+W12359	ex	EC1	hub location optimization algorithm
+W12361	ex	EC1	learning on wild meshes
+W12362	ex	EC1	free AI tools versus statistical software
+W12363	ex	EC1	LLM enhanced graph fraud detection
+W12364	ex	EC1	RL control of cable robots
+W12365	ex	EC1	graph theory characterization
+W12366	ex	EC4	molecular dynamics of mercury chelation
+W12367	ex	EC1	chest X-ray classification
+W12368	ex	EC1	circuit representation learning
+W12369	ex	EC1	object pose estimation
+W12370	ex	EC1	jet tagging with CNN
+W12373	ex	EC4	attosecond pulse physics
+W12374	ex	EC6	no abstract, title is multi-agent HPC administration not records
+W12375	ex	EC1	GPU and CPU evolutionary computing speedup
+W12376	ex	EC2	pre-training dataset with static provenance of sources, no run record
+W12377	ex	EC1	compiler speculation for access/execute architectures
+W12378	ex	EC1	epidemic model pattern formation
+W12379	ex	EC1	quantum LDPC code construction
+W12381	ex	EC1	Kuramoto model continuum limit
+W12382	ex	EC3	code generation benchmark using feedback logs only as evaluation input
+W12383	ex	EC1	optimizer convergence theory
+W12386	ex	EC1	sequential experimental design with GP
+W12388	ex	EC6	no abstract, title is CRISP-DM teaching labs not records
+W12390	ex	EC1	plasma heat flux closure regression
+W12391	ex	EC1	sensor fault diagnosis with recurrent networks
+W12392	ex	EC1	power distribution hardening optimization
+W12393	ex	EC6	decision letter, no abstract
+W12394	ex	EC1	deep P-spline regression method
+W12400	ex	EC4	Turing machine visualization for teaching
+W12406	ex	EC1	physics-informed networks for PDEs
+W12407	ex	EC6	no abstract, title is sparse grid HPC simulation not records
+W12408	ex	EC1	fair recommendation with GNNs
+W12410	ex	EC1	probing GNN versus MLP for language representations
+W12412	ex	EC1	data processing inequality theory
+W12414	ex	EC4	electron diffraction physics
+W12415	ex	EC1	drag modelling with machine learning
+W12416	ex	EC1	deep hashing algorithm
+W12417	ex	EC1	heat exchanger design optimization
+W12420	ex	EC1	cardiac simulation web application
+W12421	ex	EC1	graph prompt tuning
+W12422	ex	EC1	k-mer dataset compression
+W12423	ex	EC1	robust conformal prediction
+W12424	ex	EC6	legal analysis, unrelated
+W12425	ex	EC6	no title or abstract in record
+W12427	ex	EC1	CI-style automation of software benchmarks, no record contribution
+W12428	ex	EC6	no abstract, title is PIC simulation on HPC not records
+W12430	ex	EC1	HPC explosion and gas transport simulation framework
+W12431	ex	EC6	no abstract, title is container runtime security knowledge graph not run records
+W12433	ex	EC1	Jupyter notebooks for teaching structural dynamics
+W12434	ex	EC1	neural network enriched finite elements
+W12435	ex	EC6	no abstract, title is introductory Python and Jupyter
+W12437	ex	EC4	inertial platform frame estimation for satcom
+W12438	ex	EC6	no abstract, title is DEM simulation application not records
+W12439	ex	EC1	optical aberration robustness datasets
+W12440	ex	EC1	deadlock-free routing theory
+W12442	ex	EC1	neural network convex optimization for energy envelopes
+W12443	ex	EC6	no abstract, title is simulation experiment generation not records
+W12444	ex	EC1	robust inference for one-shot device testing
+W12445	ex	EC1	fiducial inference with neural networks
+W12446	ex	EC1	Coxeter group lattice theory
+W12447	ex	EC1	Delaunay triangulation algorithm
+W12449	ex	EC4	Josephson junction spectroscopy physics
+W12450	ex	EC1	graph feature construction for GNNs
+W12451	ex	EC1	3D convolution kernel visualization
+W12453	ex	EC1	homomorphic encrypted SQL database
+W12454	ex	EC1	floating-point neural network verification benchmark
+W12455	ex	EC1	Datalog engine design
+W12456	ex	EC1	neural fluid simulation
+W12457	ex	EC1	binary-level pointer analysis
+W12458	ex	EC1	spectral bias in time-series networks
+W12460	ex	EC1	interpretable GNN framework
+W12461	ex	EC1	business reputation competency framework
+W12462	ex	EC1	formal reasoning for distributed systems
+W12463	ex	EC4	wine origin traceability by sensors, physical goods
+W12464	ex	EC1	synthetic data for wildfire detection
+W12465	ex	EC1	hyperparameter search for cipher key bit prediction
+W12466	ex	EC1	graph foundation model for RAG
+W12467	ex	EC6	no abstract, title is GitHub notebook repositories not run records
+W12469	ex	EC1	differentiable rule learning
+W12470	ex	EC1	lightweight CNN for UAV monitoring
+W12471	ex	EC1	equivariant convolution kernel
+W12475	ex	EC1	low-precision LLM training method
+W12476	ex	EC1	grounded arithmetic formal logic
+W12478	ex	EC1	multi-task learning for wireless resource allocation
+W12480	ex	EC1	error reporting for causal discovery algorithm
+W12481	ex	EC6	no abstract, title is notebook usage study not run records
+W12484	ex	EC6	no abstract, title is swarm hyperparameter optimization not records
+W12485	unsure		cloud data governance study mentions provenance tracking and accountability documentation, unclear if runs are recorded
+W12486	ex	EC1	hybrid small and large LM cost architecture, no record contribution
+W12487	ex	EC1	spiking network hyperparameter optimization
+W12488	ex	EC6	no abstract, title is synthetic image origin classification not records
+W12489	ex	EC1	spiking transformer for speech
+W12491	ex	EC1	SPSS statistical methods overview
+W12492	ex	EC1	number theory conjecture bounds
+W12493	ex	EC1	adversarial robustness prompting
+W12494	ex	EC1	rainfall prediction with neural networks
+W12496	ex	EC1	hybrid forest model with neural networks
+W12498	ex	EC4	geology of feldspar dissolution
+W12499	ex	EC1	network pruning stopping criterion
+W12501	ex	EC1	neural quantum state numerical instability
+W12504	ex	EC6	no abstract, title is HPC simulation of radiation effects not records
+W12505	ex	EC1	blockchain health record sharing, data not run lineage
+W12506	ex	EC1	recommender embedding model
+W12507	ex	EC6	no abstract, title is data cube visualization not records
+W12509	ex	EC6	workshop introduction, no abstract
+W12510	ex	EC1	data augmentation for neural PDE solvers
+W12511	ex	EC1	student survey on statistical software
+W12516	unsure		no abstract, title suggests collection of activity logs in Jupyter notebooks
+W12517	ex	EC1	Jupyter virtual research environment in a geoscience portal, no record contribution
+W12518	ex	EC6	no abstract, title is notebooks for teaching quantum mechanics
+W12520	ex	EC1	physics-informed power flow prediction
+W12521	ex	EC1	simulated annealing optimization theory
+W12525	ex	EC1	signature encoders for dynamical systems
+W12527	ex	EC1	3D data cube visualization extension
+W12528	ex	EC1	knowledge-aware recommendation GNN
+W12529	ex	EC1	noise perturbation for network training
+W12530	ex	EC4	hadron physics line shape analysis
+W12531	ex	EC1	RAG for HPC user assistance
+W12533	ex	EC1	LLM self-guided search method
+W12534	ex	EC1	LLM repair of container misconfigurations
+W12535	ex	EC1	wellposedness of a PDE
+W12536	ex	EC1	logic-bounded GAN
+W12538	ex	EC4	machine vision in art criticism
+W12540	ex	EC1	manual versus SPSS statistical analysis
+W12541	ex	EC1	mean-field analysis of spiking networks
+W12542	ex	EC6	no title or abstract in record
+W12543	ex	EC1	memory capacity of recurrent networks theory
+W12544	ex	EC6	no abstract, title is method names in notebooks not run records
+W12545	ex	EC1	serverless delay scheduling predictor
+W12546	ex	EC6	no abstract, title is nuclear fuel mini-application not records
+W12547	ex	EC1	mixed precision quantization framework
+W12548	ex	EC1	neural network robustness verification
+W12549	ex	EC1	knot theory moves
+W12551	ex	EC1	astrophysical dust model implementation
+W12552	ex	EC1	repository of optimization tasks for software engineering
+W12553	ex	EC1	robot motion data modification
+W12554	ex	EC1	aspect-based sentiment GCN
+W12557	ex	EC6	no abstract, title is notebook description dataset not run records
+W12558	ex	EC1	neural atmospheric retrieval
+W12559	ex	EC1	VC dimension theory
+W12560	ex	EC1	differential evolution network training
+W12561	ex	EC1	contraction-based neural control
+W12563	ex	EC6	no abstract, title is numerical physics with Python
+W12565	ex	EC6	no abstract, title is code change observation in notebooks not run records
+W12566	ex	EC1	Wasserstein GAN optimality theory
+W12568	ex	EC4	spatial provenance of vehicle location in wireless networks
+W12569	ex	EC1	password strength meter privacy attacks
+W12570	ex	EC4	malware detection with GNN explanations over control flow graphs
+W12571	ex	EC1	neural feature ansatz theory
+W12572	ex	EC1	quadrotor adaptive identification
+W12573	ex	EC1	hyperparameters for laser machining prediction
+W12574	ex	EC6	no abstract, title is hyperparameter tuning for battery estimation
+W12575	ex	EC6	no abstract, title is hyperparameter tuning for lung cancer detection
+W12576	ex	EC1	CNN hyperparameters for liver segmentation
+W12577	ex	EC1	MLP hyperparameters for economic prediction
+W12578	ex	EC1	perturbation and ablation for network training
+W12579	ex	EC6	no abstract, title is cloud HPC reservoir simulation cost not records
+W12580	ex	EC6	no abstract, title is PINN hyperparameters not records
+W12581	ex	EC1	greedy algorithm for operator learning
+W12582	ex	EC1	out-of-distribution detection in graphs
+W12583	ex	EC1	perceptron hardness theory
+W12584	ex	EC1	recommender with shared branch
+W12585	ex	EC1	attention for cardiac MRI reconstruction
+W12586	ex	EC1	Gaussian mixture model family
+W12587	ex	EC1	document chunking for RAG
+W12588	ex	EC1	vision transformer for remaining useful life
+W12591	ex	EC6	legal essay on executions, unrelated
+W12593	ex	EC1	repeater network power control
+W12594	ex	EC6	no abstract, title is practical Python aspects
+W12598	ex	EC1	prescribed-time observer control theory
+W12599	ex	EC6	no abstract, title is AR/VR attack investigation not records of workflow or agent runs
+W12602	ex	EC3	compiler execution results only used to label data for reward model training
+W12605	ex	EC1	backdoor attacks on RF fingerprinting models
+W12606	ex	EC1	philosophy of computability comment
+W12607	ex	EC1	proof of execution on embedded microcontrollers, not workflow or agent runs
+W12610	ex	EC6	book history, unrelated
+W12611	ex	EC1	block floating point LLM inference hardware
+W12612	ex	EC6	no abstract, title is tutor system for grading notebooks not records
+W12613	ex	EC6	no title or abstract in record
+W12614	ex	EC1	graph adversarial attack noise
+W12616	ex	EC1	quantum annealing for network training
+W12617	ex	EC1	quantum program runtime reasoning
+W12618	ex	EC1	quasi-random PINN sampling
+W12619	ex	EC6	no abstract, title is HPC development tool not records
+W12621	ex	EC6	no abstract, title is resource allocation for tumor simulations not records
+W12625	ex	EC1	two-qubit entanglement criterion
+W12627	ex	EC1	polymer property prediction with neural network tuning
+W12628	ex	EC1	feature screening for activity recognition
+W12629	ex	EC1	RL design of differential evolution
+W12631	ex	EC1	Bayesian ensembles for PINNs
+W12634	ex	EC6	no abstract, title is RAG for HPC code optimization not records
+W12635	ex	EC6	peer review text, no abstract
+W12636	ex	EC6	peer review text, no abstract
+W12637	ex	EC6	no abstract, title is WebAssembly fuzzer not records
+W12638	ex	EC1	geometric graph pooling
+W12639	ex	EC6	no abstract, title is RISC-V prototypes not records
+W12640	ex	EC1	vehicle rebalancing optimization
+W12641	ex	EC1	quadrotor adaptive control
+W12642	ex	EC1	OCaml runtime project proposal
+W12643	ex	EC1	stochastic step size optimization
+W12644	ex	EC6	no abstract, title is sample complexity of hyperparameter tuning
+W12645	ex	EC6	no abstract, title is satellite imagery in notebooks
+W12653	ex	EC1	LLM self-explanation of decision weights
+W12654	ex	EC6	no abstract, title is chart reasoning self-play not records
+W12655	ex	EC5	systematic mapping on sentiment analysis tools, off topic
+W12657	ex	EC6	no abstract, title is load forecasting hyperparameter optimization
+W12660	ex	EC4	soft matter molecular simulation review
+W12661	ex	EC1	numerical ODE method
+W12662	ex	EC1	optimizer for network training
+W12663	ex	EC6	no abstract, title is Bayesian software packages
+W12665	ex	EC1	self-explainable social recommendation
+W12666	ex	EC6	legal article on executions, unrelated
+W12667	ex	EC1	static vulnerability scanning process
+W12668	ex	EC1	random walk stationary distribution
+W12669	ex	EC6	no abstract, title is Bayesian fault prediction statistics
+W12670	ex	EC6	no abstract, title is SPSS for chemical engineering
+W12671	ex	EC6	no abstract, title is microbiome statistics software
+W12672	ex	EC6	no abstract, title is statistical software packages
+W12673	ex	EC6	no abstract, title is statistical software overview
+W12674	ex	EC6	no title or abstract in record
+W12675	ex	EC1	sensor dataset architecture for agricultural machines, no run records
+W12676	ex	EC1	stochastic Taylor expansion statistics
+W12678	ex	EC1	medical image generation
+W12679	ex	EC1	reservoir computing optimization
+W12680	ex	EC1	notebook teaching supplement for QTL pipeline, no record contribution
+W12683	ex	EC6	no abstract, title is HPC cloud price-performance not records
+W12684	ex	EC6	no abstract, title is teaching GPR processing in notebooks
+W12685	ex	EC1	vehicular and edge computing economics thesis
+W12686	ex	EC1	quantum simulation library
+W12687	ex	EC1	cryptanalysis complexity estimates
+W12688	ex	EC1	depth advantage learning theory
+W12690	ex	EC1	complexity theory result
+W12692	ex	EC4	drift chamber gas physics
+W12693	ex	EC1	algorithm unrolling for MRI
+W12695	ex	EC6	no abstract, title is treatment plan visual analytics not records
+W12697	ex	EC1	open-source chiplet roadmap
+W12698	ex	EC1	Cholesky QR for model order reduction
+W12699	ex	EC1	geodesic net geometry
+W12700	ex	EC6	no abstract, title is dust storm HPC simulation not records
+W12701	ex	EC1	adversarial training fairness
+W12702	ex	EC4	privacy of Bayesian networks, tracing attacks in another sense
+W12703	ex	EC1	quadruped terrain mapping
+W12704	ex	EC1	cobot programming by demonstration
+W12705	ex	EC1	transformer random walk theory
+W12706	ex	EC4	geology of monsoon record
+W12707	ex	EC1	sparse autoencoder training objective

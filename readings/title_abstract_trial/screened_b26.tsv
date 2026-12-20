@@ -1,0 +1,308 @@
+id	decision	criterion	reason
+W01298	unsure		No abstract; title on end-to-end provenance of scientific experiments for reproducibility, compatible with workflow provenance
+W01341	ex	EC1	Title: provenance-aware lifecycle of e-autopsy reports, provenance of documents
+W01381	ex	EC1	Persistent identifiers cost-benefit analysis; provenance of research outputs, no executed system
+W01390	unsure		No abstract; UML2PROV captures execution provenance of UML-designed applications, unclear whether in workflow scope
+W01427	ex	EC4	Historical provenance of manuscripts
+W01502	ex	EC4	Geological sediment provenance
+W01528	ex	EC4	Provenance in a humanities/book sense
+W01533	unsure		No abstract; provenance-based ML model maintenance and privacy, may record training pipeline runs
+W01534	ex	EC1	Title: provenance-based SPARQL query formulation, query provenance
+W01598	unsure		No abstract; lineage and traceability of stream data analysis pipelines
+W01666	unsure		No abstract; automatic provenance collection for scientific software runs in containers
+W01674	unsure		No abstract; framework for analysis and visualization of provenance data, possibly workflow runs
+W01721	ex	EC4	Food (prawn) provenance authentication
+W01727	unsure		No abstract; provenance capture for reproducible visual analytics workflows
+W01731	ex	EC4	Traditional Chinese medicine origin/quality
+W01783	ex	EC4	Whole-network/system provenance for critical infrastructure security
+W01785	ex	EC4	OS system-call provenance graphs for intrusion/anomaly detection (thesis)
+W01816	ex	EC4	Compiler provenance recovery of binaries
+W01832	unsure		Blockchain ledger for verifiable provenance of LLM training data, checkpoints and inference; unclear whether runs are recorded or only conceptual
+W01896	ex	EC1	Sea ice data compilations; provenance of data sets only
+W01906	unsure		No abstract; data provenance from experiments to simulation models, possibly simulation workflow provenance
+W02065	ex	EC1	Blockchain-based provenance of IoT data, no executed workflow in scope
+W02093	ex	EC4	Origin of currency relations in economics
+W02140	ex	EC4	Zircon geological provenance classified by CNN
+W02153	ex	EC1	Title: provenance of wet-lab experiments, physical laboratory work rather than a computational run
+W02238	ex	EC4	Sandstone sediment provenance
+W02244	ex	EC6	Dictionary entry
+W02257	unsure		No abstract; provenance management for engineering design data, may record design process runs
+W02259	unsure		No abstract; replication report of simulation experiment execution via provenance patterns, form unclear
+W02363	unsure		TOAR data ingestion pipeline records all modifications in a provenance log; record seems a side contribution
+W02459	ex	EC4	Provenance of possessions/evidence in the humanities
+W02470	unsure		No abstract; data model of a data lineage management system, unclear whether pipeline runs or database query lineage
+W02495	ex	EC4	Archival principle of provenance
+W02534	ex	EC1	Blockchain audit of genomic data access requests, no workflow, pipeline or agent run recorded
+W02540	ex	EC4	Cloud zero-day threat detection over audit events and network flows, security telemetry
+W02560	ex	EC4	Archival context and provenance
+W02572	ex	EC4	Dairy product origin authentication
+W02587	ex	EC6	Yearbook best paper selection summaries, editorial
+W02642	unsure		No abstract; compatibility challenges of state-of-the-art provenance tools, possibly script/workflow capture tools
+W02675	ex	EC6	Book chapter on data provenance in a network data textbook
+W02707	ex	EC4	Chemical sample origin in metabolomics
+W02906	ex	EC4	Poetry
+W02956	ex	EC1	Position on data provenance of religious texts in NLP
+W02975	ex	EC4	Provenance of museum collections
+W03052	ex	EC4	Detrital garnet sediment provenance
+W03053	unsure		No abstract; provenance-based fine-tuning of cross-silo federated learning, may record training runs
+W03074	ex	EC1	ASR fairness; provenance of audio recordings
+W03116	ex	EC1	IoT edge security, privacy and data provenance issues, no workflow run
+W03250	ex	EC4	Archival provenance and authority
+W03311	ex	EC3	Insurance fraud detection framework; Snowflake lineage tracking only named as a platform feature, no contribution about the record
+W03431	ex	EC1	Survey of viewers attributing AI-generated artworks, no executed system recorded
+W03519	ex	EC1	Model provenance via membership inference, attribution of a derivative model to a training run, not a record of runs
+W03527	ex	EC4	Blockchain provenance of museum and archive collections
+W03567	ex	EC4	Rutile sedimentary provenance classified by random forest
+W03601	ex	EC1	Physics derivation; provenance only of record versions
+W03642	ex	EC4	Supply chain provenance of goods
+W03742	ex	EC1	Generic blockchain data integrity and data provenance for cloud big data analytics, no run record model
+W03810	ex	EC1	Image watermarking for content provenance
+W03847	ex	EC4	Artistic provenance research
+W03856	unsure		No abstract; explainable end-to-end ML using influence and provenance, may record pipeline provenance
+W03870	ex	EC4	Forest tree regions of provenance, genetic assignment
+W03871	ex	EC4	Forest tree regions of provenance, genetic assignment
+W03873	ex	EC4	Uranium geochemical provenance
+W03944	ex	EC4	Integrated circuit hardware traceability
+W04057	ex	EC2	Pretraining dataset with shard-level provenance metadata, static metadata
+W04138	ex	EC4	Uranium oxide provenance by isotopes
+W04150	unsure		No abstract; documentation and exploration system for data provenance, lineage and versioning, may cover pipeline runs
+W04182	ex	EC4	Artistic provenance research
+W04185	ex	EC4	Bauxite deposit geological provenance
+W04186	ex	EC4	Stream sediment provenance
+W04196	ex	EC1	Legal correction system thesis and prior-art disclosure; provenance in an authorship sense
+W04227	ex	EC1	Reproducibility report on differentially private query processing with multi-analyst query provenance
+W04259	ex	EC1	Radiotherapy NTCP model calibration; contour provenance means source of contours
+W04445	ex	EC4	Artistic provenance research
+W04511	ex	EC2	Synthetic battery simulation dataset with provenance tags as static metadata
+W04523	ex	EC2	Thermal control benchmark dataset with a provenance manifest as static metadata
+W04552	ex	EC6	Deprecated Zenodo record on protein folding theory; sealed run records only as claim evidence
+W04563	ex	EC1	NFT governance of medical datasets, provenance of datasets
+W04613	ex	EC1	Provenance polynomials captured by query rewriting, database query provenance
+W04680	ex	EC2	Soil compaction corpus with per-record source provenance
+W04717	ex	EC2	Uncertainty certificates with provenance metadata attached to DFT results
+W04826	ex	EC2	Grey Zenodo dataset with provenance documentation
+W04855	ex	EC1	Vision processing monograph; data lineage only named as governance provision
+W04885	unsure		No abstract; data lineage with AI for program management, may record business data pipelines
+W04922	ex	EC1	Edge farming system; data provenance means source of metrics
+W04933	ex	EC3	Human correction of AI networks; provenance-sensitive actions in a reference app, no contribution about the run record
+W04987	ex	EC4	Banking infrastructure anomaly detection over infrastructure telemetry, security telemetry
+W04994	ex	EC1	Multimedia forensics and media provenance analysis
+W05005	ex	EC1	Molecular screening monograph; versioned experimental provenance only named as governance
+W05049	ex	EC1	Grey paper specifying a cognitive architecture program; provenance only as a requirement, no recorded run
+W05050	ex	EC1	Grey paper V2 of the same cognitive architecture program; no recorded run
+W05210	ex	EC1	AI plus blockchain for data provenance and access control of analytics data, no run record
+W05242	ex	EC6	Zenodo code and data reproducibility archive, not a study
+W05248	ex	EC1	BVLOS drone risk framework; data provenance is a risk dimension
+W05260	unsure		No abstract; preserving interpretive provenance in legal AI intake, may record an AI intake process
+W05284	ex	EC1	Audit of a semantic deviation theory; no executed system recorded
+W05299	ex	EC6	Defensive prior-art disclosure for an OS concept, grey document
+W05310	ex	EC6	Research proposal without results on adaptive scientific systems
+W05328	ex	EC1	Product carbon footprint estimation; provenance tags on supply chain data
+W05391	ex	EC1	Note on model identity via behavioral fingerprinting, no run record
+W05398	ex	EC6	Zenodo software release of a benchmark reference implementation, product documentation
+W05410	ex	EC1	Deepfake detection with image content provenance
+W05422	ex	EC1	AI authorship evidence for documents
+W05426	ex	EC4	Biological provenance record for trace DNA in forensics
+W05495	ex	EC1	Blockchain provenance logging of network forensic evidence files
+W05522	ex	EC1	Grey Zenodo taxonomy of boundary events in post-market monitoring, no recorded run
+W05550	ex	EC6	Grey Zenodo framework document on an audit chain, no study
+W05565	ex	EC6	Grey Zenodo governance architecture package, no study
+W05592	ex	EC1	Quantum hardware experiment characterization; run documentation not about workflow, ML, or agent records
+W05653	ex	EC2	IoMT intrusion dataset with source provenance fields
+W05675	ex	EC2	Convex bodies dataset with method provenance
+W05695	ex	EC2	Clinical calibration corpus with per-chunk source provenance
+W05696	ex	EC2	Clinical calibration corpus with per-chunk source provenance
+W05713	ex	EC6	Zenodo Lean formalization release with provenance file, not a study
+W05724	ex	EC6	Zenodo code and data deposit for a comment, not a study
+W05738	ex	EC6	Mendeley code and results deposit accompanying an article, not the study itself
+W05740	ex	EC6	Zenodo code archive for a climate paper
+W05750	ex	EC6	Zenodo code archive for an embodied carbon paper
+W05778	ex	EC6	Commentary on a clinical AI study
+W05805	unsure		No abstract; compressed row-group lineage for lakehouse pipeline DAGs, data pipeline lineage storage
+W05873	ex	EC6	Correction note on an astrophysics record
+W05885	ex	EC1	Mathematical theorem audit record, no executed system in scope
+W05886	ex	EC1	Mathematical theorem audit record, no executed system in scope
+W05887	ex	EC1	Mathematical theorem audit record, no executed system in scope
+W05888	ex	EC1	Mathematical theorem audit record, no executed system in scope
+W05889	ex	EC1	Mathematical theorem audit record, no executed system in scope
+W05891	ex	EC1	Mathematical/numerical protocol freeze record, no executed system in scope
+W05911	unsure		No abstract; decision provenance for an ML traffic governance framework, may record model decisions
+W05920	unsure		Grey semantic framework for cross-organizational execution and consequential history records; unclear whether a concrete record model for systems in scope
+W05942	ex	EC2	Curated radiograph cohort with annotation provenance
+W05957	ex	EC5	Survey of cyber-physical power system attacks and detection
+W06066	ex	EC6	Zenodo data and replay resources for an article, not the study
+W06073	ex	EC6	Zenodo data and model deposit for an article
+W06094	ex	EC6	Zenodo data deposit for a land-change study
+W06105	ex	EC6	Textbook chapter on data lifecycle management
+W06107	unsure		No abstract; data lineage discovery in databases by link prediction, may cover pipeline lineage
+W06140	ex	EC6	Figshare data and code deposit for a hyperthermia digital twin paper
+W06170	ex	EC1	Proof of location for media content provenance
+W06182	ex	EC4	Viral lineage bioinformatics review
+W06226	ex	EC1	Smart contract provenance for dental billing fraud prevention
+W06257	ex	EC4	Archaeological material provenance from compositional data
+W06261	ex	EC4	Tracing layered financial value transfers for compliance, tracing in another sense
+W06288	ex	EC5	Literature review of digital forensics and phishing defense
+W06310	ex	EC2	Dataset of literature retrieval conditions with retrieval provenance
+W06343	ex	EC6	Zenodo website source code archive
+W06355	ex	EC1	Interpretation layer over microservice execution traces and logs; production software, not agent, workflow, or ML pipeline runs
+W06365	ex	EC6	Zenodo release of an audited world-model runtime, software release note
+W06382	ex	EC6	Zenodo deposit of review screening data, not a study
+W06391	ex	EC1	Protein module detection with evidence bundles
+W06437	ex	EC1	Framework for anomalous scientific phenomena; data provenance only as a principle
+W06466	ex	EC4	Archaeological quarry provenance research
+W06504	ex	EC1	Grey error schema for a fractal algebra framework
+W06542	ex	EC1	Food loss benchmarking under uneven data provenance
+W06567	ex	EC6	Book example on blockchain provenance
+W06655	ex	EC4	Fashion product provenance specification
+W06666	ex	EC1	Federated biosensing monograph; provenance completeness only as an evaluation item
+W06681	ex	EC1	Seismicity forecasting; source provenance of catalog events
+W06687	ex	EC1	LLM question generation for a knowledge graph; provenance of KG facts, no run record
+W06688	ex	EC2	Zenodo companion dataset with provenance description
+W06704	ex	EC4	Glacial sediment provenance by particle tracking
+W06718	ex	EC1	IoT intrusion detection transfer; provenance means flow exporter tool of the data
+W06721	unsure		Framework for reproducible CFD and scientific ML experiments that retains numerical provenance; record may be a side contribution
+W06743	ex	EC6	Zenodo validation harness and datasets deposit
+W06747	ex	EC6	Talk abstract on biodiversity research infrastructure
+W06754	ex	EC2	Project deliverable on dataset documentation and PROV-O metadata for research objects
+W06759	ex	EC1	Conceptual freight fraud framework without deployment
+W06765	ex	EC5	Integrative review of AI for autism diagnosis
+W06773	ex	EC1	Perspective on mechanistic explainability for drug repurposing
+W06777	ex	EC1	GitHub as research lifecycle infrastructure; traceability of research decisions, not computational runs
+W06783	ex	EC1	DEM software ecosystem; provenance of source measurements in elevation models
+W06863	ex	EC6	Zenodo artifact for a protocol verification paper
+W06906	ex	EC2	Specimen FAIR digital objects with encoded provenance
+W06908	ex	EC1	Grey monograph on mathematical AI architecture; proof lineage, no recorded run
+W06928	ex	EC1	Vision paper on hardware degradation state as provenance of space biology measurements, no workflow, ML, or agent run
+W06930	ex	EC5	Systematic methodological review of DDI prediction models
+W06941	ex	EC1	Survey of law students on generative AI integrity
+W06954	ex	EC2	Scholarly knowledge graph with per-assertion source provenance
+W06982	ex	EC1	Carbon measurement monograph; provenance manifests only named
+W07016	ex	EC1	Human-in-the-loop LLM evidence structuring; provenance links reports to source observations, not a record of runs
+W07054	ex	EC2	Image corpus with per-image acquisition provenance
+W07060	ex	EC1	Grey evidence-operations framework for biomedical hypotheses; provenance receipts of evidence, no system run in scope
+W07061	unsure		Reproducible data extraction orchestrator that records full provenance of each job (source, filters, outputs); record may be a side contribution
+W07066	unsure		Visual exploration of railway schedule modifications with simulation re-runs and a provenance-based history; record is a side mechanism
+W07100	unsure		Micromechanics simulation platform coordinating solver runs through provenance boundaries; record may be a side contribution
+W07107	ex	EC1	Cardiovascular genomics portal; provenance tracking of ingested source data
+W07126	unsure		No abstract; Spark benchmark suite with experiment management, dataset provenance and task-level evidence of runs
+W07149	ex	EC1	Physics implementation freeze record, no executed system in scope
+W07154	ex	EC1	Physics implementation freeze record, no executed system in scope
+W07168	unsure		No abstract; decision orchestration and provenance for crystal plasticity simulation parameter preparation, simulation workflow provenance
+W07189	ex	EC1	Human-robot ergonomics monograph; data provenance only named
+W07216	ex	EC4	Zircon geological provenance
+W07226	ex	EC6	Zenodo controlled research release of a structural optimization code
+W07300	ex	EC1	Enterprise security architecture; SLSA build provenance, software supply chain
+W07371	ex	EC2	Vulnerability benchmark with project provenance metadata
+W07398	ex	EC2	Side-channel trace dataset with provenance information
+W07415	ex	EC4	Kubernetes monitoring telemetry dataset for anomaly detection
+W07422	ex	EC4	Paper material provenance by spectroscopy
+W07480	unsure		No abstract; data lineage tracing across serverless functions for leak detection, may record application workflow runs
+W07585	ex	EC1	Transaction execution monograph; evidence provenance only named
+W07596	ex	EC1	Master's thesis on lymphocyte infiltration prediction; feature-selection provenance only historical
+W07625	ex	EC6	Grey cryptographic notarization disclaimer
+W07629	ex	EC1	Technical note on model identity enrollment provenance, no run record
+W07653	ex	EC2	Prototype provenance credential for MOF data contributions
+W07698	ex	EC1	Microservices architecture essay for lending platforms; audit logs only named, no workflow, ML, or agent run recorded
+W07742	unsure		No abstract; modeling analytic provenance of process mining analyses, may record analysis workflow runs
+W07783	ex	EC6	Zenodo archival republication of an analysis repository, no study
+W07819	unsure		Tool for reproducible ML experiment sweeps that captures per-run provenance; Zenodo software record, form unclear
+W07832	ex	EC1	Economics results record; provenance correction of an empirical panel
+W07836	ex	EC1	Validation report of a stability index; data source provenance and audit trail of an index
+W07931	ex	EC1	Title: OGC report on data quality, integrity and provenance of geospatial data
+W07944	ex	EC1	Title: provenance of data warehouse objects from select-project queries, query provenance
+W07956	unsure		No abstract; provenance of how KG explanations are executed, unclear whether a run of a pipeline is recorded
+W07965	ex	EC2	Working paper on an open finance data platform with source provenance chains
+W07988	ex	EC2	Physics rate ledger with per-row provenance
+W08017	ex	EC2	Thermodynamic datasets with source provenance
+W08018	ex	EC2	Bibliography dataset with typed citation edges and provenance
+W08044	unsure		Grey study of model registry and ML lifecycle provenance across clouds; unclear whether runs are recorded or only a framework
+W08045	unsure		Grey study of model registry and ML lifecycle provenance on Azure; decision framework and validation plan, runs unclear
+W08046	unsure		Grey study of model registry and ML lifecycle provenance on AWS with an evidence ledger; runs unclear
+W08047	unsure		Grey study of model registry and ML lifecycle provenance on Google Cloud; runs unclear
+W01531	ex	EC4	Loess deposit geological provenance
+W08048	unsure		Grey white paper on model registry and ML lifecycle provenance in portable multi-cloud; runs unclear
+W08058	ex	EC1	NMR fingerprint prediction; spectral provenance means data origin
+W08060	ex	EC4	Siliciclastic sediment provenance
+W08082	ex	EC4	Medieval book provenance research
+W08084	ex	EC3	Cognitive architecture storing knowledge with source provenance as LLM memory, no record of runs
+W08134	ex	EC6	Grey monograph mixing history and cryptography, not a study in scope
+W08140	ex	EC1	Edge processor monograph; provenance completeness only named
+W08147	ex	EC5	PRISMA scoping review of physics-informed digital twins
+W08180	unsure		No abstract; interactive multi-model querying with provenance and reuse, may record notebook-style analysis runs
+W08193	ex	EC1	Trust gateway monograph; data lineage only named
+W08199	ex	EC1	Pre-registration on neural network structural identity, no run record
+W08218	ex	EC1	Causal discovery falsification benchmark; edge-provenance cards describe datasets
+W08222	ex	EC1	Transformer condition assessment; data provenance means source data
+W08243	ex	EC1	Validation of a refactored ML tool; PDF provenance means document source
+W08280	ex	EC2	Product classification mapping dataset with provenance fields
+W08286	ex	EC4	OS provenance graph compression for APT forensics
+W08310	in		Architecture enforcing mandatory provenance (model, model version, prompt version, inputs, config hash) on every LLM-derived record of a data pipeline for reproducibility and audit
+W08311	unsure		No abstract; provenance failures in simulator-trained ML surrogates over seven generations, may analyze ML pipeline lineage
+W08313	ex	EC1	Model provenance via distillation traces in weights, model forensics rather than run records
+W08323	unsure		No abstract; provenance-aware benchmarking of GNNs, unclear whether benchmark runs or only data sources are tracked
+W08327	ex	EC1	Image phenotyping of physical coatings; provenance of images
+W08330	ex	EC1	Recovery of ligand chemistry from legacy docking files
+W08337	ex	EC1	Evidence synthesis package with source provenance groups
+W08398	ex	EC5	Narrative review and framework for quantitative evidence mining
+W08400	ex	EC1	Quantum biosensing monograph; calibration lineage of measurements
+W08415	ex	EC1	Climate sensor processor monograph; provenance-preserving ingestion only named
+W08443	ex	EC1	Title: on-chain provenance of carbon credits
+W08487	unsure		No abstract; reconstructable provenance of FHIR-to-LLM clinical transactions, may record LLM system runs
+W08498	ex	EC1	Title: provenance of data element circulation via blockchain anchoring
+W08515	unsure		Integrity gates for self-modifying ML systems using provenance certificates, a weight ledger and an ablation harness; record contribution unclear
+W08523	ex	EC4	Museum provenance research
+W08550	ex	EC6	Zenodo replication data and code deposit
+W08599	ex	EC6	Zenodo replication package for an MSR study
+W08625	ex	EC1	Grey semantic package for alignment design rationale, no run record
+W08634	ex	EC6	Zenodo reproducibility archive for a wastewater study
+W08653	ex	EC6	Zenodo reproducibility dataset for a flow study
+W08816	ex	EC4	Title: provenance-based IIoT dataset for APT detection, system provenance for intrusion detection
+W08826	ex	EC1	Biomedical foundation model monograph; provenance only named in lifecycle
+W08880	ex	EC6	CRAN package record without a study (product documentation)
+W08881	ex	EC6	Grey Zenodo specification set for RNA research
+W08887	ex	EC4	Herbal medicine origin classification
+W08903	ex	EC6	Grey Zenodo framework documentation container
+W08905	ex	EC6	Pre-registration record of an LLM routing experiment, no results
+W08932	ex	EC1	Multiphysics simulation architecture; parameter provenance only as a principle, no recorded run model
+W08981	ex	EC1	IoT secure communication with blockchain data provenance
+W08984	ex	EC1	Blockchain recording of IIoT sensor telemetry for anomaly detection, no workflow, ML pipeline, or agent run
+W08996	ex	EC1	Title: data provenance labeling for semantic communications
+W08998	ex	EC1	AI software maturity framework from grounded theory
+W09003	ex	EC4	Sedimentary formation provenance
+W09020	unsure		No abstract; semantic data transformation, FAIRification and provenance for data spaces, may record transformation pipeline runs
+W09091	ex	EC2	Zenodo PPI benchmark with provenance materials
+W09104	ex	EC1	Heritage tourism monograph; provenance only named
+W09145	ex	EC4	Archival provenance of lost film materials
+W09158	ex	EC2	Annotated tweet corpus with collection provenance
+W09212	ex	EC1	Validation principle for human moral labels in autonomous vehicles
+W09221	ex	EC1	Instruction protocol specification for LLM conversations, no recorded run or record model
+W09311	ex	EC6	Zenodo deposit of an MSc thesis
+W09325	ex	EC2	Retrosynthesis pathway dataset with provenance records
+W09332	unsure		Synthetic source databases with reference object-centric event logs (OCEL) for benchmarking extraction of business process execution records; Zenodo dataset, scope and form unclear
+W09334	ex	EC3	Benchmark for synthetic clinical data trustworthiness; provenance manifests are a side output, no contribution about the run record
+W09395	ex	EC6	Figshare code and results deposit
+W09425	ex	EC1	Political essay
+W09451	ex	EC1	Title: code provenance (human vs AI origin) in code review decisions
+W09458	ex	EC2	Protein structure reference set with per-entry provenance
+W09473	ex	EC1	FAIR digital twin for fusion manufacturing data with provenance and version control, data provenance only
+W09490	ex	EC1	Framework for authorship in human-computational creative work
+W09504	unsure		No abstract; book on the need for complete data provenance, may cover provenance of workflow or system runs
+W09507	ex	EC1	Grey framework on recursive operator calculus, no executed system in scope
+W09517	ex	EC6	Grey intellectual property manifesto with sealed telemetry
+W09519	ex	EC2	Self-driving lab reaction dataset with traceability ledger as dataset metadata
+W09522	unsure		No abstract; book on the provenance imperative, may cover provenance of computational runs
+W09525	ex	EC1	Finance monograph; provenance audit of quantitative instruments
+W09534	ex	EC1	Title: burden of provenance of digital scholarly objects
+W09571	ex	EC6	Zenodo dataset for reproducing a marker protocol
+W09590	ex	EC6	Zenodo repository of an astronomy investigation
+W09614	ex	EC1	Grey research release on data value for AI learning, no run record
+W09728	ex	EC5	Bibliometric study of microbiome forensics
+W09807	ex	EC6	Presentation on validating AI-generated testing artifacts
+W09861	ex	EC2	Toxic speech dataset with source provenance
+W09865	ex	EC4	Title: digital material provenance of additive manufacturing defects
+W09927	ex	EC6	Zenodo data and code for a journal policy audit
+W09928	ex	EC2	Evidence map of dataset licensing and file-level provenance metadata
+W09937	ex	EC2	Geochemical database with record-level provenance
+W10011	ex	EC6	Zenodo software release of a graph visualization toolkit
+W10018	ex	EC6	Not English or Portuguese (Greek)
+W10024	unsure		Grey framework for adaptive hypothesis generation with a hash-chained provenance ledger of observations, transformations, prompts and analyst decisions; record scope unclear

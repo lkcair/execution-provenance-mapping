@@ -1,0 +1,4 @@
+id	facet	value	verdict	quote	where	note
+R0033	evaluation	industrial	CORRECT	we used BugDoc to identify the causes of problems that arose in workflows used in production by a large software company	Sect. 1 and Sect. 10 (case study)	coordinator check
+R0043	evaluation	industrial	CORRECT	ULS at Meta, where its lineage graph contains billions of nodes and edges and supports over one hundred use cases	Sect. 1	coordinator check
+R0043	integration	joint_query	CORRECT	the ULS supports approximately 50 different lineage providers ... query the lineage graph to identify other assets	Sect. 1 and 2	coordinator check

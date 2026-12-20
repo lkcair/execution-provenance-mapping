@@ -1,0 +1,1007 @@
+id	year	venue	venue_type	refine_criterion	refine_reason
+C04330	2024	IEEE TPS-ISA 2024	conference	EC8	forensic analysis of prompt-injection attacks; records used for security detection
+C07541	2026	IEEE Access	journal	EC9	neurosymbolic HR decision system; provenance of facts is one component
+C07924	2025	IEEE BigData 2025	conference	EC9	blind full-text reading 16/12, adjudicated: An accountability-based architectural tactic for configuring LLM multi-agent teams through agent types, relationships, and scopes; audit trails are one goal of a reconfiguration architecture, not a contribution about the record.
+C08703	2025	ISED 2025	conference	EC9	enterprise memory architecture; provenance of memory events is one component
+C10429	2025	HiPCW 2025	workshop	EC10	
+C01277	2020	TaPP	workshop	EC10	execution record is the main object of the contribution
+C05788	2024	arXiv	preprint	EC10	execution record is the main object of the contribution
+C07079	2024	FAccT	conference	EC10	execution record is the main object of the contribution
+C07569	2025	Journal of Computer Science and Technology Studies	journal	EC8	poisoning detection and mitigation
+C07698	2025	arXiv	preprint	EC8	prompt-injection defence over runtime trace
+C07763	2025	PMAI workshop	workshop	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C07842	2025	XLOOP workshop (SC25-W)	workshop	EC10	integrates records across frameworks or sources
+C08049	2025	arXiv	preprint	EC8	audit of medical MAS consensus behaviour
+C08339	2025	Swissi AI Journal (arXiv)	journal	EC9	compliance architecture for finance, audit trail one part
+C08364	2025	arXiv	preprint	EC10	execution record is the main object of the contribution
+C08725	2025	Frontiers in Computer Science and Artificial Intelligence	journal	EC9	SecOps framework, audit store one part
+C08868	2025	International Journal of Scientific Research in Engineering and Management	journal	EC10	execution record is the main object of the contribution
+C09409	2025	arXiv	preprint	EC10	execution record is the main object of the contribution
+C10238	2025	ASE (NIER)	conference	EC10	execution record is the main object of the contribution
+C10254	2025	World Journal of Advanced Research and Reviews	journal	EC10	execution record is the main object of the contribution
+C10255	2025	arXiv	preprint	EC8	attack detection trained on traces
+C10466	2025	ASEW	conference	EC8	blind full-text reading 16/12, adjudicated: Benchmarks accuracy, cost, and latency of planner-executor-critic LLM pipelines across model-role configurations; stagewise outputs are logged only to compute repair and harm rates against gold labels.
+C10593	2025	CoRR	preprint	EC10	execution record is the main object of the contribution
+C10681	2025	arXiv.org	preprint	EC10	execution record is the main object of the contribution
+C11235	2026	arXiv	preprint	EC9	governance kernel, receipts one part
+C11237	2026	Aaltodoc (Aalto University)	grey	EC11	execution record is the main object of the contribution
+C11413	2026	Scientific Reports	journal	EC9	malware-detection protocol, audit log one part
+C11415	2026	International Journal of Computational Methods & Experimental Measurements	journal	EC8	TEE-verified provenance as capability gate
+C11442	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C11477	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	orchestration system, audit records one part
+C11576	2026	CoRR	preprint	EC8	provenance gate as runtime defence
+C11585	2026	IETF	grey	EC11	execution record is the main object of the contribution
+C11606	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C11622	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C11648	2026	CoRR	preprint	EC8	provenance graph used to bound agent behaviour as defence
+C11683	2026	AAAI	workshop	EC9	blind full-text reading 16/12, adjudicated: AgentGit adds Git-like commit, rollback, and branching of agent state to LangGraph so MAS runs avoid recomputation, a runtime contribution evaluated by runtime and token savings rather than by the record.
+C11725	2026	arXiv (Cornell University)	preprint	EC8	provenance binding as injection defence
+C11882	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C12014	2026	AAAI	conference	EC8	action graphs for red teaming
+C12030	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C12031	2026	arXiv.org	preprint	EC10	execution record is the main object of the contribution
+C12035	2026	arXiv.org	preprint	EC10	execution record is the main object of the contribution
+C12281	2026	CoRR	preprint	EC8	provenance-authorization defence
+C12408	2026	arXiv	preprint	EC8	trace annotation workbench
+C12412	2026	arXiv	preprint	EC8	traffic dataset for behaviour auditing
+C12504	2026	arXiv (Cornell University)	preprint	EC10	execution record is the main object of the contribution
+C12601	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C12628	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C12651	2026	NeurIPS, Workshop	preprint	EC11	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C12935	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C13021	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C13287	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C13369	2026	Agent Skills '26 Workshop (ACM Conference on AI and Agentic Systems)	workshop	EC9	blind full-text reading 16/12, adjudicated: ClawTrace records cost-attributed agent traces compiled into TraceCards only as the input of the CostCraft skill-distillation pipeline, and the evaluation and findings concern how distilled skill rule types transfer, not the record.
+C13445	2026	IETF Internet-Draft draft-reilly-cbpi-00 (Zenodo)	grey	EC10	execution record is the main object of the contribution
+C13627	2026	International Journal of Computational and Experimental Science and Engineering	journal	EC9	evaluation and monitoring framework
+C13733	2026	Zenodo (AI Observability & Monitoring series, Stabilarity Hub)	grey	EC11	execution record is the main object of the contribution
+C13776	2026	Zenodo preprint	preprint	EC11	execution record is the main object of the contribution
+C13937	2026	Unknown (Argonne/ORNL, Flowcept; prior corpus rg26_democratizing_prov)	preprint	EC11	execution record is the main object of the contribution
+C14263	2026	arXiv	preprint	EC8	blind full-text reading 16/12, adjudicated: Uses agent traces as input to a two-stage gate and LLM auditor that detects and blocks harmful agent actions at runtime, a security detection contribution rather than one about the record.
+C14438	2026	arXiv	preprint	EC9	security-audit architecture for code
+C14953	2026	AAAI Summer Symposium Series (SuSS 2026), extended abstract	workshop	EC9	cyber agent coordination protocol
+C14995	2026	arXiv (technical report)	preprint	EC10	execution record is the main object of the contribution
+C15132	2026	arXiv	preprint	EC8	information flow tracking for security
+C15172	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: Presents a closed-loop governance enforcement architecture for multi-agent systems whose evaluation measures policy violation prevention; the extended telemetry schema is one component serving enforcement.
+C15317	2026	arXiv (Cornell University)	preprint	EC10	execution record is the main object of the contribution
+C15347	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC10	execution record is the main object of the contribution
+C15348	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C15791	2026	arXiv.org	preprint	EC9	blind full-text reading 16/12, adjudicated: KYA is an agent trust and governance layer (policy composition, trust scoring, delegation attribution) whose HMAC evidence chain is one component; the contribution lies in governance and policy.
+C16120	2026	CoRR	preprint	EC8	evaluation suite
+C16151	2026	CoRR	preprint	EC9	mandate enforcement proxy, audit trail one part
+C16269	2026	CoRR	preprint	EC8	lineage as memory defence
+C16298	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C16604	2026	arXiv (Cornell University)	preprint	EC8	number provenance benchmark of answers
+C16618	2026	International Journal of Computer Technology and Electronics Communication	journal	EC10	execution record is the main object of the contribution
+C16860	2026	arXiv (Cornell University)	preprint	EC8	capability enforcement defence
+C17075	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C17311	2026	EACL, NeurIPS, workshop	preprint	EC11	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C17693	2026	CoRR	preprint	EC9	runtime governance, provenance one part
+C18403	2026	CoRR	preprint	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C18174	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C18395	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C18396	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C18999	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	enterprise policy enforcement report
+C18190	2026	Applied Sciences	journal	EC8	provenance of data used to detect privilege escalation; security detection
+C19051	2026	Zenodo (technical report, not peer reviewed)	preprint	EC11	execution record is the main object of the contribution
+C19060	2026	ICSE-NIER 2026	conference	EC9	inline risk enforcement
+C19136	2026	PVLDB 20(1) (vision)	conference	EC10	execution record is the main object of the contribution
+C19166	2026	XSci preprint	preprint	EC11	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C19167	2026	arXiv	preprint	EC8	blind full-text reading 16/12, adjudicated: TraceTrial-Bench benchmarks the reliability of LLM agent harnesses; its trajectory tracing and failure attribution modules serve harness testing rather than contributing a record model or capture method.
+C19238	2026	Zenodo (candidate manuscript v0.3.0, HUMMBL)	preprint	EC11	execution record is the main object of the contribution
+C19554	2026	arXiv	preprint	EC8	attribution without logs
+C19609	2026	Research Square preprint	preprint	EC8	blind full-text reading 16/12, adjudicated: This study benchmarks Planner, Executor, Critic, and Verifier pipeline configurations of frontier LLMs on QA and code-generation benchmarks, using per-stage correctness only to measure role aptitudes, accuracy, and cost, without a contribution to how the execution record is modeled, captured, or que
+C00887	2020	ASP Conference Series (ADASS XXIX)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C03946	2022	J. Inf. Data Manag. (JIDM)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C06041	2024	International Conference on Evaluation of Novel Approaches to Software Engineering	conference	EC9	conversational assistants for development, traceability one aspect
+C07668	2025	2025 3rd International Conference on Intelligent Computing, 	conference	EC10	
+C08040	2025	CoRR	preprint	EC8	collusion detection
+C08042	2025	International Journal of Advances in Signal and Image Sciences	journal	EC9	enterprise agentic RAG architecture, audit one feature
+C08046	2025	CoRR	preprint	EC9	routing early-stopping certificates, ledger one part
+C08047	2025	CoRR	preprint	EC9	self-improving agents, audit one part
+C08406	2025	International Conference on Computer and Applications, ICCA 	conference	EC10	
+C08452	2025	IEEE TrustCom 2025	conference	EC10	
+C08485	2025	arXiv only	preprint	EC8	prompt-injection defence by design
+C09094	2025	AAAI/ACM AIES	conference	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C09128	2025	International Journal of Latest Research in Engineering and Technology (IJLRET)	journal	EC10	execution record is the main object of the contribution
+C09190	2025	arXiv	preprint	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C09487	2025	arXiv	preprint	EC8	red-teaming comparison
+C10011	2025	arXiv	preprint	EC9	agent protocol for secure information flow
+C10193	2025	arXiv	preprint	EC9	agent cognitive architecture
+C10296	2025	Royal Society Open Science	journal	EC8	blind full-text reading 16/12, adjudicated: Embeds the sequence of contributing agent identities into generated text by biased token sampling, a watermarking method for content attribution rather than an execution record.
+C09238	2025	EDBT 2025 (Advances in Database Technology)	conference	EC10	
+C12358	2026	ACDSA 2026	conference	EC10	
+C11674	2026	arXiv	preprint	EC8	injection-localization benchmark
+C11926	2026	Zenodo	preprint	EC8	red-team trajectory benchmark
+C11967	2026	Information and Software Technology	journal	EC10	execution record is the main object of the contribution
+C11973	2026	arXiv	preprint	EC8	privacy evaluation over trajectories
+C11639	2026	Zenodo (manuscript for J. Systems and Software)	preprint	EC11	execution record is the main object of the contribution
+C12305	2026	arXiv	preprint	EC9	phenotyping agent framework, provenance one part
+C12484	2026	Zenodo (JAIR manuscript)	preprint	EC9	debate architecture, ledger one part
+C12485	2026	arXiv	preprint	EC8	prompt-injection defence
+C12625	2026	arXiv (ICASSP-format)	preprint	EC9	action settlement in agent environments
+C12672	2026	arXiv	preprint	EC9	agentic finance architecture, evidence bundle one part
+C13070	2026	arXiv	preprint	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C13520	2026	arXiv	preprint	EC10	execution record is the main object of the contribution
+C13006	2026	Research Square (preprint, BMC Bioinformatics submission)	preprint	EC9	bioinformatics multi-agent framework, provenance one part
+C13213	2026	Applied Sciences	journal	EC9	blind full-text reading 16/12, adjudicated: CapChain is a capability-token access control layer for LangGraph shared state whose contribution is inter-agent privacy enforcement; its signed Merkle provenance log of state merges is one component of that defence.
+C13541	2026	International Journal of Engineering, Science and Information Technology	journal	EC9	escalation framework, compliance logging one part
+C12704	2026	Zenodo (white paper)	grey	EC10	execution record is the main object of the contribution
+C12968	2026	Proceedings of the IEEE International Conference on Web Serv	conference	EC10	
+C13139	2026	International Journal of Current Science Research and Review	journal	EC9	governance framework, ledger one part
+C13587	2026	arXiv	preprint	EC8	containment benchmark
+C13591	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: the governance record of agent arguments and steward edits is one component of a contestable metadata governance pattern whose contribution lies in argumentation scoring, triage, and promotion
+C13624	2026	IETF Internet-Draft (Zenodo)	grey	EC10	execution record is the main object of the contribution
+C13661	2026	Zenodo preprint	preprint	EC11	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C13864	2026	Journal of Cyber-Physical Security and Robotics	journal	EC9	governance model for decision rights
+C13900	2026	Zenodo white paper	grey	EC8	audit of a research agent system
+C14014	2026	KDD Workshop 2026 (via Zenodo)	preprint	EC11	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C14276	2026	arXiv	preprint	EC9	scientific agent runtime, execution graph one part
+C14290	2026	Zenodo preprint	preprint	EC9	self-auditing local agent prototype
+C14354	2026	CAIN 2026 (IEEE/ACM Conf. on AI Engineering)	conference	EC9	clinical agent case study
+C14517	2026	Frontiers in Emerging Technology	journal	EC10	execution record is the main object of the contribution
+C14788	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C14794	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: PlanFence uses parent links from stored plans to their input versions as one component of a fail-closed validator for distributed agent memory, and its contribution and evaluation concern stale-plan prevention and coordination cost rather than the execution record.
+C14962	2026	bioRxiv	preprint	EC9	computational biology workstation
+C14965	2026	arXiv	preprint	EC9	harness engineering for enterprise agents
+C15319	2027	Journal of Logical and Algebraic Methods in Programming	journal	EC8	blind full-text reading 16/12, adjudicated: Hard-KLAIM is a type-and-effect calculus that uses traces at the agent-tool-workflow boundary to enforce authorization and information-flow safety; the trace serves security enforcement rather than being the contribution.
+C15397	2026	arXiv	preprint	EC9	agent insurance, records one part
+C15513	2026	arXiv	preprint	EC9	governance of halts, proof block one part
+C15707	2026	Logical Methods in Computer Science	journal	EC9	policy-regulated MAS framework
+C15879	2026	arXiv	preprint	EC9	multimodal reasoning with evidence ledger
+C15932	2026	IEEE Access	journal	EC9	blind full-text reading 16/12, adjudicated: Lineage extends UMA 2.0 authorization with signed delegation chains for LLM sub-agents; its tamper-detecting audit log is one component of an access-control protocol whose contribution is authorization.
+C16055	2026	ICML workshop	workshop	EC8	blind full-text reading 16/12, adjudicated: Argues for agent log analysis to make capability benchmark scores credible, with a taxonomy of evaluation threats and principles shown on tau-Bench Airline; logs serve benchmark validity, not the record itself.
+C16137	2026	Zenodo (KSCCN working paper)	preprint	EC10	execution record is the main object of the contribution
+C16257	2026	arXiv	preprint	EC8	memory poisoning audit
+C16290	2026	arXiv	preprint	EC8	memory provenance firewall
+C16322	2026	bioRxiv	preprint	EC9	omics agent, bundles one part
+C16451	2026	Zenodo (WPA Protocol Notes)	preprint	EC11	execution record is the main object of the contribution
+C16622	2026	2026 IEEE 5th International Conference on AI in Cybersecurit	conference	EC10	
+C16724	2026	arXiv	preprint	EC9	production ML system case study
+C16842	2026	ACL (3)	conference	EC9	MAS framework, observability one part
+C16896	2026	CoRR	preprint	EC9	collaboration architecture
+C16914	2026	ACM Conference on AI and Agentic Systems (CAIS)	conference	EC8	MAS comparison toolkit
+C16938	2026	CoRR	preprint	EC9	persona-execution architecture pattern
+C17212	2026	arXiv (Cornell University)	preprint	EC9	workflow repository protection
+C17226	2026	CoRR	preprint	EC9	auditable agent architecture by construction
+C17466	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C17237	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	agent reputation from payments
+C17246	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	memory gating and output supervision
+C17588	2026	arXiv (Cornell University)	preprint	EC8	memory poisoning detection coverage
+C17722	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	runtime monitoring and policy enforcement
+C18188	2026	Proc. VLDB Endow.	journal	EC9	text-to-SQL MAS
+C18215	2026	arXiv	preprint	EC9	persistent agent runtime
+C18293	2026	arXiv	preprint	EC9	structural-engineering agents and benchmark
+C18924	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC10	execution record is the main object of the contribution
+C19065	2026	CCSB 2026	conference	EC9	blind full-text reading 16/12, adjudicated: Proposes a multi-agent governance model for MLLM educational content (risk review dimensions, legal predicates); its hash-chained stage records are one component of a domain governance application.
+C19281	2026	CICN 2026	conference	EC9	broad governance and predictive platform; the lineage agent is one part
+C18970	2026	Proceedings - 2026 IEEE International Conference on Software	conference	EC10	
+C18655	2026	Zenodo (SSRN)	preprint	EC9	marketing context graph
+C18707	2026	arXiv	preprint	EC9	delegation contracts in routing
+C19333	2026	Zenodo (preprint)	preprint	EC11	execution record is the main object of the contribution
+C19348	2026	Zenodo (preprint)	preprint	EC11	execution record is the main object of the contribution
+C18827	2026	arXiv	preprint	EC8	token attribution in conversations
+C18885	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: the append-only hypothesis registry is one part of an agent harness for materials discovery, evaluated on research behavior
+C18998	2026	bioRxiv	preprint	EC9	toxicology agent workflows
+C19026	2026	arXiv	preprint	EC8	trajectory watermarking
+C19062	2026	arXiv	preprint	EC9	code generation with snippet versioning
+C19137	2026	arXiv	preprint	EC8	trajectory watermarking
+C19183	2026	EMNLP	conference	EC8	provenance erasure safety study
+C19346	2026	Research Square	preprint	EC9	delegated authority architecture
+C19415	2026	arXiv	preprint	EC9	A2A transport for alpha discovery
+C19474	2026	arXiv	preprint	EC8	detector auditing
+C19483	2026	International Journal of Advanced Computer Science and Applications	journal	EC9	blind full-text reading 16/12, adjudicated: Proposes a normative accountability framework for delegation chains in multi-agent systems and audits five protocols against it; reconstructable provenance is one of five governance conditions, with no record model or capture.
+C19523	2026	CoRR	preprint	EC8	provenance used for memory retrieval
+C19539	2026	Zenodo	preprint	EC9	policy companion paper
+C19540	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C19621	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C19623	2026	CoRR	preprint	EC8	blind full-text reading 16/12, adjudicated: Proposes a canary-based protocol to trace harmful agents to the vendor account behind them by searching account-linked session logs, a security attribution task that contributes no execution record model, capture, or query.
+C19678	2026	arXiv	preprint	EC10	execution record is the main object of the contribution
+S0010	2026	arXiv	preprint	EC8	cascade attack detection
+P0001	2026	arXiv	preprint	EC8	auditing computer-use agent evaluation
+P0004	2026	arXiv	preprint	EC8	re-verification of fix claims
+P0066	2020	International Journal of Software Engineering & Applications (IJSEA)	journal	EC9	auditability requirements, no run record
+C00161	2020	Anais Estendidos do SBSI 2020	conference	EC10	execution record is the main object of the contribution
+C02622	2021	Journal of Information and Data Management 12(5)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C01946	2021	Journal of Open Source Software 6(67)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C02490	2020	arXiv (candidate record lists LNCS 12839, IPAW 2021 version not read)	preprint	EC10	execution record is the main object of the contribution
+C02700	2021	MILCOM 2021	conference	EC10	execution record is the main object of the contribution
+C03002	2021	MODSIM2021 (24th Int. Congress on Modelling and Simulation)	conference	EC9	ML platform, provenance one design element
+C03009	2021	KDIR 2021 (IC3K)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C02809	2021	IEMCON 2021	conference	EC10	
+C02864	2021	IEEE eScience 2021	conference	EC10	
+C03334	2022	J. Inf. Data Manag. (JIDM)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C05155	2023	Companion Proceedings of the ACM Web Conference 2023 (WWW '23)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C03291	2022	IEEE e-Science 2022	conference	EC12	record trails for one container tool (Singularity); tied to one tool
+C03784	2022	ICCDE 2022 (ACM ICPS)	conference	EC10	
+C03963	2022	Data Intelligence	journal	EC10	
+C04343	2023	IEEE BigData 2023	conference	EC10	
+C05159	2023	SN Computer Science	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C05722	2024	2024 9th International Conference on Cloud Computing and Big	conference	EC10	
+C08086	2025	Bioinformatics	journal	EC9	biomarker discovery agent; the log is one feature of a domain system
+C05897	2024	NEJM AI	journal	EC9	autonomous research platform, traceability one feature
+C06926	2024	Journal of AI Analytics and Applications	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C09175	2025	WebSci Companion 2025	conference	EC10	
+C09544	2025	ISRITI 2025	conference	EC10	
+C08417	2025	arXiv	preprint	EC9	materials-design agent, provenance one feature
+C09493	2025	arXiv	preprint	EC8	tool-poisoning detection
+C09782	2025	International Journal of Computational and Experimental Science and Engineering (IJCESEN)	journal	EC9	access control framework
+C10594	2025	AIxSE 2025	conference	EC10	
+C11243	2026	CAIS 2026	conference	EC9	clinical agent architecture; the audit trail is one of three mechanisms
+C10096	2025	arXiv	preprint	EC8	anomaly detection over execution graph
+C10420	2025	arXiv	preprint	EC9	HIPAA agent framework, audit ledger one mechanism
+C11233	2026	arXiv	preprint	EC9	grid control-room agent, audit trail one part
+C11356	2026	Univ. Bologna MSc thesis (AMS Laurea)	grey	EC9	runtime guardrails
+C11596	2026	arXiv	preprint	EC8	error dataset for post-training
+C11641	2026	arXiv	preprint	EC9	simulation campaign agent
+C11654	2026	arXiv	preprint	EC9	governed agent runtime
+C11658	2026	arXiv	preprint	EC8	trust evaluation over traces
+C11663	2026	EMNLP 2026 System Demonstrations	conference	EC8	failure reproduction workbench
+C12482	2026	Electronics (MDPI)	journal	EC8	endpoint resource mediation for computer-use agents; security defence
+C12613	2026	2026 International Conference on Smart Futuristic Technology	conference	EC9	blind full-text reading 16/12, adjudicated: A drag-and-drop OCR and LLM document AI platform whose contributions span rubric scoring, explanations, and human review; hash-chained lineage logging is one component and evaluation centres on extraction accuracy.
+C12038	2026	arXiv	preprint	EC9	training lifecycle library, event log one part
+C12043	2026	IEEE CloudCom (17th Int. Conf. on Cloud Computing Technology and Science)	conference	EC9	agentic lifecycle framework, tracing one part
+C12044	2026	arXiv	preprint	EC8	trajectories as training data
+C12051	2026	arXiv	preprint	EC9	governance reference model
+C12257	2026	arXiv	preprint	EC9	identity and delegation protocol, chain one part
+C12308	2026	NeurIPS 2026 Workshop on Real-Time Multimodal Conversational AI (ReMuCAI)	workshop	EC9	emotion reasoning pipeline
+C12334	2026	Lecture Notes in Computer Science	conference	EC9	medical imaging agent framework, provenance one part
+C12387	2026	arXiv	preprint	EC9	cybersecurity agent runtime, audit log one part
+C12639	2026	International Journal of Multidisciplinary Research and Growth Evaluation	journal	EC10	execution record is the main object of the contribution
+C13007	2026	PEARC 2026	conference	EC9	HPC genomics agent workflows; the hash-verified run record is a minor component
+C13048	2026	Digest of Technical Papers - IEEE International Conference o	conference	EC10	
+C12706	2026	arXiv	preprint	EC8	structural testing over traces
+C12709	2026	arXiv	preprint	EC9	thematic analysis pipeline, provenance one part
+C12731	2026	arXiv	preprint	EC9	science agent ecosystem, artifact lineage one part
+C12792	2026	arXiv	preprint	EC8	measurement protocol for auto-tuning
+C12871	2026	arXiv	preprint	EC8	reward-integrity instrumentation for benchmarks
+C12937	2026	arXiv	preprint	EC8	fairness diagnosis over trajectories
+C13144	2026	OSF Preprints (OSF Preprints)	preprint	EC9	MLOps architecture, lineage one part
+C13355	2026	arXiv.org	preprint	EC8	evaluation suite
+C13381	2026	International Journal For Multidisciplinary Research	journal	EC10	execution record is the main object of the contribution
+C13625	2026	arXiv (Cornell University)	preprint	EC8	security-context contracts as defence
+C13645	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC10	execution record is the main object of the contribution
+C13669	2026	arXiv.org	preprint	EC9	transactional runtime, lineage one part
+C13827	2026	IEEE Access	journal	EC9	database as reasoning substrate; the trace table is one component of the reasoning system
+C13952	2026	Array	journal	EC8	recorded ancestry used as input to pre-execution control (security); the record itself is not the contribution
+C13823	2026	International Journal of Scientific Research in Engineering and Management (IJSREM)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C13830	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: DataJoint 2.0 is a relational data management substrate for scientific pipelines; provenance tracking is one feature of job management while its contributions are the schema model, object storage, semantic matching, and types.
+C14062	2026	arXiv	preprint	EC9	collaboration with decision paths
+C14124	2026	MODSIM 2025 (26th International Congress on Modelling and Simulation)	conference	EC10	execution record is the main object of the contribution
+C14245	2026	Findings of the Association for Computational Linguistics: EMNLP 2026	conference	EC8	multi-error attribution
+C14359	2026	Challenges to National Defence in Contemporary Geopolitical Situation (CNDGS 2026)	conference	EC9	defence decision workflow framework
+C14512	2026	Proceedings of the 25th Python in Science Conference (SciPy 2026)	conference	EC9	production case study of agent reliability
+C14614	2026	arXiv	preprint	EC9	tool execution mediation
+C14762	2026	arXiv	preprint	EC8	evaluation framework over traces
+C14771	2026	8th Workshop on CPS&IoT Security and Privacy (CPSIoTSec 2026)	workshop	EC8	blind full-text reading 16/12, adjudicated: This study replays recorded AgentDojo, STAC, and R-Judge trajectories through the MonPoly MFOTL monitor to detect attacks on tool-using agents, so the execution records serve security detection, with the twelve-field trace schema only a follow-up proposal.
+C14787	2026	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C14838	2026	arXiv	preprint	EC9	pentest harness assurance
+C14887	2026	arXiv	preprint	EC9	memory rollback repair
+C14944	2026	6th International Conference on Natural Language Processing for the Digital Humanities (NLP4DH 2026)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C14971	2026	University of Chicago (PhD dissertation)	grey	EC11	execution record is the main object of the contribution
+C14984	2026	International Journal of Computational and Experimental Science and Engineering (IJCESEN)	journal	EC9	context management standardization
+C15009	2026	arXiv	preprint	EC8	blind full-text reading 16/12, adjudicated: Models error propagation in LLM multi-agent collaboration, demonstrates an error-seed attack, and uses a message genealogy graph only inside a governance plugin that blocks error cascades.
+C15063	2026	AAMAS 2026 (25th International Conference on Autonomous Agents and Multiagent Systems)	conference	EC9	communication protocol
+C15141	2026	arXiv	preprint	EC9	parallel coding-agent research framework
+C15175	2026	arXiv	preprint	EC9	federated learning governance
+C15179	2026	Zenodo	preprint	EC9	agentic analytics architecture, provenance one part
+C15542	2026	IDE '26 (3rd Int. Workshop on Integrated Development Environments)	workshop	EC9	IDE toolkit for AI features
+C15643	2026	arXiv	preprint	EC9	interoperability protocol
+C15744	2026	arXiv	preprint	EC9	feature engineering agents
+C16089	2026	arXiv	preprint	EC8	anomaly detection benchmark
+C16512	2026	arXiv	preprint	EC9	memory mutation protocol
+C17024	2026	ECAI 2026	conference	EC9	policy reasoning multi-agent framework; the audit-trail agent is one of five
+C16670	2026	arXiv	preprint	EC8	blind full-text reading 16/12, adjudicated: Builds a paired corpus of application telemetry and kernel syscall traces of agent sessions to train and compare attack detectors; the traces serve security detection.
+C16731	2026	bioRxiv	preprint	EC9	biomedical agent
+C16735	2026	arXiv	preprint	EC9	scientific agent, ledger one part
+C16738	2026	arXiv	preprint	EC9	runtime security layer, audit plane one part
+C17055	2026	ACM CCS 2026 (poster)	conference	EC10	execution record is the main object of the contribution
+C17190	2026	Zenodo	preprint	EC10	execution record is the main object of the contribution
+C17205	2026	arXiv	preprint	EC8	propagation-aware security defence
+C17207	2026	Zenodo	preprint	EC9	proof-gated authorization, ledger one part
+C17210	2026	arXiv	preprint	EC9	authenticated prompts as security primitive
+C17315	2026	Zenodo	preprint	EC9	boundary enforcement, ledger one part
+C17557	2026	International Journal of Energy, Environment, and Economics (arXiv version)	journal	EC9	supply-chain security framework, attestations one part
+C17720	2026	arXiv (Cornell University)	preprint	EC9	constraint maintenance position
+C17771	2026	Digit. Threat. Res. Pract.	journal	EC10	execution record is the main object of the contribution
+C17934	2026	Extreme Mechanics Letters	journal	EC9	blind full-text reading 16/12, adjudicated: A category-theoretic formalism of scientific discovery as schema change for agentic AI; the artifact lineage in CategoryScienceClaw serves this framework and its contribution lies in discovery theory, not the record.
+C17982	2026	Studies on the semantic web	grey	EC9	SEO ontology
+C18179	2026	arXiv.org	preprint	EC9	governance OS, ledger one part
+C18232	2026	arXiv	preprint	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C18292	2026	arXiv (Cornell University)	preprint	EC8	security exposure measurement
+C18533	2026	arXiv (Cornell University)	preprint	EC9	state-transition verification
+C18586	2026	arXiv (Cornell University)	preprint	EC9	evaluation protocol
+C17698	2026	Electronics (MDPI)	journal	EC8	runtime policy enforcement for MCP agents; security defence
+C18612	2026	arXiv	preprint	EC9	self-evolving credit pipeline
+C18654	2026	arXiv.org	preprint	EC8	blind full-text reading 16/12, adjudicated: HORIZON is a capability benchmark of long-horizon agent tasks; its trajectory-grounded LLM judge labels failure categories to characterize model degradation, not to contribute to the execution record.
+C18659	2026	arXiv.org	preprint	EC8	misattribution of memory poisoning
+C18892	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC10	execution record is the main object of the contribution
+C18894	2026	International Journal of Data Engineering and Intelligent Computing	journal	EC10	execution record is the main object of the contribution
+C18909	2026	Advanced Engineering Materials	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C19055	2026	Computers and Education Letters	journal	EC10	execution record is the main object of the contribution
+C19068	2026	Zenodo (TMLR-format preprint)	preprint	EC11	execution record is the main object of the contribution
+C19078	2026	EMNLP 2026 (main)	conference	EC8	blind full-text reading 16/12, adjudicated: Builds TraceProbe, an execution-based safety benchmark that scores endpoint and latent rule violations of 12 LLM agents from normalized traces; traces serve the safety benchmark, with no contribution to the record.
+C19225	2026	arXiv (Cornell University)	preprint	EC9	neuro-oncology decision support
+C19264	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC11	execution record is the main object of the contribution
+C19315	2026	arXiv	preprint	EC9	neurosymbolic orchestration
+C19407	2026	NeurIPS 2026 Workshop on Mathematical Reasoning and AI	workshop	EC8	failure analysis of a prover
+C19424	2026	Zenodo	preprint	EC8	SIEM detection over telemetry
+C19481	2026	arXiv	preprint	EC10	execution record is the main object of the contribution
+C19547	2026	arXiv	preprint	EC9	termination certificates
+C19616	2026	Research Square (SSRN listing)	preprint	EC9	runtime governance framework
+C19716	2026	arXiv	preprint	EC8	behavioural sequence analysis
+C19688	2026	Zenodo	grey	EC9	reference architecture for long-lived agents
+N0001	2026	arXiv	preprint	EC9	skill reference architecture
+N0075	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: Platform report on five Genesis capabilities for a cross-facility agentic plant phenotyping workflow; the Flowcept provenance service is one reused component and its record is not the contribution.
+N0090	2026	arXiv	preprint	EC9	agent harness, log one part
+N0109	2026	arXiv	preprint	EC8	ledger as defence against forged reasoning
+N0148	2026	CHI EA 2026	conference	EC8	blind full-text reading 16/12, adjudicated: MOSAic is a taxonomy of outcome and process metrics for testing multi-agent systems; traces feed evaluation metrics and the paper adds no record model, capture, or query.
+W00091	2020	IEEE ISCC 2020	conference	EC10	
+W00096	2020	SIGMOD 2020 (Demonstrations)	conference	EC10	
+N0163	2026	arXiv	preprint	EC10	execution record is the main object of the contribution
+N0241	2026	arXiv	preprint	EC8	blind full-text reading 16/12, adjudicated: Measures and repairs how agent harness hops alter shell tool calls before execution; per-hop observation serves harness testing and repair, with no contribution to the agent execution record.
+W00098	2020	MS thesis, University of Tennessee Knoxville (arXiv)	grey	EC11	execution record is the main object of the contribution
+W00112	2020	ISAV Workshop at SC 2020	workshop	EC8	performance trace analysis
+W00142	2020	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W00187	2020	Journal of Open Source Software	journal	EC9	scientific project toolkit
+W03194	2024	EuroS&PW 2024	workshop	EC10	
+W03195	2024	Database	journal	EC10	
+W03198	2024	IEEE CAI 2024	conference	EC10	
+W03203	2024	IFIP Networking Conference	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W04152	2025	arXiv	preprint	EC9	policy-governed RAG
+W04167	2025	International Journal of Scientific Research in Science, Engineering and Technology	journal	EC10	execution record is the main object of the contribution
+N0329	2026	arXiv 2605.22883	preprint	EC8	energy accounting
+N0333	2026	arXiv 2605.20251	preprint	EC8	process defect benchmark
+N0393	2026	SBSeg 2026 (XXVI Simposio Brasileiro de Ciberseguranca); arXiv 2605.21694	conference	EC9	defence agents library
+N0494	2025	arXiv	preprint	EC8	evaluation harness
+N0566	2026	arXiv	preprint	EC8	search strategy analysis
+N0579	2026	arXiv	preprint	EC8	authorization consistency checking
+W00047	2020	Computers & Geosciences	journal	EC9	seismic imaging workflow, provenance one part
+W00062	2020	arXiv	preprint	EC9	FEA simulation workflow, provenance one benefit
+N0544	2026	IgMin Research	journal	EC9	clinical MLOps framework, audit layer one part
+W00321	2020	First EAGE Digitalization Conference and Exhibition	conference	EC10	execution record is the main object of the contribution
+W00323	2020	Scientific Data	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W00328	2020	International Journal for Multidisciplinary Research (IJFMR)	journal	EC9	fraud detection pipeline
+W00238	2020	ISPRS International Journal of Geo-Information	journal	EC10	
+W00407	2020	International Provenance and Annotation Workshop (IPAW)	workshop	EC8	reproducibility analysis of notebooks
+W00428	2020	IEEE Access	journal	EC9	IoHT federated learning framework
+W00469	2020	USENIX Conference on Operational Machine Learning (OpML)	conference	EC10	execution record is the main object of the contribution
+W00533	2021	PVLDB (Proc. VLDB Endowment)	journal	EC10	execution record is the main object of the contribution
+W00592	2021	TaPP (Theory and Practice of Provenance)	workshop	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W00594	2021	Computational Materials Science	journal	EC9	simulation framework, provenance one part
+W00614	2021	Database (Oxford)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W00641	2021	Datenbank-Spektrum	journal	EC10	execution record is the main object of the contribution
+W00973	2021	SAMRIDDHI: A Journal of Physical Sciences, Engineering and Technology	journal	EC10	execution record is the main object of the contribution
+W01007	2021	Scientific Reports	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W00814	2021	International Workshop on Science Gateways (IWSG), CEUR-WS	workshop	EC10	execution record is the main object of the contribution
+W00873	2021	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W00926	2022	Computer Graphics Forum (EuroVis)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W01153	2021	International Journal of Digital Curation (IDCC21)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W00762	2021	ISPRS International Journal of Geo-Information	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W01216	2022	GigaScience	journal	EC10	
+W01240	2022	TaPP 2022	workshop	EC12	data-cleaning provenance tied to OpenRefine; tied to one tool
+W01558	2022	IEEE e-Science 2022	conference	EC12	reproducible notebook containers; notebook use
+W01570	2022	TaPP 2022	workshop	EC12	notebook runtime provenance used for cell scheduling; notebook use
+W01579	2022	IEEE CIC 2022	conference	EC10	
+W01525	2022	Int. J. of Business & Computational Science	journal	EC10	execution record is the main object of the contribution
+W01835	2023	Nature Methods (2024)	journal	EC9	neuroscience platform, provenance one feature
+W02011	2023	PLoS Computational Biology	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W02099	2023	COPA 2023 (Concurrent Processes Architectures and Embedded Systems), Kalpa Publications in Computing 17	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W01991	2023	EOSC-Life Deliverable D6.6 (H2020)	grey	EC11	execution record is the main object of the contribution
+W02122	2023	IEEE Transactions on Visualization and Computer Graphics (VIS 2024)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W02151	2023	BTW 2023 (Datenbanksysteme fur Business, Technologie und Web), LNI	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W01937	2023	SIGMOD-Companion 2023	conference	EC10	
+W02231	2023	IEEE e-Science 2023	conference	EC10	
+W02233	2023	IEEE CIC 2023	conference	EC10	
+W02342	2023	WWW 2023 Companion	conference	EC10	
+W02315	2023	Frontiers in Medicine	journal	EC9	health data workflow, provenance tool secondary
+W02467	2024	Pharmacophore	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W02531	2024	International Journal of Artificial Intelligence, Data Science, and Machine Learning	journal	EC9	billing pipeline, lineage one part
+W02594	2024	BioHackrXiv (BioHackathon Europe 2023)	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W02636	2024	International Journal of Digital Curation (IDCC)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W02646	2024	IEEE Transactions on Visualization and Computer Graphics	journal	EC9	compression comparison tool
+W02664	2024	IEEE Transactions on Visualization and Computer Graphics	journal	EC9	urban visual analytics framework, provenance one part
+W02672	2024	Journal of Scalable Data Engineering and Intelligent Computing	journal	EC10	execution record is the main object of the contribution
+W02749	2024	arXiv.org	preprint	EC10	execution record is the main object of the contribution
+W02739	2024	Global Multidisciplinary Perspectives Journal	journal	EC10	execution record is the main object of the contribution
+W02751	2024		grey	EC11	execution record is the main object of the contribution
+W03018	2024	Research Notes of the AAS	journal	EC10	execution record is the main object of the contribution
+W03048	2024	arXiv.org	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W03043	2025	EDBT 2025 (Advances in Database Technology)	conference	EC10	
+W03301	2025	IEEE International Conference on Innovate for Humanitarian (ICIH)	conference	EC10	
+W02885	2024	CHI 2024	conference	EC12	fairness notifications in JupyterLab; notebook usability, the provenance backend is an enabler
+W03010	2024	Computer Graphics Forum (EuroVis 2024)	journal	EC12	persistent user interactions in notebook visualizations; notebook usability
+W03460	2025	Moratuwa Engineering Research Conference (MERCon)	conference	EC9	blind full-text reading 16/12, adjudicated: ARGO-SLSA is a Kubernetes controller that signs Argo Workflows artifacts, generates SBOMs, scans vulnerabilities, and attaches provenance attestations for SLSA compliance, so the provenance attestation is one component of a supply chain security system whose evaluation concerns SLSA levels and contr
+W03490	2025	International Journal of Research in Modern Engineering and Emerging Technology	journal	EC10	execution record is the main object of the contribution
+W03516	2025	Journal of Microscopy	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W03800	2025	ChemCatChem	journal	EC12	catalysis case study that relies on Galaxy's built-in RO-Crate export; tied to one domain and one tool
+W03811	2025	AAAI/ACM Conference on AI, Ethics, and Society (AIES)	conference	EC9	credit-scoring governance framework
+W03848	2026	IEEE Access	journal	EC9	governance framework for AI pipelines; the record is one component
+W04229	2025	Environmental Earth Sciences	journal	EC9	reproducible HPC deployment case study
+W03791	2025	Journal of Information Systems Engineering & Management	journal	EC9	clinical decision support framework
+W03805	2025	FDO	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W03808	2025	Provenance Week@SIGMOD	journal	EC10	execution record is the main object of the contribution
+W03897	2025	Patterns	journal	EC9	ML framework, provenance one feature
+W03926	2025	International Journal of Science and Research (IJSR)	journal	EC10	execution record is the main object of the contribution
+W03963	2025	International Journal of Humanities and Information Technology	journal	EC9	pipeline modernization
+W04264	2025	Biotechnology and Regenerative Sciences E: 3117-6445 P: 3117-6453	journal	EC9	bioinformatics pipelines
+W04625	2026	Applied Artificial Intelligence	journal	EC9	agentic architecture for engineering data extraction; the record is one component
+W04351	2025	Fusion Engineering and Design	journal	EC9	data fusion labeler
+W04382	2025	IEEE International Conference on Quantum Computing and Engineering (QCE)	conference	EC9	quantum experiment tracking toolchain
+W04390	2025	arXiv (Austrian Symposium on AI and Vision, AIROV25)	preprint	EC9	certification framework
+W04400	2025	IEEE International Conference on eScience	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W04418	2025	Journal of Computational Analysis and Applications	journal	EC10	execution record is the main object of the contribution
+W04565	2026	Scientific Reports	journal	EC9	inspection traceability on blockchain
+W04596	2026	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W04607	2026	Journal of Scalable Data Engineering and Intelligent Computing	journal	EC10	execution record is the main object of the contribution
+W04628	2026	Research Square (preprint)	preprint	EC9	data lakehouse
+W04654	2026	International Journal of Scientific Research in Engineering and Management (IJSREM)	journal	EC10	execution record is the main object of the contribution
+W04692	2026	Zenodo (conference paper, IEEE ICE format)	preprint	EC9	reproducible AI pipeline architecture
+W04715	2026	ISARC (International Symposium on Automation and Robotics in Construction)	conference	EC9	digital-twin execution framework
+W04746	2026	International Journal of Advanced Natural Sciences and Engineering Researches	journal	EC9	statistics data-engineering framework
+W04764	2026	Zenodo (preprint v1.0, 2026-09-23)	preprint	EC9	scientific kernel for agents
+W04836	2026	Zenodo (concept paper v1.4)	preprint	EC9	declarative control architecture
+W05006	2026	Zenodo (technical whitepaper v1.0, Sky Host Software)	grey	EC9	hospital agent operating system
+W05009	2026	Zenodo (AMO Research Series working paper, May 2026)	preprint	EC9	capability lifecycle lab
+W05022	2026	Journal of Cybersecurity and Privacy	journal	EC9	MLOps framework for cybersecurity models; provenance is a by-product of MLflow tracking
+W05028	2026	Zenodo (preprint, August 2026)	preprint	EC9	enterprise data reference architecture
+W05106	2026	Bausim 2026 (IBPSA Germany-Austria-Switzerland), Zurich	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W05252	2026	Astronomy and Computing	journal	EC12	astronomy workflow system where provenance is one of four design goals; tied to one domain
+W05184	2026	Zenodo (preprint)	preprint	EC11	execution record is the main object of the contribution
+W05188	2026	Frontiers in Bioinformatics	journal	EC9	benchmarking practices perspective
+W05192	2026	Droub Al Salamah University Scientific Journal (Zenodo DOI)	preprint	EC9	healthcare analytics architecture
+W05249	2026	Zenodo (preprint)	preprint	EC9	peer-review trust architecture
+W05271	2026	Frontiers in Artificial Intelligence	journal	EC9	policy-as-code assurance framework
+W05316	2026	Zenodo (white paper)	grey	EC10	execution record is the main object of the contribution
+W05359	2026	arXiv (also SSRN)	preprint	EC9	on-chain protocol evidence architecture
+W05392	2026	Zenodo (preprint)	preprint	EC9	behavioural version control for agent memory
+W05399	2026	Zenodo (technical report)	grey	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W05429	2026	arXiv (preprint, to be submitted)	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W05504	2026	Electronics (MDPI)	journal	EC9	blind full-text reading 16/12, adjudicated: The ledger-anchored audit events and reproducibility manifests are one component of a clinical AI governance framework whose contribution lies in consent enforcement, access control, and a governance quality index.
+W04025	2025	IEEE Software	journal	EC10	
+W03992	2025	arXiv	preprint	EC10	execution record is the main object of the contribution
+W05607	2026		preprint	EC9	quantum CI workflow
+W06439	2026	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W05614	2026	Bioinformatics Advances	journal	EC9	variant calling framework, run audit one part
+W05694	2026	Zenodo (white paper and addendum)	grey	EC9	billing integrity pattern
+W07923	2026	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W07203	2026	EarthArXiv	preprint	EC9	hydrology research agent
+W07920	2023	Int. J. Computer Applications Technology and Research	journal	EC10	execution record is the main object of the contribution
+W05830	2026	medRxiv	preprint	EC8	audit of an evidence package
+W06106	2026	Research Square (preprint)	preprint	EC10	execution record is the main object of the contribution
+W06169	2026	IISA 2026	conference	EC9	blind full-text reading 16/12, adjudicated: Proposes a blockchain governance overlay for clinical AI in which provenance commitments are one part beside consent enforcement, access policy, and a governance quality index for a medical imaging use case.
+W05947	2026	arXiv	preprint	EC9	data curation library
+W05949	2026	Zenodo	grey	EC9	deterministic LLM execution
+W05968	2026	BMD project deliverable D5.1 (Zenodo)	grey	EC9	VRE workflow deliverable
+W06284	2026	Digital Building Permitting (CRC Press book chapter)	grey	EC9	building permit audit trail
+W06546	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	cryptanalysis evidence
+W06852	2026	2026 IEEE 5th International Conference on AI in Cybersecurit	conference	EC10	
+W06582	2026	International Journal of Computational and Experimental Science and Engineering	journal	EC9	CRM generative AI workflows
+W06656	2026	arXiv	preprint	EC9	HEP workflow compiler, provenance one part
+W06778	2026	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W06807	2026	HHAI 2026 (Frontiers in AI and Applications)	conference	EC9	historical table pipeline
+W06942	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC10	execution record is the main object of the contribution
+W07312	2026	工程科学与技术	journal	EC10	execution record is the main object of the contribution
+W06907	2026	Research Square	preprint	EC9	runtime governance middleware
+W07017	2026	Research Square	preprint	EC9	data-integration governance architecture
+W07020	2026	Collection of Scientific Publications NUK (Zbirnyk naukovykh prats NUK)	journal	EC9	AML triage decision support
+W07229	2026	SIGIR 2026 (49th International ACM SIGIR Conference)	conference	EC9	user simulation dashboard
+W07435	2026	arXiv	preprint	EC9	qualitative research pipeline experience
+W07492	2026	arXiv	preprint	EC9	literature curation framework
+W07539	2026	Journal of Big Data	journal	EC10	execution record is the main object of the contribution
+W07601	2026	arXiv	preprint	EC9	quantum optimization workflow
+W07656	2026	Zenodo	grey	EC9	meaning management architecture
+W07668	2026	Zenodo	grey	EC11	execution record is the main object of the contribution
+W07675	2026	arXiv	preprint	EC9	metabolomics knowledge graph
+W07957	2026	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W08041	2026	arXiv	preprint	EC9	content-addressed workflow engine
+W08331	2026	Zenodo (preprint)	preprint	EC11	execution record is the main object of the contribution
+W08334	2026	Scientific Reports	journal	EC9	antenna DL framework, provenance layer one part
+W08363	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	purpose-bound pipelines
+W08385	2026	arXiv	preprint	EC9	quantum workflow assistant
+W08537	2026	Eras (IEEE) / arXiv 2605.29973	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W08822	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	LCA governance framework
+W08895	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	three-agent security architecture
+W08907	2026	Neuroinformatics	journal	EC9	circuit simulation framework
+W08917	2026	Research Square (preprint)	preprint	EC8	reproducibility measurement of LLM APIs
+W09320	2026	Zenodo	grey	EC9	genomics systems-layer concept
+W09343	2026	Global Prosperity	journal	EC9	archival transformation framework
+W09440	2026	arXiv	preprint	EC9	data-quality workflow concept
+W07072	2026	arXiv	preprint	EC10	execution record is the main object of the contribution
+W07101	2026	Zenodo technical note	grey	EC11	execution record is the main object of the contribution
+W07767	2026	Research Square (preprint)	preprint	EC9	generative heritage workflow
+W07778	2026	bioRxiv (preprint)	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W09035	2026	ReWorDS26 at IEEE eScience 2026 (arXiv 2609.21110)	workshop	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W09038	2026	Journal of Advances in Developmental Research (IJAIDR)	journal	EC9	RAG governance
+W09079	2026	bioRxiv (preprint)	preprint	EC9	data acquisition framework
+W07727	2026	Zenodo (Kronos Fusion Energy paper 2.83; editorial edition)	grey	EC9	fusion control MLOps
+W09001	2026	Zenodo technical white paper (independent)	grey	EC9	agent boundary assurance spec
+W09077	2026	Zenodo (submission snapshot to JCAA)	grey	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W09628	2026	Proceedings of the VLDB Endowment	journal	EC10	execution record is the main object of the contribution
+W09629	2026	Computing in construction	journal	EC9	additive manufacturing architecture
+W09702	2026	IntechOpen eBooks	grey	EC9	automotive trusted AI chapter
+W09655	2026	Zenodo preprint	preprint	EC11	execution record is the main object of the contribution
+W09826	2026	Scientific Journal of Artificial Intelligence and Blockchain Technologies	journal	EC9	learning analytics on blockchain
+W09954	2026	Science, Technology, and Communication Journal	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W09996	2026	SoftwareX	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W10004	2026	Journal of Recent Trends in Computer Science and Engineering	journal	EC9	blind full-text reading 16/12, adjudicated: The signed, hash-chained lineage graph is one of five planes of a zero-trust security architecture for AI training-data pipelines whose contribution and evaluation are attack detection and throughput.
+W09881	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	execution layer for sovereign web
+W09903	2026	Zenodo (CERN European Organization for Nuclear Research)	grey	EC9	adjudication case report
+W10009	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	epistemic governance kernel
+W03761	2025	arXiv	preprint	EC9	documentation passport, static records
+W08482	2026	arXiv	preprint	EC9	simulation toolkit
+C00613	2020	Purdue University (PhD dissertation)	grey	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C01924	2021	ACM Transactions on Modeling and Computer Simulation	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C03481	2022	Journal of Open Source Software	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C06422	2024	International Journal of Applied Data Science & Modern Computing	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C06869	2024	Royal Society Open Science	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C10529	2025	arXiv	preprint	EC9	trustworthy orchestration criteria
+C11338	2026	Zenodo	grey	EC9	evaluation of model autonomy under a provenance discipline
+C11593	2026	arXiv	preprint	EC9	admission control protocol, ledger one part
+C11852	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C12327	2026	Genetics and Molecular Research	journal	EC9	cybersecurity analytics framework, run tracker one part
+C12644	2026	arXiv	preprint	EC8	post-hoc audit of a research project
+C12652	2026	arXiv	preprint	EC8	trace corpus for leaderboard ranking analysis
+C13183	2026	Zenodo (independent manuscript)	preprint	EC11	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C13251	2026	arXiv	preprint	EC10	execution record is the main object of the contribution
+C14365	2026	Zenodo (SSRN preprint)	preprint	EC10	execution record is the main object of the contribution
+C14445	2026	arXiv	preprint	EC9	agent programming language, event records one part
+C15628	2026	Zenodo (Techmanity Foundation white paper)	grey	EC10	execution record is the main object of the contribution
+C15720	2026	Zenodo (OpenKedge whitepaper)	grey	EC9	control plane, receipts one part
+C16610	2026	arXiv	preprint	EC9	grading platform, provenance one part
+C17415	2026	arXiv	preprint	EC9	trace redaction for skill protection
+C18977	2026	TU Wien (diploma thesis, reposiTUm)	grey	EC11	execution record is the main object of the contribution
+W00021	2020	TaPP 2020 (Workshop on the Theory and Practice of Provenance)	workshop	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W00747	2021	Winter Simulation Conference (WSC 2021)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W00901	2021	DBSec 2021 (LNCS)	conference	EC10	execution record is the main object of the contribution
+W03856	2025	SEBD 2025 (CEUR-WS Vol-4182)	conference	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+W08310	2026	Zenodo (preprint)	grey	EC11	execution record is the main object of the contribution
+W08515	2026	Zenodo (preprint)	grey	EC9	integrity gates for self-modifying ML
+W10781	2021	arXiv (ADASS proceedings preprint)	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W11566	2023	Computing in Science & Engineering; arXiv 2308.15637	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W11641	2023	IEEE Transactions on Visualization and Computer Graphics (VIS 2023); arXiv 2308.05019	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W12595	2025	International Journal of Computational and Experimental Science and Engineering	journal	EC9	DFT feedback loop for GPU test
+W12715	2025	arXiv 2508.12220	preprint	EC9	unlearning with training trace
+W12748	2026	ISPRS Archives (SDSC 2026)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W12758	2026	Sensors (MDPI)	journal	EC9	gait evidence selection architecture
+W11475	2023	ASP Conference Series (ADASS); arXiv 2301.03841	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W12818	2026	FSE Companion (SIGSOFT FSE 2026)	conference	EC9	attestation gate for LLM pipelines
+W12968	2026	Journal of Computer Science and Technology Studies	journal	EC10	execution record is the main object of the contribution
+W12980	2026	International Journal of Engineering & Extended Technologies Research	journal	EC9	tax compliance lakehouse
+W12986	2026	arXiv	preprint	EC9	synthetic speech research objects
+W13056	2026	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0620	2026	arXiv	preprint	EC8	epistemic process benchmark
+N0626	2026	arXiv	preprint	EC9	execution edit checking
+N0650	2024	IEEE Transactions on Cloud Computing	journal	EC9	XAI service architecture
+N0672	2026	Smart Cities	journal	EC9	urban indicator multi-agent system; the governance record is one component of the application
+N0686	2026	AI (MDPI)	journal	EC9	exam-grading agent framework; provenance logging is a minor component
+N0648	2021	ICEIS 2021	conference	EC9	data preparation ontology without run records
+N0659	2026	Applied Sciences	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0658	2026	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0662	2021	IPAW 2020-2021	workshop	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0666	2021	SIGMOD 2021 (demo track)	conference	EC8	data distribution debugging
+N0671	2026	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0693	2025	arXiv	preprint	EC10	execution record is the main object of the contribution
+N0695	2026	International Journal of Computational and Experimental Science and Engineering (IJCESEN)	journal	EC9	governance control plane
+N0698	2021	PLOS Computational Biology	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0708	2026	arXiv	preprint	EC8	field study of failures
+N0711	2024	EMNLP 2024 System Demonstrations	conference	EC9	no-code MAS tool
+N0717	2026	arXiv	preprint	EC9	gateway hardening, audit log one part
+N0799	2026	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0807	2020	SSWS@ISWC 2020 (CEUR-WS Vol-2757)	workshop	EC10	execution record is the main object of the contribution
+N0815	2025	Scientific Data	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0816	2025	arXiv	preprint	EC9	verifiable fine-tuning proofs
+N0817	2025	arXiv	preprint	EC10	execution record is the main object of the contribution
+N0824	2022	Proceedings of the VLDB Endowment	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0831	2020	Proceedings of the VLDB Endowment	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0715	2026	IEEE Access	journal	EC9	blind full-text reading 16/12, adjudicated: Proposes a blockchain gateway that enforces session grants, schema, tool, and delegation policies for A2A agents; Merkle-anchored audit logs are one component of an access-control design.
+N0838	2022	International Journal of Engineering & Extended Technologies Research (IJEETR)	journal	EC9	market surveillance pipeline
+N0860	2025	arXiv	preprint	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+N0896	2026	arXiv	preprint	EC8	serving benchmark from traces
+N0906	2026	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0839	2023	SWAT4HCLS 2023 (CEUR-WS Vol-3415)	workshop	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0925	2021	IPAW	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0952	2026	arXiv	preprint	EC9	bioinformatics agent harness, run record one part
+N0924	2020	IVOA Recommendation	grey	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0965	2022	PVLDB	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+N0973	2024	Imaging Neuroscience	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W13804	2025	IMEKO TC8-TC11-TC25 Joint Conference 2025	conference	EC10	execution record is the main object of the contribution
+W13838	2025	Swissi Institute for AI (white paper, Zenodo)	grey	EC9	finance compliance architecture
+W13890	2026	Zenodo (Astrala Advisory Services)	grey	EC9	constitutional runtime
+W13909	2026	Modellierung 2026 Workshops (GI LNI)	workshop	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W13933	2026	Computational Modelling of Concrete and Concrete Structures (EURO-C 2026), CRC Press	conference	EC9	benchmarking platform concept
+W13942	2026	Zenodo (Kingan Logic technical case report)	preprint	EC8	case report on receipts vs claims
+W13952	2026	Digital Discovery (RSC)	journal	EC9	chemistry translation pipeline
+W13983	2026	Research Square (preprint, Method Article)	preprint	EC9	clinical governance layer
+W14339	2026	Zenodo (preprint)	preprint	EC11	execution record is the main object of the contribution
+W14046	2026	Zenodo (AIKernel technical note)	grey	EC9	DSL compiler for agent execution
+W14114	2026	Computers and Electronics in Agriculture	journal	EC9	irrigation decision agent; provenance logging is one component of a domain application
+W14050	2026	Zenodo (ThinkNEO technical specification AIRGP-1.0)	grey	EC10	execution record is the main object of the contribution
+W14315	2026	Zenodo (preprint)	preprint	EC9	deterministic execution semantics
+W14381	2026	Zenodo (working paper)	preprint	EC9	negative testing of governance evidence
+W14388	2026	Zenodo (aiGUARD working paper AGS-PP-001)	grey	EC10	execution record is the main object of the contribution
+W14439	2026	Zenodo	grey	EC9	lifecycle specification
+W14519	2026	Zenodo	preprint	EC9	capability operating layer
+W14777	2026	Zenodo	preprint	EC9	recursive agent runtime model
+W14808	2026	Zenodo	grey	EC9	model substitution admission control
+W14817	2026	Zenodo	preprint	EC9	enterprise control plane
+W14936	2026	Zenodo	preprint	EC9	execution governance spec
+W14943	2026	Zenodo	grey	EC9	authorization spec, provenance one part
+W15017	2026	Zenodo	preprint	EC10	execution record is the main object of the contribution
+W15043	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	persona runtime experience report
+W15064	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	causal admissibility benchmark
+W15105	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	measurement laboratory record
+W15140	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	temporal architecture position
+W15268	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	governance twin architecture
+W15351	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC8	provenance graph as pentest defence
+W15420	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	local-model agent framework report
+W15491	2026	figshare (technical white paper)	grey	EC9	vendor white paper
+W15476	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	model attestation framework
+W15561	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	shared-context agent architecture
+W15594	2026	Zenodo (dataset; companion paper source in GitHub repository)	preprint	EC8	kernel trace dataset of resource limits
+W15598	2026	Zenodo (CERN European Organization for Nuclear Research)	preprint	EC9	governance architecture
+W15761	2026	Zenodo	grey	EC9	protocol-governed systems model
+W15765	2026	Zenodo	grey	EC9	provenance algebra for deterministic pipelines
+W15775	2026	Zenodo	grey	EC11	execution record is the main object of the contribution
+W16057	2026	Zenodo	preprint	EC9	action layer for LLM OS
+W16135	2026	International Journal of Intelligent Engineering and Systems	journal	EC9	image processing evidence pipeline
+W16140	2026	Zenodo	preprint	EC9	authorization security properties
+W16236	2026	Research Square	preprint	EC9	spike-train analysis tool
+W16344	2026	Zenodo	preprint	EC9	agent graph runtime model
+W16356	2026	Zenodo	preprint	EC9	council protocol
+W16368	2026	Zenodo / Harvard Dataverse (Kronos Fusion Energy 2026 series)	grey	EC9	fusion V&V paper
+W16407	2026	Zenodo	grey	EC9	governability position
+W16409	2026	Zenodo	grey	EC9	grounding gate
+W16540	2026	Zenodo (technical report TR-2026-06)	grey	EC9	cyber response technical note
+W16555	2026	Zenodo	grey	EC9	manifesto
+W16562	2026	Zenodo	grey	EC9	taint propagation spec
+W16570	2026	Zenodo	grey	EC9	retrieval troubleshooting
+W16644	2026	Zenodo (VEIP 0.1.0 public working draft)	grey	EC9	execution integrity protocol draft
+W16646	2026	Zenodo (5TS v1.2.0 specification)	grey	EC9	governance standard
+W16695	2026	Zenodo	grey	EC11	execution record is the main object of the contribution
+W16745	2026	Zenodo (XAP protocol specification v0.2.0)	grey	EC9	economic protocol draft
+N0978	2026	Zenodo (ThinkNEO technical specification A2ASTC-0.1.0)	grey	EC9	team compliance specification
+N0979	2026	Zenodo (AiSuNe Foundation preprint)	grey	EC9	governance harness position
+P0069	2024	Royal Society Open Science	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C07471	2025	IEEE ICCA 2025	conference	EC10	execution record is the main object of the contribution
+C07915	2025	arXiv	preprint	EC9	multi-agent scientific runtime, trace one feature
+C08170	2025	CoRR	preprint	EC9	agent identity binding, trace one input to proofs
+C08399	2025	Intelligent Robotics FAIR 2025 (IntRob 25)	conference	EC10	
+C08869	2025	WOP/HAIBRIDGE@ISWC	workshop	EC10	execution record is the main object of the contribution
+C08964	2025	2025 1st International Conference on Data Science and Geoinf	conference	EC10	
+C09686	2025	IEEE BigData 2025	conference	EC9	code-generation agents optimized for cost; observability wrappers are one component
+C10175	2025	ICAART	conference	EC10	execution record is the main object of the contribution
+C11213	2026	arXiv	preprint	EC9	runtime governance reference architecture
+C11379	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C11471	2026	Zenodo	preprint	EC10	execution record is the main object of the contribution
+C11472	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C11537	2026	arXiv	preprint	EC8	security detection and response
+C11556	2026	arXiv	preprint	EC9	pre-execution firewall, audit layer secondary
+C11590	2026	Zenodo	grey	EC9	agent payment control layer, credentials one part
+C11595	2026	Zenodo	preprint	EC9	runtime verification of outputs, records one part
+C11690	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C11809	2026	PLoS ONE	journal	EC9	digital-twin framework, ledger one part
+C11831	2026	arXiv	preprint	EC8	auditable benchmark environment
+C11832	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: Proposes a configuration management and governance model for agentic systems; normalized runtime events and replay are one component, and the evaluation addresses configuration projection and impact propagation.
+C11879	2026	arXiv	preprint	EC10	execution record is the main object of the contribution
+C11881	2026	Zenodo	grey	EC11	execution record is the main object of the contribution
+C11917	2026	arXiv	preprint	EC9	TEE auditing, transcript chain one part
+C12336	2026	Federal Reserve Bank of Philadelphia working paper (arXiv)	preprint	EC9	agent loop for econometrics, log one part
+C12419	2026	arXiv	preprint	EC9	consent model for agent protocols
+C12608	2026	International Journal of Research and Applied Innovations	journal	EC10	execution record is the main object of the contribution
+C11972	2026	arXiv	preprint	EC8	cost profiling over trajectories
+C12612	2026	Street Art & Urban Creativity	journal	EC9	bridge digital-twin agents, decision store one part
+C12944	2026	arXiv	preprint	EC10	execution record is the main object of the contribution
+C13106	2026	arXiv	preprint	EC9	neuroimaging agent harness, run bundles one part
+C13296	2026	arXiv	preprint	EC8	trace-driven simulation for characterization
+C13405	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C13443	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C13626	2026	arXiv	preprint	EC9	assurance engine for auditors
+C13734	2026	Zenodo	preprint	EC9	runtime enforcement gateway, audit records one part
+C13741	2026	arXiv	preprint	EC8	attack detection
+C14268	2026	Zenodo	preprint	EC10	execution record is the main object of the contribution
+C14275	2026	arXiv	preprint	EC9	evaluation semantics layer
+C14578	2026	Zenodo	preprint	EC9	execution-time authorization
+C14654	2026	arXiv	preprint	EC9	auditable runtime for data analysis
+C14759	2026	International Journal of Advanced Trends in Multidisciplinary Research	journal	EC10	execution record is the main object of the contribution
+C14802	2026	arXiv	preprint	EC9	authorization of engineering transitions
+C15181	2026	arXiv (CoRR)	preprint	EC10	execution record is the main object of the contribution
+C15194	2026	arXiv	preprint	EC9	governance model with attestations
+C15655	2026	arXiv	preprint	EC8	intrusion detection over observations
+C15083	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C15316	2026	Zenodo	preprint	EC9	action gating protocol
+C15456	2026	Zenodo	preprint	EC9	agent kernel permissions, audit events one part
+C15297	2026	Int. J. of AI, Big Data, Computational and Management Studies	journal	EC9	runtime monitoring and incident response framework
+C16569	2026	arXiv	preprint	EC10	execution record is the main object of the contribution
+C16630	2026	Zenodo	grey	EC11	execution record is the main object of the contribution
+C16747	2026	arXiv	preprint	EC9	tool-access governance protocol
+C16909	2026	arXiv	preprint	EC8	blind full-text reading 16/12, adjudicated: PCM is a security protocol in which inter-agent claims carry inclusion proofs from an attested Merkle log so receivers reject fabricated facts; the log serves defence against prompt-injected agents.
+C17318	2026	Zenodo	preprint	EC9	human oversight protocol, audit trail one part
+C17822	2026	bioRxiv	preprint	EC9	data curation framework, provenance one part
+C18110	2026	KDD 2026	conference	EC9	blind full-text reading 16/12, adjudicated: SkillTracer is a web agent skill framework whose plan graphs and trace attribution serve skill repair and refinement, evaluated by task success rate; the trace is one component of an agent architecture whose contribution lies in agent performance.
+C18443	2026	arXiv/Zenodo	preprint	EC8	trace-based testing harness
+C18490	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C18696	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C18750	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C19018	2026	ENASE	conference	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C19045	2026	arXiv	preprint	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C19056	2026	KDD (demo)	conference	EC9	forecasting MAS, trace one part
+C19070	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: Tracekit Box is a micro-VM sandbox for coding agents whose contributions are containment, DNS-free egress, secret handling, and patch gating; the signed run record is one component of the sandbox.
+C19038	2026	IEEE Access	journal	EC9	blind full-text reading 16/12, adjudicated: TRACE is a runtime governance and containment architecture for AI agents in which the tamper-evident evidence chain is one component beside policy bundles, gateway mediation, tripwires, and graduated containment.
+C19155	2026	Procedia Computer Science	conference	EC9	blind full-text reading 16/12, adjudicated: Builds an n8n multi-agent ETL pipeline whose transformation logs and QA reports are one component of a data-quality system; no record model, capture method, or query is proposed.
+C19391	2026	arXiv	preprint	EC8	runtime enforcement over traces
+C19441	2026	arXiv	preprint	EC8	sandbox and security benchmark
+C19534	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C19608	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: Proposes a governance protocol grading auditor independence on principal, substrate, and evidence axes for agentic AI audits; record attestability is one axis while the contribution lies in audit independence.
+S0091	2026	arXiv	preprint	EC9	checkpoint-restore defence
+S0095	2026	arXiv	preprint	EC9	living lab testing methodology
+S0096	2026	arXiv	preprint	EC9	runtime assurance layer
+S0108	2026	Frontiers in Computer Science	journal	EC9	access receipts at API edge
+S0113	2026	Journal of AI	journal	EC10	execution record is the main object of the contribution
+S0114	2026	arXiv	preprint	EC8	blind full-text reading 16/12, adjudicated: DFAH-Bench is a reliability benchmark for financial agents comparing decision and tool-path agreement across replays and banking gate interventions; recorded paths serve agent evaluation rather than a contribution to the record.
+S0124	2026	arXiv	preprint	EC9	regulatory sandbox, execution graph one part
+S0128	2026	MobiHoc 2026	conference	EC8	anomaly detection
+S0131	2026	arXiv	preprint	EC10	execution record is the main object of the contribution
+S0132	2026	arXiv	preprint	EC9	mandatory access control framework
+S0136	2022	Process Mining Handbook (LNBIP 448)	grey	EC11	execution record is the main object of the contribution
+S0140	2026	arXiv	preprint	EC8	integrity violation detection
+S0180	2026	arXiv	preprint	EC9	authority semantics for stateful agents
+S0183	2026	arXiv	preprint	EC9	authorization-to-effect protocol
+S0205	2026	arXiv	preprint	EC9	parallel coding coordination probe
+S0219	2025	NOVAS @ SIGMOD 2025	workshop	EC10	execution record is the main object of the contribution
+S0228	2026	arXiv	preprint	EC9	research assistant, notebook one part
+S0230	2026	arXiv	preprint	EC9	research writing discipline
+S0233	2026	arXiv	preprint	EC9	research agent collaboration infrastructure
+S0243	2026	arXiv	preprint	EC9	code generation with responsibility records
+S0266	2026	arXiv	preprint	EC9	improvement loop demo
+S0275	2026	arXiv	preprint	EC8	coordination measurement
+S0286	2026	arXiv	preprint	EC9	multi-agent coding framework
+S0287	2026	arXiv	preprint	EC9	evidence graphs for code delivery
+S0292	2026	arXiv	preprint	EC9	organizational design framework
+S0304	2026	SOSP	conference	EC9	agent-native filesystem
+S0307	2026	arXiv	preprint	EC8	blind full-text reading 16/12, adjudicated: A best-practice guide for scanning AI system logs to study model capabilities, propensities, and evaluation validity; it contributes no record model or capture and reports no evaluation.
+S0320	2026	arXiv	preprint	EC9	study contracts for research agents
+S0326	2026	arXiv	preprint	EC8	information-flow control defence
+S0344	2024	arXiv	preprint	EC10	execution record is the main object of the contribution
+S0345	2026	arXiv	preprint	EC8	anomaly dataset
+S0346	2026	arXiv	preprint	EC9	behavioural governance receipts
+S0349	2025	arXiv	preprint	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+S0354	2026	arXiv	preprint	EC8	risk assessment from logs
+S0357	2026	arXiv	preprint	EC9	learned artifact supervision
+S0376	2026	arXiv	preprint	EC9	evidence-gated lifecycle control
+S0377	2026	arXiv	preprint	EC9	oversight framework for coding
+S0381	2026	arXiv	preprint	EC9	settlement protocol
+S0386	2026	arXiv	preprint	EC9	runtime action security spec
+S0394	2026	arXiv (submitted to IEEE Communications Magazine)	preprint	EC9	reliability architecture
+S0402	2026	arXiv	preprint	EC9	runtime governance architecture
+S0404	2026	arXiv	preprint	EC8	blind full-text reading 16/12, adjudicated: Uses recorded search trajectories to score scientific-search agents on a benchmark by target exposure, inspection, and correctness; the checkpoints serve capability evaluation of search policies, not the record.
+S0407	2026	arXiv	preprint	EC9	formal effect model without capture
+S0411	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: Proposes an OSCAL compliance-as-code profile and architecture for AI governance; its training-run evidence probes are one component of a compliance framework whose contribution is the interchange format.
+S0416	2026	arXiv	preprint	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+S0428	2025	CHI 2026	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0437	2026	arXiv	preprint	EC8	attack trace library
+S0446	2024	Informatica	journal	EC10	execution record is the main object of the contribution
+S0458	2023	IEEE REW (RE Conference Workshops)	workshop	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0460	2022	arXiv	preprint	EC9	deep learning framework, saved state one feature
+S0469	2022	GigaScience (read bioRxiv preprint 2022-11-04)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0473	2022	MSc thesis, Vrije Universiteit Amsterdam (Zenodo)	grey	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0476	2026	bioRxiv	preprint	EC9	blind full-text reading 16/12, adjudicated: The paper specifies the GA4GH WES API for submitting, monitoring, and cancelling workflow runs across engines; the RunLog is one component of an execution interface whose contribution is interoperable invocation.
+S0482	2025	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0483	2024	Data Science Journal (read arXiv 2412.07502)	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0484	2026	CSAIDE 2026	conference	EC8	benchmarking and bottleneck diagnosis of Kubeflow pipelines; performance profiling
+S0486	2026	International Symposium on Parallel and Distributed Computing (read arXiv 2408.00411)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0487	2026	arXiv (NeurIPS 2026 format)	preprint	EC9	autonomous research system
+S0488	2026	arXiv	preprint	EC9	research control plane, claim ledger one part
+S0493	2025	BreSci (SBC)	workshop	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0498	2024	Journal of Chemical Information and Modeling	journal	EC9	simulation workflows, provenance one feature
+S0502	2026	arXiv	preprint	EC9	orchestration platform case study
+S0509	2026	arXiv	preprint	EC8	evaluation finality
+S0511	2026	arXiv	preprint	EC9	knowledge graph store for agent writes
+S0517	2025	arXiv	preprint	EC9	zero-trust architecture
+S0519	2026	arXiv	preprint	EC9	memory mutation protocol
+S0520	2026	arXiv	preprint	EC9	diagnostic justification engine
+S0521	2026	arXiv	preprint	EC9	UAV control agent
+S0522	2025	arXiv	preprint	EC9	quantum experiment framework
+S0548	2023	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0556	2024	TGDK	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0561	2026	PLoS ONE	journal	EC9	intrusion detection framework, log secondary
+S0571	2020	bioRxiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0572	2020	F1000Research	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0574	2021	bioRxiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0588	2026	IIT.SRC 2026	conference	EC10	
+S0597	2026	arXiv	preprint	EC9	neuroimaging agentic workbench
+S0601	2021	Frontiers in Neuroinformatics	journal	EC9	benchmarking workflow, metadata one part
+S0602	2021	K-CAP 2021	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0603	2023	IEEE VDS (Visualization in Data Science)	workshop	EC10	
+S0625	2020	CIDR	conference	EC8	data debugger
+S0628	2021	IEEE Symposium on Security and Privacy	conference	EC9	proof-of-learning
+S0629	2025	arXiv	preprint	EC9	proof-of-learning watermarks
+S0632	2026	Journal of Information Systems Engineering and Management	journal	EC10	execution record is the main object of the contribution
+S0643	2020	Computational Materials Science (arXiv 2007.10312)	journal	EC9	blind full-text reading 16/12, adjudicated: Describes the design of the AiiDA workflow engine (event-based execution, scaling, robustness, workflow API); the automatically generated provenance graph is a component and the contribution lies in the engine.
+S0645	2026	arXiv	preprint	EC9	experiment tracking case study
+S0649	2026	arXiv	preprint	EC9	assurance evidence reuse
+S0652	2023	Frontiers in Computer Science and Artificial Intelligence	journal	EC10	execution record is the main object of the contribution
+S0654	2025	arXiv	preprint	EC10	execution record is the main object of the contribution
+S0671	2026	arXiv	preprint	EC8	blind full-text reading 16/12, adjudicated: TraceGraph pools released benchmark trajectories into decision landscapes to profile what agent benchmarks reward and how models navigate them, and to trigger recovery policies that raise resolved rate; the traces serve capability benchmarking and agent improvement.
+S0684	2024	CODASPY	conference	EC9	property attestation cards
+S0687	2026	arXiv	preprint	EC9	confidential computing framework
+S0688	2026	arXiv	preprint	EC9	property attestation of generative models
+S0690	2026	arXiv	preprint	EC9	discovery framework, cost ledger one part
+S0695	2025	PDP (Euromicro Conference on Parallel, Distributed and Network-Based Processing)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0699	2024	Scientific Data	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0713	2026	arXiv	preprint	EC8	behavioural fingerprinting
+S0723	2025	arXiv	preprint	EC8	pitfalls of AI scientist systems
+S0730	2024	arXiv	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0734	2022	CIDR	conference	EC9	blind full-text reading 16/12, adjudicated: This vision paper proposes a bolt-on observability system for production ML pipelines whose contributions are research challenges and ideas for approximating ML metrics, auto-tuned data integrity checks, and drift reaction, with logging and provenance only a prerequisite component.
+S0735	2026	arXiv	preprint	EC9	verification of nondeterministic workflows
+S0750	2023	HILDA@SIGMOD	workshop	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0754	2023	ACM Conference on Conversational User Interfaces (CUI)	conference	EC10	execution record is the main object of the contribution
+S0762	2025	APSEC	conference	EC12	compression of cell execution logs for one notebook extension; notebook use
+S0763	2026	IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+S0766	2026	Zenodo	grey	EC9	runtime governance methodology
+P0072	2026	arXiv	preprint	EC9	source records gating Android agents
+P0077	2026	arXiv	preprint	EC7	duplicate of R0149: the same study (arXiv 2608.28542, same authors), whose journal version (Journal of Information Security and Applications) is classified
+P0078	2026	arXiv	preprint	EC9	control room for agent societies
+C17368	2026	Zenodo (defensive publication)	preprint	EC9	desktop agent governance
+C03100	2022	WSCAD (SBC)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C15349	2026	arXiv	preprint	EC9	smart-home orchestration
+C13628	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C18175	2026	arXiv	preprint	EC9	control-plane architecture, evidence one part
+C17672	2026	arXiv	preprint	EC9	robot control framework, audit log one part
+W03732	2025	Proceedings of the 37th International Conference on Scalable Scientific Data Management (SSDBM 2025)	conference	EC8	first and blind second full-text readings agree (ft/out_ft213, pass6/out_F): workflow traces of timing, processor, and memory use serve performance profiling
+C09050	2024	Zenodo	grey	EC9	human approval protocol, ledger one part
+C00126	2020	SBBD 2020	conference	EC10	execution record is the main object of the contribution
+C00394	2020	ACM CODASPY 2021 (arXiv v1 read)	conference	EC9	accountable FL protocol, hashed update log is one part
+C01636	2020	Universidade de Brasilia (MSc dissertation)	grey	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C01707	2021	SBBD 2021 Estendido	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C01709	2021	STIL 2021 (Symposium in Information and Human Language Technology)	conference	EC9	modular fact-checking framework, PROV-O is one part
+C02217	2021	Advanced Materials Interfaces	journal	EC9	lab orchestration platform, action log is one part
+C03863	2022	Research Square	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C05747	2024	arXiv	preprint	EC9	ML cloud platform, provenance graph one part
+C05933	2024	Scientific Journal of AI and Blockchain Technologies	journal	EC10	execution record is the main object of the contribution
+C07387	2025	SBBD 2025	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C07530	2025	IEEE BigData 2025	conference	EC9	governance and security architecture for LLM knowledge access; the audit log is one component
+C07675	2025	arXiv	preprint	EC8	intrusion detection over agent event graph
+C07807	2025	ACM CCS (arXiv 2509.07764)	conference	EC8	security defence for computer-use agents
+C07909	2025	arXiv	preprint	EC10	execution record is the main object of the contribution
+C07934	2025	arXiv	preprint	EC9	drug-design agent platform, lineage one feature
+C08247	2025	arXiv	preprint	EC10	execution record is the main object of the contribution
+C08180	2025	arXiv	preprint	EC9	A2A security architecture, ledger one layer
+C07908	2025	Future Generation Computer Systems	journal	EC9	federated ML platform, provenance one feature
+C08373	2025	IEEE eScience 2025	conference	EC10	
+C08391	2025	2025 International Conference on Applied Artificial Intellig	conference	EC10	
+C08468	2025	UvA-DARE (PhD thesis, Univ. of Amsterdam)	grey	EC11	execution record is the main object of the contribution
+C09479	2025	arXiv	preprint	EC9	runtime governance framework, telemetry schema one part
+C09635	2025	arXiv	preprint	EC10	execution record is the main object of the contribution
+C09845	2025	Provenance Week@SIGMOD	workshop	EC10	execution record is the main object of the contribution
+C09949	2025	arXiv	preprint	EC9	testing protocol for LLM apps
+C09340	2025	International Journal of Advanced Scientific Research and Engineering Trends	journal	EC9	LLM cloud auditors, ledger one part
+C10340	2025	Research Square	preprint	EC9	qualitative-analysis framework, provenance one part
+C10395	2025	Journal of Next-Generation Research 5.0	journal	EC9	finance compliance architecture
+C10469	2025	arXiv	preprint	EC8	anomaly detection over tool-call traces
+C10924	2026	Simpósio Brasileiro de Informática na Educação (SBIE 2026)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C11037	2026	ACM Transactions on Software Engineering and Methodology	journal	EC8	trace-based benchmark of agent systems
+C11162	2026	arXiv	preprint	EC9	BIM representation, journal one part
+C11313	2026	arXiv	preprint	EC9	policy algebra, audit schema one part
+C11425	2026	Zenodo	preprint	EC9	knowledge-production framework position
+C11562	2026	Zenodo (DCMI 2026 short paper)	preprint	EC11	execution record is the main object of the contribution
+C11605	2026	arXiv	preprint	EC9	agent library OS, evidence plane one part
+C11614	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: This position paper argues that agent safety should be a runtime contract enforced by the harness; its hash-chained Agent Trajectory Schema is one component of that preventive and evidential safety framework, whose contribution lies in the safety position and its evidence.
+C11631	2026	arXiv	preprint	EC8	protocol-risk benchmark
+C11792	2026	Zenodo	preprint	EC9	governance reference architecture
+C12010	2026	ICSEMT / IJSET (Zenodo copy)	preprint	EC10	execution record is the main object of the contribution
+C12318	2026	arXiv	preprint	EC9	data-safeguarding environment, disclosure log one part
+C12355	2026	arXiv	preprint	EC8	benchmarking suite
+C12471	2026	Zenodo (preprint)	preprint	EC9	design and code generation framework
+C12622	2026	arXiv	preprint	EC9	code generation with responsibility records
+C12826	2026	arXiv	preprint	EC9	pre-action authorization, audit records one part
+C12834	2026	arXiv	preprint	EC9	behavioural governance framework, receipts one part
+C12840	2026	arXiv	preprint	EC9	agent benchmark and control platform
+C13116	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C13173	2026	arXiv	preprint	EC9	network automation agents, evidence one part
+C13265	2026	arXiv	preprint	EC8	trace benchmark for LLM infrastructure
+C13270	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C13299	2026	arXiv	preprint	EC8	vulnerability effect characterization
+C13432	2026	arXiv	preprint	EC9	replication agent, run records one part
+C13523	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C13544	2026	arXiv	preprint	EC9	vision of research systems as DBMS
+C13747	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C13652	2026	ACM Conversational User Interfaces (CUI 2026)	conference	EC8	first and blind second full-text readings agree (ft/out_ft213, pass6/out_F): turn-level traces serve as stress-test data for comparing conversational agent architectures
+C13967	2026	Applied Sciences	journal	EC8	security framework for MCP multi-agent systems; the audit log serves security defence
+C14032	2026	International Journal of Innovative Science and Research Technology	journal	EC8	prompt-injection detection
+C14162	2026	arXiv (2609.00365v1)	preprint	EC9	research workspace, trace one part
+C14243	2026	Zenodo (arXiv-style preprint, February 2026)	preprint	EC9	constitutional governance, audit trail one pillar
+C14286	2026	arXiv (2607.01919v1)	preprint	EC9	contextual state continuity defence
+C14382	2026	Zenodo (preprint, 21 May 2026)	preprint	EC9	workflow system, provenance a design consequence
+C14641	2026	arXiv (CoRR)	preprint	EC9	program repair with stage records
+C14673	2026	arXiv	preprint	EC9	execution control plane, decision records one part
+C14680	2026	arXiv	preprint	EC9	authorization framework
+C14801	2026	Technical report (OPAQUE Systems, Zenodo)	grey	EC11	execution record is the main object of the contribution
+C14988	2026	arXiv (ACM manuscript)	preprint	EC9	post-task workflows for users
+C15190	2026	arXiv	preprint	EC9	institutional decision substrate, ledger one part
+C15208	2026	arXiv	preprint	EC9	policy enforcement architecture
+C15344	2026	Research Square	preprint	EC9	FL integrity, transcript one part
+C15406	2026	PLoS ONE	journal	EC8	trace dataset of search behaviour
+C15461	2026	International Journal of Advanced Artificial Intelligence Research	journal	EC9	escalation control plane, ledger one part
+C15545	2026	ISARC 2026	conference	EC12	blind full-text reading 16/12, adjudicated: IfcSboExtension extends the building-information IFC schema to record why and how design changes arose in LLM agent-enhanced building energy optimization, a record model tied to one engineering domain and format.
+C15568	2026	arXiv	preprint	EC9	tradable agent memory
+C15835	2026	Frontiers in Artificial Intelligence	journal	EC9	governance architecture, audit trail one part
+C16044	2026	Zenodo	preprint	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C16061	2026	arXiv	preprint	EC9	self-evolution governance layer
+C16365	2026	arXiv	preprint	EC8	blind full-text reading 16/12, adjudicated: A runtime-verification framework that detects mission-level policy violations (such as a prompt-injection-split prohibited collection) across a robot swarm; the event stream serves security monitoring, with no contribution to the execution record itself.
+C16403	2026	arXiv	preprint	EC8	insider threat detection benchmark
+C16467	2026	Zenodo	preprint	EC9	recoverability governance
+C16539	2026	Journal of Applied Crystallography	journal	EC9	crystallography workflow agent
+C16620	2026	Frontiers in Computer Science and Artificial Intelligence	journal	EC10	execution record is the main object of the contribution
+C16624	2026	Zenodo	preprint	EC11	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C16744	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: The Intent-to-Execution Evidence Chain is one component of OpenKedge, an intent-governed mutation protocol whose contribution and evaluation lie in arbitrating agent intents and bounding unsafe execution.
+C16793	2026	Zenodo	preprint	EC9	governance kernel
+C16830	2026	Cambridge Open Engage preprint	preprint	EC11	execution record is the main object of the contribution
+C17268	2026	arXiv	preprint	EC9	self-driving lab harness
+C17554	2026	arXiv	preprint	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C17805	2026	arXiv	preprint	EC9	research agent with evidence chains
+C17807	2026	arXiv	preprint	EC9	scientific workbench, evidence DAG one part
+C17745	2026	Zenodo	preprint	EC9	marketing automation framework
+C17971	2026	arXiv	preprint	EC9	automated lab self-play
+C18346	2026	COLM 2026	conference	EC8	dataset of coding sessions
+C18381	2026	IEEE PacificVis	conference	EC9	visual analytics for video authoring
+C18398	2026	Zenodo	preprint	EC11	execution record is the main object of the contribution
+C18440	2026	arXiv	preprint	EC9	agentic commerce infrastructure
+C18542	2026	Zenodo	preprint	EC9	governance platform proposal
+C18624	2026	arXiv (SAO '26)	preprint	EC10	execution record is the main object of the contribution
+C18643	2026	Zenodo working paper	grey	EC9	reference architecture for delegated action
+C18646	2026	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: ARA is a research publication protocol whose exploration graph of research decisions and dead ends is one layer of an agent-executable research package; the contribution lies in replacing narrative papers, evaluated on comprehension and reproduction accuracy.
+C18653	2026	Figshare	preprint	EC9	coordination protocol, ledger one part
+C18726	2026	Zenodo	grey	EC9	semantic OS proposal
+C18732	2026	Zenodo	grey	EC10	observes, audits, or explains runs from their execution records (criteria version 3.1)
+C19194	2026	arXiv	preprint	EC9	decentralized verification framework
+C19618	2026	CUI 2026	conference	EC10	
+C19337	2026	arXiv	preprint	EC9	delegation revocation
+C19350	2026	Research Square	preprint	EC9	judicial decision support
+C19469	2026	arXiv (ICLR 2027 template)	preprint	EC8	process evaluation measurement
+C19723	2026	arXiv	preprint	EC9	research agent architecture
+W02017	2023	BMC Medical Informatics and Decision Making	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W01628	2022	IEEE Data Engineering Bulletin	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W02360	2023	Research Square (preprint of JMIR 2023)	preprint	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W03935	2026	Future Generation Computer Systems	journal	EC12	notebook re-execution through application virtualization; notebook use
+W04050	2025	Scientific Data	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W04651	2027	Future Generation Computer Systems	journal	EC9	blind full-text reading 16/12, adjudicated: Presents a GitOps MLOps governance framework with a state machine for model promotion; the Triple-Bind of Git commit, data hash, and model metadata is one component of a framework whose contribution lies in lifecycle governance.
+W05277	2026	Journal of Informetrics	journal	EC12	bibliometric analysis pipeline; tied to one domain, prescriptive
+W05280	2026	Journal of Business and Management Studies	journal	EC9	credit risk framework
+W05533	2026	Zenodo working paper, Soft Armor Labs (v1.0, 24/09/2026)	grey	EC9	legal position on evidence review
+W06238	2026	Zenodo preprint (v0.2.0-beta-candidate, 2026-06-18)	preprint	EC9	spectral analysis tool
+W06514	2026	Proceedings of Digital Frontiers in Buildings and Infrastructure (DFBI) 2026	conference	EC9	compliance checking framework
+W08418	2026	Journal of Applied Finance & Banking	journal	EC9	counterfactual XAI with provenance
+W08948	2026	Qeios	preprint	EC9	GWAS workflow
+C05549	2024	ACL 2024	conference	EC9	LLM workflow library, fingerprints one feature
+C05580	2024	IEEE eScience 2024	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+C10695	2026	FSE Companion 2026 (34th ACM International Conference on the Foundations of Software Engineering)	conference	EC9	first and blind second full-text readings agree (ft/out_ft213, pass6/out_F): the replayable session event stream is one feature of message middleware whose contribution and evaluation concern delivery reliability, crash recovery, and scalability
+W09619	2026	SSRN / Zenodo	preprint	EC10	execution record is the main object of the contribution
+W09995	2026	SoftwareX	journal	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W10571	2021	AIMLSystems 2021	conference	EC8	performance tracing of notebooks; performance profiling
+W10931	2022	Practice and Experience in Advanced Research Computing (PEARC 22)	conference	EC12	workflow or ML study tied to one domain, tool, or notebook use, with no general model, integration, store or query, integrity, or audit or explanation method
+W11001	2022	arXiv	preprint	EC9	blind full-text reading 16/12, adjudicated: Presents the architecture and REST interfaces of the CPEE process engine; the XES logging service is one subscriber component of an engine whose contribution is execution and orchestration.
+W12790	2026	Frontiers in Artificial Intelligence	journal	EC9	clinical RAG framework
+W13268	2026	Discover Artificial Intelligence	journal	EC10	execution record is the main object of the contribution
+W14169	2026	Zenodo	grey	EC9	CFD reproducibility protocol
+W14309	2026	Zenodo	grey	EC8	case audit of research repository
+W14887	2026	Zenodo (SGAEIA Research Series, Article 6)	grey	EC9	evidence-as-code concept
+W15348	2026	Zenodo (companion whitepaper; SSRN copy)	grey	EC11	execution record is the main object of the contribution
+W15617	2026	Zenodo	grey	EC10	execution record is the main object of the contribution
+W16354	2026	Zenodo	grey	EC9	authorization boundary position
+W16595	2026	Zenodo	grey	EC9	adaptation harness
+W28496	2026	Research Square	preprint	EC10	
+W28823	2026	HAL	preprint	EC10	
+W33733	2026	International Journal of Advanced Computer Science and Applications	journal	EC9	blind full-text reading 16/12, adjudicated: Compares a read-first role-gated context federation protocol with A2A messaging for containment, leakage, and cost; per-read provenance records are one component of a coordination and access-control protocol.
+W22308	2025	American International Journal of Computer Science and Technology	journal	EC10	
+W26096	2026	IEEE UEMCON	conference	EC8	telemetry contracts used for behavioural anomaly detection; security detection
+W32225	2026	Journal of Information Technology	journal	EC10	
+W33259	2026	ICAART 2026	conference	EC10	
+W36705	2023	INDICON 2023	conference	EC10	
+W37686	2026	Algorithms	journal	EC10	
+N0079	2026	arXiv	preprint	EC9	robotics loop, ledger one part
+N0089	2026	NeurIPS 2026 Workshop AgenticOS (arXiv)	workshop	EC9	memory protection layer
+N0097	2026	arXiv	preprint	EC9	authorization-paired evaluation
+N0099	2026	arXiv	preprint	EC9	separation of duties architecture
+N0116	2026	arXiv	preprint	EC9	reverse-engineering attack defence
+N0487	2026	arXiv (KDD 2027 camera ready)	preprint	EC9	agentic model development

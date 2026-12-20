@@ -1,0 +1,411 @@
+id	decision	criterion	reason
+SA07000	ex	EC1	multi-agent message passing scheme, no execution record
+SA07001	ex	EC1	coordination benchmark, no execution record contribution
+SA07002	ex	EC1	verification-aware planning, no record model
+SA07003	ex	EC1	hallucination detection on LLM generations
+SA07004	ex	EC1	privacy framework for tool agents, no run record
+SA07005	ex	EC1	clinical text anonymisation
+SA07006	ex	EC1	no abstract; LLM inference determinism, title not about run records
+SA07007	ex	EC4	causal incentive diagrams, other sense of agent
+SA07008	ex	EC4	reinforcement learning credit assignment
+SA07009	unsure		no abstract; AgenTracer title suggests failure attribution in agent traces
+SA07010	ex	EC4	robot MPC supervisor distillation
+SA07011	ex	EC1	agent memory benchmark
+SA07012	ex	EC3	checkpoint placement economics for recovery, not a record model
+SA07013	ex	EC3	recovery evaluation statistics, no record contribution
+SA07014	in		failure attribution over replayable agent episodes with infrastructure faults
+SA07015	ex	EC1	human evaluation aggregation
+SA07016	ex	EC1	LLM causal reasoning
+SA07017	ex	EC1	search-augmented QA benchmark
+SA07018	ex	EC1	content moderation with LLMs
+SA07019	ex	EC1	self-reflection performance study
+SA07020	ex	EC1	policy text analysis library
+SA07021	ex	EC1	preference optimization training
+SA07022	ex	EC1	tool learning benchmark, no record contribution
+SA07023	ex	EC5	survey of RLHF
+SA07024	ex	EC1	alignment training method
+SA07025	ex	EC4	mechanistic interpretability causal abstraction
+SA07026	ex	EC1	model editing
+SA07027	ex	EC4	offline RL for text generation
+SA07028	ex	EC1	fake news classifier
+SA07029	ex	EC5	survey of data agents
+SA07030	unsure		failure localization in failed agent rollouts via planning graph; unclear whether run record is the contribution
+SA07031	ex	EC1	LLM judge evaluation
+SA07032	ex	EC1	empirical study of agent-made tests in repositories, not run records
+SA07033	ex	EC1	flaky test detection
+SA07034	ex	EC1	flaky test study
+SA07035	unsure		no abstract; Temporal workflow engine, durable execution histories possible
+SA07036	ex	EC6	no abstract; evaluation tool documentation, not a study
+SA07037	unsure		no abstract; LangGraph checkpointing and time travel of agent runs
+SA07038	ex	EC1	no abstract; LLM nondeterminism, title not about run records
+SA07039	in		replay of logged agent episodes, what logs must record for exact replay and audit of changes
+SA07040	ex	EC1	agent skill generation, no execution record
+SA07041	ex	EC3	failure analysis of executions only as input to skill evolution
+SA07042	ex	EC3	trajectories used as training input for skill library
+SA07043	ex	EC3	agent memory distilled from experience
+SA07044	ex	EC1	web agent skill synthesis
+SA07045	ex	EC1	LLM routing
+SA07046	ex	EC1	spreadsheet benchmark
+SA07047	ex	EC1	LLM cost reduction
+SA07048	ex	EC1	skill distillation from multi-agent workflows, no record contribution
+SA07049	ex	EC1	compression fidelity in financial analysis
+SA07050	ex	EC3	session logs only as input to attack detector
+SA07051	ex	EC1	memory privacy benchmark
+SA07052	ex	EC1	jailbreak classifiers
+SA07053	ex	EC5	survey of LLM routing
+SA07054	ex	EC1	uncertainty prediction for moderation
+SA07055	ex	EC1	confidence estimation
+SA07056	ex	EC1	AI Act verification mapping, no execution record
+SA07057	ex	EC5	survey of uncertainty quantification
+SA07058	ex	EC1	confidence tokens
+SA07059	ex	EC1	calibration method
+SA07060	ex	EC1	conformal uncertainty
+SA07061	ex	EC1	hallucination detection
+SA07062	ex	EC1	UQ benchmark
+SA07063	ex	EC1	conformal prediction for LLMs
+SA07064	ex	EC1	RAG evaluation
+SA07065	ex	EC1	confidence elicitation
+SA07066	ex	EC1	memory poisoning attack
+SA07067	ex	EC1	attack benchmark
+SA07068	ex	EC1	safety test suite
+SA07069	ex	EC1	agent architecture for cost
+SA07070	ex	EC1	prompt strategies for hallucination
+SA07071	ex	EC1	contestable AI position, no run record
+SA07072	ex	EC1	contestable AI design framework
+SA07073	ex	EC1	foundation models for data cleaning
+SA07074	ex	EC1	no abstract; title not compatible
+SA07075	ex	EC1	no abstract; argumentative LLM decision-making, title not about run records
+SA07076	ex	EC1	citation faithfulness verification, not run record
+SA07077	ex	EC1	no abstract; RAG attribution faithfulness
+SA07078	ex	EC1	prompt injection attack
+SA07079	ex	EC4	LLM analysis of forensic timelines of devices, other sense
+SA07080	ex	EC1	LLM evaluator self-preference
+SA07081	ex	EC1	RAG hallucination corpus
+SA07082	ex	EC4	ChatGPT for digital forensics
+SA07083	ex	EC1	LLM judge bias
+SA07084	ex	EC1	code LLM identifier swaps
+SA07085	ex	EC1	citation generation benchmark
+SA07086	ex	EC1	factuality metric
+SA07087	unsure		contract-gated tool execution with verifiable state evolution; unclear whether an execution record is a contribution
+SA07088	ex	EC1	LLM self-verification study
+SA07089	unsure		governed agent effects with receipts, verdicts, manifests and reconstruction; audit records possibly central
+SA07090	ex	EC3	behavioral study of unsupported claims, replay only as experiment tool
+SA07091	in		recorded lineage of learned artifacts with training and authority records for invalidation and admission
+SA07092	unsure		governance records of workflow runs; used as supervision, record model unclear
+SA07093	unsure		large trajectory analysis of coding agent failures; possible failure attribution over run records
+SA07094	ex	EC3	execution artifacts only scored for utility and security
+SA07095	ex	EC1	prompt injection defense heuristics
+SA07096	ex	EC1	on-device OOD detection
+SA07097	ex	EC1	VLM hallucination
+SA07098	ex	EC1	OOD detection
+SA07099	ex	EC1	in-context learning bias
+SA07100	ex	EC1	scene graph annotation bias
+SA07101	ex	EC1	in-context learning mechanism
+SA07102	ex	EC1	scene graph generation
+SA07103	ex	EC1	LLM annotation
+SA07104	ex	EC1	prompt order sensitivity
+SA07105	ex	EC1	few-shot calibration
+SA07106	ex	EC1	spatial state prediction benchmark
+SA07107	ex	EC3	contract runtime states used as training reward signal
+SA07108	ex	EC1	study of skill file revisions
+SA07109	ex	EC3	execution feedback only input to skill evolution
+SA07110	ex	EC3	trajectories used as input to rubric evaluation and training selection
+SA07111	ex	EC1	CTF benchmark and agent
+SA07112	ex	EC1	penetration testing agent
+SA07113	ex	EC1	penetration testing agent
+SA07114	ex	EC4	RL penetration testing
+SA07115	ex	EC1	no abstract; penetration testing LLM
+SA07116	ex	EC5	survey of LLM judges
+SA07117	ex	EC1	process reward model
+SA07118	ex	EC1	microservice trace anomaly detection, system not in scope
+SA07119	ex	EC6	no abstract; model system card, product documentation
+SA07120	ex	EC5	systematic review of AI in insurance
+SA07121	ex	EC4	network anomaly detection
+SA07122	ex	EC1	microservice anomaly detection, system not in scope
+SA07123	ex	EC1	no abstract; microservice anomaly detection
+SA07124	unsure		no abstract; OpenTelemetry observability framework, possible capture basis
+SA07125	ex	EC1	essay on LLMs
+SA07126	ex	EC1	no abstract; web framework
+SA07127	unsure		no abstract; reproducibility in ML research, may cover run records
+SA07128	unsure		no abstract; experiment tracking tool for ML runs
+SA07129	ex	EC1	no abstract; virtualization
+SA07130	unsure		records task configuration and controlled transitions for traceable LLM process states
+SA07131	ex	EC1	trading agent architecture
+SA07132	ex	EC1	financial QA architectures
+SA07133	ex	EC1	agent memory retrieval
+SA07134	ex	EC1	RAG critic
+SA07135	ex	EC1	inference energy estimation
+SA07136	ex	EC1	skill taxonomy mapping
+SA07137	ex	EC1	no abstract; RAG method
+SA07138	ex	EC1	no abstract; RAG method
+SA07139	ex	EC3	trajectories only input to stop-signal detectors
+SA07140	ex	EC1	grammar learning agent
+SA07141	ex	EC4	security log threat hunting benchmark
+SA07142	ex	EC1	system log anomaly detection, not agent or workflow runs
+SA07143	ex	EC1	system log anomaly detection
+SA07144	ex	EC3	monitor reliability benchmark, no record contribution
+SA07145	ex	EC1	attack on multi-agent systems
+SA07146	ex	EC5	survey of LLMs for SOCs
+SA07147	ex	EC4	cyber threat investigation benchmark on security logs
+SA07148	ex	EC1	agent task benchmark
+SA07149	ex	EC1	microservice root cause localization, system not in scope
+SA07150	ex	EC1	microservice root cause analysis, system not in scope
+SA07151	ex	EC1	industrial assistant
+SA07152	unsure		failure taxonomy from analysis of failed agent runs; may be failure attribution over trajectories
+SA07153	ex	EC1	HPC job runtime prediction
+SA07154	ex	EC1	log-based failure diagnosis of IIoT software, not in scope
+SA07155	ex	EC1	architecture design agents
+SA07156	ex	EC1	attack on debate agents
+SA07157	ex	EC1	mobile agent architecture
+SA07158	ex	EC1	embedding model
+SA07159	ex	EC1	explainer on LLMs
+SA07160	ex	EC1	RL fine-tuning of social game agents
+SA07161	ex	EC1	log representation learning for fault diagnosis, system not in scope
+SA07162	ex	EC1	alpha factor discovery with RL
+SA07163	in		benchmark of ML training runs with step and trajectory records, failure detection and diagnosis over RFT runs
+SA07164	ex	EC1	microservice remediation model
+SA07165	ex	EC1	self-building laboratory
+SA07166	ex	EC1	agentic research workflow system, no record contribution in abstract
+SA07167	ex	EC5	survey of chemistry agents
+SA07168	ex	EC1	chemistry agent system
+SA07169	ex	EC1	clinical AI scribes
+SA07170	ex	EC1	qualitative study of AI governance interviews
+SA07171	ex	EC1	medical agents perspective
+SA07172	ex	EC1	no abstract; AI tools in primary care
+SA07173	unsure		MedMLOps framework with monitoring, documentation and compliance for ML lifecycle; record role unclear
+SA07174	ex	EC1	IoT system architecture
+SA07175	ex	EC1	healthcare administration AI
+SA07176	ex	EC5	review of AI in software engineering
+SA07177	ex	EC5	systematic review on trust
+SA07178	ex	EC1	MLOps deployment framework without record contribution
+SA07179	ex	EC1	agent architecture and clinical decisions
+SA07180	ex	EC1	hospital agent simulation
+SA07181	ex	EC1	viewpoint on primary care AI
+SA07182	ex	EC1	consensus guideline for trustworthy healthcare AI
+SA07183	ex	EC5	MLOps literature and tool review
+SA07184	ex	EC1	human-in-the-loop case study
+SA07185	ex	EC1	no abstract; healthcare data interoperability
+SA07186	ex	EC1	no abstract; virtual health assistant
+SA07187	ex	EC1	IoT sleep monitoring architecture
+SA07188	ex	EC1	no abstract; physiological data acquisition
+SA07189	ex	EC5	scoping review of reviews
+SA07190	ex	EC1	fault localization in code
+SA07191	in		event sourcing append-only log of agent events with replay verification and forensic traceability
+SA07192	ex	EC1	grammar-constrained decoding
+SA07193	ex	EC1	no abstract; citation files
+SA07194	unsure		no abstract; ESAA-Security, possible event-sourced audit of agent runs
+SA07195	ex	EC6	no abstract; product documentation
+SA07196	ex	EC1	no abstract; security verification standard
+SA07197	ex	EC1	structured output generation benchmark
+SA07198	ex	EC6	no abstract; technical report post, not a study
+SA07199	ex	EC6	no abstract; product announcement
+SA07200	ex	EC1	no abstract; security risk list
+SA07201	ex	EC1	no abstract; title not compatible
+SA07202	in		hooks capture agent conversation turns into an append-only event log across heterogeneous coding agents
+SA07203	ex	EC3	trajectory replay used for RL training
+SA07204	ex	EC1	no abstract; agent product, title not about run records
+SA07205	ex	EC1	physician learning experiment
+SA07206	ex	EC4	ultrasonic welding
+SA07207	ex	EC1	research software architecture position
+SA07208	ex	EC1	fabricated papers
+SA07209	ex	EC1	model collapse
+SA07210	ex	EC1	publishing metrics
+SA07211	ex	EC1	fabricated citations
+SA07212	ex	EC1	ChatGPT research priorities
+SA07213	ex	EC1	ChatGPT hallucinations in writing
+SA07214	ex	EC1	citation analysis of retractions
+SA07215	ex	EC1	paper mills editorial
+SA07216	ex	EC2	FAIR digital objects as static metadata packages
+SA07217	ex	EC1	policy recommendation
+SA07218	ex	EC1	no abstract; research data storage
+SA07219	ex	EC1	no abstract; copyright
+SA07220	ex	EC1	no abstract; LLM creative diversity
+SA07221	ex	EC2	no abstract; knowledge graph of research metadata
+SA07222	ex	EC1	no abstract; aviation ML guidance
+SA07223	ex	EC1	no abstract; opinion on ChatGPT
+SA07224	ex	EC2	PID kernel metadata profile
+SA07225	ex	EC1	terminal agent benchmark
+SA07226	ex	EC3	task synthesis and trajectories for training
+SA07227	unsure		large-scale analysis of coding-agent session logs for failure forms and causes
+SA07228	ex	EC1	terminal task benchmark
+SA07229	ex	EC3	training data engineering for terminal agents
+SA07230	ex	EC1	CLI benchmark with step-level scoring, no record model
+SA07231	ex	EC3	RL environments for training
+SA07232	ex	EC1	terminal benchmark
+SA07233	ex	EC1	codebase navigation agent
+SA07234	ex	EC1	LLM judge for code
+SA07235	ex	EC1	benchmark design guidelines
+SA07236	ex	EC1	environment setup benchmark
+SA07237	ex	EC1	environment build agent
+SA07238	ex	EC1	software engineering agent approach
+SA07239	ex	EC3	training framework using trajectories
+SA07240	ex	EC3	trajectory curation for training data
+SA07241	ex	EC1	agent skill learning
+SA07242	ex	EC3	test benchmark using agent patches as input
+SA07243	ex	EC3	trajectories analysed to build verification distillation, no record contribution
+SA07244	ex	EC1	coding agent context study
+SA07245	ex	EC1	no abstract; skill failure under long context in code auditing
+SA07246	ex	EC1	language model release
+SA07247	ex	EC1	test augmentation for SWE-Bench
+SA07248	ex	EC1	multi-agent communication pruning
+SA07249	ex	EC1	mobile GUI agent state model
+SA07250	ex	EC1	search strategies for agents
+SA07251	ex	EC1	input order bias in fault localization
+SA07252	ex	EC1	text-based optimization of compound AI systems
+SA07253	ex	EC1	failure recovery method for agents
+SA07254	ex	EC1	reliability certificates for multi-agent systems
+SA07255	ex	EC1	multi-agent coordination planning
+SA07256	ex	EC1	multi-agent memory position
+SA07257	ex	EC1	agent memory system
+SA07258	ex	EC4	AI-RAN network architecture
+SA07259	ex	EC1	agent memory system
+SA07260	ex	EC1	agent memory system
+SA07261	ex	EC6	no abstract; grey engineering post
+SA07262	ex	EC1	natural-language harness representation, no record contribution
+SA07263	ex	EC1	persistent memory layer
+SA07264	ex	EC1	memory benchmark
+SA07265	ex	EC1	memory benchmark
+SA07266	ex	EC1	game agent harness
+SA07267	ex	EC1	memory benchmark
+SA07268	ex	EC1	Parsl tool execution for agents, no record contribution
+SA07269	ex	EC1	memory structure study
+SA07270	ex	EC1	workflow generation by LLMs
+SA07271	ex	EC1	agent tree search
+SA07272	ex	EC1	ChatGPT behavior drift
+SA07273	ex	EC1	LLM query language
+SA07274	ex	EC1	prompting method
+SA07275	ex	EC1	agent evaluation suite
+SA07276	ex	EC1	prompting method
+SA07277	ex	EC1	scratchpad reasoning
+SA07278	unsure		persistent execution graph with recorded semantic dependencies for selective invalidation in a clinical curation agent
+SA07279	ex	EC1	routine elicitation pipeline
+SA07280	ex	EC1	fault injection in distributed systems, system not in scope
+SA07281	ex	EC1	causal explainability of clinical ML
+SA07282	ex	EC1	browsing benchmark
+SA07283	ex	EC1	math evaluation agent
+SA07284	ex	EC1	LLM causal reasoning
+SA07285	ex	EC4	power grid cascading failures
+SA07286	ex	EC3	runtime signals used to rewrite harness, no record contribution
+SA07287	ex	EC1	code harness synthesis
+SA07288	ex	EC3	experience sharing for agent self-improvement
+SA07289	ex	EC3	failure taxonomy used for a verifier
+SA07290	ex	EC3	interaction histories only input to scaffold updates
+SA07291	ex	EC1	research agent training
+SA07292	ex	EC1	self-improving agent search
+SA07293	ex	EC3	episode transcripts only input to evolver
+SA07294	ex	EC3	context evolution from execution feedback
+SA07295	ex	EC3	conversation traces input to instruction updates
+SA07296	ex	EC1	self-improving coding agent
+SA07297	ex	EC1	agent memory augmentation
+SA07298	ex	EC1	agent architecture search
+SA07299	ex	EC1	tool retrieval
+SA07300	ex	EC1	workflow generation for agents
+SA07301	ex	EC1	tool making
+SA07302	ex	EC1	tool creation
+SA07303	ex	EC1	program repair models
+SA07304	ex	EC1	program repair with LLMs
+SA07305	ex	EC6	no abstract; grey engineering post
+SA07306	ex	EC1	no abstract; self-improving agent framework
+SA07307	ex	EC6	no abstract; grey engineering post
+SA07308	ex	EC7	duplicate of SA07302 (CREATOR)
+SA07309	ex	EC3	trace verifier and trajectories only guide knowledge edits
+SA07310	ex	EC3	execution trajectories only input to harness evolution
+SA07311	unsure		benchmark whose grader records first unmet obligation and harness limit per failed episode; failure record attribution assessed
+SA07312	ex	EC5	taxonomy and survey of recursive self-improvement
+SA07313	unsure		persistent graph of evidence, hypothesis, intervention and outcome across optimization iterations
+SA07314	ex	EC3	screenshots and runs only input to harness optimizer
+SA07315	ex	EC1	harness coverage evaluation
+SA07316	ex	EC3	modification outcomes used to train predictor
+SA07317	ex	EC3	trajectories only input to harness evolution
+SA07318	ex	EC3	failure evidence only input to harness evolution
+SA07319	ex	EC1	harness creation benchmark
+SA07320	ex	EC1	persistent agent architecture
+SA07321	ex	EC3	production trajectory only input to policy evolution
+SA07322	ex	EC3	execution trajectories only input to harness evolution
+SA07323	ex	EC3	self-evolution analysis of evolved harnesses
+SA07324	ex	EC5	survey of self-evolving coding agents
+SA07325	ex	EC3	failure diagnosis only input to harness evolution
+SA07326	ex	EC1	harness code representation
+SA07327	ex	EC1	optimization modeling validation
+SA07328	ex	EC1	protein structure model
+SA07329	ex	EC2	chemical database update
+SA07330	ex	EC2	protein structure database
+SA07331	ex	EC1	no abstract; protein structure
+SA07332	ex	EC1	protein structure prediction
+SA07333	ex	EC1	numerical library
+SA07334	ex	EC1	retrieval system
+SA07335	ex	EC5	survey of code as agent harness
+SA07336	ex	EC1	wiki knowledge compilation
+SA07337	ex	EC1	no abstract; low-code agent
+SA07338	ex	EC1	social media agent deployment study
+SA07339	ex	EC1	vibe coding concept
+SA07340	ex	EC1	agent framework
+SA07341	ex	EC1	personalized RAG
+SA07342	ex	EC5	survey of prompt engineering
+SA07343	ex	EC1	RAG evaluation metrics
+SA07344	ex	EC1	language model benchmark
+SA07345	ex	EC1	citation verifiability audit of search engines
+SA07346	ex	EC1	retrieval and LM pipeline framework
+SA07347	ex	EC5	survey of hallucination
+SA07348	ex	EC5	survey of prompting
+SA07349	ex	EC1	no abstract; guardrail position
+SA07350	unsure		runtime contract with durable per-attempt evidence and audit cohort of coding agent reviews
+SA07351	unsure		durable records of experiments and failures in agentic ML development campaign; attribution of invalid conclusions
+SA07352	ex	EC1	governance model for red teaming
+SA07353	ex	EC4	control theory theorem
+SA07354	ex	EC1	human-in-the-loop formalisation
+SA07355	ex	EC4	no abstract; internal model principle
+SA07356	ex	EC1	no abstract; regulation
+SA07357	ex	EC1	no abstract; superintelligence essay
+SA07358	ex	EC1	LLM judge input study
+SA07359	ex	EC1	software supply-chain artifact verification
+SA07360	ex	EC2	disclosure of deployed model updates, no run record
+SA07361	ex	EC2	survey on model release metadata and lineage practices, static metadata
+SA07362	in		tamper-evident evidence receipts gating lifecycle transitions of autonomous coding agent runs
+SA07363	ex	EC1	commit signature dataset
+SA07364	unsure		oversight tiers with required evidence artifacts for compliance auditability of agentic code generation
+SA07365	ex	EC1	software engineering reference model
+SA07366	ex	EC1	research software supply chain taxonomy
+SA07367	ex	EC1	conceptual argument on responsibility, no record model
+SA07368	ex	EC2	model release versioning study of static metadata
+SA07369	ex	EC2	model naming conventions
+SA07370	ex	EC6	no abstract; security control catalogue entry
+SA07371	ex	EC1	prompt injection attacks
+SA07372	ex	EC1	prompt injection variants
+SA07373	ex	EC1	multimodal injection attack
+SA07374	ex	EC4	kernel static taint analysis
+SA07375	ex	EC6	no abstract; news article
+SA07376	ex	EC5	no abstract; survey of MCP security
+SA07377	ex	EC1	multi-agent safety evaluation
+SA07378	ex	EC1	speculative tool call privacy
+SA07379	ex	EC1	no abstract; permission policy algebra
+SA07380	ex	EC1	guardrail agent
+SA07381	unsure		no abstract; governance-aware observability pipeline
+SA07382	ex	EC1	no abstract; policy as code
+SA07383	ex	EC1	no abstract; legal text
+SA07384	ex	EC1	no abstract; authorization policy language
+SA07385	unsure		no abstract; AI observability framework for auditable public-sector systems
+SA07386	ex	EC3	trajectory graph used only for uncertainty estimation
+SA07387	ex	EC1	probing tool-call structure in model activations
+SA07388	ex	EC1	dynamic workflow generation
+SA07389	ex	EC1	graph OOD detection
+SA07390	ex	EC1	performance prediction for workflow graphs
+SA07391	ex	EC1	graph dataset collection
+SA07392	ex	EC1	graph neural network architecture
+SA07393	ex	EC1	graph reasoning benchmark
+SA07394	ex	EC4	hadith transmission chains, other sense of provenance
+SA07395	ex	EC1	credibility scoring in multi-agent systems
+SA07396	ex	EC1	literature agent evaluation
+SA07397	ex	EC1	knowledge conflict benchmark
+SA07398	ex	EC1	knowledge conflict benchmark
+SA07399	ex	EC1	RAG prior conflict
+SA07400	ex	EC4	hadith classification
+SA07401	ex	EC4	hadith narrator dataset
+SA07402	ex	EC1	fact verification benchmark
+SA07403	ex	EC1	no abstract; title not compatible
+SA07404	ex	EC4	evidence theory book
+SA07405	ex	EC1	no abstract; reputation-aware pub-sub
+SA07406	ex	EC1	no abstract; wiki pattern
+SA07407	ex	EC1	no abstract; consensus for agents
+SA07408	ex	EC4	no abstract; hadith narrator disambiguation
+SA07409	ex	EC1	continual learning from streaming claims

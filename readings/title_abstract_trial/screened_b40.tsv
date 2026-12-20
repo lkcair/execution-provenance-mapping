@@ -1,0 +1,3 @@
+id	decision	criterion	reason
+N0978	unsure		runtime compliance layer for multi-agent AI that audits team behaviour and trails every event in a tamper-evident hash-chained audit log; specification with reference implementation, unclear if evaluated
+N0979	unsure		harness between agent and LLM forwards every message as observation and emits a signed per-call attestation (Governance Anchor); record of agent calls plausible, abstract truncated, spec-style

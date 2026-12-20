@@ -1,0 +1,25 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W04549	ex	EC6	3-page white paper on state-gated agent workflow; HCAL ledger only named, no method or evaluation; txt read (Zenodo v1 PDF)																															
+W04651	ex	EC6	no full text (fetch failed: https://linkinghub.elsevier.com/retrieve/pii/S0167739X26005169, paywalled, no OA copy in OpenAlex)																															
+W04668	ex	EC6	Zenodo dataset of supplementary materials, manuscript not obtainable; no full text																															
+W04677	ex	EC6	fetch failed: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6193620 (HTTP 403); no full text																															
+W04762	ex	EC6	fetch failed: http://preprints.jmir.org/preprint/111143 (HTTP 202, empty body); no full text																															
+W04797	ex	EC3	clinical AI-CDSS outcome measurement framework; telemetry and provenance fields only a minimum list, not a record model for a run (read full text, Frontiers version)																															
+W04852	ex	EC3	identity security framework for agents; audit layer is one sentence of fields, conceptual, no evaluation (read full text)																															
+W04958	ex	EC6	Zenodo software record (semantic package), no paper																															
+W04978	ex	EC6	Zenodo presentation slides, not a paper																															
+W05017	ex	EC3	robot identity and access control monograph; records secondary, design propositions without trial (read full text)																															
+W05023	ex	EC6	no full text (data management plan page only: https://dmphub.uc3prd.cdlib.net/dmps/10.48321/D17EAAB878)																															
+W05027	ex	EC6	Zenodo software record (release notes), no paper																															
+W05031	ex	EC6	conceptual white paper of a proposed AI OS; traceability chapter lists trace fields, no method or evaluation (read Zenodo v1.0 PDF)																															
+W05059	ex	EC6	Zenodo results bundle (dataset) of a different paper, no paper; runs only as outputs																															
+W05097	ex	EC3	MLflow used as tooling in an MLOps pipeline for motion classification; contribution is the classifier, nothing on the record (read full text)																															
+W05101	ex	EC6	fetch failed: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7435263 (HTTP 403); no full text																															
+W05149	ex	EC6	Zenodo software record (AnomaLog release notes), no paper																															
+W05180	ex	EC6	EGU26 conference abstract only (under 2 pages), no full paper																															
+W05185	ex	EC6	fetch failed: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6140218 (HTTP 403); no full text																															
+W05264	ex	EC6	fetch failed: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6866422 (HTTP 403); no full text																															
+W05274	ex	EC6	fetch failed: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7457358 (HTTP 403); no full text																															
+W05276	ex	EC1	AI governance standards monograph on organisational audit records, no recorded execution of a system (read Zenodo v1.0 PDF, skimmed 300+ pages of repeated template)																															
+W05277	ex	EC6	no full text (fetch failed: https://linkinghub.elsevier.com/retrieve/pii/S1751157726000416, paywalled, no OA copy in OpenAlex)																															
+W05280	in		Borderline: ACRIS credit ML pipeline with feature lineage manifests and hash-chained decision ledger; proposal, no empirical run	2026	Journal of Business and Management Studies	journal	other	solution	ml_pipeline	model|audit_attribution	lineage|check_approval|accountability|calls	versions	declared	own_schema	none	single	none	none	hash_chain|signature	record|chain_of_runs	audit|compliance|accountability	online	counterfactual	yes	none	none (pre-registered protocol only)	no	1	0.5	0	1	0	Sec 4.2.1 signed feature manifest (source, transformation DAG, content hash); 4.4.2 searched model frontier logged; 4.6.1 decision record fields, hash chain, signed checkpoints; Sec 6 protocol; abstract says not empirically validated	Version read: published open-access PDF (article info DOI 10.32996/jbms.2026.8.3.5, row DOI 8.9.12); framework not empirically validated; ledger storage engine unspecified; explanation payload stored in ledger

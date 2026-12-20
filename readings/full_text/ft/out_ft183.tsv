@@ -1,0 +1,25 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W06633	ex	EC6	no full text (fetch failed: https://doi.org/10.2139/ssrn.7655871, SSRN returns 403; no open copy listed)																															
+W06667	ex	EC6	no full text (fetch failed: https://www.techscience.com/files/onlinefirst/2026/10.8/TSP_CMES_86562/TSP_CMES_86562.pdf, 403)																															
+W06711	ex	EC6	no full text (fetch failed: https://doi.org/10.1007/978-3-032-37274-1_26, closed access)																															
+W06712	ex	EC6	no full text (fetch failed: https://doi.org/10.2139/ssrn.7065635, SSRN blocked, no open pdf)																															
+W06767	ex	EC3	read v1.0 main paper and supplement (Zenodo 22151216): commerce acquisition funnel for a paid MCP service; demand-event taxonomy and receipts serve revenue accounting, not a record of agent runs; evaluation is the authors' own CI deploy chain																															
+W06856	ex	EC6	no full text (fetch failed: https://doi.org/10.2139/ssrn.7665158, SSRN blocked, no open pdf)																															
+W06892	ex	EC6	no full text (fetch failed: https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15010333/v1, 403)																															
+W06910	ex	EC6	no full text (fetch failed: https://doi.org/10.1016/j.suscom.2026.101483, closed access)																															
+W06987	ex	EC6	no full text; data record only (Zenodo 23458821: parquet/jsonl dumps of 2.5 to 15 GB, no paper file); dataset of GitHub Actions execution metadata not read																															
+W07009	ex	EC6	no full text (fetch failed: https://doi.org/10.2139/ssrn.7573878, SSRN blocked, no open pdf)																															
+W07197	ex	EC3	read published version (figshare 33586708, 13 pp): KNIME workflow for station siting; says the workflow records provenance, but no provenance model, capture or evaluation of the record																															
+W07225	ex	EC6	no full text (fetch failed: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6329620, 403)																															
+W07386	ex	EC6	software record without a paper (Zenodo 22723763 holds only a repository zip, CPCF 1.0.0)																															
+W07393	ex	EC1	read v1.3.0 white paper (5 pp): conceptual evidence checklist for ML in pipeline integrity; records no executed run, no record model, no evaluation (also grey)																															
+W07658	ex	EC6	no full text (fetch failed: https://zenodo.org/records/19342310, HTTP 410 record removed)																															
+W07680	ex	EC1	read journal text: conceptual overview of metadata-driven data governance and lineage; no concrete record model, capture, or evaluation of executed pipelines																															
+W07711	ex	EC6	no full text (fetch failed: https://preprints.jmir.org/preprint/103343, preprint PDF not served, only landing page)																															
+W07877	ex	EC3	read v0.1 preprint white paper: governed-execution architecture for work placement; run records (attempts, subtraction, provenance refs) incidental, no implementation or evaluation ('not an implementation report')																															
+W07938	ex	EC6	no full text (Zenodo 23619724 holds only a 48 MB supplementary zip, no paper; fetch failed: size over limit)																															
+W07939	ex	EC6	no full text (fetch failed: https://zenodo.org/api/records/21842273, HTTP 410 record deleted); dataset record																															
+W07946	ex	EC6	no full text (fetch failed: https://doi.org/10.5194/egusphere-egu26-15704, EGU conference abstract only, under 2 pages)																															
+W08109	ex	EC3	read research note v0.1: notebook of 343 scheduled chat activations used as data for a study of behavioral continuity; contributes nothing about the execution record, its model or capture																															
+W08176	ex	EC6	no full text (fetch failed: https://doi.org/10.2139/ssrn.6632058, SSRN blocked, no open pdf)																															
+W08252	ex	EC6	poster (single page, Zenodo 23104479): RO-Crate profile for ML reproducibility, 'expected contribution', no results																															

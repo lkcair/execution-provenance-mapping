@@ -1,0 +1,274 @@
+id	decision	criterion	reason
+C00145	ex	EC6	workshop proceedings volume, not a study
+C01704	ex	EC1	crowdsourced failure reports, no execution record
+C01705	ex	EC3	reproducibility lessons of malware detectors, no run record
+C01717	ex	EC6	workshop proceedings volume, not a study
+C03112	ex	EC6	workshop proceedings volume, not a study
+C04239	ex	EC1	quality requirements for a monitoring platform
+C04240	ex	EC1	code logging statement generation, not run records
+C04241	ex	EC1	ontology learning with LLMs
+C04243	unsure		auditable ML extraction pipeline, record unclear
+C04244	ex	EC1	ontology matching with LLMs
+C04252	ex	EC1	ontology subsumption with language models
+C04253	ex	EC1	language model reasoning failure analysis
+C04254	ex	EC1	model editing failure benchmark
+C04255	ex	EC1	error attribution to training data
+C04256	ex	EC1	knowledge distillation attribution
+C04257	ex	EC3	rule accumulation from failures for tuning
+C04258	ex	EC1	LLM citation attribution evaluation
+C04260	ex	EC1	card game for AI literacy
+C04261	ex	EC4	social media misinformation attribution talk
+C04262	ex	EC4	runtime monitoring of learned controllers
+C04263	ex	EC6	thesis proposal on interaction design
+C04264	ex	EC1	interactive ML acoustic monitoring
+C04265	ex	EC4	formal models of multiagent decision making
+C04266	ex	EC3	model health monitoring detector, no run record
+C04267	ex	EC2	model card ontology, static metadata
+C04268	ex	EC1	generative AI copyright watermarking attribution
+C04270	unsure		ontology for accountable ML systems
+C04271	ex	EC1	auditing LLMs with LLMs, behavior probing
+C04272	ex	EC1	explainable AI under the AI Act
+C04273	ex	EC1	accountability pitfalls of explanations
+C04274	ex	EC3	reproducibility study of papers, no record model
+C04281	ex	EC1	user engagement in contesting AI
+C04282	ex	EC1	human-AI collaboration and unobservables
+C04297	ex	EC6	workshop proceedings volume, not a study
+C04315	ex	EC1	why-provenance for knowledge graph queries
+C04317	ex	EC4	feature traceability in software
+C04318	ex	EC1	provenance of source code by identifiers
+C04319	ex	EC1	web application observability via browsers
+C04320	ex	EC5	mapping study of requirements traceability
+C04321	ex	EC1	streaming software development community
+C04322	ex	EC4	MARL request scheduling
+C04323	ex	EC4	supply chain traceability for equipment
+C04324	ex	EC1	GDPR accountability in cloud architecture
+C05501	unsure		ML pipeline quality assurance under AI Act
+C05502	ex	EC2	accountability metrics catalogue, static
+C05503	ex	EC3	log parsing study, logs only as input
+C05504	ex	EC3	log parsing method, software logs as input
+C05505	ex	EC1	test generation by capture replay
+C05506	ex	EC1	Android bug replay from reports
+C05507	ex	EC3	log parsing with LLMs
+C05508	ex	EC3	log understanding pretrained model
+C05509	ex	EC3	log anomaly detection comparison
+C05510	ex	EC4	safety monitoring of RL agents
+C05511	ex	EC4	cloud service monitoring with LLMs
+C05512	ex	EC3	log parsing with LLMs
+C05513	ex	EC1	software failures mined from news
+C05514	ex	EC3	failure root cause with LLM classifier of incidents
+C05515	ex	EC1	code translation error reduction
+C05516	ex	EC3	log parsing without demonstrations
+C05517	ex	EC1	bug root causes in healthcare ML code
+C05518	ex	EC1	bug dataset for LLM debugging
+C05522	ex	EC1	ontology concept placement
+C05524	ex	EC1	ontology development with LLMs
+C05525	ex	EC3	LLM debugger of query plans
+C05527	ex	EC1	LLM auditing by probing, no run record
+C05528	ex	EC1	knowledge graphs for legislation monitoring
+C05529	ex	EC1	digital forensics with LLMs
+C05530	ex	EC1	Shapley attribution bias correction
+C05546	ex	EC3	fine-tuning on failure data
+C05547	ex	EC1	gender stereotypes in LLM emotion
+C05548	ex	EC1	auditory probing of language models
+C05549	unsure		reproducible LLM workflow tool, caching maybe records
+C05550	ex	EC1	parametric knowledge attribution
+C05551	ex	EC1	LLM citation attribution
+C05552	ex	EC1	attribution via path integration
+C05553	unsure		multi-agent debugging tool, message logs maybe
+C05554	ex	EC1	long-context failure analysis
+C05556	ex	EC1	Socratic code debugging tutoring
+C05557	ex	EC1	text watermarking provenance
+C05558	ex	EC1	copyright compliance in generation
+C05559	ex	EC1	document to presentation attribution
+C05560	ex	EC1	table structure attribution
+C05561	ex	EC1	credit risk news alerting
+C05562	ex	EC1	logical reasoning via theory resolution
+C05563	ex	EC1	LLM understanding of DL-Lite
+C05564	ex	EC1	training data attribution
+C05565	ex	EC1	neuron-level knowledge attribution
+C05566	ex	EC1	jailbreak via fallacy failure
+C05567	ex	EC1	citation for LLM accountability, source attribution
+C05569	ex	EC1	authorship attribution of forged novels
+C05570	ex	EC1	audit of NER systems, no run record
+C05571	ex	EC1	sensor health monitoring framework
+C05572	ex	EC4	hierarchical RL with planning
+C05573	ex	EC1	ontology-driven fact detection in LLMs
+C05574	ex	EC1	NER demonstrations ontology consistency
+C05575	ex	EC1	EU AI Act Article 5 manipulation
+C05578	ex	EC1	ontology-guided entity typing
+C05579	ex	EC3	log parsing with LLMs
+C05580	unsure		reproducible ML FAIR lifecycle tracking
+C05581	unsure		dynamic tracking MLOps workflow reproducibility
+C05582	ex	EC3	reproducibility issues survey of ML and IR papers
+C05583	unsure		model cards for ML accountability in edge-cloud, may record runs
+C05584	ex	EC1	mining Stack Overflow stack traces of ML exceptions
+C05585	unsure		logging practice in ML applications, run logs unclear
+C05586	ex	EC1	ontologies in explainable AI
+C05588	ex	EC1	developer code accountability perception
+C05589	ex	EC2	impact assessment report template, static documentation
+C05590	ex	EC1	workplace AI failure sociology
+C05591	ex	EC1	copyright memorization quantification
+C05593	ex	EC1	proxy fairness legal analysis
+C05594	ex	EC1	who should run AI audits, governance
+C05595	ex	EC1	black-box access for audits argument
+C05596	ex	EC1	public demand for biometric regulation
+C05597	ex	EC1	EEG ML reproducibility practices
+C05598	ex	EC2	open washing and AI Act, licensing
+C05599	ex	EC1	AI failure cards for homeless services
+C05600	ex	EC1	backdoor resistance auditing of pipelines, not run records
+C05606	ex	EC1	human labour in dataset production supply chains
+C05607	ex	EC1	algorithmic audits and user trust
+C05608	ex	EC1	emotion AI patents analysis
+C05609	ex	EC1	AI auditors perspectives on trust
+C05610	ex	EC1	remote patient monitoring disclosure study
+C05611	ex	EC1	job meaningfulness in human-AI work
+C05632	ex	EC6	workshop proceedings volume, not a study
+C05634	ex	EC1	conversational agents for digital inclusion
+C05668	ex	EC4	test-to-code traceability links
+C05670	ex	EC6	corrigendum
+C05671	ex	EC4	issue-commit traceability links
+C05672	ex	EC5	systematic review of MAS and digital twins
+C05673	ex	EC4	multi-agent rendezvous planning
+C05674	ex	EC4	multi-agent cloud resource management
+C05675	ex	EC4	MARL service function chaining
+C07115	ex	EC3	root cause from software logs with LLM, logs as input
+C07116	ex	EC1	root cause analysis in banking legacy systems
+C07117	ex	EC3	log parsing with pretrained models
+C07118	ex	EC3	unsupervised log parsing
+C07119	ex	EC1	license compliance of generated code
+C07120	ex	EC1	GDPR checking for apps
+C07121	unsure		LLM training failure diagnosis from logs
+C07122	ex	EC1	software agents for debugging
+C07123	ex	EC3	log parsing efficiency
+C07124	ex	EC2	dataset license compliance model
+C07125	unsure		traceability in LLM code generation, record unclear
+C07126	ex	EC3	multi-agent DB failure management, logs as input
+C07127	ex	EC3	log parsing with LLMs
+C07128	ex	EC1	failure reproduction tool for debugging
+C07129	ex	EC1	privacy policy contradiction analysis
+C07130	ex	EC1	LLM code verification failures
+C07131	unsure		build failure root cause, pipeline logs maybe
+C07132	unsure		CI/CD failure detection from pipeline logs
+C07133	ex	EC1	financial legal analysis with SMT
+C07134	ex	EC1	ASP program debugging
+C07135	ex	EC3	log level suggestion benchmark
+C07136	ex	EC1	mutation testing via LLM debugging
+C07137	ex	EC1	ontologies for LLM question answering
+C07139	ex	EC1	ontology learning domains
+C07145	ex	EC1	ontology learning pipeline
+C07146	ex	EC1	ontology matching
+C07147	ex	EC1	ontology generation
+C07149	ex	EC1	ontology generation
+C07151	ex	EC1	WHO resolutions tracking
+C07152	ex	EC1	relation extraction validation
+C07153	ex	EC1	conversational ontology engineering
+C07154	ex	EC1	soil health knowledge graph
+C07155	ex	EC3	log template generation
+C07156	ex	EC3	SIGMOD reproducibility report of one paper
+C07157	ex	EC3	SIGMOD reproducibility report of one paper
+C07158	ex	EC3	database performance debugging with RAG
+C07159	ex	EC1	DBMS configuration debugging
+C07160	ex	EC1	factuality bias compliance in LLMs
+C07162	ex	EC3	log analysis domain knowledge, logs as input
+C07163	ex	EC3	log parser
+C07164	ex	EC3	follow-up questions from conversation logs
+C07200	ex	EC1	AI text monitoring on social media
+C07201	ex	EC1	RAG attribution bias evaluation
+C07202	ex	EC1	video model robustness benchmark
+C07203	ex	EC1	model fingerprint tamper detection
+C07204	ex	EC1	NLP evaluation quality criteria
+C07205	ex	EC1	authorship attribution of LLM text
+C07206	ex	EC1	prompt attribution explanation
+C07207	ex	EC1	detecting LLM generated comments
+C07208	ex	EC1	LLM competency interventions
+C07209	ex	EC1	QA attribution benchmark
+C07210	ex	EC3	agentic memory replay, no record model
+C07211	ex	EC1	NLP for regulatory compliance
+C07212	ex	EC1	auditory scene understanding
+C07213	ex	EC1	jailbreak detection via hidden states
+C07214	ex	EC3	agents learning from failure trajectories
+C07216	ex	EC3	experience replay for agent self-improvement
+C07217	ex	EC1	watermark source attribution of generated data
+C07218	ex	EC1	user-side model consistency monitoring of inference
+C07219	ex	EC1	model mapping by log-likelihood
+C07220	ex	EC1	moral judgment bias in LMs
+C07222	ex	EC1	literature QA with citation attribution
+C07223	ex	EC1	code debugging alignment
+C07224	ex	EC3	error attribution as evaluation metric for answers
+C07225	ex	EC1	auditory knowledge generation
+C07226	unsure		graph orchestration engine for reproducible agent research
+C07227	ex	EC1	authorship attribution explanations user study
+C07228	ex	EC1	feature attribution explanations
+C07229	ex	EC1	ontology-based synthetic data
+C07230	ex	EC1	unlearning audit attacks
+C07232	ex	EC1	compliance chatbot knowledge expansion
+C07233	ex	EC1	model fingerprint tamper detection
+C07234	ex	EC1	unlearning parameter attribution
+C07235	ex	EC1	LLM format failure in consultation
+C07236	ex	EC1	debugging benchmark for LLMs
+C07237	ex	EC1	auditing LLM misogyny understanding
+C07238	ex	EC1	audit procedure generation by LLM
+C07239	unsure		LLM call caching for reproducible inference
+C07240	ex	EC1	sycophancy oversight reasoning
+C07241	ex	EC1	attribution of position bias in summaries
+C07242	ex	EC1	moral reasoning of LMs
+C07243	ex	EC1	ontology-grounded RAG
+C07244	ex	EC1	disparity audits via masked evaluation
+C07245	ex	EC1	physical safety diagnosis of LLMs
+C07246	ex	EC1	flowchart attribution
+C07248	ex	EC1	retriever training via context attribution
+C07249	ex	EC1	prompt compression attribution
+C07250	ex	EC1	data science code debugging benchmark
+C07251	ex	EC3	reproducibility of LLM analyses scored, no record
+C07252	ex	EC3	rules for LLM log analysis
+C07253	ex	EC1	multi-agent code generation
+C07255	ex	EC1	quotation attribution in literature
+C07256	ex	EC3	tool-use failure benchmark, no record model
+C07257	ex	EC1	debugging data synthesis
+C07258	ex	EC3	metacognitive intervention for LLM answers
+C07259	ex	EC1	training data attribution visualization
+C07260	ex	EC1	forest monitoring foundation models
+C07261	ex	EC1	model editing attribution
+C07262	ex	EC1	vulnerability evaluation with ontology
+C07263	ex	EC1	lifelong knowledge editing failures
+C07264	ex	EC1	continual semantic parsing
+C07265	ex	EC1	training data attribution talk
+C07266	ex	EC1	algorithm auditing education
+C07268	ex	EC1	summarization with attribution
+C07270	ex	EC3	meaning of reproducible in ML, no record model
+C07272	ex	EC3	smart space logs for behavior prediction
+C07273	ex	EC1	black-box LLM auditing by probing
+C07274	ex	EC1	clinical record temporal mapping
+C07275	ex	EC4	prescriptive process monitoring explanations
+C07276	ex	EC1	debugging teaching with LLMs
+C07277	ex	EC1	health AI model building ecosystem
+C07279	ex	EC1	digital forensics evidence analysis
+C07280	ex	EC1	smart contract decompiler
+C07281	ex	EC1	accessibility compliance of generated UIs
+C07282	ex	EC1	ontology-driven self-training
+C07283	unsure		failure analysis of LLM training jobs, logs likely
+C07284	ex	EC3	SC25 reproducibility report of one paper
+C07285	ex	EC3	SC25 reproducibility report of one paper
+C07286	ex	EC3	SC25 reproducibility report of one paper
+C07287	ex	EC3	SC25 reproducibility report of one paper
+C07288	ex	EC1	ontology prompting for DB tuning
+C07289	ex	EC1	ontology-guided RDF generation
+C07292	ex	EC5	survey of ML monitoring
+C07293	ex	EC1	vulnerability debugging with LLM
+C07294	ex	EC3	log understanding with LLM knowledge
+C07295	ex	EC4	safety monitoring of RL agents
+C07296	ex	EC3	log anomaly detection comparison
+C07297	ex	EC3	benchmark of LLMs on log analysis
+C07298	unsure		logging requirements for auditing ML applications
+C07299	ex	EC1	LLM scientific debugging
+C07300	ex	EC2	AI Act technical documentation drafting
+C07301	ex	EC5	literature review of traceability
+C07302	ex	EC3	log anomaly detector
+C07303	ex	EC1	knowledge graph engineering with LLMs
+C07304	unsure		knowledge graphs for AI system auditing
+C07305	ex	EC1	language change from LLM use
+C07306	ex	EC1	high-level healthcare AI accountability framework
+C07308	ex	EC1	fairness concerns in public sector AI
+C07309	ex	EC1	social misattribution in chat
+C07310	ex	EC1	public sector governance work study
+C07311	ex	EC1	AI supply chain actors

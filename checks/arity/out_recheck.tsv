@@ -1,0 +1,13 @@
+id	arity	evidence
+C01277	generic	"We demonstrate our approach in a simplified fictional intelligence analysis exercise" (Sec 3); no reported run of agents
+C07569	multi	"prototype MMAS was deployed with five autonomous agents ... communicating via an asynchronous message bus" (Sec 4.1, simulations)
+C11587	multi	"implemented the multi-agent O2C scenario to generate event data": four GenAI agents, 371 cases (Sec 3, 5)
+C12014	multi	"Our demonstration uses a 6-agent multi-hierarchical Shopify sales analyst system built with LangGraph" (System Demonstration)
+C10011	multi	"25 multi-agent scenarios (ranging from 2 to 5 agents)" run in concurrency stress tests, CART results (Sec 4, 5)
+C12022	multi	"Experiments on BFCL, Magentic-One, and AEGIS": Orchestrator, WebSurfer, Coder trajectories analysed (Sec 2, 5)
+C11410	generic	"focuses on methodology ... rather than an empirical demonstration. The next step is to implement" (Sec V limitations)
+C11471	generic	"Two scenarios, one in an AI-driven organisation and one in an operational technology plant": position paper, no run
+C11832	generic	"twenty-seven controlled governance scenarios" project configurations and synthetic events; no agent run (Sec 7.2)
+C11881	generic	"validated examples and queries" over an ontology; no run of an agent system (abstract, Sec 12)
+C13741	multi	"construct diverse multi-agent scenarios as representative instantiations" and reproduce attacks, run with AScope (Sec 1, 5)
+C12625	multi	"Thirty archived LLM runs cover six fixed worlds (6-23 agents)" with concurrent proposals settled (Sec 3.3)

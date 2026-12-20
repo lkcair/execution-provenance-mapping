@@ -1,0 +1,5 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+S0079	ex	EC3	HCI tool turning LLM-generated analysis code into an interactive diagram for user verification; no execution record model, capture, storage or audit contribution (full text: abstract, sections 1, 4-5, 9)
+S0080	ex	EC3	compaction validation for agent context; trajectory is only input to a judge, no record model, capture, storage or audit (full text: abstract, sections 1, 6)
+S0081	ex	EC6	software record, no paper (AgentOps SDK repository entry; no abstract or full text)
+S0082	ex	EC3	TQS scores coding-agent trajectories only to select SFT training data; trajectories are input to training, no record model/capture/audit (full text: abstract, sections 1, 6)

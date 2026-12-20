@@ -1,0 +1,21 @@
+id	ft_decision	ft_criterion	ft_reason	year	venue	venue_type	community	research_type	system_type	contribution	behaviors	config_identity	capture	model	frameworks	integration	storage	reasoning	integrity	integrity_scope	purpose	timing	explanation	explanation_as_provenance	evaluation	eval_scale	artifact	qa1	qa2	qa3	qa4	qa5	evidence	notes
+W09320	in		IC1-4 met: conceptual framework with architecture for genomics workflow traceability/replay	2026	Zenodo	grey	other	philosophical	workflow	model	calls|lineage	versions	declared	own_schema	Nextflow|Snakemake|CWL|RO-Crate	single	files	none	content_addressing	record	reproducibility|audit	post_hoc	none	no	example	one controlled TP53 proof object (not in report)	no	1	0.5	0	1	0	Sec 4 Table 1 principles, Sec 5-8, Sec 10 limits	authors: Faris Zeghdani; venue: Zenodo technical report, not peer reviewed; no external validation; proof object on Google Drive; architecture conceptual only
+W09378	ex	EC2	Project deliverable on data products reference architecture; provenance a generic requirement, no execution record model or capture																															
+W09429	ex	EC1	Vendor doctrine article on pre-execution authorization; conceptual test, no execution record model, capture or evaluation on runs																															
+W09471	ex	EC2	Governance of knowledge-artifact metadata (versioning, approval); policy citation is retrieved-context attribution with a fields list only, no record model, capture or evaluation (Secs 3, 6, 7 read)																															
+W09547	ex	EC2	Architecture for static metadata of generated software objects (specs, manifests, compatibility); execution receipts mentioned but not modeled; evaluation is hypothetical scenarios only (Secs III-XI read)																															
+W09206	ex	EC6	software record, no paper																															
+W09254	ex	EC6	no full text (zenodo record access restricted, no files listed)																															
+W09257	ex	EC6	software record, no paper (supplemental artifacts tarball only)																															
+W09583	ex	EC6	software record, no paper																															
+W09584	ex	EC6	software record, no paper																															
+W09607	ex	EC6	software record, no paper																															
+W09626	ex	EC1	Conceptual governance invariants and requirements for quantum execution; no execution record model, capture or evaluation (Secs 1-8 read)																															
+W09646	ex	EC6	software record, no paper																															
+W09648	ex	EC6	software record, no paper																															
+W09655	in		IC1-4 met: ML pipeline lineage library with attribution and compliance export	2026	Zenodo preprint	preprint	AI	solution	ml_pipeline	model|capture|store_query|audit_attribution|tool	calls|lineage	none	capture_library	own_schema	NumPy|PyTorch|MLflow|DVC	single	files	recursive_query	none	none	audit|compliance|debugging	post_hoc	attribution	yes	experiment	UCI Adult, CIFAR-2 ResNet-9, synthetic n=1000, 3-table synthetic credit ETL (20k applicants)	yes	1	1	0.5	1	1	Sec 3 (ProvenanceTensor DAG, op/batch modes), Sec 4-5, Sec 6.2-6.7, App C compliance schema, Sec 7 limitations	authors: Amit N.; venue: Zenodo preprint (April 2026); limits: lazy pipelines (tf.data, Dask), no cryptographic signing yet, tabular only, attribution weak on BatchNorm deep models; evaluation on benchmark and synthetic data, not production runs
+W09689	ex	EC6	software record, no paper																															
+W09694	ex	EC6	Technical origin note and glossary of primitives (4 files, 1-2 pages each); no record schema, capture, or evaluation																															
+W09771	ex	EC6	software record, no paper																															
+W09781	ex	EC6	software record, no paper																															
+W09821	ex	EC6	software record, no paper																															

@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C04159	ex	EC4	reinforcement learning feature transformation, no run record
+C04160	ex	EC1	training data attribution of language model knowledge
+C04161	ex	EC4	cancer immunotherapy review
+C04162	ex	EC4	biochemical tracing of mitomycin intermediates
+C04163	ex	EC1	provenance of archaeological interpretation knowledge, no system run
+C04166	unsure		provenance data of game play used for imitation learning, record role unclear
+C04167	ex	EC4	MARL policy training
+C04168	ex	EC4	MARL working memory network
+C04169	ex	EC1	RPA in government overview, no execution record
+C04170	ex	EC4	multiagent consensus control theory
+C04173	ex	EC4	microbial therapy for hyperammonemia
+C04174	ex	EC4	fungal diagnostics review
+C04175	ex	EC4	dye toxicity in fish
+C04176	ex	EC4	zero trust network trust policy
+C04177	ex	EC4	distributed state estimation under cyber attacks
+C04178	ex	EC4	Trypanosoma genetic diversity
+C04179	ex	EC4	tumor treating fields biology
+C04180	ex	EC4	chemistry fluorescence of deferasirox
+C04181	ex	EC4	mechanism design two-sided matching
+C04182	ex	EC4	multi-UAV air combat MARL
+C04183	ex	EC4	virology ubiquitination
+C04184	ex	EC4	SERS chemical detection
+C04185	ex	EC4	electrochemical sensor
+C04186	ex	EC4	asymmetric RL theory
+C04187	ex	EC4	navigation planner learning
+C04188	ex	EC1	object provenance in museum teaching
+C04189	ex	EC1	qualitative study of blockchain accountability
+C04190	ex	EC4	agent-based power market simulation
+C04191	ex	EC4	drug policy innovation
+C04192	ex	EC4	tumor spheroid biochips
+C04193	ex	EC4	corruption network analysis
+C04195	ex	EC4	HER2 breast cancer
+C04196	ex	EC4	industrial robot arms AR
+C04197	ex	EC4	trajectory prediction uncertainty
+C04198	ex	EC1	adaptive logics in DL ontologies
+C04199	ex	EC4	RL navigation curriculum
+C04202	ex	EC4	multi-objective decision making
+C04203	ex	EC4	malaria incidence statistics
+C04204	ex	EC1	title on CV workflow validation, no record focus
+C04205	ex	EC4	MARL two-team games
+C04206	ex	EC4	murine pneumonia model variability
+C04207	ex	EC4	variational inference for RL
+C04209	ex	EC4	TCR database update
+C04210	ex	EC4	assignment problem verification, no abstract
+C04211	ex	EC4	RL ultrasound probe navigation
+C04212	ex	EC4	Parkinson video assessment
+C04214	ex	EC4	plant virus outbreak
+C04215	ex	EC4	robot manipulation visual perspective
+C04217	ex	EC4	analytical chemistry extraction
+C04218	ex	EC1	W3C data recommendations overview
+C04219	ex	EC4	evaluating RL agent knowledge
+C04220	ex	EC4	wheat seed biocontrol
+C04221	ex	EC4	partially observable RL theory
+C04222	ex	EC4	shrimp virus glycolysis
+C04224	ex	EC4	whole-brain modelling
+C04227	ex	EC1	search engine auditing, no run record of a system in scope
+C04228	ex	EC4	yeast extract review
+C04229	ex	EC4	wheat yield image model
+C04230	ex	EC4	bacterial zinc ATPase
+C04231	ex	EC1	short talk on AI workflow ecosystem, no record contribution
+C04232	ex	EC4	Internet route tracing measurement, not agent or workflow run
+C04233	ex	EC4	drug delivery material
+C04234	ex	EC4	zinc bioremediation review
+C04235	ex	EC4	cinema memory study
+C04236	ex	EC4	community college transfer study
+C04237	ex	EC6	no title and no abstract, nothing to assess
+C04238	ex	EC6	no title and no abstract, nothing to assess
+C04239	ex	EC6	no title and no abstract, nothing to assess
+C04240	ex	EC6	no title and no abstract, nothing to assess
+C04241	ex	EC6	no title and no abstract, nothing to assess
+C04243	ex	EC6	no title and no abstract, nothing to assess
+C04244	ex	EC6	no title and no abstract, nothing to assess
+C04245	ex	EC6	no title and no abstract, nothing to assess
+C04246	ex	EC6	no title and no abstract, nothing to assess
+C04247	ex	EC6	no title and no abstract, nothing to assess
+C04248	ex	EC6	no title and no abstract, nothing to assess
+C04249	ex	EC6	no title and no abstract, nothing to assess
+C04250	ex	EC6	no title and no abstract, nothing to assess
+C04251	ex	EC6	no title and no abstract, nothing to assess
+C04252	ex	EC6	no title and no abstract, nothing to assess
+C04253	ex	EC6	no title and no abstract, nothing to assess
+C04254	ex	EC6	no title and no abstract, nothing to assess
+C04255	ex	EC6	no title and no abstract, nothing to assess
+C04256	ex	EC6	no title and no abstract, nothing to assess
+C04257	ex	EC6	no title and no abstract, nothing to assess
+C04258	ex	EC6	no title and no abstract, nothing to assess
+C04260	ex	EC6	no title and no abstract, nothing to assess
+C04261	ex	EC6	no title and no abstract, nothing to assess
+C04262	ex	EC6	no title and no abstract, nothing to assess
+C04263	ex	EC6	no title and no abstract, nothing to assess
+C04264	ex	EC6	no title and no abstract, nothing to assess
+C04265	ex	EC6	no title and no abstract, nothing to assess
+C04266	ex	EC6	no title and no abstract, nothing to assess
+C04267	ex	EC6	no title and no abstract, nothing to assess
+C04268	ex	EC6	no title and no abstract, nothing to assess
+C04269	ex	EC6	no title and no abstract, nothing to assess
+C04270	ex	EC6	no title and no abstract, nothing to assess
+C04271	ex	EC6	no title and no abstract, nothing to assess
+C04272	ex	EC6	no title and no abstract, nothing to assess
+C04273	ex	EC6	no title and no abstract, nothing to assess
+C04274	ex	EC6	no title and no abstract, nothing to assess
+C04275	ex	EC6	no title and no abstract, nothing to assess
+C04276	ex	EC6	no title and no abstract, nothing to assess
+C04277	ex	EC6	no title and no abstract, nothing to assess
+C04278	ex	EC6	no title and no abstract, nothing to assess
+C04279	ex	EC6	no title and no abstract, nothing to assess
+C04280	ex	EC6	no title and no abstract, nothing to assess
+C04281	ex	EC6	no title and no abstract, nothing to assess
+C04282	ex	EC6	no title and no abstract, nothing to assess
+C04283	ex	EC6	no title and no abstract, nothing to assess
+C04284	ex	EC6	no title and no abstract, nothing to assess
+C04285	ex	EC6	no title and no abstract, nothing to assess
+C04286	ex	EC6	no title and no abstract, nothing to assess
+C04287	ex	EC6	no title and no abstract, nothing to assess
+C04288	ex	EC6	no title and no abstract, nothing to assess
+C04289	ex	EC6	no title and no abstract, nothing to assess
+C04290	ex	EC6	no title and no abstract, nothing to assess
+C04291	ex	EC6	no title and no abstract, nothing to assess
+C04292	ex	EC6	no title and no abstract, nothing to assess
+C04293	ex	EC6	no title and no abstract, nothing to assess
+C04294	ex	EC6	no title and no abstract, nothing to assess
+C04295	ex	EC6	no title and no abstract, nothing to assess
+C04296	ex	EC6	no title and no abstract, nothing to assess
+C04297	ex	EC6	no title and no abstract, nothing to assess
+C04298	ex	EC6	no title and no abstract, nothing to assess
+C04299	ex	EC6	no title and no abstract, nothing to assess
+C04300	ex	EC6	no title and no abstract, nothing to assess
+C04301	ex	EC6	no title and no abstract, nothing to assess
+C04302	ex	EC6	no title and no abstract, nothing to assess
+C04303	ex	EC6	no title and no abstract, nothing to assess
+C04304	ex	EC6	no title and no abstract, nothing to assess
+C04305	ex	EC6	no title and no abstract, nothing to assess
+C04306	ex	EC6	no title and no abstract, nothing to assess
+C04307	ex	EC6	no title and no abstract, nothing to assess
+C04308	ex	EC6	no title and no abstract, nothing to assess
+C04309	ex	EC6	no title and no abstract, nothing to assess
+C04310	ex	EC6	no title and no abstract, nothing to assess
+C04311	ex	EC6	no title and no abstract, nothing to assess
+C04312	ex	EC6	no title and no abstract, nothing to assess
+C04313	ex	EC6	no title and no abstract, nothing to assess
+C04314	ex	EC6	no title and no abstract, nothing to assess
+C04315	ex	EC6	no title and no abstract, nothing to assess
+C04316	ex	EC6	no title and no abstract, nothing to assess
+C04317	ex	EC6	no title and no abstract, nothing to assess
+C04318	ex	EC6	no title and no abstract, nothing to assess
+C04319	ex	EC6	no title and no abstract, nothing to assess
+C04320	ex	EC6	no title and no abstract, nothing to assess
+C04321	ex	EC6	no title and no abstract, nothing to assess
+C04322	ex	EC6	no title and no abstract, nothing to assess
+C04323	ex	EC6	no title and no abstract, nothing to assess
+C04324	ex	EC6	no title and no abstract, nothing to assess
+C04325	ex	EC4	nanoparticle pharmacology
+C04326	ex	EC6	symposium proceedings front matter
+C04327	ex	EC4	bioprinted tumor models
+C04329	ex	EC4	obstetrics randomized trial
+C04331	ex	EC4	discrimination research model
+C04332	ex	EC4	agent-based charging station planning
+C04333	ex	EC4	mmWave beam selection learning
+C04334	ex	EC1	RL autoscaling of serverless functions, no record
+C04335	ex	EC4	DRL aircraft control
+C04336	ex	EC4	cardiac CT deep learning
+C04337	ex	EC1	digital twin manufacturing optimization
+C04338	ex	EC1	RL scheduler for DL jobs, no record model
+C04339	ex	EC4	federated RL for Wi-Fi
+C04340	ex	EC4	labor exploitation intervention framework
+C04341	ex	EC4	abstract argumentation semantics
+C04342	ex	EC4	social choice impossibility theorem
+C04344	ex	EC4	power line route optimization
+C04345	ex	EC1	shared conceptualization ontology, no run record
+C04346	ex	EC4	arsenic microextraction chemistry
+C04347	ex	EC4	MARL job shop scheduling
+C04348	ex	EC4	electrochemical immunosensor
+C04349	ex	EC4	drug combination screening
+C04350	ex	EC4	nanoparticle radiotherapy
+C04351	ex	EC4	RL building HVAC control
+C04353	ex	EC4	hippocampal replay model
+C04354	ex	EC4	offline MARL coordination
+C04355	ex	EC4	MARL task offloading
+C04356	ex	EC4	MARL traffic signal control
+C04361	ex	EC4	chemical gas sensor
+C04362	ex	EC1	Chrome extension translation tool
+C04364	ex	EC4	robot path planning MDP
+C04365	ex	EC1	RL backfilling for HPC job scheduling
+C04366	ex	EC4	RL agent for smart grid safety states
+C04367	ex	EC4	extracellular vesicle tracing review
+C04368	ex	EC4	carbon dots dopamine review
+C04369	ex	EC4	selenium nanoparticles review
+C04370	ex	EC4	distributed set-membership estimation
+C04371	ex	EC4	platinum anticancer complexes
+C04372	ex	EC4	bacterial fluorescent labeling
+C04373	ex	EC4	meat quality review
+C04374	ex	EC4	arsenic electrochemical sensing
+C04375	ex	EC1	LLM narrative prompt for agent simulations, no record
+C04376	ex	EC4	MARL inventory management
+C04377	ex	EC5	systematic review of modern slavery in supply chains
+C04378	ex	EC4	tuberculosis image deep learning review
+C04379	ex	EC4	fungal taxonomy review
+C04380	ex	EC1	architecture taxonomy of LLM multi-agent systems, no record focus
+C04381	ex	EC4	mechanism design task allocation
+C04382	ex	EC4	RL transfer for smart buildings
+C04383	ex	EC4	MARL value factorization
+C04384	ex	EC4	model-based RL objective mismatch
+C04385	ex	EC1	wildlife image AI workflow, no record contribution
+C04386	ex	EC4	theranostic nanoplatform
+C04387	ex	EC4	robot escort planning
+C04389	ex	EC4	drug discovery conference abstract
+C04390	ex	EC4	farm labour productivity economics
+C04392	ex	EC1	conceptual AI accountability definition, no run record
+C04393	ex	EC4	graphene transistor biosensing
+C04394	ex	EC4	cancer metabolism review
+C04395	ex	EC1	MAS interoperability via semantic web, no run record
+C04396	ex	EC4	RL active measuring theory
+C04397	ex	EC4	kiwi extract diabetes study
+C04398	ex	EC4	DRL flow control
+C04399	ex	EC4	RL adapters
+C04400	ex	EC4	DRL construction resource control
+C04402	ex	EC1	ML adoption in steel mill workflow, no record contribution
+C04403	ex	EC4	leukemia therapy review
+C04404	ex	EC4	ice crystal materials review
+C04406	ex	EC4	imitation learning from visuals
+C04407	ex	EC1	poisoning attacks on SageMaker, no run record model
+C04408	ex	EC4	antiseizure drug adverse events
+C04411	ex	EC4	agent-based supply chain simulation
+C04412	ex	EC5	bibliometric review of agent-based urban models
+C04413	ex	EC5	review of fisheries agent-based models
+C04414	ex	EC4	norm synthesis in multi-agent societies
+C04416	ex	EC4	fluorescent materials for infection
+C04417	ex	EC4	MARL traffic signal control
+C04418	ex	EC1	AI alignment social choice limits, no run record
+C04419	ex	EC4	art installation on language emergence
+C04421	ex	EC4	education philosophy of AI
+C04422	ex	EC1	audit study of human decision making, title shows no run record
+C04423	ex	EC4	radiopathomics oncology
+C04425	ex	EC1	semantic web agent engineering framework, title shows no record
+C04426	ex	EC4	ChatGPT in early education interviews
+C04427	ex	EC4	offline RL benchmark StarCraft
+C04428	ex	EC1	LLM agents in game theory, title shows no record
+C04429	ex	EC4	antibody radionuclide cancer therapy
+C04430	ex	EC4	archaeometry of glass beads
+C04431	ex	EC1	LLM agent querying metabolomics knowledge graph, no run record
+C04432	ex	EC4	photoacoustic sensor
+C04433	ex	EC4	electrochemical sensor
+C04435	ex	EC4	oral oncology case report
+C04436	ex	EC4	GPU batch simulator for RL training
+C04437	ex	EC1	Gemini vs GPT benchmark comparison
+C04438	ex	EC4	UK border case working system sociology
+C04439	ex	EC4	optical network telemetry aggregation
+C04440	ex	EC4	predictive processing neuroscience
+C04441	ex	EC4	IBD nanoparticle therapy
+C04442	ex	EC4	endometrial cancer overview
+C04443	ex	EC4	miRNA genosensor
+C04444	ex	EC4	capital flight economics
+C04446	ex	EC4	continual learning agent robustness
+C04447	ex	EC4	financial audit committee study
+C04448	ex	EC4	landslide seismic response
+C04449	ex	EC4	nursing qualitative study
+C04450	ex	EC4	Mycenaean glass analysis
+C04451	ex	EC4	explosive forensics chemistry review
+C04452	ex	EC4	UHPLC antibiotic assay
+C04453	ex	EC4	poultry pathogen strains
+C04454	ex	EC4	ulvan anti-inflammatory
+C04455	ex	EC4	selenium nanoparticles antibacterial
+C04456	ex	EC4	theory of mind task planning
+C04458	ex	EC3	LLM smartphone agent framework, no record contribution
+C04459	ex	EC1	audit trail appendix of a qualitative case study, not a system run
+C04460	ex	EC4	Benford law accounting manipulation
+C04461	ex	EC4	RL convergence theory
+C04463	ex	EC4	NeRF ray tracing view synthesis
+C04464	ex	EC1	AR agent scene generation, no record
+C04465	ex	EC4	arterial stiffness medicine
+C04466	ex	EC1	general AI opinion title, no abstract
+C04467	ex	EC4	AI in education overview
+C04468	ex	EC4	AI in agricultural extension review
+C04469	ex	EC1	oncology knowledge graph review, no run record
+C04470	ex	EC4	plant RNAi biology
+C04472	ex	EC4	asthma phenotypes
+C04473	ex	EC1	train map ontology, no run record
+C04476	ex	EC1	access control for health records on blockchain
+C04477	ex	EC4	financial audit fees economics
+C04478	ex	EC4	policy process tracing politics
+C04479	ex	EC4	government audit award news
+C04481	unsure		seafloor image processing workflow, record role not visible
+C04482	ex	EC4	graphene quantum dot therapy
+C04484	ex	EC4	imitation learning teamwork interventions
+C04485	ex	EC1	robot decision justification, no run record contribution
+C04486	ex	EC4	spacecraft optical tracking
+C04487	ex	EC4	DRL peer-to-peer energy trading
+C04488	ex	EC4	robotic ultrasound control
+C04489	ex	EC1	architecture taxonomy of LLM multi-agent systems, no record
+C04490	ex	EC4	multi-robot coordination optimization
+C04491	ex	EC4	cyanobacterial metabolite pharmacology
+C04493	ex	EC4	Bayesian partially observable RL
+C04494	ex	EC4	physics-informed network for aquifer
+C04495	ex	EC4	offline RL robot benchmark
+C04497	ex	EC4	subjective probability theory
+C04498	ex	EC4	political accountability social media
+C04499	ex	EC4	conversational AI epistemic injustice
+C04501	ex	EC4	selenium nanoparticles Parkinson model
+C04502	ex	EC1	foundation model bridging via knowledge graphs, no record
+C04503	ex	EC4	MRI polymer micelles
+C04504	ex	EC4	stem cell wound healing
+C04505	ex	EC4	selenium nanoparticles review
+C04506	ex	EC4	anti-toxoplasma nanoparticles
+C04507	ex	EC4	docking study cervical cancer
+C04508	ex	EC5	ME/CFS biomarkers systematic review
+C04510	ex	EC4	biometals Alzheimer review
+C04511	ex	EC1	blockchain food traceability adoption game model
+C04514	ex	EC4	political leadership analysis
+C04515	ex	EC3	LLM embodied agent cooperation, no record contribution
+C04516	ex	EC4	graph RL edge computing allocation
+C04517	ex	EC4	dental ceramics review
+C04519	ex	EC4	social simulation alcohol use
+C04520	ex	EC1	federated oncology models overview
+C04521	ex	EC4	cancer fibroblasts review
+C04523	ex	EC4	carbon dots stem cell tracing review
+C04524	ex	EC1	CCTV inspection AI workflow productivity, no record
+C04525	ex	EC4	quantum catalysis theory
+C04526	ex	EC1	graph subgraph matching, title shows no run record
+C04527	ex	EC4	vaccine dementia epidemiology
+C04528	ex	EC1	causal QA over facts with source provenance, no run record
+C04529	ex	EC4	embodied navigation agent
+C04530	ex	EC4	cell culture models review
+C04531	ex	EC4	skin senescence review
+C04532	ex	EC4	nanoparticle stem cell tendon
+C04533	ex	EC4	Streptomyces compound production
+C04534	ex	EC4	recycled aggregates characterization
+C04535	ex	EC1	novelty robustness of military AI agents, no record
+C04536	ex	EC1	ChatGPT in testing education
+C04537	ex	EC1	ChatGPT humor evaluation
+C04539	ex	EC2	chemical species ontology of static data
+C04540	ex	EC5	systematic review of pruritus treatments
+C04541	ex	EC4	cinnamaldehyde cancer biology
+C04542	ex	EC4	MARL hidden-role games
+C04544	ex	EC4	zinc in kidney disease
+C04545	ex	EC4	C difficile spore disinfection
+C04547	ex	EC4	strategic classification game theory
+C04548	ex	EC4	graph MARL information dissemination
+C04549	ex	EC4	MARL microgrid optimization
+C04550	ex	EC4	age of information policy
+C04551	ex	EC4	chemical warfare agent detection tubes
+C04552	ex	EC4	diabetes prediction CNN
+C04553	ex	EC1	static and runtime verification of programs, no record contribution
+C04554	ex	EC4	visualising agent plans for humans
+C04555	ex	EC4	neural agent language emergence
+C04556	ex	EC4	molecular docking comparison
+C04557	ex	EC4	depression treatment study
+C04558	ex	EC4	biocontrol of grapevine pathogens
+C04560	ex	EC4	MARL attention
+C04561	ex	EC4	marsh plant evolution
+C04563	ex	EC4	length generalization theory
+C04565	ex	EC4	battery electrolyte
+C04566	ex	EC4	multi-agent market simulation architecture
+C04567	ex	EC4	MARL actor-critic
+C04569	ex	EC4	vegetable oil lubricants review
+C04570	ex	EC4	quadrotor load control
+C04571	ex	EC4	MARL bus control
+C04572	ex	EC4	UAV data collection
+C04573	ex	EC4	UAV task offloading MAPPO
+C04574	ex	EC4	copper Alzheimer review
+C04575	ex	EC4	copper cell death review
+C04576	ex	EC1	AI governance guidelines in marketing
+C04577	ex	EC4	correction notice on RL guidance
+C04578	ex	EC4	astrophysics cosmic rays
+C04579	ex	EC4	satellite caching
+C04580	ex	EC4	COVID and tuberculosis review
+C04581	ex	EC4	collaborative visual SLAM
+C04582	ex	EC4	rural entrepreneurship case
+C04583	ex	EC4	embodied agents creative tasks
+C04584	ex	EC1	generative AI prototyping, title shows no record
+C04585	ex	EC4	Heider balance physics
+C04586	ex	EC4	selenium nanoparticles cancer
+C04587	ex	EC4	inverse RL moral values
+C04588	ex	EC4	antimicrobial assay methods review
+C04589	ex	EC4	pH responsive drug delivery
+C04590	ex	EC4	medicinal chemistry inhibitors
+C04591	ex	EC1	visual query language for graph databases
+C04592	ex	EC1	subsurface ML data foundations, title shows no record focus
+C04593	ex	EC4	preclinical chemoprevention screening
+C04594	ex	EC1	provenance of organizational linked data, not a run
+C04595	unsure		title on audit trail and traceability, no abstract, object unclear
+C04596	ex	EC1	banking fraud detection frameworks
+C04597	ex	EC4	multi-robot navigation control
+C04598	ex	EC4	exploration in recurrent RL
+C04599	ex	EC4	phase 1 oncology trial
+C04600	ex	EC4	decentralized inverse RL
+C04601	ex	EC4	POMDP consensus coordination
+C04602	ex	EC4	distributed observer control design
+C04605	ex	EC6	PhD project proposal on stream reasoning
+C04606	ex	EC4	human-in-the-loop robot RL
+C04607	ex	EC1	ML yield deconfounder in chemistry screening
+C04608	ex	EC1	LLM knowledge tracing probing
+C04609	ex	EC1	DRL cluster job scheduling
+C04611	ex	EC4	MARL graph generation
+C04612	ex	EC4	RL user association wireless
+C04613	ex	EC4	RL rate splitting
+C04614	ex	EC4	DRL crowd evacuation
+C04615	ex	EC4	DRL vehicular resources
+C04616	ex	EC4	DRL quantitative trading
+C04617	ex	EC4	RL turbulent drag environment
+C04618	ex	EC4	DRL uplink scheduling

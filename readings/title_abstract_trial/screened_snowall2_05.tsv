@@ -1,0 +1,408 @@
+id	decision	criterion	reason
+SB05000	ex	EC1	materials data collection framework, no run record
+SB05001	ex	EC5	review of membrane molecular modeling
+SB05002	ex	EC5	review of ML in surface science
+SB05003	ex	EC1	ML on topological materials datasets
+SB05004	ex	EC1	DFT catalyst screening, no run record
+SB05005	ex	EC1	physics of twisted graphene
+SB05006	ex	EC5	review of GNNs for catalysts
+SB05007	ex	EC5	review of thermoelectric computation methods
+SB05008	ex	EC1	crystal deuteration experiment
+SB05009	ex	EC1	neural reaction path method
+SB05010	ex	EC1	molecular dynamics transport statistics
+SB05011	ex	EC5	review of electrocatalyst modeling
+SB05012	ex	EC1	DFT study of Cu2O, no provenance
+SB05013	ex	EC5	review of AI in electrolyte research
+SB05014	ex	EC1	high-throughput coating screening, no record
+SB05015	ex	EC1	spin-constrained DFT method
+SB05016	ex	EC1	materials competition database of structures
+SB05017	ex	EC1	numerical linear algebra method
+SB05018	ex	EC1	generative model for materials
+SB05019	ex	EC1	electronic structure software package
+SB05020	ex	EC1	coordination polymer photophysics
+SB05021	ex	EC1	atomic layer deposition chemistry
+SB05022	ex	EC1	heat transport physics in solids
+SB05023	ex	EC5	review of ML for energy materials
+SB05024	ex	EC5	mini-review of ML in alloys
+SB05025	ex	EC2	perspective on materials data infrastructure, no run record
+SB05026	ex	EC1	anharmonic thermodynamics method
+SB05027	ex	EC5	review of MLIP training data generation
+SB05028	ex	EC2	materials candidate database, no run record
+SB05029	ex	EC5	survey of inverse materials design
+SB05030	ex	EC1	DFT+DMFT physics
+SB05031	ex	EC1	ferroelectric band gap screening
+SB05032	ex	EC5	review of semiconductor computation
+SB05033	ex	EC2	experimental properties database
+SB05034	ex	EC2	extractor tool registry metadata, no run record
+SB05035	ex	EC1	radiation damage simulation chemistry
+SB05036	ex	EC3	AiiDA GW workflow, no provenance contribution
+SB05037	ex	EC1	thermal conductivity GNN screening
+SB05038	ex	EC3	cloud chemistry workflows, no record contribution
+SB05039	ex	EC3	battery platform, ontology storage side only
+SB05040	ex	EC1	thermoelectric polymer film physics
+SB05041	ex	EC1	Rashba effect physics, title only
+SB05042	ex	EC5	review of ML for perovskites
+SB05043	ex	EC1	deep learning for X-ray spectra
+SB05044	ex	EC1	orbital response physics, title only
+SB05045	ex	EC1	nanocomposite design for CO2
+SB05046	ex	EC5	review of field effects in electrocatalysis
+SB05047	ex	EC1	alloy structure property study
+SB05048	ex	EC1	generative model for perovskites
+SB05049	ex	EC5	review of ML for MOF CO2 capture
+SB05050	ex	EC1	language runtime speed comparison
+SB05051	ex	EC1	XPS chemical analysis of alumina
+SB05052	ex	EC1	DFTB parametrization
+SB05053	ex	EC1	thermal conductivity with foundation models
+SB05054	ex	EC5	review of MOF simulations
+SB05055	ex	EC1	spin wave physics, title only
+SB05056	ex	EC1	nonlinear optics DFT dataset
+SB05057	ex	EC1	ML density of states reference
+SB05058	ex	EC1	HPC cloud cluster framework, no record
+SB05059	ex	EC1	AIMD on GPU cloud, no record
+SB05060	ex	EC1	materials terminology knowledge graph from text
+SB05061	ex	EC1	Raman spectra of silicates
+SB05062	ex	EC1	half-Heusler DFT properties
+SB05063	ex	EC5	review of CO2 adsorbents
+SB05064	ex	EC2	data hub infrastructure, FAIR metadata only
+SB05065	ex	EC1	superconductivity of sub-oxides
+SB05066	ex	EC5	account of nanoporous modeling
+SB05067	ex	EC1	LLM text annotation for materials
+SB05068	ex	EC1	nuclear quantum effects in ice
+SB05069	ex	EC1	Au surface reconstruction simulation
+SB05070	ex	EC1	DFT functional accuracy for MOFs
+SB05071	ex	EC1	hybrid-functional DFT bandgaps
+SB05072	ex	EC1	ML screening of catalysts
+SB05073	ex	EC1	ML representation for coarse-grained particles
+SB05074	ex	EC1	niobium interface characterization
+SB05075	ex	EC5	overview of data repositories, FAIR
+SB05076	ex	EC1	materials design AI platform, no run record
+SB05077	ex	EC1	nanoribbon transistor simulation
+SB05078	ex	EC1	chemistry software suite, no provenance
+SB05079	ex	EC1	electronic structure descriptors
+SB05080	ex	EC1	effective mass ML model, title only
+SB05081	ex	EC5	review of ML for CO2 capture
+SB05082	ex	EC1	nanoribbon junction transport
+SB05083	ex	EC1	exact exchange numerical method
+SB05084	ex	EC1	quantum emitter phonon physics
+SB05085	ex	EC1	Seebeck coefficient estimator
+SB05086	ex	EC1	bismuthate first-principles study
+SB05087	ex	EC1	electrolyte thermal conductivity
+SB05088	ex	EC1	magnetoelastic coupling physics
+SB05089	ex	EC1	Jupyter widgets for visualization
+SB05090	ex	EC1	titanate DFT properties
+SB05091	ex	EC1	dopant electronic structure
+SB05092	ex	EC1	materials discovery pipeline, no record
+SB05093	ex	EC1	boron nitride mechanics simulation
+SB05094	ex	EC1	title shows open science commentary, no run record
+SB05095	ex	EC1	metallic wire search
+SB05096	ex	EC1	ion diffusion prediction method
+SB05097	ex	EC5	review of Wannier software
+SB05098	ex	EC1	ML descriptors for materials
+SB05099	ex	EC1	PAW dataset precision test
+SB05100	ex	EC1	heterostructure microscopy physics
+SB05101	ex	EC1	ML critical temperature prediction
+SB05102	ex	EC1	ReaxFF catalysis simulation
+SB05103	ex	EC1	ML electride discovery
+SB05104	ex	EC3	MD trajectory sharing platform, no provenance model
+SB05105	ex	EC1	physics calculation library
+SB05106	ex	EC5	perspective on ML for MOFs
+SB05107	ex	EC1	ML expansion of 1D materials, title only
+SB05108	ex	EC1	Li-ion transport mechanism
+SB05109	ex	EC1	Weyl semimetal phase transition
+SB05110	ex	EC1	variational autoencoder for perovskites
+SB05111	ex	EC1	ML molecular dynamics of Cu clusters
+SB05112	unsure		simulation platform data framework for reproducibility, run record unclear
+SB05113	ex	EC6	tutorial on training potentials
+SB05114	ex	EC1	Weyl semimetal screening
+SB05115	ex	EC1	Cooper pairing physics
+SB05116	ex	EC1	glass heat transport theory
+SB05117	ex	EC1	chalcohalide DFT screening
+SB05118	ex	EC1	local prediction robustness metric
+SB05119	ex	EC1	van der Waals materials screening
+SB05120	unsure		simulation runs cached and indexed in queryable results database
+SB05121	ex	EC1	glass thermal conductivity theory
+SB05122	ex	EC1	heat conductivity method
+SB05123	ex	EC2	ML materials benchmark toolkit, no run record
+SB05124	ex	EC2	2D materials database expansion
+SB05125	ex	EC3	DFT precision verification dataset, no record contribution
+SB05126	ex	EC1	nanoribbon device properties, title only
+SB05127	ex	EC1	MoS2 nanoribbon transistor simulation
+SB05128	ex	EC1	solvated electrons in molten salts
+SB05129	ex	EC1	ML software library
+SB05130	ex	EC2	2D transport properties database, title only
+SB05131	ex	EC1	topological analysis of ion migration
+SB05132	ex	EC1	glass conductivity scaling
+SB05133	ex	EC1	automated Wannier Hamiltonians
+SB05134	ex	EC3	MOF ML software ecosystem, no record contribution
+SB05135	ex	EC1	finite differencing numerics
+SB05136	ex	EC1	machine-learned force field accuracy
+SB05137	ex	EC5	review of 2D dielectrics, title only
+SB05138	ex	EC1	ZnO surface defects simulation, title only
+SB05139	ex	EC2	simulated spectra database
+SB05140	ex	EC1	literature data extraction workflow, not execution record
+SB05141	ex	EC1	quantum optics measurement scheme
+SB05142	unsure		distributed simulation workflow platform with production database, record unclear
+SB05143	ex	EC3	automated GW workflow, no provenance contribution
+SB05144	ex	EC1	phonon software, title only
+SB05145	ex	EC1	thermodynamic properties method
+SB05146	ex	EC2	alloy property database
+SB05147	ex	EC2	materials data repository, no run record
+SB05148	ex	EC1	interface design algorithm
+SB05149	ex	EC5	review of data-driven nanomaterials
+SB05150	ex	EC2	research data management, title only
+SB05151	ex	EC2	2D materials database
+SB05152	ex	EC1	ML heat capacity prediction
+SB05153	ex	EC2	storage infrastructure for materials data
+SB05154	ex	EC1	GNN cathode property prediction
+SB05155	ex	EC1	MOF discovery challenges, title only
+SB05156	ex	EC3	instrument flows patterns, no record contribution
+SB05157	ex	EC1	glass conductivity theory
+SB05158	ex	EC1	ML crystal stability interpretation
+SB05159	ex	EC5	review of ML for alloys
+SB05160	ex	EC1	DeepFM MOF property prediction, title only
+SB05161	ex	EC1	nanoribbon transport simulation, title only
+SB05162	ex	EC1	graph descriptor for ML, title only
+SB05163	ex	EC1	Weyl semimetal DFT
+SB05164	ex	EC5	review of data-driven materials design
+SB05165	ex	EC1	half-Heusler phase, title only
+SB05166	ex	EC5	review of integrated ML models
+SB05167	ex	EC5	perspective on AI materials discovery
+SB05168	ex	EC3	MD trajectory sharing platform, no provenance model
+SB05169	ex	EC5	review of polymer blend modeling
+SB05170	ex	EC2	materials database web ecosystem
+SB05171	unsure		materials workflow and database framework, record unclear
+SB05172	ex	EC5	perspective on ML in chemistry
+SB05173	ex	EC1	Dirac points physics, title only
+SB05174	ex	EC1	Cu-Zn alloying simulation
+SB05175	ex	EC1	CuInS2 phases study
+SB05176	ex	EC1	Janus monolayer first-principles, title only
+SB05177	ex	EC2	AI toolkit over FAIR materials data
+SB05178	unsure		metadata schema for computational calculations and workflows
+SB05179	ex	EC1	transport simulation of devices, title only
+SB05180	ex	EC1	photocatalyst discovery, title only
+SB05181	ex	EC1	ML free energy method
+SB05182	ex	EC3	instrument flows patterns, no record contribution
+SB05183	ex	EC2	FAIR data infrastructure perspective
+SB05184	ex	EC1	education software platform
+SB05185	ex	EC1	HPC infrastructure, title only
+SB05186	ex	EC1	finite-size effects in simulations
+SB05187	ex	EC1	Prussian blue first-principles study
+SB05188	ex	EC1	water viscosity simulation
+SB05189	ex	EC1	catalysis computations, title shows no record focus
+SB05190	ex	EC2	zeolite structure dataset
+SB05191	ex	EC1	formula search for crystal stability
+SB05192	ex	EC1	magnetic anisotropy ML, title only
+SB05193	ex	EC1	force field correction method
+SB05194	ex	EC5	review of stability prediction
+SB05195	ex	EC1	inverse design database, no record
+SB05196	ex	EC3	high-throughput workflow for Cs-Te, no provenance contribution
+SB05197	ex	EC1	thermal transport theory
+SB05198	ex	EC1	heat transport simulation
+SB05199	ex	EC5	perspective on battery AI toolkit
+SB05200	ex	EC1	MOF descriptors for sorption
+SB05201	ex	EC5	perspective on materials informatics
+SB05202	ex	EC5	review of deep learning in materials
+SB05203	ex	EC1	remote collaboration commentary
+SB05204	ex	EC1	crystal similarity algorithm
+SB05205	ex	EC1	superconductivity method implementation
+SB05206	ex	EC5	catalysis grand challenges, title only
+SB05207	ex	EC2	hypothetical MOF database
+SB05208	ex	EC2	materials data API library, no abstract
+SB05209	ex	EC1	reaction network exploration chemistry
+SB05210	ex	EC1	materials informatics web apps
+SB05211	ex	EC5	review of photocathode ab initio
+SB05212	ex	EC5	review of chemistry education software
+SB05213	ex	EC1	computational chemistry teaching
+SB05214	ex	EC1	oxygen ionosorption chemistry
+SB05215	ex	EC1	perovskite structural prototypes
+SB05216	ex	EC1	ML oxidation state assignment
+SB05217	ex	EC5	critical review of energy materials discovery
+SB05218	ex	EC1	computational chemistry teaching
+SB05219	ex	EC5	overview of ML for battery materials
+SB05220	ex	EC5	review of Pb-free semiconductors
+SB05221	ex	EC5	review of electronic-structure methods
+SB05222	ex	EC1	neural network potential, title only
+SB05223	ex	EC5	review of catalyst data sharing problem
+SB05224	ex	EC5	perspective on battery AI vision
+SB05225	ex	EC1	training data effect on potentials
+SB05226	ex	EC1	Bayesian force field simulation
+SB05227	ex	EC1	recommendation of nanoporous materials
+SB05228	ex	EC2	materials data API specification
+SB05229	ex	EC5	review of ML for energy materials
+SB05230	ex	EC1	code interoperability for simulations
+SB05231	ex	EC1	mobility screening physics
+SB05232	ex	EC1	dielectric first-principles study
+SB05233	ex	EC1	functional performance for photocathodes
+SB05234	ex	EC2	commentary on materials databases, title only
+SB05235	ex	EC1	pentagonal material physics
+SB05236	ex	EC5	review of quantum ML
+SB05237	ex	EC1	explainable MPNN for adsorption
+SB05238	ex	EC1	cloud training infrastructure for courses
+SB05239	ex	EC1	layered material vibration modes
+SB05240	ex	EC1	pore analysis software
+SB05241	ex	EC1	mobility screening physics
+SB05242	ex	EC5	review of ML for materials design
+SB05243	ex	EC1	active learning algorithm for materials
+SB05244	ex	EC1	HPC REST API, no record
+SB05245	ex	EC5	perspective on adsorption modeling
+SB05246	ex	EC1	neural network potential for Al-Cu
+SB05247	ex	EC1	ice phase search
+SB05248	ex	EC5	review of porous material screening
+SB05249	ex	EC1	atomic environment selection method
+SB05250	ex	EC1	pore analysis code update
+SB05251	ex	EC5	perspective on digital reticular chemistry
+SB05252	ex	EC1	Bayesian force field simulation
+SB05253	ex	EC1	numerical precision across DFT codes
+SB05254	ex	EC1	graphene potential fitting
+SB05255	ex	EC5	overview of ML for materials properties
+SB05256	ex	EC1	2D semiconductor conductivity profiling
+SB05257	ex	EC1	DFT database uncertainty comparison
+SB05258	ex	EC2	Wannier Hamiltonian database
+SB05259	ex	EC3	messaging library for workflow engine, no record
+SB05260	ex	EC6	editorial guide on ML practice
+SB05261	ex	EC1	physical battery experiment automation, not computational run
+SB05262	ex	EC1	Heusler thermoelectric DFT, title only
+SB05263	ex	EC1	experimental materials data platform
+SB05264	ex	EC1	ML for electrolytes, title only
+SB05265	ex	EC1	neutron spectra calculation, title only
+SB05266	ex	EC1	ML for magnesium alloys, title only
+SB05267	ex	EC2	research asset metadata models
+SB05268	ex	EC1	pore analysis software, title only
+SB05269	unsure		data models for reproducibility platforms, title suggests run record
+SB05270	ex	EC6	software distribution product, title only
+SB05271	in		file system records computation and reconstructs causal workflow
+SB05272	unsure		notebook rerun output comparison for reproducibility
+SB05273	ex	EC1	Jupyter platform bug study
+SB05274	ex	EC5	survey of MIMIC datasets
+SB05275	unsure		knowledge graph of notebook reproducibility dataset
+SB05276	unsure		reproducibility tool recording environment of experiments
+SB05277	unsure		large-scale notebook rerun reproducibility study
+SB05278	ex	EC3	experiment search tool, notebooks as input only
+SB05279	unsure		notebook reproducibility analysis with reruns
+SB05280	ex	EC1	human labeling practice study
+SB05281	ex	EC3	notebook documentation generation tool
+SB05282	ex	EC3	notebook documentation generation, title only
+SB05283	ex	EC4	vehicular network blockchain authentication
+SB05284	ex	EC1	EEG pathology detection model
+SB05285	ex	EC1	epidemic forecasting model
+SB05286	ex	EC1	COVID image classification
+SB05287	ex	EC5	survey of federated learning for IoT
+SB05288	ex	EC4	drone blockchain latency analysis
+SB05289	ex	EC4	edge service auction mechanism
+SB05290	ex	EC1	federated COVID detection method
+SB05291	ex	EC4	voice attack on control systems
+SB05292	ex	EC1	blockchain federated learning, data integrity only
+SB05293	ex	EC4	IoT authentication framework
+SB05294	ex	EC1	adversarial examples on diagnosis models
+SB05295	ex	EC1	image encryption chaotic map
+SB05296	ex	EC1	differentially private federated learning
+SB05297	ex	EC5	survey of edge deep learning
+SB05298	ex	EC1	private decentralised learning fairness
+SB05299	ex	EC1	reputation-aware federated learning concept
+SB05300	ex	EC1	COVID detection edge framework
+SB05301	ex	EC1	medical image denoising
+SB05302	ex	EC1	COVID diagnosis edge framework
+SB05303	ex	EC5	overview of federated learning for 6G
+SB05304	ex	EC1	wireless collaborative federated learning
+SB05305	ex	EC4	blockchain trust for IoT devices
+SB05306	ex	EC4	blockchain protocol throughput
+SB05307	ex	EC1	blockchain federated data sharing
+SB05308	ex	EC1	sign language recognition
+SB05309	ex	EC1	blockchain secure federated learning, no run record
+SB05310	ex	EC1	crowd computing with blockchain
+SB05311	ex	EC1	blockchain smart agent for federated learning
+SB05312	ex	EC1	federated learning resource allocation
+SB05313	ex	EC1	privacy-preserving aggregation
+SB05314	ex	EC1	federated learning for vehicular privacy
+SB05315	ex	EC5	review of edge machine learning
+SB05316	ex	EC1	federated learning on IoT devices
+SB05317	ex	EC5	vision article on federated learning in 6G
+SB05318	ex	EC1	federated learning compression
+SB05319	ex	EC1	neural networks on encrypted data
+SB05320	ex	EC1	blockchain federated learning consensus, no record focus
+SB05321	ex	EC1	federated vs split learning performance
+SB05322	ex	EC1	federated traffic prediction
+SB05323	ex	EC1	weighted federated learning MPC
+SB05324	ex	EC5	survey of federated learning threats
+SB05325	ex	EC1	blockchain federated learning latency
+SB05326	ex	EC1	personalized federated learning
+SB05327	ex	EC1	blockchain federated learning for vehicles
+SB05328	ex	EC1	blockchain tracking of privacy budget use
+SB05329	ex	EC4	device authentication protocol
+SB05330	ex	EC1	homomorphic encryption for federated learning, title only
+SB05331	ex	EC5	review of IoT health security
+SB05332	ex	EC1	blockchain federated learning for railway
+SB05333	ex	EC5	survey of IoT security, title only
+SB05334	ex	EC1	reinforcement learning resource management, title only
+SB05335	ex	EC5	review of e-health security, title only
+SB05336	ex	EC1	data fusion for COVID, title only
+SB05337	ex	EC1	blockchain aggregation for prediction, title only
+SB05338	ex	EC4	intrusion detection in IoT networks, title only
+SB05339	unsure		blockchain-based federated learning with auditability and reputation
+SB05340	ex	EC5	systematic review of IoMT authentication
+SB05341	ex	EC5	survey of privacy-preserving healthcare AI
+SB05342	ex	EC1	federated learning and blockchain for IoT trust, title only
+SB05343	ex	EC1	federated learning for network self-healing
+SB05344	ex	EC1	blockchain health record sharing, no run record
+SB05345	ex	EC1	supply chain survey study
+SB05346	ex	EC1	healthcare IoT security framework
+SB05347	ex	EC5	status review of disease monitoring, title only
+SB05348	ex	EC1	blockchain federated intrusion detection
+SB05349	ex	EC1	blockchain federated healthcare data management
+SB05350	ex	EC1	blockchain consensus for federated learning
+SB05351	ex	EC1	supply chain empirical study, title only
+SB05352	ex	EC1	federated trust management for vehicles
+SB05353	ex	EC5	review of sleep IoT detection
+SB05354	unsure		hash-chained tamper-evident log of ML experiment runs
+SB05355	ex	EC5	systematic review of wearable FL interoperability
+SB05356	ex	EC5	review of blockchain healthcare IoT
+SB05357	ex	EC5	systematic review of IoMT federated learning
+SB05358	ex	EC1	medical records mobile app
+SB05359	ex	EC1	semi-decentralized federated learning, title only
+SB05360	ex	EC1	IoT healthcare security framework, title only
+SB05361	ex	EC1	federated diagnosis pandemic simulation
+SB05362	ex	EC5	review of blockchain and federated learning
+SB05363	ex	EC5	systematic review of blockchain federated learning
+SB05364	ex	EC1	medical data blockchain, title only
+SB05365	ex	EC1	seizure prediction model
+SB05366	ex	EC5	survey of federated learning in healthcare
+SB05367	ex	EC1	blockchain framework efficiency for federated learning
+SB05368	ex	EC4	IoT network security system
+SB05369	ex	EC1	blockchain access control for federated updates
+SB05370	unsure		blockchain stores model predictions with hash and timestamp for auditability
+SB05371	ex	EC5	bibliometric analysis of blockchain archives
+SB05372	ex	EC5	survey of federated learning authentication
+SB05373	ex	EC5	systematic review of federated healthcare aggregation
+SB05374	ex	EC1	blockchain multimedia processing for health IoT
+SB05375	ex	EC5	systematic review of secure federated learning
+SB05376	ex	EC5	bibliometric analysis of blockchain federated learning
+SB05377	ex	EC1	federated healthcare classification model
+SB05378	ex	EC1	zero-knowledge proofs for federated intrusion detection
+SB05379	ex	EC4	IoT intrusion detection framework
+SB05380	ex	EC5	review of federated learning in electricity markets
+SB05381	ex	EC1	adversarial attack detection model
+SB05382	ex	EC1	federated diabetes prediction
+SB05383	ex	EC5	systematic review of mHealth threats
+SB05384	unsure		federated learning model traceability via blockchain, early prototype
+SB05385	ex	EC1	federated selection and incentive, title only
+SB05386	ex	EC1	decentralized training for IoT, title only
+SB05387	ex	EC1	IoT electronic evidence integrity
+SB05388	ex	EC1	federated learning and blockchain for health, title only
+SB05389	ex	EC5	blockchain vulnerability analysis, title only
+SB05390	ex	EC5	survey of federated learning for CPS
+SB05391	ex	EC1	blockchain trust model for federated learning
+SB05392	ex	EC5	systematic review of blockchain in healthcare AI
+SB05393	ex	EC4	intrusion detection with blockchain record of threats
+SB05394	ex	EC1	sidechain framework for federated learning
+SB05395	ex	EC1	patient record privacy techniques
+SB05396	ex	EC5	survey of Web 3.0 technologies
+SB05397	ex	EC5	survey of IoT security
+SB05398	ex	EC1	healthcare IoT overview
+SB05399	ex	EC1	federated fall detection
+SB05400	ex	EC1	contact tracing privacy
+SB05401	ex	EC5	survey of blockchain federated learning in health
+SB05402	ex	EC1	trust model for medical data sharing, title only
+SB05403	ex	EC5	review of blockchain and AI
+SB05404	ex	EC1	blockchain federated learning architecture for IoMT
+SB05405	ex	EC1	quantum federated learning security
+SB05406	ex	EC1	document integrity on blockchain

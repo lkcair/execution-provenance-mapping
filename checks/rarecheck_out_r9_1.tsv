@@ -1,0 +1,60 @@
+id	facet	value	verdict	quote	where	note
+C07915	behaviors	routing	CORRECT	Every agent transition, delegation event, tool invocation, and retrieval result is recorded through	Sec 3 persistence and provenance layer	Router picks among registered agents (Sec 3.1) and delegation events are in the execution trace
+C08034	model	ontology_other	BORDERLINE	(iii) Compliance auditing: ontology graphs and	Intro contributions	Ontology graphs align policy data-type hierarchy with runtime annotations; the run record itself is not modeled in an ontology
+C08034	reasoning	rules_on_demand	BORDERLINE	automata-based checking that link the privacy policy model with	Intro contributions	Automata check runtime annotations against policy online; a compliance check, not reachability or inference over a stored record
+C08170	integrity_scope	run	CORRECT	complete execution trace across all turns	Sec 4 zkVM proof	Final proof covers whole multi-turn execution trace
+C08528	behaviors	routing	WRONG	4) Logic and Control Nodes	Sec 3 dataset	Failure traces of Dify/Coze workflows; conditional nodes are workflow branching, no routing decision among candidate agents is recorded or analyzed
+C08869	behaviors	routing	BORDERLINE	the orchestrator can route to human review or intervene	Sec 3 protocol	Message states (needsHumanDecision) support routing by the orchestrator but the routing decision is not itself recorded
+C10175	behaviors	parallel	WRONG	Non-determinism: AI agents allow parallel com-	Sec on challenges	Only a remark on agents; the monitored state record holds no parallel branches
+C11159	integrity_scope	chain_of_runs	WRONG	"previous_event_hash": "sha512:<digest>",	Sec 3 event object	Chain links events by sequence number; no run or workflow instance is chained to others
+C11213	integrity_scope	run	CORRECT	The evidence records for a workflow are chained into a tamper-evident structure	Sec 7 audit substrate	Hash chain or Merkle structure over the records of a workflow
+C11213	reasoning	rules_on_demand	WRONG	composes evidence record e(a) (structured, tamper-evident, reconstructible)	Sec 4 architecture	Policy adjudication per action and signed evidence; no reachability or inference over the record
+C11379	model	ontology_other	CORRECT	contains 69 owl:Class declarations once subtypes, support classes, and named categories are counted.	Abstract	Own OWL supervisory-evidence ontology
+C11379	model	prov_o	BORDERLINE	reuses GDPRov, DPV, and PROV-O through owl:imports	Abstract	PROV-O reused in 2 slots and imported; model is not itself a PROV extension
+C11379	reasoning	rules_on_demand	WRONG	made structurally checkable through SHACL shapes for	Abstract	SHACL validation of completeness, not reachability or inference; SHACL throughput left as future work
+C11410	behaviors	routing	CORRECT	a controller (cen-	Sec 3.B MAT record	Each step record holds the acting agent chosen by the controller and delegation actions
+C11410	reasoning	rules_on_demand	BORDERLINE	Message-Action Trace records that are checked against	Sec 3	Step and trace contracts are verified online on the trace; verdict checks, not inference or reachability
+C11537	evaluation	industrial	CORRECT	Deployed at U BER for over ten months, ADR has sustained reliable detection in production	Abstract	Production deployment at Uber
+C11831	integrity_scope	run	CORRECT	Reapplying ordered commits from the same initial state reproduces the final state and event digest.	Sec 3 replay	Event digest over the run commit sequence, verified by replay
+C11832	contribution	integration	CORRECT	framework-independent governance representation that represents heterogeneous	Sec 1 contributions	Projects configurations of heterogeneous frameworks into one model; records are configurations plus runtime observations
+C11832	reasoning	materialized_closure	BORDERLINE	reachable dependent revisions receive the Propagated state	Sec 5.5 Fig 9	Propagated impact states are assigned per revision by least fixed point; storage form left to the implementation
+C11879	behaviors	routing	BORDERLINE	The only way the orchestrator can talk to the subagents	Sec 2 testbed	Orchestrator assigns orders to nearest subagent and messages are routed via daisy chain, logged; simulation testbed, not a record of routing decisions as such
+C11881	model	ontology_other	CORRECT	platform-agnostic semantic model for enterprise	Abstract	Own OWL ontology (AOW)
+C11881	model	prov_o	CORRECT	Actor is a prov:Agent , Action is a	Sec 5 provenance	Classes specialize PROV-O terms and provenance attributes use PROV-O
+C11881	reasoning	rules_on_demand	BORDERLINE	The query queries/explain-result.rq traces each Result to its	Sec 9	SPARQL queries evaluated on the graph reconstruct fixed intent-action-result chains; not recursive reachability
+C11917	integrity_scope	run	CORRECT	fingerprint of the entire audit session which should be signed by	Sec 3	Signed transcript hash chain covers the whole audit session
+C11972	reasoning	labeling_index	WRONG	stable interval names from trajectory content and nesting them	Sec 3	Nested intervals for profiling, not a reachability labeling index
+C12419	integrity_scope	chain_of_runs	WRONG	forming a singly-linked chain per user.	Sec 1	Consent chain of records per caller-callee pair and per-action adherence trail; no run is chained
+C13106	behaviors	routing	BORDERLINE	Correct route/tool@k (all-or-nothing match of the	Abstract	Route selection among analysis tools is benchmarked and the audit bundle links plan and tool calls; routes are tools not agents
+C13140	integration	joint_query	WRONG	Cross-domain verification allows any party	Sec 9	Events of several domains are committed and verified by inclusion proof; no query over multiple sources
+C13140	integrity_scope	chain_of_runs	WRONG	Third, the batch index is incremented monotonically with each	Sec 5	Batches by time window, not by run
+C13296	behaviors	parallel	WRONG	handled through a series of LLM queries and tool calls.	Sec 3.2	Serving-performance traces of queries and tool calls with dependencies; no parallel branches and joins recorded as such
+C13296	behaviors	routing	WRONG	specialized sub-agents executed each sub-plan.	Sec 4	Trace holds LLM queries; no routing decision among agents is recorded or analyzed
+C13405	integrity_scope	run	CORRECT	a cryptographically signed attestation that binds the session’s call record to the TEE	Sec 2	TRACE Claim signed at session close over hash-chained audit log
+C13741	reasoning	rules_on_demand	WRONG	backward tracing and reconstruction of multi-stage	Sec 3.1	Flow reconstruction by graph path building plus LLM judgment; no rule evaluation over the record at query time
+C14116	explanation_as_provenance	yes	CORRECT	stored as a GraphDiff linked to the aligned trajectories by	Sec on twin	Counterfactual twin differences are stored as GraphDiff nodes linked by diverges_from edges
+C14275	model	ontology_other	CORRECT	The Evaluation Intelligence Ontology (EIO) provides the	Abstract	Own ontology of evidence claims
+C14275	reasoning	rules_on_demand	CORRECT	and every EIO rule that can be recomputed from the record and the release.	Sec 7 verify	Witness and proof status are derived by rules from the record at verify time
+C14802	reasoning	rules_on_demand	BORDERLINE	Property sufficiency is necessary but not enough.	Sec 3	Evidence admission evaluated at decision time under current state; conceptual architecture, not reachability or inference
+C15083	reasoning	rules_on_demand	BORDERLINE	if support and all relevant support is stale:	Sec on claim status	Claim status derived by declared rules over linked evidence; design disclosure without evaluation
+C15181	behaviors	routing	BORDERLINE	tool or sub-agent selection justification),	Sec on agentic extension	Proposed delegation-aware trace schema; future extension, not evaluated
+C15655	reasoning	rules_on_demand	BORDERLINE	Visibility is evaluated separately from matching.	Sec 3.2	Governed expectations matched on observations at runtime; monitoring, not inference over a stored record
+C16569	integrity_scope	run	BORDERLINE	Approvals should bind to a trace hash,	Sec on threats	Conceptual certificate over the execution trace; hash binding only suggested
+C16683	behaviors	routing	BORDERLINE	supplies a further observation of the selected branch.	Sec 3	Route metadata of LangGraph branches observed when available; branch not agent choice
+C16683	contribution	integration	CORRECT	The A2A adapter covers wrapped discovery, messages, task operations, status updates, artefacts,	Sec 3	Adapters for LangGraph, MCP and A2A into one canonical event layer
+C17191	behaviors	parallel	CORRECT	concurrent in the causal sense Mazurkiewicz [1987].	Sec 3	Causal trace with concurrent events and canonical linearization; 50-way parallel batch evaluated
+C17191	integrity_scope	run	CORRECT	Recorder seals the causal stream	Fig 1	Merkle sealing and hash linking of the full trace of a governed execution
+C17630	integrity_scope	chain_of_runs	WRONG	Inter-event integrity is maintained through the Merkle tree structure rather than	Sec 4	One append-only Merkle log of actions; no run concept chained
+C17666	behaviors	parallel	CORRECT	or worker nodes; dependency edges; task and environment state; actions such as messages, model	Sec 3 card	Rollout card holds worker nodes, dependency edges, timing and cancelled branches
+C17688	reasoning	rules_on_demand	BORDERLINE	evaluates the predicates incre-	Sec 1	Temporal compliance predicates (MFOTL, Rego) evaluated online over trace; verdicts not reachability
+C18750	contribution	integration	CORRECT	Network telemetry integrations ingest existing SASE and firewall logs.	Sec 4	Correlation across API, network and endpoint planes
+C18750	evaluation	industrial	CORRECT	production enterprise environment with over 2,500 cloud identity provider users across multiple MCP	Abstract	Evaluated in a production enterprise
+C19018	reasoning	rules_on_demand	CORRECT	induces a rule library R of probabilistic Horn clauses.	Sec 1	Mined Horn clauses applied to trace graph windows at runtime
+C19058	behaviors	routing	WRONG	featuring a Coder and a Reviewer agent.	Sec 4.1	Demo trace of two agents; no routing decision recorded
+C19058	reasoning	labeling_index	WRONG	hybrid semantic-lexical retrieval	Sec 3.3	Retrieval index for experience, not a reachability or labeling index
+C19070	integrity_scope	run	CORRECT	per-run hash chain inside an RFC 6962 Merkle tree [8]	Sec 1	One Tracekit run per box with hash chain
+C19071	behaviors	parallel	WRONG	spawns sub-agents that work in parallel.	Sec 1	Motivation only; record is ordered action log, no branch and join structure
+C19071	contribution	integration	BORDERLINE	25 integrations (5 stable)	Sec 3	Many framework adapters feed one signed format, but the main contribution is tamper-evident auditing
+C19071	explanation_as_provenance	yes	CORRECT	each test is a signed why.finding in a findings run.	Sec 6	Causal attribution results stored as signed evidence
+C19071	integrity_scope	chain_of_runs	CORRECT	run-set (a leaf range with a consistency proof) shows which runs were registered and finalised in a window	Sec 5	Per-tenant registry Merkle log over runs
+C19391	reasoning	rules_on_demand	BORDERLINE	each rule is evaluated when its trigger action is proposed,	Sec 4	Runtime enforcement of specifications, not inference over a stored record

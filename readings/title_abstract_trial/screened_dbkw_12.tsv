@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C05090	ex	EC1	LLM origin attribution, no run record
+C05091	ex	EC4	MRI contrast agents chemistry
+C05092	ex	EC4	honeybee physiology
+C05093	ex	EC4	MARL game overview
+C05094	ex	EC4	cell toxicology
+C05095	ex	EC4	nanomedicine liposomes
+C05096	ex	EC4	quantum foundations
+C05097	ex	EC4	driving planner module
+C05101	ex	EC4	stochastic games formal model
+C05102	ex	EC4	RL agent software package
+C05103	ex	EC4	pharmaceutical nanocapsules
+C05104	ex	EC4	wellness tourism
+C05105	ex	EC4	clinical microbiology device
+C05106	ex	EC4	set autoencoder multi-agent learning
+C05107	ex	EC3	memory poisoning defense, no run record
+C05108	ex	EC4	aerial target monitoring control
+C05109	ex	EC3	LLM persona personality evaluation
+C05110	ex	EC4	antimicrobial resistance perspective
+C05111	ex	EC4	nanoparticle antibody conjugates
+C05112	ex	EC4	nanosphere cancer therapy
+C05114	ex	EC4	breast cancer stem cells
+C05116	ex	EC4	flow field denoising RL
+C05119	ex	EC4	ZnO nanoparticle synthesis
+C05120	ex	EC4	apoptosis fluorescent probe
+C05121	ex	EC4	Dec-POMDP policy evaluation
+C05122	ex	EC4	distributional LQR theory
+C05123	ex	EC4	PCOS medical review
+C05124	ex	EC4	silver nanoparticles Spirulina
+C05125	unsure		paradata documenting AI processes, conceptual
+C05128	ex	EC4	robotic needle threading
+C05129	ex	EC4	miRNA leukemia therapy
+C05130	ex	EC4	fish movement prediction
+C05132	ex	EC4	predictive oncology AI
+C05133	ex	EC4	game testing RL agent
+C05134	ex	EC4	cobalt biology review
+C05136	ex	EC4	editorial preview, no AI relevance
+C05137	ex	EC4	population protocol privacy theory
+C05138	ex	EC4	vehicular MARL optimization
+C05139	ex	EC3	LLM cooperative agent framework
+C05140	ex	EC4	inverse optimal control
+C05142	ex	EC6	workshop proceedings front matter
+C05143	ex	EC4	rural e-commerce labor
+C05144	ex	EC4	archaeology clay figurines
+C05145	ex	EC3	interactive learning framework for agents
+C05146	ex	EC4	gastric ulcer rats
+C05148	ex	EC4	epidemic contact tracing
+C05149	ex	EC1	no abstract, prototyping title only
+C05152	ex	EC4	OS host provenance graph intrusion
+C05153	ex	EC4	POMDP representation learning theory
+C05161	ex	EC4	OS system call provenance dataset
+C05162	ex	EC4	OS system call provenance dataset
+C05164	ex	EC4	FOND planner
+C05165	ex	EC4	brain aging psychology
+C05166	ex	EC4	UCAV reconnaissance DRL
+C05167	ex	EC1	Kubernetes telemetry push versus pull, no AI or workflow
+C05168	ex	EC4	nanoparticle SERS detection
+C05169	ex	EC4	satellite routing Q-learning
+C05170	ex	EC4	Q-learning convergence theory
+C05171	ex	EC4	network routing MARL
+C05172	ex	EC4	DNA origami nanodevices
+C05173	ex	EC4	epistemic logic announcements
+C05174	ex	EC4	nuclear spin polarization
+C05175	ex	EC4	pulmonary imaging workshop report
+C05176	ex	EC4	fibroids disparities review
+C05177	ex	EC4	activity recognition ensemble
+C05178	ex	EC4	robot coverage control
+C05179	ex	EC4	antibiotic clinical review
+C05181	ex	EC1	cataloguing authority control
+C05182	ex	EC4	multi-agent path finding policy
+C05183	ex	EC4	in-cell NMR metabolism
+C05184	ex	EC4	MRI motion monitoring radiotherapy
+C05185	ex	EC4	battery swapping MARL scheduling
+C05186	ex	EC1	no abstract, CRISP-DM process model title
+C05188	ex	EC4	social media influencers
+C05189	ex	EC4	carbon nanomaterials review
+C05190	ex	EC4	ruminant bloat
+C05191	ex	EC4	thiazolidinone anticancer chemistry
+C05192	ex	EC4	metaheuristic optimizer review
+C05193	ex	EC4	mpox review
+C05194	ex	EC4	wastewater epidemiology review
+C05195	ex	EC4	aptamer biosensor review
+C05196	ex	EC4	public health concepts
+C05198	ex	EC4	offline RL transformer memory
+C05199	ex	EC4	naming game symbol emergence
+C05201	ex	EC3	no abstract, agent self-reflection memory title
+C05203	ex	EC4	teacher education policy
+C05204	ex	EC4	behavior cloning imitation
+C05205	ex	EC4	political process tracing
+C05206	ex	EC4	pharmaceutical nitrosamine impurities
+C05207	ex	EC4	label placement MARL
+C05208	ex	EC4	board game RL agents
+C05209	ex	EC4	wireless RSS threshold RL
+C05210	ex	EC4	air combat RL
+C05211	ex	EC4	youth mental health apps
+C05212	ex	EC4	fiscal economics regression
+C05213	ex	EC1	no abstract, relational agency ontology philosophy
+C05214	ex	EC4	social interaction vision
+C05216	ex	EC4	RL representation SVD
+C05217	ex	EC4	bronze patina archaeology
+C05218	ex	EC4	health audit-study economics replication
+C05219	ex	EC4	carbon flow blockchain traceability, power grid
+C05220	ex	EC4	no abstract, MARL PPO knowledge graph
+C05221	ex	EC4	UAV reconnaissance model
+C05222	ex	EC4	wargame MADDPG
+C05223	ex	EC4	trade supply disruption model
+C05224	ex	EC4	distributed state estimation control
+C05225	ex	EC4	prostate cancer cells
+C05226	ex	EC1	criminal responsibility legal analysis
+C05227	ex	EC4	glycopeptide antibiotic evolution
+C05228	ex	EC3	LLM agent policy optimization
+C05229	ex	EC4	construction supply chain blockchain review
+C05230	ex	EC4	police encounters video study
+C05231	ex	EC4	MARL discrete communication
+C05232	ex	EC4	risk-sensitive MARL
+C05233	ex	EC4	EV charging MARL
+C05234	ex	EC4	queue workload allocation RL
+C05235	ex	EC4	MARL communication defense
+C05236	ex	EC4	goal and plan recognition
+C05237	ex	EC4	recurrent RL rover
+C05238	ex	EC4	robust RL adversaries
+C05239	ex	EC4	clove medicinal use
+C05240	ex	EC4	m6A retinal disease
+C05241	ex	EC4	gold nanoparticle synthesis
+C05242	ex	EC4	turmeric clinical trials review
+C05243	ex	EC4	knowledge brokers health review
+C05244	ex	EC4	zinc in cancer review
+C05246	ex	EC3	formal model verification, no execution record
+C05247	unsure		runtime verification of MAS events in JaCaMo
+C05248	ex	EC3	LLM social network simulation
+C05250	ex	EC4	pricing mechanism bandit
+C05251	ex	EC4	safe RL theory
+C05252	ex	EC4	no abstract, waterway safety assessment
+C05253	ex	EC4	no abstract, shield construction safety
+C05254	ex	EC1	AI regulation sandboxes politics
+C05256	ex	EC4	network routing MARL
+C05257	ex	EC4	safe MARL actor-critic
+C05258	ex	EC4	robotic football MARL
+C05259	ex	EC4	zero-trust network defense policy
+C05260	ex	EC4	autonomous driving prediction
+C05261	ex	EC1	no abstract, text-to-query graph database
+C05262	ex	EC4	toxicology pathology guidance
+C05263	ex	EC4	traditional medicine markers
+C05264	ex	EC4	economic screening model
+C05265	ex	EC1	image provenance, media not execution
+C05266	ex	EC1	RPA data security configuration
+C05267	ex	EC4	chatbot failure recovery marketing
+C05268	ex	EC4	selenium prostate review
+C05270	ex	EC4	electrochemical genosensor
+C05271	ex	EC4	photoelectrochemical immunoassay
+C05273	ex	EC4	recommerce pricing RL agents
+C05274	ex	EC4	curriculum RL
+C05275	ex	EC4	CT contrast agent
+C05276	ex	EC4	semantic communication control
+C05277	ex	EC4	RL memory interpretability
+C05279	ex	EC4	sepsis lung injury compounds
+C05280	ex	EC4	query auto-suggestion
+C05281	ex	EC4	no abstract, LLM planning POMDP
+C05282	ex	EC4	SERS detection chemistry
+C05283	ex	EC4	SERS bacteria classification
+C05284	ex	EC4	edge computing energy scheduling
+C05285	ex	EC4	cardiovascular physiology sex variable
+C05286	ex	EC4	neuronal cell line models
+C05287	ex	EC4	hydroplastic wood materials
+C05288	ex	EC4	active matter physics
+C05289	ex	EC4	no abstract, silver nanoparticle synthesis
+C05290	ex	EC4	active visual reconstruction
+C05291	ex	EC4	belief space planning
+C05292	ex	EC3	LLM opinion dynamics simulation
+C05293	ex	EC4	trust calibration POMDP
+C05294	ex	EC4	electrochemical pollutant sensor
+C05295	ex	EC4	glutathione LC-MS method
+C05296	ex	EC4	no abstract, commonsense knowledge graph
+C05297	ex	EC4	social motivation MARL training
+C05298	ex	EC4	soft robot imitation learning
+C05300	ex	EC4	security games theory
+C05301	ex	EC4	metaverse logic
+C05302	ex	EC4	housing spatial design
+C05303	ex	EC4	vanadium spectrophotometry
+C05304	ex	EC4	speech emotion recognition
+C05305	ex	EC4	MARL return decomposition
+C05308	ex	EC4	aminophenol pollutant review
+C05309	ex	EC4	no abstract, no-regret learners game theory
+C05310	ex	EC4	RL world models
+C05311	ex	EC4	strategy logic complexity
+C05312	ex	EC4	strategy extraction single-agent games
+C05313	ex	EC4	multi-robot confrontation MARL
+C05314	ex	EC4	polysaccharide bioactivity
+C05315	ex	EC4	state space models RL
+C05316	ex	EC4	corrosion inhibitor sulfur dots
+C05317	ex	EC4	PET imaging guideline
+C05318	ex	EC4	chemoprevention supplementary figure
+C05319	ex	EC4	chemoprevention supplementary tables
+C05322	ex	EC1	no abstract, embedded MAS resource swapping
+C05323	ex	EC4	sweat diagnostics
+C05324	ex	EC4	no abstract, nano-agent chemotherapy
+C05325	ex	EC4	biochar arsenic remediation
+C05326	ex	EC4	photocatalyst synthesis
+C05328	ex	EC4	oncolytic nanosystems
+C05329	ex	EC4	edge ML task scheduler
+C05330	ex	EC4	CAR-T IL-12 delivery
+C05331	ex	EC4	HER2 cancer review
+C05332	ex	EC4	edge ML scheduling MARL
+C05333	ex	EC4	embodied object navigation
+C05334	ex	EC4	human gaze collaboration
+C05335	ex	EC4	economic simulator MARL
+C05336	ex	EC4	human team skill metrics
+C05337	ex	EC4	OS provenance graph APT explainability
+C05338	ex	EC4	goal recognition planning
+C05339	ex	EC4	gadolinium retention review
+C05341	ex	EC4	abscopal effect oncology
+C05342	ex	EC4	adversarial robustness
+C05343	ex	EC1	recommender amplification agent model
+C05345	ex	EC4	editorial, no AI relevance
+C05346	ex	EC4	TiO2 photocatalytic fabrics
+C05347	ex	EC4	RL benchmark environment
+C05348	unsure		governance enforcement timing in multi-agent data consumption
+C05349	ex	EC4	academic development case study
+C05350	ex	EC4	cultural evolution model
+C05351	ex	EC4	no abstract, RISC processor
+C05352	ex	EC4	no abstract, blockchain tourism adoption
+C05353	ex	EC4	internal audit quality survey
+C05354	ex	EC1	AI Act legal essay, no record model
+C05355	ex	EC1	no abstract, AI Act legal title
+C05356	ex	EC1	AI Act banking legal analysis
+C05357	ex	EC4	anaerobic susceptibility testing
+C05358	ex	EC1	no abstract, ML editing of historical sources
+C05359	ex	EC4	MOOC acceptance survey
+C05360	ex	EC4	pericytes microvascular
+C05361	ex	EC4	no abstract, knowledge stock audit
+C05363	ex	EC4	neuron mean-field limit
+C05364	ex	EC1	no abstract, LLM functions in Wolfram
+C05365	ex	EC2	training data metadata standard
+C05366	ex	EC4	liver myofibroblasts
+C05368	ex	EC4	trace fossils paleontology
+C05369	ex	EC3	LLM persuasion study
+C05370	ex	EC4	visualization rational agent benchmark
+C05371	ex	EC4	art market archives
+C05372	ex	EC1	migration AI Act legal analysis
+C05373	ex	EC5	survey of LLM agents
+C05374	ex	EC4	wastewater coagulation
+C05375	ex	EC4	organizational sensemaking review
+C05376	ex	EC4	selenium atherosclerosis
+C05378	ex	EC4	real estate valuation entropy
+C05379	ex	EC4	neuronal cell line Parkinson
+C05380	ex	EC4	falsified medicines letter
+C05381	ex	EC4	health care implementation strategy
+C05382	ex	EC4	no abstract, internal audit department
+C05383	ex	EC4	COVID economic agent-based model
+C05384	ex	EC4	contact tracing app evidence law
+C05385	ex	EC4	POMDP belief learning
+C05386	ex	EC4	strategic voting theory
+C05387	ex	EC3	LLM theory of mind evaluation
+C05388	ex	EC4	quantum dot LEDs
+C05390	ex	EC3	imitation learning of human thinking
+C05391	ex	EC1	LLM data contamination detection, no run record
+C05392	ex	EC4	no abstract, network-on-chip
+C05394	ex	EC4	6G network RL
+C05395	ex	EC1	no abstract, edge workflow scheduling QoS
+C05396	ex	EC4	ship multi-agent ontology interoperability
+C05397	ex	EC4	data center cooling RL
+C05398	ex	EC4	power system parameter identification
+C05400	ex	EC1	AI for sustainability overview
+C05401	unsure		responsibility attribution over agent action sequences
+C05402	ex	EC4	no abstract, knowledge graph foundation models
+C05403	ex	EC4	quantum machine learning
+C05405	ex	EC4	no abstract, dialogue state tracking
+C05406	unsure		abstract cut off, responsible agent architecture may include audit
+C05408	ex	EC4	COVID agent-based model
+C05409	ex	EC4	no abstract, continual learning benchmark
+C05410	ex	EC4	feature transformation learning
+C05411	ex	EC3	no abstract, LLM memorisation of code
+C05412	unsure		no abstract, bare title Tracing
+C05414	ex	EC4	pedagogy discursive turbulence
+C05415	ex	EC4	dengue virus review
+C05416	ex	EC4	trajectory prediction traffic
+C05417	ex	EC4	no abstract, plant nutrient flow
+C05418	ex	EC4	invasive plant origins
+C05419	ex	EC4	glycyrrhizin bioinformatics
+C05420	ex	EC4	grape pomace volatiles
+C05421	ex	EC4	bacteriophage aerosol tracer
+C05423	ex	EC1	social media retweet provenance, not execution
+C05424	ex	EC4	UAV caching DRL
+C05426	ex	EC4	STEM education ontology
+C05427	ex	EC4	MARL transformer mixing
+C05428	ex	EC4	selenium nanoparticles dermatitis
+C05431	ex	EC4	selenium nanoparticles autophagy
+C05432	ex	EC4	tauopathy protein
+C05433	ex	EC1	no abstract, triple extraction knowledge graph
+C05434	ex	EC4	trust Bayesian learning theory
+C05435	ex	EC4	tumor lymphocytes biomarker
+C05436	ex	EC4	political populism
+C05437	ex	EC4	lane changing POMDP
+C05438	ex	EC4	no abstract, electrochemical sensing
+C05439	ex	EC4	cadmium microextraction
+C05440	ex	EC4	SERS substrates
+C05441	ex	EC4	electrochemical drug sensor
+C05442	ex	EC4	gold nanoparticles condensates
+C05443	ex	EC4	gas well scale unblocking
+C05444	ex	EC4	colloidal aggregation physics
+C05445	ex	EC4	bark beetle remote sensing
+C05446	ex	EC4	political process tracing
+C05447	ex	EC4	performance management theory
+C05448	ex	EC4	xylazine test strips
+C05449	ex	EC1	AI Act copyright legal analysis
+C05450	ex	EC4	COVID lockdown economics
+C05451	ex	EC1	microservice OpenTelemetry libraries, no AI or workflow
+C05452	ex	EC4	no abstract, constrained RL
+C05453	ex	EC4	liver imaging lexicon
+C05454	ex	EC4	RIS wireless planning
+C05455	ex	EC4	collaboration network dynamics
+C05456	ex	EC4	upconversion nanoparticle imaging
+C05457	ex	EC4	gadolinium contrast safety
+C05458	ex	EC4	traffic light MARL
+C05459	ex	EC4	spatial microsimulation
+C05460	ex	EC1	blockchain logistics smart contracts
+C05461	ex	EC4	cancer cohort study
+C05463	ex	EC4	no abstract, EEG decoding
+C05464	ex	EC4	agricultural extension survey
+C05465	ex	EC4	artery-on-a-chip
+C05466	ex	EC4	LLM navigation agent
+C05467	ex	EC4	e-learning semantic platform
+C05468	ex	EC4	lifelong learning method
+C05469	ex	EC4	Vibrio cholerae host dynamics
+C05470	ex	EC4	cholera genomics
+C05471	ex	EC4	viroids plant biology
+C05472	unsure		visual analytics over RL agent state sequences
+C05473	ex	EC4	self-imitation navigation RL
+C05474	ex	EC4	collective foraging model
+C05476	ex	EC4	omni-modal representation learning
+C05477	ex	EC4	arsenic voltammetry
+C05478	ex	EC4	music prints history
+C05479	ex	EC1	social epistemology of AI science, philosophy
+C05480	ex	EC5	Web3 review
+C05482	ex	EC3	LLM cooperation benchmark game
+C05483	ex	EC2	no abstract, responsible AI roles ontology
+C05484	ex	EC1	legal notion of agent
+C05485	ex	EC4	no abstract, knowledge audit
+C05486	ex	EC1	AI Act policy commentary
+C05489	ex	EC4	antimicrobial MIC distributions
+C05492	ex	EC1	no abstract, media planning knowledge graph
+C05493	ex	EC4	ZnO nanoparticles poultry
+C05494	ex	EC4	prodrug nanoparticles
+C05495	ex	EC4	colorectal organoids drug response
+C05498	ex	EC6	no title and no abstract
+C05499	ex	EC6	no title and no abstract
+C05500	ex	EC6	no title and no abstract
+C05501	ex	EC6	no title and no abstract
+C05502	ex	EC6	no title and no abstract
+C05503	ex	EC6	no title and no abstract
+C05504	ex	EC6	no title and no abstract
+C05505	ex	EC6	no title and no abstract
+C05506	ex	EC6	no title and no abstract
+C05507	ex	EC6	no title and no abstract
+C05508	ex	EC6	no title and no abstract
+C05509	ex	EC6	no title and no abstract
+C05510	ex	EC6	no title and no abstract
+C05511	ex	EC6	no title and no abstract
+C05512	ex	EC6	no title and no abstract
+C05513	ex	EC6	no title and no abstract
+C05514	ex	EC6	no title and no abstract
+C05515	ex	EC6	no title and no abstract
+C05516	ex	EC6	no title and no abstract
+C05517	ex	EC6	no title and no abstract
+C05518	ex	EC6	no title and no abstract
+C05519	ex	EC6	no title and no abstract
+C05520	ex	EC6	no title and no abstract
+C05521	ex	EC6	no title and no abstract
+C05522	ex	EC6	no title and no abstract
+C05523	ex	EC6	no title and no abstract
+C05524	ex	EC6	no title and no abstract
+C05525	ex	EC6	no title and no abstract
+C05526	ex	EC6	no title and no abstract
+C05527	ex	EC6	no title and no abstract
+C05528	ex	EC6	no title and no abstract
+C05529	ex	EC6	no title and no abstract
+C05530	ex	EC6	no title and no abstract
+C05531	ex	EC6	no title and no abstract
+C05532	ex	EC6	no title and no abstract
+C05533	ex	EC6	no title and no abstract
+C05534	ex	EC6	no title and no abstract
+C05535	ex	EC6	no title and no abstract
+C05536	ex	EC6	no title and no abstract
+C05537	ex	EC6	no title and no abstract
+C05538	ex	EC6	no title and no abstract
+C05539	ex	EC6	no title and no abstract
+C05540	ex	EC6	no title and no abstract
+C05541	ex	EC6	no title and no abstract
+C05542	ex	EC6	no title and no abstract
+C05543	ex	EC6	no title and no abstract
+C05544	ex	EC6	no title and no abstract
+C05545	ex	EC6	no title and no abstract
+C05546	ex	EC6	no title and no abstract
+C05547	ex	EC6	no title and no abstract
+C05548	ex	EC6	no title and no abstract
+C05549	ex	EC6	no title and no abstract
+C05550	ex	EC6	no title and no abstract
+C05551	ex	EC6	no title and no abstract
+C05552	ex	EC6	no title and no abstract
+C05553	ex	EC6	no title and no abstract
+C05554	ex	EC6	no title and no abstract

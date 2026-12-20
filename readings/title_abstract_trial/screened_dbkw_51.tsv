@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+W12708	ex	EC1	coupled ODE classifier, no execution record
+W12710	ex	EC1	legal article, no system
+W12711	ex	EC1	photonic device design
+W12712	ex	EC1	neural network optimization theory, no record
+W12716	ex	EC4	robot imitation learning policy training
+W12717	ex	EC1	softmax representation theory
+W12718	ex	EC1	complexity theory
+W12719	ex	EC1	HPC earthquake simulation system, no provenance
+W12721	ex	EC1	education study with notebooks
+W12722	ex	EC1	notebooks in teaching lab, no record
+W12723	ex	EC1	physics course notebooks teaching
+W12724	ex	EC1	survey of statistical software for nonprofits
+W12725	ex	EC1	tensor network contraction
+W12726	ex	EC1	weight averaging generalization
+W12728	ex	EC4	physics proof
+W12729	ex	EC1	notebook crash empirical study, no record contribution
+W12732	ex	EC6	Arabic statistics comparison, not in scope
+W12733	ex	EC1	robot data poisoning, dataset provenance only as remark
+W12734	ex	EC6	workshop report
+W12738	ex	EC1	blockchain healthcare research framework
+W12740	ex	EC1	digital twin aquatic animals, no abstract and title unrelated
+W12742	ex	EC1	video event cards, not a run of a computational system
+W12744	ex	EC1	accelerator simulation framework
+W12745	ex	EC1	Gaussian process modeling
+W12750	ex	EC1	mammography CNN model
+W12754	ex	EC1	PINN for power system stability
+W12756	ex	EC1	agent identity credential protocol, not an execution record
+W12757	ex	EC1	sensor network provenance, not a computational workflow run
+W12761	ex	EC1	marching cubes geometry
+W12762	ex	EC1	climate model pretraining, no abstract, no record focus
+W12764	ex	EC1	TinyML domain shift evaluation, no record focus
+W12765	ex	EC1	teaching formal methods with notebooks
+W12766	ex	EC1	cultural heritage recommender
+W12768	ex	EC6	tutorial on music generation
+W12770	ex	EC1	GPU quantum chemistry kernel
+W12773	ex	EC1	answer aggregation for math reasoning
+W12774	ex	EC4	reinforcement learning policy mixing
+W12776	ex	EC1	supply chain reputation blockchain
+W12777	ex	EC1	micro-frontend governance, federated trust
+W12778	ex	EC1	software supply chain threat analysis
+W12779	ex	EC1	software supply chain threat analysis
+W12786	ex	EC4	GRPO denoising trajectories reward
+W12788	ex	EC4	formal simulation relations trace inclusion
+W12790	in		auditable LLM RAG clinical system with tamper-evident audit log and provenance
+W12791	ex	EC1	number theory proof
+W12792	ex	EC1	signature of paths, mathematics
+W12793	ex	EC1	epistemic logic of distributed algorithm
+W12794	ex	EC1	clinical AI governance perspective for rare cancers
+W12797	ex	EC1	combinatorial optimization
+W12801	ex	EC5	scoping review of AI in lymphoma
+W12805	ex	EC1	function extrapolation theory
+W12807	ex	EC1	neural network approximation theory
+W12809	ex	EC1	R package for field experiment statistics, no abstract
+W12812	ex	EC1	climate indicators analysis
+W12813	ex	EC1	hyperparameter optimization methods overview
+W12814	ex	EC1	standards compliance mapping, not run records
+W12816	ex	EC1	zero-knowledge proof of search correctness, no execution record
+W12821	unsure		LLM robot planner with audit log tamper evidence and trace-level authorization; record role unclear
+W12822	ex	EC1	hyperparameter optimization case, no abstract
+W12823	ex	EC4	fixed-wing interception RL control
+W12826	ex	EC1	backdoor attack on spiking networks
+W12827	ex	EC1	sparse training theory
+W12829	ex	EC1	actor runtime fault tolerance benchmark
+W12830	ex	EC1	container runtime latency benchmark
+W12831	ex	EC1	LLM causal reasoning method
+W12842	ex	EC1	graph optimization
+W12843	ex	EC1	vulnerabilities in generated code
+W12844	ex	EC1	beam buckling mechanics
+W12846	ex	EC1	HPC training program, no abstract
+W12847	ex	EC1	no abstract, title unrelated
+W12850	ex	EC1	chip design
+W12853	ex	EC4	groundwater pollution sources
+W12854	ex	EC1	programming language choice, no abstract
+W12858	ex	EC1	statistical software in fisheries, no abstract
+W12859	ex	EC1	container runtime performance comparison, no abstract
+W12862	ex	EC1	CNN hyperparameter effects study, no run records
+W12863	ex	EC1	spiking network delay mechanism
+W12865	ex	EC4	sociology of containers
+W12866	ex	EC1	query containment with provenance semirings
+W12868	ex	EC1	zero day attack simulation
+W12873	ex	EC1	behavior tree synthesis
+W12874	ex	EC1	NFT transfer standard
+W12876	ex	EC4	drone swarm defense control
+W12877	ex	EC1	provenance of vendored binaries, software supply chain
+W12879	ex	EC1	graph theory
+W12880	ex	EC1	NL2SQL security DSL, no abstract
+W12881	ex	EC1	CNN distributed training efficiency, no record
+W12885	ex	EC1	sycophancy qualitative study
+W12889	ex	EC1	GPU scheduling, no abstract
+W12890	ex	EC1	container terminals shipping
+W12891	ex	EC1	delta debugging of test inputs for flaky CPS, no execution record model
+W12893	ex	EC1	random matrix mathematics
+W12895	ex	EC1	healthcare blockchain framework
+W12896	ex	EC1	financial blockchain security architecture
+W12897	ex	EC1	domain model and specification alignment
+W12899	unsure		title suggests real-time monitoring of student notebook activity; no abstract
+W12900	ex	EC4	robot VLA post-training
+W12904	ex	EC4	RL parameter control for evolutionary algorithm
+W12906	ex	EC1	distributed GNN training, no abstract
+W12907	ex	EC4	control synthesis
+W12908	ex	EC1	notebook training course, no abstract
+W12909	ex	EC1	mathematical operators
+W12910	ex	EC1	algebraic geometry
+W12912	ex	EC1	backdoor attacks on neuro-symbolic models
+W12913	ex	EC1	dataset leakage audit of image data, not a run record
+W12919	unsure		n8n AI workflow with flow-state logs, FHIR Provenance and auditable decision trace; conceptual
+W12922	ex	EC1	EEG feature extraction
+W12923	ex	EC1	numerical arithmetic for distributed AI
+W12925	ex	EC1	neural representation learning
+W12926	ex	EC1	system identification
+W12935	ex	EC4	physics derivation
+W12938	ex	EC1	blockchain state storage optimization
+W12941	ex	EC1	event calculus in ASP
+W12942	ex	EC4	control with online learning
+W12943	unsure		agent runtime shutdown protocol with receipt bound to observed resource state; record role unclear
+W12946	ex	EC1	semantic retrieval model with artifact checksums, no run record
+W12949	ex	EC1	container runtimes, no abstract
+W12954	ex	EC1	Android authentication vulnerability
+W12955	ex	EC1	HPC simulation performance, no abstract
+W12957	ex	EC1	CGRA compiler
+W12962	ex	EC4	oil well pump run time
+W12963	ex	EC4	legal article
+W12964	ex	EC1	student attitudes to statistical software
+W12967	ex	EC1	quantum decision diagrams
+W12971	ex	EC1	consensus protocol
+W12972	unsure		title suggests integrity proofs of fine-tuning runs; no abstract
+W12973	ex	EC1	DNN fingerprinting for ownership
+W12974	ex	EC4	legal commentary
+W12975	ex	EC1	Rust scheduling library
+W12978	ex	EC1	battery simulation, no abstract
+W12981	ex	EC1	liquid crystal mathematics
+W12990	ex	EC1	inverse problem mathematics
+W12991	ex	EC4	APT detection on OS-level data
+W12993	ex	EC1	RAG public service architecture
+W12994	unsure		title suggests auditable data science queries over a stack; no abstract
+W12996	ex	EC1	AI-generated code detection
+W12999	ex	EC1	how-provenance of SPARQL queries over RDF, query provenance
+W13000	ex	EC4	OS-level provenance intrusion detection
+W13002	ex	EC1	spiking network training, no abstract
+W13005	ex	EC1	Bayesian sampling method
+W13006	ex	EC1	numerical PDE method
+W13007	ex	EC1	graph theory
+W13008	ex	EC1	knowledge graph embedding model
+W13011	ex	EC1	quantum music generation
+W13012	ex	EC1	HPC security overlay, no abstract
+W13014	ex	EC1	HPC teaching platform, no abstract
+W13015	ex	EC1	simulation dataset for ML training, no provenance contribution
+W13016	ex	EC1	turbomachinery simulation, no abstract
+W13018	ex	EC1	ERP RAG architecture
+W13020	ex	EC1	network model for sparse training
+W13022	ex	EC1	neural architecture comparison for reserving
+W13026	ex	EC1	texture neural representation
+W13028	ex	EC1	weather forecast post-processing
+W13029	ex	EC1	memory indexing hardware
+W13031	ex	EC1	physics-informed network method
+W13035	ex	EC1	teaching notebooks for chemistry lab
+W13036	ex	EC1	small area estimation model
+W13040	ex	EC1	stratigraphic simulation teaching toolkit
+W13041	ex	EC1	GNN training tutorial, no abstract
+W13043	ex	EC4	spectrograph physics
+W13044	ex	EC1	optimizer hyperparameters for engine prediction, no abstract
+W13045	ex	EC1	hyperparameter impact on accuracy, no run record
+W13047	ex	EC1	benchmark of notebook crash bugs, not execution records
+W13048	ex	EC1	notebook platform for geoscience, no record contribution
+W13049	ex	EC1	deep network theory
+W13053	ex	EC1	geometry
+W13054	ex	EC1	LLM statistical analysis accuracy evaluation
+W13059	ex	EC1	speculative weight prediction for training
+W13061	ex	EC1	test-time robustness method
+W13063	ex	EC3	attention-based token attribution for explainability, not run records
+W13064	ex	EC1	system identification
+W13073	ex	EC1	knowledge graph retrieval engine
+W13077	ex	EC1	substation degradation modelling
+W13079	ex	EC1	runtime reliability prototype, no abstract
+W13080	ex	EC4	sonic art practice
+W13081	ex	EC4	media analysis of political events
+W13082	ex	EC1	blockchain protocol
+W13087	ex	EC1	mixed precision quantization framework
+W13093	ex	EC1	archive notebook generation demo, no run record
+W13096	ex	EC1	optimization neural network
+W13097	ex	EC1	image segmentation
+W13100	ex	EC1	physics prediction with networks
+W13101	ex	EC1	HPC allocation notice, no abstract
+W13102	ex	EC1	transistor modeling
+W13104	ex	EC4	quantum physics
+W13105	ex	EC1	notebooks in programming education
+W13107	ex	EC1	numerical analysis
+W13110	ex	EC1	oblivious transfer cryptography
+W13111	ex	EC1	control theory
+W13113	ex	EC1	message passing theory
+W13114	ex	EC1	mathematical analysis
+W13117	unsure		operational knowledge graph over telemetry and CI/CD metadata for LLM root cause analysis; scope of runs unclear
+W13121	ex	EC1	hyperparameter prediction, no abstract
+W13122	ex	EC1	hyperparameters of image compressors, no abstract
+W13123	ex	EC4	painting authentication
+W13124	ex	EC1	PDE integration scheme
+W13125	ex	EC4	waste circularity assessment
+W13129	ex	EC1	student wellness analysis
+W13130	ex	EC1	materials GNN
+W13131	unsure		training pipeline poisoning defense using artifact hashing and signed dataset commitments; record role unclear
+W13132	ex	EC1	portability of runtimes, no abstract
+W13134	ex	EC1	prompt position study for table selection
+W13138	ex	EC5	review of meteorological data in power systems
+W13139	ex	EC1	program synthesis
+W13143	ex	EC6	conference proceedings front matter
+W13145	in		auditable records of agent failure, adaptation candidates and approvals with receipts
+W13151	ex	EC1	zero-knowledge proofs for query results, no abstract
+W13153	ex	EC1	ETL push down optimization performance
+W13154	ex	EC1	quantum reservoir computing
+W13157	ex	EC1	quantum index advisor
+W13159	ex	EC1	LLM safety test coverage
+W13162	ex	EC1	force field modeling
+W13163	ex	EC4	death penalty essay
+W13164	ex	EC5	systematic review of pharmacokinetic models
+W13165	ex	EC1	execution validity authorization theory, no record model
+W13166	ex	EC1	GNN training data transfer, no abstract
+W13171	ex	EC1	number theory
+W13175	ex	EC1	graph generalization method
+W13176	ex	EC4	robot manipulation model
+W13177	ex	EC1	GPU reverse engineering, provenance only for benchmark harness
+W13181	ex	EC4	marine robot routing
+W13186	ex	EC4	robot navigation planner
+W13187	ex	EC1	SAT search in mathematical physics
+W13188	ex	EC1	HPC finite element scalability, no abstract
+W13189	ex	EC1	aerodynamics GPU porting, no abstract
+W13190	ex	EC1	temporal GNN training, no abstract
+W13192	ex	EC1	weather model architecture
+W13196	ex	EC1	XCT image segmentation
+W13197	ex	EC1	datacenter network remediation, not workflow or agent runs
+W13199	ex	EC1	distributed learning method
+W13205	ex	EC4	quantum process characterization
+W13206	ex	EC1	PINN method
+W13207	ex	EC1	classroom AI evidence facts, not a run record
+W13209	ex	EC3	synthetic tool calling data generation
+W13210	ex	EC1	combinatorics
+W13212	ex	EC1	smart contract invariants
+W13214	ex	EC4	astrophysics simulation
+W13217	ex	EC1	AI-generated image detection
+W13218	ex	EC1	NoC routing for sparse training
+W13220	ex	EC4	SQUID microscopy
+W13223	ex	EC4	satellite intrusion detection
+W13225	ex	EC1	VLM benchmark with label provenance audit, not run record
+W13226	ex	EC4	mosquito control
+W13238	ex	EC1	quantum decoding
+W13239	ex	EC1	curriculum structuring for network training
+W13240	ex	EC4	agent-based archaeology simulation runtimes statistics
+W13245	ex	EC4	marketing theory of acculturation
+W13246	ex	EC1	math challenge for AI
+W13247	ex	EC4	astrophysics
+W13248	ex	EC1	hyperparameter sensitivity, no abstract
+W13249	ex	EC1	computational geometry
+W13252	ex	EC1	optical neural networks commentary
+W13253	ex	EC1	analysis provenance in research reporting, not a computational run
+W13254	ex	EC1	number theory
+W13257	ex	EC1	reasoning length reward in RL
+W13258	ex	EC1	measurement semantics formalism
+W13259	ex	EC1	forward invariant sets for controllers
+W13262	ex	EC3	LLM explains MCTS decisions from search traces, no record contribution
+W13268	unsure		traceability and accountability of distributed AI inference with logging approach; legal analysis
+W13271	ex	EC4	archaeology ornaments
+W13279	ex	EC1	enclave ML inference runtime
+W13281	ex	EC1	imputation of anthropometric data
+W13284	ex	EC1	hyperspectral clustering
+W13285	ex	EC1	number theory
+W13286	ex	EC1	random network theory
+W13288	ex	EC1	formal verification of dosing controller
+W13290	ex	EC1	virtual memory mapping, no abstract
+W13294	ex	EC1	qualitative patient study
+W13295	ex	EC4	RL critic loss landscape visualization
+W13296	ex	EC4	German essay on urban studies
+W13298	ex	EC4	dance physics
+W13299	ex	EC1	dermatology image ambiguity
+W13304	ex	EC1	defence software white paper
+W13306	ex	EC4	death penalty methods
+W13307	ex	EC4	robot action chunking
+W13309	ex	EC1	disentangled representation learning
+W13312	ex	EC4	museum digital twin, Russian
+W13313	ex	EC4	art history book review, provenance of artworks
+W13317	ex	EC4	pottery provenance dataset
+W13320	ex	EC4	archaeology of imported pottery
+W13321	ex	EC4	interview on coronavirus
+W13323	ex	EC1	digital forensics evidence container, no workflow or agent run
+W13324	ex	EC1	climate data infrastructure proposal, no record contribution
+W13325	ex	EC4	due diligence provenance in product supply chain
+W13326	ex	EC6	journal editorial
+W13328	ex	EC4	astrophysics thesis
+W13329	ex	EC4	camera forensics, no abstract
+W13332	ex	EC6	journal scope call for papers
+W13333	ex	EC4	plant genomic selection thesis
+W13335	ex	EC4	Arctic aerosols thesis
+W13342	ex	EC4	coastal sediment geochemistry
+W13344	ex	EC5	review of Mars exploration goals
+W13345	ex	EC4	economics of migration thesis
+W13346	ex	EC4	plant genomic selection thesis
+W13347	ex	EC4	aging of vulnerable publics
+W13349	ex	EC4	medical commentary letter
+W13350	ex	EC4	medical commentary letter
+W13351	ex	EC4	medical education commentary letter
+W13352	unsure		model-driven provenance framework capturing public policy making processes; unclear if computational runs
+W13353	ex	EC1	biobank metadata network
+W13354	ex	EC4	telescope calibration thesis
+W13357	ex	EC4	seed bank conservation
+W13360	ex	EC1	blockchain image encryption, no abstract
+W13361	ex	EC1	CPU architecture report
+W13362	ex	EC1	CPU architecture report
+W13363	ex	EC1	CPU architecture report
+W13364	ex	EC4	network flow security, no abstract
+W13366	ex	EC6	opinion comment on open science cloud
+W13367	ex	EC4	construction logistics
+W13368	ex	EC4	fossil specimen curation
+W13369	ex	EC1	decentralized learning platform enclave, no abstract
+W13370	ex	EC6	workshop summary on PBPK modeling
+W13372	ex	EC1	path queries over linked data
+W13373	ex	EC4	IoT blockchain IC traceability
+W13378	ex	EC6	editorial, no abstract
+W13381	ex	EC4	forestry thesis
+W13384	ex	EC4	lake ecosystem modelling thesis
+W13386	ex	EC1	climate model output dataset description
+W13390	ex	EC4	astrophysics thesis
+W13393	ex	EC1	cyclone recognition, no abstract
+W13398	ex	EC1	dataset of software mentions in publications
+W13402	ex	EC1	cohort sampling statistics, no abstract
+W13404	ex	EC1	physics animation pipeline thesis
+W13405	ex	EC4	demography and pension economics
+W13407	ex	EC4	museum exhibition
+W13408	ex	EC4	tree phenology thesis
+W13409	ex	EC1	3D heritage visualization, no abstract
+W13411	ex	EC6	patent record
+W13413	ex	EC4	forestry activity report
+W13414	ex	EC1	drone data blockchain, no abstract
+W13416	ex	EC1	blockchain agricultural supply chain, no abstract
+W13418	ex	EC1	airport digital twin repository description
+W13420	ex	EC4	viral variant lineage letter
+W13421	ex	EC1	clinical commentary, no abstract
+W13424	ex	EC1	content networking thesis
+W13425	ex	EC4	book review
+W13426	ex	EC4	geology, no abstract
+W13430	ex	EC1	epidemic inference model
+W13434	ex	EC1	IoT authentication dataset
+W13437	ex	EC6	book index
+W13438	ex	EC1	EHR bias commentary
+W13440	ex	EC4	geology, no abstract
+W13441	ex	EC4	pottery petrography, no abstract
+W13442	ex	EC1	ontology mapping dataset
+W13444	ex	EC4	biography of researcher
+W13447	ex	EC4	preface of ostraka volume
+W13448	ex	EC4	preface of ostraka volume
+W13450	ex	EC1	relational database query provenance
+W13455	ex	EC1	rumor control, no abstract
+W13456	ex	EC4	robotic surgery commentary
+W13457	ex	EC4	estuary sedimentation, no abstract
+W13458	ex	EC1	geophysics data collections and FAIR, no run record
+W13459	ex	EC4	history seminar essay
+W13460	ex	EC4	religious studies
+W13461	ex	EC4	geology review, no abstract
+W13465	ex	EC1	CHERI ISA report abstract under unrelated title
+W13467	ex	EC4	literary essay
+W13468	ex	EC6	journal award notice
+W13470	ex	EC4	wine origin chemistry, no abstract
+W13471	ex	EC4	sediment weathering simulation, no abstract
+W13473	ex	EC4	paleotemperature proxy
+W13474	ex	EC4	climate extremes thesis
+W13475	ex	EC1	CPU architecture report
+W13478	ex	EC4	nuclear waste book chapter
+W13479	ex	EC1	theorem prover formalization under unrelated abstract
+W13480	ex	EC1	numerical algorithm formalization
+W13483	ex	EC4	shale gas geology
+W13484	ex	EC4	surgical education feedback system
+W13485	ex	EC4	reservoir geology, no abstract
+W13486	ex	EC4	sedimentology, no abstract
+W13491	ex	EC4	petroleum geology
+W13495	ex	EC4	telemedicine for addiction
+W13496	ex	EC4	literary theory
+W13497	ex	EC4	literary authorship
+W13498	ex	EC4	art history
+W13500	ex	EC4	book review
+W13501	ex	EC1	PDE mathematics thesis
+W13505	ex	EC4	art history
+W13506	ex	EC6	workshop proceedings
+W13507	ex	EC1	program synthesis for specifications
+W13510	ex	EC4	virus outbreak update
+W13512	ex	EC4	viral variant letter
+W13513	ex	EC4	personal essay
+W13517	ex	EC4	geochemistry, no abstract
+W13518	ex	EC4	book review
+W13519	ex	EC1	NFT art, no abstract
+W13520	ex	EC4	disaster healthcare editorial
+W13522	ex	EC4	refugee health declaration
+W13531	ex	EC4	paleoceanography, no abstract
+W13532	ex	EC4	surgery letter
+W13534	ex	EC4	network intrusion detection, no abstract
+W13536	ex	EC4	archaeology book
+W13540	ex	EC4	system audit log mining title only, OS-level behavior not workflow or agent runs
+W13541	ex	EC1	blockchain IoT healthcare overview
+W13542	ex	EC4	auction book and manuscript notes
+W13544	ex	EC4	surgery letter
+W13545	ex	EC4	ophthalmology drug commentary
+W13546	ex	EC4	surgery trial commentary
+W13547	ex	EC4	lunar geochemistry
+W13548	ex	EC1	container attack graph risk assessment, no abstract

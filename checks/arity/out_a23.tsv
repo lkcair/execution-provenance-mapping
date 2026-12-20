@@ -1,0 +1,3 @@
+id	arity	evidence
+N0148	multi	MOSAic evaluates an LLM multi-agent workflow at unit, integration (agents interactions), and end-to-end levels with injected faults (Abstract, Sec 3)
+N0155	multi	ConvoMap visualizes conversations of two multi-agent systems built on AutoGen by the first author, used in the user study (Sec IV, Sec V)

@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+W10166	ex	EC6	front matter contents page, no abstract
+W10167	ex	EC6	front matter contents page, no abstract
+W10168	ex	EC4	hardware information flow tracking for security, not run records
+W10171	ex	EC1	recommender embedding model
+W10172	ex	EC1	speech separation training loss
+W10173	ex	EC1	simulation preorder complexity theory
+W10174	ex	EC1	symbolic execution for differential privacy
+W10175	ex	EC1	person re-identification network
+W10176	ex	EC1	history of medicine, no system
+W10177	ex	EC1	accelerator and network co-exploration
+W10178	ex	EC1	generic title, no abstract, no record focus
+W10179	unsure		data lineage strategy for enterprise data management
+W10182	ex	EC1	active learning for image classification
+W10183	ex	EC1	COVID-19 X-ray classification
+W10184	ex	EC1	provability logic theory
+W10185	ex	EC1	water fat separation network
+W10186	ex	EC1	rare event simulation methodology
+W10187	ex	EC1	ASR data augmentation
+W10188	ex	EC1	mutual information estimator
+W10189	ex	EC1	score matching for inverse problems
+W10190	ex	EC1	CNN convolution design
+W10191	ex	EC1	no abstract, containerized MPI deployment title
+W10193	ex	EC1	adversarial attack detection
+W10195	ex	EC1	no abstract, teaching with notebooks
+W10197	ex	EC1	image distortion features
+W10198	ex	EC1	speech enhancement mask estimation
+W10200	ex	EC1	image retrieval hashing
+W10202	ex	EC1	diabetic readmission prediction
+W10203	ex	EC1	neural network with external memory
+W10204	ex	EC1	no abstract, robotics course notebooks
+W10205	ex	EC1	no abstract, Ada OpenMP runtime interoperability
+W10206	unsure		no abstract, workflow automation engine for reproducible runs
+W10208	ex	EC4	network forensics classifier for IoT traffic
+W10210	ex	EC4	well log generation, other sense of log
+W10211	ex	EC2	FAIRness knowledge base of research infrastructures
+W10213	ex	EC1	adversarial retraining defense
+W10214	ex	EC1	FPGA benchmark suite
+W10215	ex	EC1	statistical software research synthesis
+W10216	ex	EC1	pose estimation neuroevolution
+W10217	ex	EC1	scheduling location optimization
+W10218	ex	EC1	hysteresis model mathematics
+W10219	ex	EC1	CNN weight compression
+W10220	ex	EC1	no abstract, grid runtime statistics not provenance
+W10222	ex	EC1	adversarial defense network layers
+W10223	ex	EC1	transformer speech recognition
+W10224	ex	EC1	Boltzmann machine quantum states
+W10225	ex	EC1	particle simulation framework performance
+W10226	ex	EC1	facial expression recognition
+W10227	ex	EC1	graph neural network generalizability theory
+W10228	ex	EC1	no abstract, tsunami simulation title
+W10229	ex	EC1	superfluidity physics
+W10231	ex	EC1	Ising model physics
+W10232	ex	EC1	protocol fuzzing and symbolic execution
+W10233	ex	EC6	foreword, no abstract
+W10234	ex	EC5	survey of dynamic graph neural networks
+W10236	ex	EC6	front matter, no abstract
+W10237	ex	EC6	front matter, no abstract
+W10238	ex	EC6	front matter, no abstract
+W10239	ex	EC1	non-autoregressive translation
+W10240	ex	EC6	keynote on garbage collection, no abstract
+W10241	ex	EC1	continual learning theory
+W10242	ex	EC1	GPU tumor model simulation
+W10243	ex	EC1	abstract algebra
+W10244	ex	EC1	gradient monitoring for RL training, not run record
+W10245	ex	EC1	simulation optimization algorithms
+W10246	ex	EC1	graph neural network heterophily
+W10247	ex	EC6	book chapter on executions, no abstract
+W10248	ex	EC1	radium counter measurement methods
+W10249	ex	EC1	graph theory
+W10250	ex	EC4	executions as capital punishment history
+W10251	ex	EC4	history of public executions
+W10252	ex	EC1	sound event detection
+W10253	ex	EC1	HPC as a service prototype
+W10256	ex	EC6	single word title, no abstract
+W10259	ex	EC6	illustrations front matter, no abstract
+W10261	ex	EC1	stochastic rounding numerics
+W10262	ex	EC1	no abstract, IoT security cognitive layer
+W10263	ex	EC1	GNN expressivity
+W10264	ex	EC1	random subspace training
+W10265	ex	EC1	spiking network feature learning
+W10266	ex	EC1	no abstract, CNN training distance loss
+W10267	ex	EC6	index pages, no abstract
+W10268	ex	EC6	index pages, no abstract
+W10269	ex	EC6	index pages, no abstract
+W10270	ex	EC4	aerosol biomass burning event
+W10272	ex	EC1	JupyterHub deployment, no run records
+W10273	ex	EC1	no abstract, teaching ML with HPC simulations
+W10274	ex	EC1	no abstract, interactive AI design title
+W10275	ex	EC1	sensitivity analysis visualization in notebooks
+W10276	ex	EC1	saliency of weak lensing network
+W10277	ex	EC4	book chapter on executions
+W10278	ex	EC6	introduction chapter, no abstract
+W10279	ex	EC6	introduction chapter, no abstract
+W10280	ex	EC6	Jupyter tutorial lesson
+W10281	ex	EC6	Python introduction chapter
+W10282	ex	EC1	statistical software overview chapter
+W10285	ex	EC1	ORAM memory integrity design
+W10286	ex	EC1	statistical software introduction
+W10287	ex	EC1	no abstract, notebooks and datasets, no record focus
+W10288	ex	EC1	no abstract, notebook citation practices
+W10289	ex	EC1	no abstract, notebooks for neutron data analysis
+W10290	ex	EC1	knowledge graphs for translation
+W10291	ex	EC1	no abstract, agent based simulation on HPC
+W10292	ex	EC1	no abstract, quantum simulation on HPC
+W10293	ex	EC1	cross-blockchain function call protocol
+W10294	ex	EC1	blackbox solvers in networks
+W10295	ex	EC1	sparse CNN filters
+W10296	ex	EC4	no abstract, lethal punishment history
+W10297	ex	EC1	passage retrieval question answering
+W10298	ex	EC1	pruning theory
+W10299	ex	EC1	autophagy ODE model
+W10301	ex	EC1	no abstract, container terminal operations
+W10302	ex	EC1	no abstract, container terminal operations
+W10303	ex	EC1	dust source modelling
+W10304	ex	EC1	tensor rank selection
+W10305	ex	EC1	image super-resolution
+W10306	ex	EC1	medical image segmentation
+W10307	ex	EC6	workshop chairs message, no abstract
+W10308	ex	EC1	PDE robust optimization
+W10310	ex	EC1	PLS versus neural network metabolomics comparison
+W10311	ex	EC1	Ramsey graph theory
+W10312	ex	EC1	k-NN hyperparameter selection theory
+W10313	ex	EC1	robotic game design guidelines
+W10315	ex	EC1	generative design GAN
+W10316	ex	EC1	counterfactual regret minimization
+W10317	ex	EC1	CDN mirror server placement
+W10320	ex	EC1	monocular 3D detection
+W10321	ex	EC6	single word title, no abstract, no run focus
+W10322	ex	EC1	baggage CT object detection
+W10323	ex	EC1	ECG classification network
+W10324	ex	EC1	spiking network online learning
+W10326	ex	EC1	no abstract, notebooks for structure prediction teaching
+W10327	ex	EC1	temporal autoencoder
+W10328	ex	EC1	solar nanoflare simulation
+W10329	ex	EC1	no abstract, R package for network coincidence analysis
+W10330	ex	EC1	world happiness modelling
+W10331	ex	EC1	neural complexity measures
+W10332	ex	EC1	neural compression theory
+W10333	ex	EC1	no abstract, optimizers for network training
+W10334	ex	EC1	quantum dynamics algorithm
+W10335	ex	EC5	review of nonequilibrium physics in biology
+W10336	ex	EC6	notes section, no abstract
+W10337	ex	EC6	notes section, no abstract
+W10338	ex	EC6	notes section, no abstract
+W10339	ex	EC1	no abstract, opinion on Jupyter, no record focus
+W10340	ex	EC1	no abstract, functional data software
+W10342	ex	EC1	no abstract, network training algorithms
+W10344	ex	EC1	combinatorics on words
+W10345	ex	EC1	symmetric function approximation
+W10346	ex	EC1	dialogue act recognition
+W10347	ex	EC1	neural tangent kernel theory
+W10349	ex	EC1	open source big data software overview
+W10350	ex	EC1	no abstract, statistical software overview
+W10351	ex	EC1	hyperparameter optimization analysis
+W10352	ex	EC1	CNN hyperparameter metaheuristics
+W10353	ex	EC1	FPGA memory benchmarking
+W10354	ex	EC1	explosion CFD simulation on HPC
+W10356	ex	EC2	skin lesion dataset
+W10357	ex	EC1	point cloud edge detection
+W10358	ex	EC6	peer review report of analysis plan
+W10359	ex	EC1	no abstract, topology and hyperparameter performance
+W10360	ex	EC1	no abstract, container runtime performance
+W10361	ex	EC1	quantum graph network for particle tracking
+W10364	ex	EC1	quantization processor design
+W10366	ex	EC1	no abstract, software profiling for inefficiencies
+W10367	ex	EC1	notebooks for paleomagnetic software teaching
+W10368	ex	EC1	radio point source detection
+W10370	ex	EC4	glacial history geology
+W10372	ex	EC6	proceedings front, no abstract
+W10373	ex	EC6	proceedings front, no abstract
+W10374	ex	EC6	proceedings front, no abstract
+W10376	ex	EC1	water wave mathematics
+W10378	ex	EC1	no abstract, controlled languages in notebooks
+W10381	ex	EC1	trapped ion quantum simulation
+W10382	ex	EC1	no abstract, SmartNIC runtimes
+W10383	ex	EC1	adversarial input detector
+W10384	ex	EC1	LiDAR point cloud fusion
+W10387	ex	EC1	self-supervised inpainting
+W10388	ex	EC4	no abstract, reproduced sound audio
+W10391	ex	EC6	review of certification forum paper
+W10392	ex	EC1	no abstract, word counting tool for notebooks
+W10393	ex	EC4	RL robotics toolkit, no run record contribution
+W10395	ex	EC1	CNN image tiling training
+W10396	ex	EC1	output constrained networks
+W10397	ex	EC1	neural network verification
+W10398	ex	EC4	neuroevolution robot control
+W10399	ex	EC1	machine scheduling optimization
+W10401	ex	EC1	no abstract, sea container surveys
+W10402	ex	EC1	search heuristics test environment
+W10403	ex	EC1	training strategy search for segmentation
+W10404	ex	EC1	no abstract, container runtime security performance
+W10405	ex	EC1	seismic facies domain adaptation
+W10407	ex	EC1	noisy label learning
+W10408	ex	EC1	6D pose estimation
+W10409	ex	EC1	remote sensing image translation
+W10411	ex	EC4	Android malware detection from behavior sequences
+W10412	ex	EC1	no abstract, chemistry course notebooks
+W10413	ex	EC1	GUI test generation recommender
+W10414	ex	EC4	robot navigation network tuning
+W10415	ex	EC1	electricity price forecasting
+W10416	ex	EC1	wind speed forecasting
+W10418	ex	EC1	blockchain data access rights simulation, not run records
+W10419	ex	EC4	drilling dynamics sensors
+W10420	ex	EC1	interval observer control theory
+W10421	ex	EC1	interval observer control theory
+W10422	ex	EC1	speaker verification model
+W10423	ex	EC1	no abstract, statistical analysis software
+W10424	ex	EC4	FPGA particle filter localization
+W10425	ex	EC1	skeleton action recognition
+W10426	ex	EC1	algebraic geometry
+W10427	ex	EC6	book chapter title only, no abstract
+W10428	ex	EC6	book chapter title only, no abstract
+W10429	ex	EC6	book chapter title only, no abstract
+W10430	ex	EC6	book chapter on data flow internals, no abstract
+W10431	ex	EC6	book chapter on installation, no abstract
+W10432	ex	EC6	book chapter title only, no abstract
+W10433	ex	EC6	book chapter title only, no abstract
+W10434	ex	EC6	book chapter title only, no abstract
+W10435	ex	EC1	activation function benchmarks
+W10436	ex	EC1	data augmentation for CNN
+W10438	ex	EC1	no abstract, SPSS statistics in biomedicine
+W10439	ex	EC1	no abstract, SPSS statistics in biomedicine
+W10440	ex	EC1	no abstract, sea clutter statistics
+W10441	ex	EC1	no abstract, sample selection software
+W10442	ex	EC1	CNN statistical theory
+W10443	ex	EC4	fresco spectroscopy
+W10445	ex	EC4	no abstract, Roman pottery trade
+W10446	ex	EC4	no abstract, likely book chapter on executions
+W10447	ex	EC6	table of contents, no abstract
+W10448	ex	EC6	table of contents, no abstract
+W10449	ex	EC6	book chapter title only, no abstract
+W10450	ex	EC1	neural architecture search
+W10451	ex	EC4	contact tracing epidemic model
+W10452	ex	EC1	number theory
+W10453	ex	EC1	HPC certification forum
+W10454	ex	EC4	execution sites history
+W10455	ex	EC4	execution rituals history
+W10456	ex	EC1	no abstract, Earth observation web system
+W10457	ex	EC4	mineral dust provenance geochemistry
+W10458	ex	EC1	power system model sensitivity
+W10459	ex	EC1	quantum counting lower bound
+W10460	ex	EC1	network robustness certification
+W10463	ex	EC1	speech recognition comparison
+W10464	ex	EC1	no abstract, HPC cloud architecture, no record focus
+W10466	ex	EC1	diffusion MRI sampling
+W10467	ex	EC1	adversarial robustness network design
+W10468	unsure		no abstract, title on tracking causality at enterprise level
+W10470	ex	EC1	reservoir geology variography
+W10471	ex	EC1	no abstract, container performance
+W10472	ex	EC1	Bayesian calibration under covariate shift
+W10474	ex	EC1	no abstract, Make for project workflow, no record focus
+W10475	ex	EC1	no abstract, lunar impact modeling
+W10476	ex	EC1	no abstract, chemistry lab notebooks
+W10477	ex	EC1	dynamic optimisation evolutionary
+W10478	ex	EC1	nuclear physics network ansatz
+W10479	ex	EC1	object detection network
+W10480	ex	EC1	point cloud completion
+W10481	ex	EC4	history of watching executions
+W10482	ex	EC1	image super-resolution
+W10483	ex	EC1	PET tumor detection
+W10484	ex	EC1	random operator mathematics
+W10485	ex	EC1	game AI parameter optimisation
+W10486	ex	EC1	no abstract, head-tracked audio
+W10487	ex	EC1	open source and big data overview chapter
+W10488	ex	EC6	workshop front matter, no abstract
+W10489	ex	EC6	workshop organization, no abstract
+W10490	ex	EC6	book chapter title only, no abstract
+W10491	ex	EC6	book chapter title only, no abstract
+W10492	ex	EC6	book chapter title only, no abstract
+W10493	ex	EC6	workshop front matter, no abstract
+W10494	ex	EC6	workshop front matter, no abstract
+W10495	ex	EC6	book chapter title only, no abstract
+W10496	ex	EC6	book chapter title only, no abstract
+W10497	ex	EC6	book chapter title only, no abstract
+W10498	ex	EC6	book chapter title only, no abstract
+W10499	ex	EC6	book chapter title only, no abstract
+W10500	ex	EC6	book chapter title only, no abstract
+W10501	ex	EC6	book chapter title only, no abstract
+W10502	ex	EC1	no abstract, change-point R package
+W10503	ex	EC6	copyright notice, no abstract
+W10504	ex	EC6	copyright notice, no abstract
+W10505	ex	EC6	title page, no abstract
+W10506	ex	EC1	teaching introduction to notebooks
+W10507	ex	EC1	metrology statistics software
+W10508	ex	EC1	self-organising maps logic
+W10509	ex	EC1	plasma simulation scheme
+W10510	ex	EC1	image classification attention module
+W10511	ex	EC1	no abstract, composite indicator weighting
+W10512	ex	EC1	spiking network hyperparameters
+W10515	ex	EC1	parallel multilevel Monte Carlo
+W10517	ex	EC1	Kubernetes multi-tenancy framework
+W10518	ex	EC1	no abstract, transform mathematics
+W10521	ex	EC1	no abstract, notebook cleaning study, no record focus
+W10522	ex	EC1	algebraic geometry
+W10523	ex	EC1	XGBoost tuning baseline
+W10524	ex	EC1	differential geometry
+W10526	ex	EC1	GNN inference pruning
+W10527	ex	EC1	no abstract, phase-field simulation on HPC
+W10528	ex	EC1	remaining useful life prediction
+W10533	ex	EC1	no abstract, container resource constraints performance
+W10535	ex	EC6	HPC intro slides, no abstract
+W10536	ex	EC1	reservoir toolbox in notebooks
+W10537	ex	EC1	memristor crossbar hardware
+W10538	ex	EC1	deep Ritz convergence theory
+W10539	ex	EC1	no abstract, social network R analysis
+W10541	ex	EC1	no abstract, CNN hyperparameter effects
+W10542	ex	EC4	Antarctic ice sheet geology
+W10543	ex	EC1	SPDE numerical analysis
+W10544	ex	EC1	no abstract, binary type recovery
+W10546	ex	EC1	X-ray pulse characterization network
+W10547	ex	EC1	random matrix theory for networks
+W10548	ex	EC1	speech enhancement multi-task
+W10549	ex	EC6	HPC meeting front matter, no abstract
+W10550	ex	EC6	author index, no abstract
+W10551	ex	EC6	author index, no abstract
+W10552	ex	EC1	notebook reproducibility classifier from static features
+W10553	ex	EC1	no abstract, cell header generator
+W10554	ex	EC1	Go program concurrency tracing, not workflow or agent
+W10555	ex	EC1	notebook auto-grader for teaching
+W10556	ex	EC1	no abstract, container instance service
+W10557	ex	EC1	no abstract, container registry product
+W10558	ex	EC1	Bayesian network prior theory
+W10559	ex	EC1	FPGA quantization benchmark of accuracy and throughput
+W10561	ex	EC1	compressed sensing theory
+W10562	ex	EC1	graph convolution frequency design
+W10563	ex	EC1	network distillation for backbones
+W10564	ex	EC6	bibliography page, no abstract
+W10566	ex	EC1	SVC hyperparameter optimization algorithm
+W10568	ex	EC1	teaching data analysis with notebooks
+W10569	ex	EC4	essay on brain organoids, provenance as idiom
+W10570	ex	EC1	covering salesman branch-and-cut
+W10571	unsure		title suggests tracing of notebook runs, no abstract
+W10573	ex	EC1	no abstract, container deployment on Azure
+W10574	ex	EC1	geospatial education notebooks
+W10575	ex	EC1	ODE calibration with networks
+W10576	ex	EC2	neuromorphology file format review, static metadata
+W10577	ex	EC1	echo state network prediction
+W10578	ex	EC1	Shapley masking for DNN attribution
+W10579	ex	EC6	workshop introduction, no abstract
+W10580	ex	EC1	social-support chatbot architecture
+W10581	ex	EC1	programming language for law
+W10582	ex	EC6	workshop abstracts, no abstract
+W10583	ex	EC1	proof certificates for program verification
+W10584	ex	EC6	book chapter title only, software processes
+W10585	ex	EC4	requirements and artifact traceability chapter, no abstract
+W10586	ex	EC1	no abstract, transfer learning for deployment issues
+W10587	ex	EC1	no abstract, NLP for source code
+W10588	ex	EC1	molecule representation learning
+W10589	ex	EC1	no abstract, chord recognition
+W10590	ex	EC1	colorectal cancer segmentation
+W10592	ex	EC1	FSM requirements-based testing
+W10593	ex	EC1	graph theory brambles
+W10594	ex	EC5	survey of neural dynamical models, unrelated to records
+W10595	ex	EC4	epidemic contact tracing
+W10596	ex	EC1	no abstract, container logistics shipping
+W10597	ex	EC1	no abstract, container runtime manager
+W10598	ex	EC1	no abstract, audio retrieval
+W10599	ex	EC6	contents page, no abstract
+W10600	ex	EC6	contents page, no abstract
+W10601	ex	EC1	IoT continuous testing overview
+W10602	ex	EC1	annealing convergence theory
+W10603	ex	EC1	no abstract, CNN hyperparameters for emotion recognition
+W10604	ex	EC1	neural quantum states physics
+W10611	ex	EC1	moving horizon estimation control
+W10612	ex	EC1	process mining visualization of hospital data, not computational run records
+W10613	ex	EC1	adversarial infrared images
+W10614	ex	EC1	Edge TPU review
+W10615	ex	EC1	belief propagation training algorithms
+W10618	ex	EC1	noisy network weight denoising
+W10619	ex	EC1	no abstract, containerized simulation deployment on HPC
+W10620	ex	EC1	edge deployment runtime comparison of detectors
+W10622	ex	EC1	model misspecification detection in inference
+W10623	ex	EC1	no abstract, blockchain miner detection
+W10625	ex	EC1	medical knowledge graph NER dataset
+W10629	ex	EC1	attack on uncertainty estimation
+W10630	ex	EC1	graph attention network encoding
+W10632	ex	EC1	formal semantics linguistics
+W10633	ex	EC1	no abstract, geology of river reactivation
+W10634	ex	EC1	adversarial training method
+W10635	ex	EC1	Stein variational control
+W10637	ex	EC1	elastic graph neural network
+W10638	ex	EC1	DNN quantization accelerator
+W10639	ex	EC1	gyrokinetic code benchmark
+W10640	ex	EC1	hierarchical labels for subpopulation shift
+W10641	ex	EC1	no abstract, encoding experiments in notebooks, no record focus
+W10642	ex	EC1	no abstract, executable experiments in notebooks, no record focus
+W10643	ex	EC1	adversarial robustness for Chinese NLP
+W10646	ex	EC6	data science book blurb
+W10648	ex	EC1	MILP network flow solution
+W10649	ex	EC1	spelling correction adversarial training
+W10650	ex	EC1	library datasets explored with notebooks
+W10651	ex	EC4	attack behavior graphs from threat report text
+W10652	ex	EC1	no abstract, code similarity for codesign
+W10654	ex	EC1	fermionic wave functions physics
+W10655	ex	EC1	transformer to RNN finetuning
+W10656	ex	EC1	CNN fixed-point quantization
+W10657	ex	EC1	no abstract, OpenACC Fortran compiler support
+W10658	ex	EC1	no abstract, single product name
+W10659	ex	EC6	foreword, no abstract
+W10660	ex	EC1	no abstract, reinforcement learning weight sharing

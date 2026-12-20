@@ -1,0 +1,41 @@
+id	arity	evidence
+C05897	multi	"guides interacting LLM agents through a complete stepwise research process" (Abstract)
+C06922	multi	"we implement a data science agent team that consists of the Requestor, Manager, Software Engineer, Code Executor" (4.3)
+C07932	multi	"The multi-agent agent consisted of three separate agents" delegating to sub-agents (evaluation)
+C08417	single	one "reasoning LLM for orchestration" calling MCP tools; multi-agent only discussed in Discussion
+C09493	single	one tool-augmented LLM agent evaluated on MCPTox, InjecAgent, RAS-Eval (Section 6)
+C09782	single	"controlled enterprise simulation" of individual agents under access policies; multi-agent exploitation only future work
+C10096	multi	"anomaly detection in LLM-based multi-agent systems" evaluated on email assistant with central orchestration (Sections 2 and 6)
+C10420	generic	policy, middleware, sanitization, audit agents are governance components; evaluation only PHI redaction on clinical notes
+C11233	single	"LLM is restricted to orchestration, namely tool selection" over a digital twin; one agent, 1416 runs (Section 3)
+C11330	generic	provenance schema for AIGC in Agentic Web; evaluation is student fine-tuning on curated content, no agent interaction
+C11356	single	"monitored agent" separated from judge models; judges are not agents (Chapter 4)
+C11596	multi	dataset includes traces from "Planner-Executor" multi-agent harness among 19 harness families (Section 3)
+C11641	multi	"LLM-based reasoning agent, while a persistent rule-based campaign agent manages routine production", validated handoffs (2.1)
+C11654	generic	"does not provide a quantitative benchmark evaluation" (Limitations); sub-agents only in design
+C11658	single	"framework does not yet evaluate collaborative multi-agent systems" (Limitations)
+C11663	single	tool-using LLM agent with injected MCP tool faults, one agent evaluated (Section 4)
+C11675	single	"extension to cycle-aware and multi-agent settings as the natural next step" (Section 5); evaluated tool-calling workflows
+C11678	multi	"deployed this framework on IBM CUGA, an enterprise-ready multi-agent system" with 24 AppWorld templates (Abstract)
+C12038	single	training library; case study on legal contract search; multi-agent graph only a code listing (Appendix A.3)
+C12043	single	one deployed agent with tools placed on worker nodes; evaluation per placement strategy (Section IV)
+C12044	single	trajectories captured from individual agent runtimes through an LLM API proxy (Abstract)
+C12051	generic	"vendor-neutral reference model" for governance, no run reported (Abstract)
+C12257	multi	"In a real multi-agent deployment with Gemini 2.5 Flash, AIP adds 2.35 ms of overhead" (Abstract)
+C12308	multi	"static multi-agent pipeline" with evidence verification and repair, compared against baselines (Experiments)
+C12353	generic	evidence model and claims; "Experiments should instrument" multi-agent settings is future work (Discussion)
+C12387	generic	"we propose a falsifiable evaluation plan"; logical subagents in design only (Abstract)
+C12472	single	one runtime (OpenClaw vs enclawed) under scripted adversary, F1 to F4 tests (Section on harness)
+C12706	single	case studies test one LLM-based agent with tools, components tested in isolation (Section on case studies)
+C12709	multi	"Coder agent" extracts quotes, "reviewer agent checks for common failure modes", every agent operation logged (Methods)
+C12731	multi	"Multiple autonomous agents investigate" SSTR2 campaign via ArtifactReactor, "multi-agent handoff" (Results)
+C12792	single	"The LLM agent proposes a candidate diff" in a single tuning loop (Section 3)
+C12871	single	"collapses roles into one" for multi-role benchmarks; one evaluated agent (Limitations)
+C12878	single	codebase "built entirely by Claude AI", one coding assistant history (Abstract)
+C12937	multi	"Multi-Agent Hiring Pipeline" audited for trajectory unfairness (Figure 1)
+C13355	single	each autonomous agent evaluated one at a time on tasks in sandboxed services (Section 3)
+C13381	generic	proposes a governance framework, no run reported (Abstract)
+C13414	multi	"pipeline ingests role-tagged traces" of embodied LLM multi-agent cockpits (Figure 1)
+C13618	generic	experiments are on stale-version and retrieval determinism over a corpus, agent count not stated (Abstract)
+C13625	generic	conformance experiments on scripted planner proposals; no agent interaction run (Evaluation)
+C13633	single	execution matching on procedural conformance of individual agent traces (Section 3)

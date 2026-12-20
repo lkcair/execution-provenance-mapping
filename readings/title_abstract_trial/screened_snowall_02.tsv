@@ -1,0 +1,411 @@
+id	decision	criterion	reason
+SA02000	ex	EC1	process-model or causal-discovery method; no execution record contribution
+SA02001	ex	EC1	process-model or causal-discovery method; no execution record contribution
+SA02002	unsure		behaviour analysis over recorded agent trajectories; record contribution unclear
+SA02003	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02004	ex	EC5	survey or review
+SA02005	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02006	ex	EC5	roadmap, no record contribution
+SA02007	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02008	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02009	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02010	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02011	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02012	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02013	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02014	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02015	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02016	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02017	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02018	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02019	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02020	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02021	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02022	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02023	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02024	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02025	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02026	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02027	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02028	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02029	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02030	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02031	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02032	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02033	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02034	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02035	ex	EC4	MARL or other sense of agent
+SA02036	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02037	ex	EC5	survey or review
+SA02038	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02039	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02040	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02041	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02042	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02043	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02044	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02045	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02046	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02047	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02048	ex	EC4	MARL or other sense of agent
+SA02049	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02050	ex	EC4	MARL or other sense of agent
+SA02051	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02052	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02053	unsure		detects integrity violations in agent trajectories plus runtime intervention; side contribution
+SA02054	ex	EC3	failure study or fault injection without a contribution about the record
+SA02055	ex	EC3	failure study or fault injection without a contribution about the record
+SA02056	ex	EC3	failure study or fault injection without a contribution about the record
+SA02057	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02058	ex	EC3	failure study or fault injection without a contribution about the record
+SA02059	in		benchmark of runtime fault detection and localization from agent execution telemetry
+SA02060	ex	EC3	failure study or fault injection without a contribution about the record
+SA02061	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02062	ex	EC3	failure study or fault injection without a contribution about the record
+SA02063	unsure		execution consistency judged from retained logs, extracts relations from logs
+SA02064	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02065	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02066	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02067	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02068	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02069	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02070	ex	EC3	failure study or fault injection without a contribution about the record
+SA02071	ex	EC3	failure study or fault injection without a contribution about the record
+SA02072	ex	EC4	MARL or other sense of agent
+SA02073	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02074	in		neuro-symbolic agent failure diagnosis over abstracted trajectories
+SA02075	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02076	ex	EC3	failure study or fault injection without a contribution about the record
+SA02077	in		failure localization (agent and decisive step) over MAS execution trajectories
+SA02078	in		trajectory diagnostics normalizing raw coding agent runs into action taxonomy
+SA02079	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02080	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02081	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02082	ex	EC3	failure study or fault injection without a contribution about the record
+SA02083	ex	EC3	failure study or fault injection without a contribution about the record
+SA02084	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02085	in		agent stages emit verifiable contracts, auditable and replayable incident analysis
+SA02086	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02087	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02088	in		compiler turning raw agent session logs into views for trace analysis
+SA02089	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02090	ex	EC3	failure study or fault injection without a contribution about the record
+SA02091	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02092	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02093	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02094	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02095	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02096	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02097	unsure		empirical failure lifecycle of agentic workflows with attribution; may analyze run records
+SA02098	in		failure attribution in MAS via trajectory replay and spectrum analysis
+SA02099	unsure		title only: runtime substrate with formalized execution trace
+SA02100	ex	EC3	failure study or fault injection without a contribution about the record
+SA02101	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02102	ex	EC5	survey or review
+SA02103	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02104	ex	EC6	product documentation or grey source, no study
+SA02105	ex	EC6	product documentation or grey source, no study
+SA02106	ex	EC6	product documentation or grey source, no study
+SA02107	ex	EC6	product documentation or grey source, no study
+SA02108	ex	EC6	product documentation or grey source, no study
+SA02109	ex	EC3	agent security or engineering without a run record contribution
+SA02110	ex	EC3	agent security or engineering without a run record contribution
+SA02111	ex	EC3	agent security or engineering without a run record contribution
+SA02112	unsure		durable intent log (EffectLog) of agent tool-call effects; record may be main contribution
+SA02113	unsure		runtime layer stamping plan ids on every model call for accounting; execution record of agent runs
+SA02114	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02115	ex	EC5	survey or review
+SA02116	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02117	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02118	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02119	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02120	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02121	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02122	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02123	ex	EC5	survey or review
+SA02124	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02125	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02126	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02127	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02128	ex	EC4	MARL or other sense of agent
+SA02129	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02130	ex	EC6	product documentation or grey source, no study
+SA02131	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02132	unsure		title only: platform for reproducible distributed computational research
+SA02133	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02134	unsure		platform with end-to-end provenance for cross-facility autonomous workflow; provenance may be side
+SA02135	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02136	ex	EC3	scientific facility workflow or agent platform; no provenance or record contribution in abstract
+SA02137	ex	EC6	product documentation or grey source, no study
+SA02138	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02139	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02140	unsure		title only: AI accountability gap
+SA02141	ex	EC3	failure study or fault injection without a contribution about the record
+SA02142	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02143	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02144	ex	EC3	failure study or fault injection without a contribution about the record
+SA02145	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02146	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02147	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02148	ex	EC1	privacy or ML method, no recorded execution
+SA02149	ex	EC1	privacy or ML method, no recorded execution
+SA02150	ex	EC1	privacy or ML method, no recorded execution
+SA02151	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02152	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02153	ex	EC1	privacy or ML method, no recorded execution
+SA02154	ex	EC1	privacy or ML method, no recorded execution
+SA02155	ex	EC1	privacy or ML method, no recorded execution
+SA02156	ex	EC1	privacy or ML method, no recorded execution
+SA02157	ex	EC1	privacy or ML method, no recorded execution
+SA02158	ex	EC1	privacy or ML method, no recorded execution
+SA02159	ex	EC1	privacy or ML method, no recorded execution
+SA02160	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02161	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02162	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02163	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02164	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02165	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02166	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02167	ex	EC4	MARL or other sense of agent
+SA02168	ex	EC5	survey or review
+SA02169	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02170	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02171	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02172	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02173	ex	EC5	survey or review
+SA02174	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02175	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02176	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02177	ex	EC4	MARL or other sense of agent
+SA02178	ex	EC5	survey or review
+SA02179	ex	EC5	survey or review
+SA02180	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02181	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02182	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02183	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02184	ex	EC3	trajectories or logs only used as input to training, monitoring, or evaluation
+SA02185	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02186	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02187	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02188	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02189	ex	EC4	MARL or other sense of agent
+SA02190	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02191	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02192	ex	EC5	survey or review
+SA02193	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02194	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02195	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02196	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02197	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02198	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02199	unsure		visual analytics of chatbot conversation-flow logs with root cause analysis
+SA02200	ex	EC6	product documentation or grey source, no study
+SA02201	unsure		title only: LLM monitoring and compliance
+SA02202	unsure		data schema centralising AI observability records across vendors
+SA02203	unsure		observability tool analysing LLM contexts across runs and agent failures
+SA02204	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02205	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02206	ex	EC5	survey or review
+SA02207	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02208	ex	EC5	survey or review
+SA02209	ex	EC1	general LLM or agent method; no recorded execution contribution
+SA02210	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02211	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02212	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02213	ex	EC5	survey or review
+SA02214	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02215	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02216	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02217	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02218	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02219	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02220	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02221	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02222	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02223	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02224	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02225	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02226	unsure		title only: auditability in business process (BPM) systems via blockchain
+SA02227	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02228	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02229	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02230	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02231	ex	EC6	product documentation or grey source, no study
+SA02232	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02233	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02234	ex	EC1	finance, legal, or regulatory text; no recorded system execution
+SA02235	ex	EC6	product documentation or grey source, no study
+SA02236	ex	EC6	product documentation or grey source, no study
+SA02237	ex	EC6	product documentation or grey source, no study
+SA02238	ex	EC3	agent security or engineering without a run record contribution
+SA02239	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02240	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02241	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02242	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02243	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02244	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02245	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02246	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02247	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02248	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02249	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02250	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02251	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02252	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02253	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02254	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02255	ex	EC6	product documentation or grey source, no study
+SA02256	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02257	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02258	ex	EC6	product documentation or grey source, no study
+SA02259	ex	EC6	product documentation or grey source, no study
+SA02260	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02261	ex	EC6	product documentation or grey source, no study
+SA02262	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02263	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02264	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02265	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02266	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02267	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02268	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02269	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02270	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02271	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02272	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02273	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02274	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02275	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02276	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02277	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02278	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02279	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02280	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02281	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02282	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02283	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02284	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02285	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02286	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02287	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02288	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02289	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02290	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02291	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02292	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02293	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02294	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02295	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02296	ex	EC4	MARL or other sense of agent
+SA02297	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02298	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02299	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02300	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02301	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02302	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02303	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02304	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02305	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02306	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02307	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02308	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02309	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02310	ex	EC3	SoK of agent economy infrastructure; receipts only side aspect
+SA02311	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02312	ex	EC4	MARL or other sense of agent
+SA02313	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02314	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02315	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02316	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02317	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02318	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02319	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02320	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02321	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02322	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02323	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02324	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02325	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02326	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02327	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02328	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02329	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02330	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02331	ex	EC3	QA practice survey of repositories; no record contribution
+SA02332	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02333	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02334	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02335	unsure		durable effects bound to execution identity with shared evidence for stateful agents
+SA02336	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02337	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02338	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02339	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02340	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02341	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02342	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02343	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02344	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02345	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02346	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02347	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02348	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02349	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02350	unsure		failure study over 81 runs of agent delivery platform; evidence adequacy of run records
+SA02351	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02352	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02353	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02354	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02355	unsure		verifies what actually happened via execution proof memory; execution record use
+SA02356	ex	EC5	systematization of knowledge
+SA02357	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02358	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02359	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02360	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02361	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02362	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02363	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02364	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02365	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02366	unsure		agent harness with explicit reconciliation and evidence lanes; audit trail possible
+SA02367	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02368	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02369	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02370	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02371	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02372	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02373	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02374	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02375	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02376	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02377	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02378	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02379	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02380	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02381	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02382	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02383	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02384	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02385	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02386	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02387	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02388	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02389	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02390	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02391	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02392	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02393	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02394	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02395	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02396	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02397	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02398	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02399	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02400	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02401	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02402	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02403	ex	EC3	architectural tactics for regulated agents; no record model
+SA02404	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02405	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02406	unsure		perspective on missing instrumentation for AI safety failures
+SA02407	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02408	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured
+SA02409	ex	EC3	security or safety defense or benchmark; no record of the run is modeled or captured

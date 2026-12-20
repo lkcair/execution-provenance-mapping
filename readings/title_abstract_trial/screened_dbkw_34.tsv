@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+C19292	ex	EC1	stand-up comedy performance
+C19293	ex	EC1	user trust in genAI, no run record
+C19295	ex	EC3	multi-turn safety benchmark for agents
+C19297	ex	EC6	no abstract, title unrelated to records
+C19300	ex	EC3	urban tool-augmented agent, no record contribution
+C19301	unsure		node-based workflow, possible trace of data wrangling
+C19304	ex	EC1	generative AI use in hydrogeology
+C19309	unsure		analysis of agent trajectories, trace analysis method
+C19312	ex	EC4	RASP security monitoring agents
+C19313	ex	EC4	V2X network telemetry recovery
+C19317	ex	EC3	participant simulation benchmark
+C19320	ex	EC1	chatbot validation for parents
+C19321	ex	EC3	AI-assisted GPU porting workflow
+C19322	ex	EC1	AI regulation validity argument
+C19323	ex	EC3	value scorers for agent actions
+C19324	ex	EC3	value of information for asking users
+C19326	ex	EC6	no abstract, title about architectures not records
+C19327	ex	EC3	LLM-judged investment rationales stress test
+C19328	ex	EC3	value drift propagation measurement
+C19337	unsure		signed revocation evidence from agent runtime
+C19338	ex	EC3	legal judgment prediction multi-agent reasoning
+C19340	unsure		evidence-verified tool execution, no abstract
+C19341	ex	EC3	proof-derived authorization for agent commands
+C19343	in		tamper-evident Merkle audit logs for AI systems
+C19344	unsure		audit trail logging for biodesign tools, no abstract
+C19345	ex	EC3	spatial biology agent benchmark
+C19350	unsure		transparency-log provenance for judicial AI
+C19352	unsure		auditable ML outputs in reporting workflows
+C19366	unsure		multi-agent governance architecture, possible audit records
+C19369	ex	EC3	grounding agents for binary vulnerability reasoning
+C19374	ex	EC3	verified software generation benchmark
+C19380	ex	EC1	AI agents in social science research
+C19381	ex	EC6	no abstract, military multi-agent framework
+C19386	unsure		observation and oversight of agent incidents
+C19387	ex	EC3	agentic video generation harness
+C19389	ex	EC3	agentic video reasoning state control
+C19390	ex	EC3	video agent skill evolution benchmark
+C19393	ex	EC6	no abstract, front matter
+C19394	ex	EC3	MCP server vulnerability detection
+C19395	ex	EC3	vulnerability repair pipeline robustness
+C19396	ex	EC3	social media experiment platform with LLM agents
+C19397	ex	EC3	LLM agent tuning recommenders
+C19398	ex	EC3	agentic 3D mesh editing
+C19399	ex	EC3	VLM gym environments
+C19401	ex	EC1	EHR knowledge graph provenance, no run record
+C19403	ex	EC3	spec-to-app coding benchmark
+C19404	ex	EC3	visual reasoning multi-agent framework
+C19405	ex	EC3	VLM visual preference study
+C19406	ex	EC1	knowledge graph of text structure
+C19412	ex	EC4	grid voltage traceability, no abstract
+C19416	ex	EC2	static dataset of traditional medicine
+C19419	ex	EC5	survey of multi-agent security
+C19423	ex	EC1	graph operator computation statistics
+C19426	ex	EC3	household energy scenario generation
+C19429	ex	EC1	simulation policy preconditions
+C19430	ex	EC1	agent social network comparison
+C19431	ex	EC3	web agent compile-and-execute position
+C19433	ex	EC6	workshop overview
+C19435	ex	EC3	generalist web agent framework
+C19436	ex	EC3	web agent RL training environment
+C19439	ex	EC3	web agent security evaluation platform
+C19442	ex	EC3	tool-use post-training
+C19444	ex	EC6	track chairs welcome
+C19446	ex	EC3	wearable health QA agent
+C19447	ex	EC1	source audit of a legal ontology
+C19450	ex	EC6	no abstract, ontology philosophy
+C19451	ex	EC1	LLM searching library catalogue
+C19453	ex	EC1	discourse analysis of agent social network
+C19454	ex	EC3	CAE simulation agent design
+C19456	ex	EC3	LLM survey coding benchmark
+C19457	ex	EC4	bot versus agent traffic detection
+C19461	unsure		agents prove action outcomes before continuing
+C19462	ex	EC3	reasoning traces as input to literary theory
+C19464	ex	EC3	agentic browsing injection defence
+C19465	ex	EC3	skill file defect analysis
+C19468	ex	EC6	no abstract, team evaluation for diagnostics
+C19469	in		step-level causal attribution over agent execution
+C19470	ex	EC1	bank AI governance critique
+C19472	ex	EC1	agent discourse on MoltBook
+C19479	ex	EC3	agent organization governance framework
+C19486	unsure		diagnostic framework for agent tool failures, no abstract
+C19489	ex	EC3	persona skill privacy benchmark
+C19491	ex	EC3	mobile agent UI desynchronization attack
+C19492	ex	EC1	intergroup bias in agents
+C19494	ex	EC1	agent social network discourse analysis
+C19495	ex	EC3	honeytokens under shared memory
+C19497	ex	EC3	zero-trust blueprint for agent security
+C19500	ex	EC1	agent communities in education
+C19501	ex	EC1	cloud infrastructure for agents
+C19502	ex	EC3	agentic PRs touching CI/CD files
+C19504	ex	EC1	LLM agent market simulation
+C19505	ex	EC1	AI alignment accountability critique
+C19506	ex	EC6	no abstract, AI disclosure policy
+C19507	ex	EC3	agent versus optimization simulator
+C19508	ex	EC4	financial audit findings in government
+C19510	ex	EC3	stress-testing agent verifier
+C19511	ex	EC1	capability versus governance essay
+C19513	ex	EC3	under-specification risk in host agents
+C19518	ex	EC6	no abstract, ecology research agenda
+C19525	ex	EC3	LLM orchestration routing under budget
+C19527	ex	EC3	memory utility benchmark for agents
+C19531	ex	EC1	economic agent market simulation
+C19532	unsure		causal pathway tracing of errors, no abstract
+C19535	ex	EC1	extremist agents in simulations
+C19538	ex	EC3	right-sizing models for energy
+C19542	ex	EC3	on-chain agent security analysis
+C19544	ex	EC1	LLM negotiation benchmark
+C19548	ex	EC3	memory consolidation authority benchmark
+C19550	ex	EC3	communication fault study in agent systems
+C19551	ex	EC6	no abstract, enforcement locus title
+C19553	ex	EC1	numerical signalling in games
+C19555	unsure		hospital agent OS, transparency architecture
+C19556	ex	EC6	no abstract, operations research title
+C19559	ex	EC3	long-term state poisoning benchmark
+C19560	ex	EC3	skill composition risk measurement
+C19565	ex	EC6	no abstract, agentic design model
+C19566	ex	EC3	tool-use sim-to-real benchmark
+C19567	ex	EC3	single agent with skills replacing multi-agent
+C19568	ex	EC3	skills in cybersecurity CTF agent
+C19570	ex	EC1	LLM agents trust game
+C19572	ex	EC3	trust calibration challenges, no record model
+C19574	ex	EC6	no abstract, unrelated title
+C19575	ex	EC3	resilience patterns for model deprecation
+C19583	ex	EC3	upstream message override experiments
+C19585	ex	EC3	smart contract scanning defence
+C19587	ex	EC1	virtual exercise peer trial
+C19591	ex	EC4	neural circuits of animacy, no abstract
+C19595	ex	EC1	citation network analysis tool
+C19596	ex	EC3	energy profiling of agent inference
+C19597	ex	EC1	painter interview study
+C19598	ex	EC4	acoustic information loss in LLMs, no abstract
+C19599	ex	EC4	neuron tracing of hallucination, no abstract
+C19600	ex	EC3	executable skill composition runtime
+C19604	ex	EC3	injection placement effect
+C19606	ex	EC3	ASR context generation pipeline
+C19612	ex	EC1	legal citation hallucination benchmark
+C19614	ex	EC1	fiduciary design of chat agents
+C19615	ex	EC1	AI content labelling provenance
+C19617	ex	EC1	parliamentary AI accountability gaps
+C19618	in		accountability graphs for agent chains
+C19619	unsure		blame localization in deep research agents, no abstract
+C19622	ex	EC3	skill file maintenance commit study
+C19628	ex	EC3	decentralized LLM benchmark verification
+C19629	ex	EC3	agent documentation pull requests
+C19631	ex	EC4	online learning in multi-agent systems, no abstract
+C19635	ex	EC3	principal loyalty in multi-party agents
+C19638	ex	EC1	supply chain agentic AI interviews
+C19639	ex	EC6	no abstract, usage reports title
+C19642	ex	EC3	agentic pull request outcomes
+C19643	unsure		auditability and behavior reconstruction in genAI
+C19650	ex	EC3	LTL monitor coverage bound
+C19652	ex	EC1	ontology-based security explanations
+C19655	unsure		verifiable responsibility and traceability for AI
+C19660	ex	EC1	flat multi-agent resource limits
+C19662	ex	EC3	agent benchmark
+C19663	ex	EC1	exploration without reward
+C19667	ex	EC3	enterprise multi-agent orchestration architecture
+C19669	ex	EC3	prompt policy rule collision profiler
+C19670	ex	EC4	wireless personal agent
+C19672	ex	EC4	wireless decision-making agent
+C19675	ex	EC3	clinical agent debate presentation
+C19676	ex	EC3	bug witness benchmark
+C19677	ex	EC3	organizational behavior view of agent safety
+C19680	ex	EC1	education responsibility essay
+C19681	unsure		workflow observability in legal AI, no abstract
+C19682	unsure		workflow-centric accountable AI architecture, no abstract
+C19683	ex	EC6	no abstract, task validation in ERP
+C19684	unsure		failure node attribution in agent workflows
+C19686	ex	EC3	work scenario synthesis for training
+C19687	ex	EC1	theological text
+C19689	ex	EC3	world model dynamics in agents
+C19690	ex	EC5	world model survey
+C19691	ex	EC3	software world agent collaboration simulation
+C19694	ex	EC4	UAV navigation model
+C19695	ex	EC3	embodied memory benchmark
+C19697	ex	EC3	solver generation benchmark
+C19701	unsure		typed failure attribution for agent evidence over X-Road
+C19704	ex	EC1	B2B recommender system
+C19706	ex	EC6	no abstract, cultural heritage graph
+C19707	ex	EC3	counseling agent framework
+C19708	in		git-like record of autonomous research runs
+C19709	ex	EC3	cryptographic mediation for agent security
+C19710	ex	EC3	sycophancy meta-evaluation framework
+C19712	ex	EC1	misinformation resilience in agent communities
+C19715	ex	EC3	instruction-induced data leakage measurement
+C19718	ex	EC6	podcast episode on agent memory
+C19720	ex	EC3	animal welfare agent benchmark
+C19721	ex	EC1	insurance liability for agent actions
+C19722	ex	EC6	no abstract, privacy harms title
+C19723	in		evidence-traceable execution history for research agents
+C19727	ex	EC6	no abstract, self-evolving agent tech report
+C19728	ex	EC3	quantum TCAD platform
+C19730	ex	EC3	zeolite design agent
+C19731	ex	EC2	vulnerability dataset provenance, no run record
+C19732	ex	EC3	hallucination oversight layers
+C19737	ex	EC3	MCP authorization design
+C19739	ex	EC3	zero-day benchmark
+C19740	ex	EC1	agricultural decision platform
+C19742	ex	EC3	memory injection attack
+C19743	ex	EC3	behavioral fingerprinting of agents
+C19744	ex	EC3	voice agent benchmark
+C19745	ex	EC6	Russian, penetration testing benchmark
+C19746	ex	EC3	logistics agent constraint architecture
+C19747	ex	EC4	5G admission pacing agent
+C19748	ex	EC1	insurance supervision regulation analysis
+C19749	ex	EC1	biology ontology
+C19750	ex	EC6	identity volume, not a study
+C19751	ex	EC6	Chinese prompt injection defence
+C19752	ex	EC4	closed-loop brain interface volume
+W00001	ex	EC6	no title or abstract in record
+W00002	ex	EC6	no title or abstract in record
+W00003	ex	EC6	no title or abstract in record
+W00004	ex	EC6	no title or abstract in record
+W00005	ex	EC6	no title or abstract in record
+W00006	ex	EC6	no abstract, chapter heading on data pipelines
+W00007	ex	EC4	3D object tracking in vision
+W00009	ex	EC6	no abstract, chapter heading on DevOps
+W00010	ex	EC4	archival history of science talk
+W00012	ex	EC3	interpretable network for imagery
+W00014	ex	EC3	brain lesion segmentation comparison
+W00015	ex	EC1	herbaria digitization advocacy
+W00016	ex	EC5	survey of ML localization
+W00017	ex	EC5	survey of neural architecture search
+W00018	ex	EC4	consensus-based optimization method
+W00019	ex	EC4	radar camera fusion detection
+W00020	ex	EC4	Kolmogorov-Arnold algorithm
+W00022	unsure		ET workflow service with execution metadata management
+W00023	ex	EC4	6DoF pose estimation
+W00025	ex	EC6	no abstract, workflow structuring not records
+W00029	ex	EC4	galaxy classification with ML
+W00031	ex	EC4	NMF latent dimension network
+W00032	ex	EC4	ramp metering prediction
+W00033	ex	EC4	greenhouse gas well workflow
+W00039	ex	EC4	medical visual question answering
+W00040	ex	EC6	no abstract, brain image mining
+W00042	ex	EC4	COVID test result tracking system
+W00043	ex	EC4	robot finger touch sensing
+W00044	ex	EC5	review of vector field modelling
+W00045	ex	EC4	low quality image generation
+W00046	ex	EC4	social distancing detection
+W00048	ex	EC4	hybrid capture chemistry
+W00049	ex	EC4	breast cancer lecture
+W00050	ex	EC4	adaptive learning algorithm
+W00051	ex	EC4	fluid design optimization
+W00053	ex	EC4	deep forest on data streams
+W00056	ex	EC5	review of hyperspectral deep learning
+W00057	ex	EC5	survey of adversarial image defences
+W00058	ex	EC1	commentary on clinical data collaboration
+W00060	ex	EC5	review of high dimensional PDE solvers
+W00063	ex	EC4	triangle inequality networks
+W00065	ex	EC6	no abstract, motion capture history
+W00066	ex	EC4	distributed query optimization
+W00067	ex	EC6	no abstract, appendix of notebooks
+W00069	ex	EC1	health care API assessment
+W00071	ex	EC6	no abstract, workflows on directory trees
+W00072	ex	EC4	malaria cell classification
+W00074	ex	EC4	AI assistance in pathology
+W00075	ex	EC4	hair isotope variability
+W00076	ex	EC3	workshop effect on reproducibility behaviours
+W00078	ex	EC4	depression diagnosis from speech
+W00079	ex	EC4	compressive sensing network
+W00080	ex	EC4	fossil image classification
+W00083	ex	EC4	supercooled liquid structures
+W00084	ex	EC4	face cartoon warping
+W00086	ex	EC6	no abstract, workflow scheduling in cloud
+W00087	ex	EC4	seismic event detection network
+W00088	ex	EC4	COVID CT segmentation
+W00089	ex	EC1	big data governance framework
+W00093	ex	EC4	brain metastasis segmentation
+W00094	ex	EC4	brain tumor classification
+W00095	ex	EC4	breast cancer detection CNN
+W00100	ex	EC3	MLOps pipeline practices without run records
+W00101	ex	EC6	no abstract, workflow scheduling
+W00102	ex	EC4	capital letterforms
+W00104	ex	EC6	no abstract, data science programming habits
+W00105	ex	EC4	graph classification robustness
+W00106	ex	EC4	adversarial robustness of ECOC
+W00107	ex	EC4	logic locking attack
+W00108	ex	EC6	no abstract, shell scripts chapter
+W00109	ex	EC6	no abstract, shell scripts chapter
+W00110	ex	EC6	no abstract, shell scripts chapter
+W00111	unsure		workflow characterization from HPC logs, no abstract
+W00113	ex	EC4	COVID CT classification
+W00114	ex	EC6	no abstract, data cleaning chapter
+W00116	ex	EC4	coarse grained molecular dynamics
+W00117	ex	EC4	algebraic multigrid coarsening
+W00120	ex	EC4	data assimilation emulation
+W00121	ex	EC4	wellbeing classification transfer learning
+W00122	ex	EC4	federated failure prediction
+W00123	ex	EC6	no abstract, unrelated title
+W00124	ex	EC4	ionic liquid ammonia models
+W00125	ex	EC6	no abstract, water pipeline models
+W00127	ex	EC4	microscopy deep learning
+W00128	ex	EC6	no abstract, Jupyter teaching resources
+W00129	ex	EC1	heritage semantics dissertation
+W00130	ex	EC4	graph normalization mathematics
+W00131	ex	EC4	terrorism scripts chapter
+W00132	ex	EC4	empirical Bayes consistency
+W00133	ex	EC3	continuous integration for workflow software
+W00134	ex	EC1	ship sensor data streams
+W00135	ex	EC4	optimization convergence theory
+W00136	ex	EC4	diabetic retinopathy classification
+W00137	ex	EC4	cloud masking CNN
+W00139	ex	EC4	recommender convolution critique
+W00141	unsure		data lifecycle reference ontology, possible process records
+W00143	ex	EC6	no abstract, character rig data chapter
+W00144	ex	EC6	no abstract, motion data chapter
+W00145	ex	EC6	no abstract, props data chapter
+W00147	ex	EC6	no abstract, library data science workflows
+W00151	ex	EC6	no abstract, Azure data science book
+W00153	ex	EC4	COVID exit strategy simulation
+W00154	ex	EC4	speech enhancement network
+W00156	ex	EC6	no abstract, RDF to network tool
+W00158	ex	EC5	CNN foundations overview
+W00160	ex	EC4	ultrasound motion tracking, no abstract
+W00161	ex	EC5	photoacoustic deep learning review
+W00163	ex	EC6	tutorial on deep learning for MIR
+W00164	ex	EC4	traffic forecasting review
+W00165	ex	EC4	neonatal ultrasound deep learning
+W00166	ex	EC4	wireless interference cancellation
+W00167	ex	EC4	economic forecasting networks
+W00170	ex	EC6	no abstract, book chapter on deploying pipelines
+W00171	ex	EC4	skin cancer classification
+W00174	ex	EC6	no abstract, data pipeline book
+W00176	ex	EC4	SAR despeckling
+W00178	ex	EC4	malicious URL detection
+W00179	ex	EC3	DevOps phases overview
+W00180	ex	EC4	sentiment dimensionality reduction
+W00182	ex	EC4	robust networks distance correlation
+W00184	ex	EC4	single-cell disease prediction
+W00190	ex	EC4	image reconstruction network
+W00191	ex	EC4	API security with blockchain
+W00192	ex	EC6	no abstract, citizen science data quality
+W00194	ex	EC3	climate tool integration on workflow platform
+W00195	ex	EC2	bioinformatics ontology of concepts
+W00196	ex	EC4	facial expression ensembles
+W00197	ex	EC4	speech separation
+W00198	ex	EC4	poverty mapping with reinforcement learning
+W00201	ex	EC5	AIoT survey
+W00206	unsure		database for managing HPC workflows, no abstract
+W00207	ex	EC4	exoplanet detection ML
+W00208	unsure		DfAnalyzer runtime dataflow analysis, no abstract
+W00209	ex	EC4	lung nodule CNN
+W00210	ex	EC5	explainable deep learning field guide
+W00211	ex	EC4	random forest rule visualization
+W00212	ex	EC4	non-iid regularization
+W00214	ex	EC4	vital sign signal dynamics
+W00215	ex	EC4	RNN educational visualization
+W00216	ex	EC4	chest X-ray classification
+W00217	ex	EC4	eye tracking brain metastasis, no abstract
+W00219	ex	EC4	cryoEM modeling overview
+W00220	ex	EC6	no abstract, facial motion capture
+W00225	ex	EC4	train scheduling reinforcement learning
+W00228	ex	EC6	no abstract, genomics package
+W00230	ex	EC4	exchange rate forecasting
+W00231	ex	EC5	IoT security review
+W00233	ex	EC4	fMRI fingerprint prediction
+W00234	unsure		reproducible sensor data pipelines with SaQC
+W00235	ex	EC4	plasma disruption prediction network
+W00236	ex	EC4	rain nowcasting
+W00239	ex	EC6	no abstract, workflow management title only
+W00240	ex	EC1	fairness toolbox for practitioners
+W00242	ex	EC4	surface segmentation network
+W00243	ex	EC4	competitive learning theory
+W00244	ex	EC4	recycling machine forecasting
+W00245	ex	EC6	no abstract, hand motion capture
+W00247	ex	EC6	no abstract, areal data harmonisation package
+W00249	ex	EC4	pulmonary lesion classification
+W00250	ex	EC4	literature highlights on glioblastoma
+W00251	ex	EC4	art provenance book review
+W00253	ex	EC6	no abstract, scripts usage note
+W00254	ex	EC4	open cluster discovery
+W00257	ex	EC6	no abstract, object tracking in video
+W00258	ex	EC6	no abstract, workflow scheduling in clouds
+W00260	ex	EC4	hypergraph representation learning
+W00263	ex	EC4	super resolution dataset
+W00267	ex	EC4	P300 speller classification
+W00269	ex	EC6	journal editorial
+W00270	ex	EC6	no abstract, data generator title
+W00271	ex	EC4	COVID infection kinetics model
+W00272	ex	EC4	solar plage magnetic field inference
+W00273	ex	EC4	adversarial training method
+W00274	ex	EC6	no abstract, repository page title
+W00277	ex	EC4	inverse design of soft materials
+W00278	ex	EC4	spectrum evasion attack loss
+W00282	ex	EC4	federated learning resource allocation
+W00284	ex	EC4	brain atlas
+W00285	ex	EC4	kernel methods library
+W00291	ex	EC6	no abstract, philosophy edition introduction
+W00292	ex	EC4	skeleton action recognition
+W00293	ex	EC4	latent graph disease prediction
+W00295	ex	EC4	track irregularity prediction
+W00296	ex	EC4	CT reconstruction network
+W00297	ex	EC4	spectral CT learning
+W00298	ex	EC4	robot motion planning
+W00299	ex	EC4	skin diagnosis network
+W00300	ex	EC6	no abstract, news eye tracking
+W00301	ex	EC4	liquid crystal property prediction
+W00303	ex	EC2	odor molecule dataset
+W00304	ex	EC6	no abstract, blockchain archive storage

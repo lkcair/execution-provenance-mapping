@@ -1,0 +1,41 @@
+id	arity	evidence
+W04906	single	"isolated Claude Code 2.1.205 PreToolUse integration run" (single coding agent, approval hook, evaluation)
+W07203	single	"HydroScholar AI: A Collaborative Agent" with one human-in-the-loop agent, streamflow case study (abstract)
+W06546	generic	"No experiments have been conducted for this paper; all security effectiveness claims remain hypotheses" (limitations)
+W06582	single	one generative assistant inside CRM, "Experimental deployment in an enterprise customer service" (abstract, section 4)
+W06942	generic	"Monte Carlo simulation across 120 synthetic workflow instances" (abstract), agent count not stated
+W06907	single	"GAAR is positioned between planner-agent and tool-execution layers"; single planner replayed on synthetic episodes (abstract)
+W07656	generic	"The experiments have not been run" (abstract), conceptual architecture
+W07668	single	one Claude instance seals sessions; GPT-4 only verifies (abstract); no agent interaction
+W08895	generic	three agents specified, but only unit tests and "Deployment and Operational Status" reported, no engagement run (sections 8 to 10)
+W07101	generic	"comprehensive analysis of hash-chained audit trails"; ledger design with no agent run (abstract)
+W09001	generic	"PAISL evaluation scaffold (a prepared release candidate, not yet independently validated)" (section 1)
+W09903	multi	"source roles adopted and issued source-owned packets" received by receiver roles that executed the comparison (abstract)
+W10009	generic	"Retrospective validation against five documented incidents" (abstract), no system run
+C10529	generic	"Ten Criteria for Trustworthy Orchestration AI" assurance framework, no run reported (abstract)
+C11338	single	"two pre-registered autonomous runs" of one model, "Claude Fable 5" (abstract)
+C11593	single	"N agents issuing homogeneous requests on a shared resource each accumulate risk independently" (abstract, Experiment 13)
+C11852	generic	"Controlled experiments over 2,254 matched traces" on a constructed finite universe, agent count not stated (abstract)
+C12644	multi	"three-role planning-generation-review pipeline and a twenty-specialist evolutionary workflow" audited (abstract)
+C12652	multi	60 agent systems including "multi-agent debate systems" in the executed corpus (section on design space)
+C13183	single	"720 agent executions across 12 models" of WildClawBench, each run one agent (abstract)
+C13251	generic	"formal model for fully resolved recursive agent execution records", no run reported (abstract)
+C14445	generic	"artifact-oriented evaluation through case-study programs" of a language, agent count not stated (section 8)
+C14612	single	ReAct and "plan-and-act agent that follows an iterative plan-act-reflect loop" run separately on GAIA (section 5)
+C15434	multi	HyperAgent "multi-agent architecture" trajectories analysed alongside SWE-Agent (section 4)
+C15628	generic	white paper specification, "Open for Public Review, Implementation, and Audit", no run (title page)
+C15720	generic	"Version 0.4 | 1 October 2026 | Design proposal" with "Prototype and evaluation plan" (title page, section 13)
+C16610	single	grading pipeline, "capability evaluations, not claims of model equivalence"; one LLM scores each artifact (section 6)
+C17415	single	each trace from one CLI agent, "Claude-Code ... Codex ... Gemini-CLI" run separately (experiments)
+W08310	generic	"Not implemented are the ingestion workers, the agent orchestration" (implementation status)
+W11027	multi	two junction controllers on "its own thread" each with MAPE loop, one copies "the other junction controller" plan (section 4.1)
+W12758	multi	"five role-specialized critics" score evidence candidates in EARL benchmark run (abstract)
+N0620	single	benchmark of agents each scored separately, "Claude Code stream", "Codex event log" (section 2)
+N0626	generic	"Lean mechanizes the finite checker and runtime invariant, and tests validate all six edit forms" (abstract), no agent run
+N0641	generic	"All empirical claims here are backend-level (gas, ...)" (limitations), no agent run
+N0708	single	"39 open-weight models" each driving the agent mode of a SQL client, "8,199 runs" (abstract)
+N0711	generic	evaluation is "in-situ" usage and GitHub issues, "installed over 200 K times" (section 5), no multi-agent run reported
+N0717	generic	"356-case test suite (261 unit tests, 95 adversarial pen-tests)" (abstract), no agent run
+N0817	single	"document categorization" case study with AI model operators in one workflow (section 3), no agent interaction
+N0853	multi	"hierarchical agent architecture consisting of a supervisor, search, and stock agent" (section 3.1)
+N0860	multi	"parent agent's subsequent Goal Drift ... after receiving the sub-agent's failure report" on evaluated traces (section 4)

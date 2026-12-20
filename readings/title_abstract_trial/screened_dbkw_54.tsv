@@ -1,0 +1,257 @@
+id	decision	criterion	reason
+W16045	ex	EC1	number theory research note, no system run record
+W16047	ex	EC1	geopolitical modeling project, no run record
+W16051	ex	EC1	psychological theory of belief
+W16052	unsure		trace-based reconstruction of automated execution sequences for governance claims
+W16060	ex	EC4	ice core volcanology
+W16061	ex	EC1	physics simulation code release
+W16066	ex	EC3	red-teaming benchmark for agentic systems, no record contribution
+W16069	ex	EC3	doctrine injection architecture, receipts incidental
+W16074	ex	EC1	statistical monitoring code release
+W16076	ex	EC1	exam dataset
+W16083	ex	EC1	verified computation receipts for interaction nets, not workflow or agent run record
+W16084	unsure		signed hash-chained provenance of AI controller actions in fusion control
+W16086	unsure		runtime evidence and attribution chain for consequence-bearing systems, vague
+W16087	ex	EC1	song lyrics
+W16090	ex	EC1	knowledge graph construction thesis
+W16096	ex	EC1	no abstract, title not about run records
+W16097	ex	EC1	no abstract, title not about run records
+W16111	ex	EC1	no abstract, manufacturing operations title
+W16112	ex	EC1	molecular dynamics embedding framework, no provenance contribution
+W16115	ex	EC1	carbon finance scenario dataset
+W16120	unsure		evidence retention and certificate lifecycle for scientific computations, relation to run records unclear
+W16121	ex	EC3	model training with simulator feedback, no record contribution
+W16122	ex	EC1	methodological framework for scientific claims
+W16131	ex	EC1	physics data reanalysis
+W16134	ex	EC1	cryptographic database architecture
+W16138	ex	EC3	threat model and pentest method for agentic systems, no record model
+W16141	ex	EC1	no abstract, authorization at provider boundary
+W16142	ex	EC1	scheduling experiment dataset
+W16146	ex	EC1	rule versioning for BCI science, book
+W16149	ex	EC1	static source analysis of governing structure
+W16152	ex	EC1	no abstract, reliability architecture title
+W16154	ex	EC1	document tokenization for legal documents
+W16155	ex	EC1	reasoning architecture, no run record
+W16159	ex	EC1	clinical study reproducibility package
+W16163	ex	EC1	physics manuscripts evidence archive
+W16164	ex	EC4	planetary atmosphere inference
+W16165	ex	EC1	physics simulation study
+W16166	ex	EC1	finance replication compendium
+W16168	ex	EC1	no abstract, model reuse detection title
+W16169	ex	EC1	QR code trust, no abstract
+W16191	ex	EC1	statistics simulation data deposit
+W16193	ex	EC1	battery control simulation results
+W16199	ex	EC1	no abstract, RAG assistant title
+W16201	ex	EC1	AI risk management governance profile, no run record model
+W16206	ex	EC1	no abstract, hash function survey
+W16207	ex	EC5	no abstract, SoK on agent vulnerabilities is a survey
+W16217	ex	EC1	source claim traceability of a report archive, not a run
+W16218	ex	EC1	polymer property dataset
+W16223	unsure		evidence-first Merkle-style audit chain for AI inference execution
+W16226	ex	EC1	statistics reproducibility deposit
+W16227	ex	EC1	landmine detection code release
+W16228	ex	EC1	urban indicators dataset
+W16232	ex	EC1	physics whitepaper
+W16235	ex	EC1	SPARQL benchmark
+W16240	ex	EC4	sediment provenance geochemistry
+W16243	ex	EC1	protein structure technical note
+W16248	ex	EC1	manuscript linguistic analysis
+W16249	ex	EC1	algebraic statistical mechanics
+W16251	ex	EC1	nanofabrication architecture
+W16253	ex	EC4	no abstract, APT intrusion detection graph learning
+W16254	ex	EC3	hallucination detection geometry, no run record
+W16255	ex	EC1	no abstract, enterprise AI economics title
+W16256	ex	EC1	molecular dynamics trajectory dataset
+W16262	ex	EC1	radiography scoping review
+W16263	ex	EC1	knowledge repository for venture analysis
+W16264	ex	EC1	knowledge repository for legal reasoning
+W16265	ex	EC1	enzyme discovery workspace snapshot
+W16268	ex	EC1	enzyme discovery workspace snapshot
+W16269	ex	EC1	particle physics paper
+W16271	ex	EC1	epidemiology panel study
+W16282	ex	EC1	regression diagnostics archive
+W16288	ex	EC1	dynamical map study
+W16299	ex	EC1	qualitative policy dataset
+W16308	ex	EC1	no abstract, synthetic telematics generator
+W16309	ex	EC1	epistemology essay on AI and evidence
+W16313	ex	EC1	nanofabrication mathematics
+W16315	ex	EC1	benchmark of SZZ on git histories, not run records
+W16316	ex	EC1	cost attribution formalism, not execution
+W16317	ex	EC4	memory model proof artifact
+W16319	unsure		governance of continuity of records including AI traces and runtime events
+W16323	ex	EC1	InSAR forecasting studio
+W16324	ex	EC1	retro game runtime
+W16325	ex	EC2	trained model weights release
+W16327	ex	EC1	neural network observability in the control sense
+W16329	ex	EC1	no abstract, off-chain storage title
+W16331	ex	EC1	bioinformatics benchmark results
+W16332	ex	EC1	access control architecture for enterprise AI
+W16333	ex	EC1	licensing enforcement specification
+W16334	ex	EC4	archaeology pottery, no abstract
+W16335	unsure		sealed forensic telemetry ledger of an engine execution
+W16341	ex	EC4	film studies essay
+W16342	unsure		no abstract, accountability in recursive agent delegation
+W16350	ex	EC1	institutional analysis essay
+W16352	ex	EC1	institutional dynamics model
+W16354	unsure		evidence-grade decision artifacts for regulated agent actions
+W16355	ex	EC3	pre-execution authorization standard, not a record of runs
+W16357	ex	EC1	digital twin speculation book
+W16359	ex	EC1	calculator tool
+W16360	ex	EC1	generative art automaton
+W16362	ex	EC1	causal theory volumes
+W16364	ex	EC1	causal geometry mathematics
+W16366	unsure		no abstract, audit protocol for repeated LLM call experiments
+W16369	ex	EC1	civilization-scale framework essay
+W16370	ex	EC1	cognitive architecture specification, no run record
+W16372	ex	EC1	economic essay on AI consequence absorption
+W16375	ex	EC1	structural ontology philosophy
+W16383	ex	EC1	digital ephemerality essay
+W16385	ex	EC1	no abstract, data product title
+W16387	ex	EC1	no abstract, compliance precedent title
+W16389	ex	EC1	scientific computation engine specification, not run provenance
+W16393	ex	EC1	literature audit of a music paper
+W16394	ex	EC1	literature audit of a birdsong paper
+W16396	ex	EC4	art history, no abstract
+W16399	ex	EC1	multifractal statistics archive
+W16400	ex	EC1	multifractal statistics archive
+W16406	ex	EC1	speculative research book
+W16410	unsure		AI architecture with a provenance layer for contributions and reviews, scope unclear
+W16411	ex	EC1	security battery compilation, synthetic payloads
+W16415	ex	EC1	biomedical visualization atlas
+W16418	ex	EC1	essay on AI sycophancy, not a run record study
+W16419	ex	EC1	no abstract, human verification protocol title
+W16421	unsure		digital operator logbook and autonomous root-cause analysis for AI-supervised plant control
+W16422	ex	EC1	no abstract, copyright liability
+W16423	ex	EC1	no abstract, liability signaling
+W16424	ex	EC1	no abstract, logistics blockchain title
+W16426	ex	EC1	humorous model conversation about YAML
+W16427	ex	EC1	annotation pipeline for RLHF data
+W16428	ex	EC1	no abstract, economics of expert signaling
+W16429	ex	EC1	no abstract, clinical governance protocol
+W16430	ex	EC1	conceptual framework across domains
+W16432	ex	EC1	mathematics walkthrough
+W16435	ex	EC1	philosophy of meaning
+W16438	ex	EC1	franchise analysis framework
+W16440	unsure		commitment control for artifacts produced by agentic systems, record role unclear
+W16443	ex	EC1	algebra and cryptography manuscript
+W16445	ex	EC1	speculative physics
+W16446	ex	EC1	discourse analysis of social media
+W16448	ex	EC1	conceptual mathematics synthesis
+W16449	ex	EC1	treasure hunt epistemic report
+W16452	ex	EC1	complexity theory essay
+W16454	ex	EC1	cognitive framework reconstruction
+W16455	ex	EC4	geology, no abstract
+W16456	ex	EC1	no abstract, accountability essay
+W16457	ex	EC4	epigraphy
+W16458	ex	EC1	dictionary framework, provenance of terms not runs
+W16459	ex	EC4	geology, no abstract
+W16461	ex	EC1	technology transfer essay
+W16463	ex	EC1	quantum control architecture, no run record
+W16471	ex	EC4	quantum optics
+W16472	ex	EC1	numerology style documentary records
+W16478	unsure		no abstract, forensic-ready cyber-physical AI systems
+W16479	ex	EC3	essay on a rogue agent incident, no record model
+W16481	ex	EC4	accelerator physics
+W16485	unsure		execution topology tracking of AI interactions for accountable operation
+W16490	ex	EC4	neuroscience framework
+W16494	ex	EC4	astronomy statistics
+W16495	ex	EC1	complexity science book
+W16496	ex	EC1	theory of closure and diversity loss
+W16497	ex	EC1	alignment philosophy
+W16499	ex	EC1	archived replication package file listing, not run records
+W16500	ex	EC1	strategy essay on an AI company
+W16503	ex	EC1	no abstract, inference fingerprinting title
+W16505	ex	EC4	planetary aerodynamics
+W16519	ex	EC1	pseudo-scientific text
+W16520	ex	EC1	book companion materials
+W16521	ex	EC1	human-AI cognitive coupling hypothesis
+W16523	ex	EC1	ethics opinion on LLM hallucination
+W16524	ex	EC1	LLM benchmark measurement data
+W16527	ex	EC1	literary deposit packet
+W16531	ex	EC1	number theory suite
+W16533	unsure		no abstract, runtime governance of language agents with process evidence
+W16539	ex	EC5	no abstract, review and taxonomy
+W16545	ex	EC4	cyberattack traceback, not AI or workflow runs
+W16546	ex	EC4	art history
+W16548	unsure		hash-chained provenance graph of bias propagation across AI platforms
+W16550	ex	EC1	no abstract, legal study of digital twins
+W16552	ex	EC2	model weights release
+W16553	ex	EC1	personal exploration system, provenance of hypotheses not runs
+W16554	unsure		no abstract, transaction level auditability architectures
+W16561	ex	EC1	labour market indicator reproducibility materials
+W16564	ex	EC1	no abstract, physics treatise
+W16566	ex	EC1	geometric AI conceptual note
+W16569	unsure		deterministic auditable analytical execution framework with CI runs and audit artifacts
+W16572	unsure		inspectable account of what an AI system did, provenance cues for reviewers
+W16576	ex	EC1	no abstract, trust framework title
+W16580	unsure		decision record schema with provenance hashing for AI-human decision systems
+W16581	ex	EC1	optimization experiment package, runs not recorded as provenance
+W16583	ex	EC1	mathematical theory of answerability
+W16585	ex	EC1	philosophical typology for alignment
+W16587	ex	EC1	memory model ablation study
+W16588	ex	EC1	physics pre-registration
+W16589	ex	EC3	LLM call measurement record, no provenance contribution
+W16590	ex	EC1	semantic representation of unresolved states
+W16591	unsure		emergence model with trace-backed structures, scope unclear
+W16593	ex	EC1	no abstract, medical imaging network
+W16594	ex	EC1	token minting patent
+W16595	unsure		per-run evidence passports and evidence graph for ML adaptation experiments
+W16599	ex	EC1	astrophysics results record
+W16601	ex	EC1	research software policy briefing
+W16604	ex	EC4	OS provenance intrusion detection and Wi-Fi localization
+W16605	ex	EC1	Spark JVM experiment artifact without run logs
+W16606	ex	EC4	sediment provenance in geology thesis
+W16619	ex	EC1	cross-domain decision architecture, no executed system
+W16621	ex	EC1	planetary governance framework
+W16627	ex	EC1	nanofabrication framework
+W16634	ex	EC1	nanopublications session for software plans
+W16637	ex	EC1	physics-style computing concepts
+W16645	ex	EC1	no abstract, agent identity and delegation for payments
+W16647	unsure		no abstract, lifecycle assurance with continuous audit for agentic software
+W16651	ex	EC1	essay on intelligence and verification
+W16655	ex	EC1	speculative computing specification
+W16666	ex	EC4	UAV swarm trust assessment with flight telemetry
+W16668	ex	EC1	operating system kernel white paper
+W16669	ex	EC1	software licensing asset record
+W16670	ex	EC1	essay on verification, Tsonga text
+W16676	ex	EC1	data center engineering package
+W16678	unsure		governance ledger at the execution boundary of repository modifications, agent scope unclear
+W16683	ex	EC1	no abstract, claim verification for neural network ownership
+W16684	ex	EC1	number theory
+W16686	ex	EC1	synthetic monitoring signal study
+W16691	ex	EC1	talk on source code archive mining
+W16692	unsure		certification from logs of abstention cascades in production RAG, mostly theory
+W16693	ex	EC1	LLM serving benchmark measurement study
+W16699	ex	EC1	scientific claim audit architecture, not execution records
+W16701	ex	EC1	thermodynamics teaching model
+W16703	ex	EC1	fault injection in neural inference
+W16704	ex	EC1	pipeline engineering evidence screen, physical pipelines
+W16705	ex	EC1	AI safety scenario atlas
+W16707	ex	EC1	knowledge revision conformance, not run records
+W16708	unsure		no abstract, failure transparency protocol for scientific tool use
+W16711	ex	EC1	adaptive model accounting
+W16717	ex	EC3	validator output used as prompt context, no record contribution
+W16719	ex	EC1	differential testing oracle independence
+W16723	ex	EC1	no abstract, economics title
+W16728	ex	EC1	essay on trust in science
+W16729	ex	EC1	emergent language learning
+W16732	ex	EC1	no abstract, finance commentary
+W16744	ex	EC1	astrophysics simulation code
+W16747	ex	EC1	no abstract, security database architecture
+W16751	ex	EC1	percolation mathematics
+W16753	unsure		integrity-verified processing pipeline prototype with signed manifests, relation to run records unclear
+W16754	ex	EC1	thermodynamic neural computing mathematics
+W16757	ex	EC1	EEG protocol freeze
+W16758	ex	EC4	turtle nesting records
+W16759	ex	EC1	biology reproducibility archive
+W16761	ex	EC1	vulnerability score list comparison
+W16763	ex	EC1	essay on verification, Telugu text
+W16765	ex	EC1	quantum sensing book
+W16766	ex	EC1	quantum infrastructure book
+W16767	ex	EC1	formal deliberation framework, no run record
+W16768	ex	EC1	type system and proof architecture
+W16769	ex	EC1	manuscript reconstruction framework
+W16770	ex	EC1	information theory
+W16772	ex	EC1	function contract demo, no run record contribution
+W16773	ex	EC1	theory comparison interface
+W16091	ex	EC1	molecular dynamics reproducibility data

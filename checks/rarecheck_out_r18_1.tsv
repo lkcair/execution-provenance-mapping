@@ -1,0 +1,5 @@
+id	facet	value	verdict	quote	where	note
+S0209	behaviors	routing	WRONG	(no routing decision among candidate agents in the text)	whole text	coordinator check 16/12
+S0209	behaviors	handoff	WRONG	information sharing between agents is measured, no handoff of control is recorded	Sec 3, Appendix A.1	coordinator check 16/12
+S0209	behaviors	loop_retry	CORRECT	Deadlock/Loop Errors are captured by PathOptimality (100% DR, 0% FPR)	Sec 3 results	coordinator check 16/12
+S0214	behaviors	handoff	WRONG	messages are grouped by sender agent; no handoff of control is recorded	Sec IV	coordinator check 16/12

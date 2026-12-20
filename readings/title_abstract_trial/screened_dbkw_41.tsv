@@ -1,0 +1,401 @@
+id	decision	criterion	reason
+W04292	ex	EC1	randomized SINDy learning algorithm, no run record
+W04293	ex	EC1	serverless inference architecture patterns, no record
+W04294	ex	EC1	no abstract, sewer pipe ML title
+W04295	ex	EC1	no abstract, sewer pipe ML title
+W04297	ex	EC1	no abstract, motion capture workflow title unrelated
+W04301	ex	EC1	LLM release note generator, no run record
+W04302	ex	EC1	smartphone authentication classifier
+W04305	ex	EC2	FAIR ecoacoustic data platform, static metadata
+W04307	ex	EC1	MRI reconstruction training method
+W04309	ex	EC1	no abstract, eye-tracking deep learning title
+W04310	ex	EC1	no abstract, outlier detection R package
+W04312	ex	EC1	split learning security protocol
+W04313	ex	EC1	ML density functional physics
+W04316	ex	EC2	no abstract, data metadata standardization title
+W04325	ex	EC4	sulfur isotope archaeological provenance
+W04326	unsure		Databricks MLOps with MLflow lifecycle, tracking unclear
+W04327	ex	EC1	SVM loss function
+W04328	unsure		executable scientific workflow platform, record unclear
+W04332	ex	EC1	sustainability lifecycle digital thread, no run record
+W04333	ex	EC1	neural renormalisation symmetry study
+W04334	unsure		psychiatry LLM workbench with auditable workflows, record unclear
+W04337	ex	EC1	system-of-systems lifecycle management, no run record
+W04342	ex	EC1	continual learning VAE method
+W04343	ex	EC1	Qiskit refactoring taxonomy
+W04345	ex	EC1	ferroelectricity physics simulation
+W04347	ex	EC1	radiomics prognosis model
+W04348	ex	EC1	genomics project overview, no run record
+W04349	ex	EC1	civilization manifesto, no study
+W04350	ex	EC1	sociological essay on data cleaning, no record model
+W04352	unsure		Iceberg lakehouse ML pipeline DAG execution, compliance unclear
+W04354	ex	EC1	colloid nucleation physics
+W04356	ex	EC1	no abstract, generic MLOps title
+W04359	ex	EC1	ice nucleation order parameters
+W04360	ex	EC1	self-promotional AI claims, no study
+W04364	ex	EC1	limited-angle CT reconstruction
+W04365	ex	EC1	music encoding file generation workflows, no record
+W04369	unsure		no abstract, reproducible transparent AI pipelines title
+W04374	ex	EC1	no abstract, CO2 storage simulation workflow
+W04375	ex	EC3	reasoning traces used as embedding input
+W04376	ex	EC1	LLM mathematical reasoning review
+W04378	ex	EC5	survey of financial time-series foundation models
+W04379	ex	EC1	image feature matching comparison
+W04381	ex	EC1	no abstract, acoustic wood identification
+W04387	ex	EC1	interview study on deductive verification
+W04388	ex	EC2	digital specimen static data model
+W04392	ex	EC1	aerospace simulation ML surrogate framework
+W04394	ex	EC1	MLOps and SRE reliability overview, no record contribution
+W04397	unsure		AI model lifecycle management on HPC, tooling unclear
+W04398	ex	EC1	no abstract, AAS MLOps model maintenance title
+W04399	ex	EC1	transfer learning architecture comparison
+W04403	ex	EC4	trace element geochemistry
+W04404	ex	EC1	tracking manual edits of 3D meshes, not a computational run
+W04406	ex	EC4	Mercury volcanic eruption tracking
+W04407	ex	EC4	wastewater viral lineage tracking
+W04408	ex	EC4	forest ecotone imagery deep learning
+W04412	ex	EC1	attention mechanism
+W04414	ex	EC5	narrative review of clinical voice documentation
+W04416	ex	EC1	AutoML data pipelines overview, no record
+W04417	ex	EC1	MLOps vs LLMOps overview, no record contribution
+W04419	ex	EC3	RL training using learning trajectories as signal
+W04422	ex	EC2	no abstract, blockchain model integrity not run record
+W04426	ex	EC1	divergence mathematics
+W04427	ex	EC4	UAV object tracking vision
+W04428	ex	EC4	UAV radio tracking
+W04433	ex	EC1	no abstract, generic MLOps title
+W04434	ex	EC2	coastal waste image dataset
+W04436	ex	EC1	no abstract, data quality frameworks title
+W04437	ex	EC1	entropy theory of AI ecosystems
+W04441	ex	EC1	cancer vaccine blueprint
+W04442	ex	EC1	catalyst design ML
+W04444	ex	EC1	no abstract, cybersecurity interpretable ML title
+W04447	ex	EC1	GNN mode connectivity
+W04449	unsure		LLM dataflow urban analytics, process alignment record unclear
+W04451	ex	EC1	security ceremony formal analysis
+W04457	ex	EC1	photography theory thesis
+W04458	ex	EC1	MLOps retraining business value, no record
+W04460	ex	EC1	adversarial image generation
+W04463	ex	EC1	federated learning failure cause network
+W04468	ex	EC4	no abstract, vehicle tracking vision
+W04470	ex	EC5	review of ML pipeline visualization tools
+W04471	ex	EC1	multimodal RL training method
+W04472	ex	EC1	chaos-preserving hybrid integrator tool
+W04476	ex	EC1	state-space model wavelets
+W04477	ex	EC2	research data sharing overview
+W04479	ex	EC1	no abstract, well integrity lifecycle
+W04481	ex	EC1	no abstract, generic MLOps title
+W04482	ex	EC1	no abstract, ML code smells lifecycle
+W04483	ex	EC1	psychology and AI bias essay
+W04484	ex	EC1	user study of decision support trust
+W04486	ex	EC4	no abstract, withdrawn solar filament tracking
+W04488	ex	EC6	editorial introduction to workflows journal issue
+W04489	ex	EC1	world model RL post-training
+W04491	unsure		ML pipeline producing auditable AI Act evidence, record unclear
+W04492	ex	EC1	space terrain detection
+W04493	ex	EC5	quantization survey
+W04497	ex	EC6	Russian MLOps agriculture, not English or Portuguese
+W04499	ex	EC1	AI propaganda legal overview
+W04501	ex	EC1	no abstract, notebook collaboration scripts not run record
+W04503	ex	EC6	no title or abstract in record
+W04504	ex	EC6	no title or abstract in record
+W04505	ex	EC6	no title or abstract in record
+W04506	ex	EC6	no title or abstract in record
+W04510	ex	EC1	code archive for sea-level paper, no record contribution
+W04512	ex	EC1	LoRA specialisation pre-registration
+W04518	ex	EC1	number theory cosmology claim
+W04521	ex	EC4	camera identification image dataset
+W04525	ex	EC1	forecasting reproducibility package, no run record model
+W04529	ex	EC1	blockchain latency experiment package
+W04530	ex	EC1	governance and rights manifesto
+W04531	unsure		receipt and custody of AI runs corpus map, unclear
+W04532	ex	EC1	space bioindustrial architecture stages
+W04533	ex	EC1	clinical EHR form automation
+W04534	ex	EC1	bioindustrial claim worksheets
+W04536	ex	EC4	LiDAR scans of dolmen
+W04538	ex	EC1	molecular free energy benchmark results
+W04541	ex	EC1	sheep pain graph neural network
+W04543	unsure		Galaxy LiDAR workflows with shared histories, provenance unclear
+W04544	unsure		LiDAR platform linking processing outputs to metadata, unclear
+W04547	ex	EC1	no abstract, German viewer lifecycle title
+W04548	ex	EC1	no abstract, feature script crafting title
+W04549	unsure		agent database deletion incident, governed agent workflow safeguards, record unclear
+W04550	ex	EC1	granular rheology dataset and figure scripts
+W04556	ex	EC1	pulsar kick analysis code archive
+W04561	ex	EC1	blockchain donation smart contracts
+W04562	ex	EC1	no abstract, eHealth data exchange audit trail not a run
+W04566	ex	EC1	no abstract, tokenised asset blockchain compliance
+W04569	ex	EC1	history of lab notebooks
+W04570	ex	EC1	physics theory work
+W04574	ex	EC1	LLM prompt versus deliberation experiment, no record model
+W04581	ex	EC1	no abstract, capillaroscopy image models
+W04584	ex	EC1	toxicity ML benchmark, no run record
+W04585	ex	EC1	toxicity ML benchmark, no run record
+W04587	ex	EC5	biotechnology medicine review
+W04588	ex	EC5	no abstract, pharma blockchain review
+W04590	ex	EC5	watermarking survey
+W04591	ex	EC5	CPS security systematic review
+W04598	ex	EC1	bonding descriptors for materials ML
+W04599	ex	EC5	chest x-ray model review
+W04600	ex	EC1	no abstract, ML model risk regulation crosswalk
+W04601	ex	EC1	financial money lineage, not a computational run
+W04602	ex	EC2	bat vocalization dataset with source metadata
+W04609	ex	EC1	no abstract, engineering digital twin integration
+W04610	ex	EC1	dengue hospitalization dataset
+W04615	ex	EC1	no abstract, generative AI tool selection support
+W04617	ex	EC1	Bayesian interactome method with repro package
+W04620	ex	EC1	clinical trial data ontology environment
+W04622	ex	EC1	no abstract, deforestation monitoring DAO
+W04624	ex	EC1	discrete relational physics framework
+W04631	ex	EC4	no abstract, Ebola particle morphology
+W04636	ex	EC1	Fortran transpiler benchmark data
+W04641	ex	EC2	no abstract, healthcare AI reporting standard
+W04642	ex	EC2	healthcare AI evaluation reporting standard, no run record
+W04643	ex	EC1	blockchain document verification gas costs
+W04649	ex	EC1	archaeobotanical findings dataset
+W04651	unsure		no abstract, GitOps MLOps reproducibility and state transitions
+W04656	ex	EC1	no abstract, measurement pipeline uncertainty spec
+W04658	ex	EC1	garment variant dataset
+W04662	ex	EC1	autism screening dataset
+W04668	unsure		human-supervised AI traceability of decisions and approvals, record unclear
+W04670	ex	EC1	crop recommendation model comparison
+W04675	ex	EC1	PM2.5 forecasting model comparison
+W04676	ex	EC4	OTDR optical trace event detection
+W04677	unsure		no abstract, knowledge graph and reproducible workflows for Earth data
+W04679	ex	EC2	soil compaction test corpus
+W04686	ex	EC1	no abstract, pipeline fault detection model
+W04699	ex	EC1	docking classifier code companion
+W04705	ex	EC2	LC-MS method metadata dataset
+W04710	ex	EC1	no abstract, zircon geochronology analysis
+W04711	ex	EC1	syndromic surveillance visual analytics
+W04728	ex	EC2	lipid spectra dataset with source provenance
+W04735	ex	EC1	coastal disaster recommender platform, no record model
+W04736	ex	EC1	PM2.5 downscaling code archive
+W04743	ex	EC1	no abstract, astrophysics control validation workflow
+W04747	ex	EC1	no abstract, geothermal data-to-model workflow
+W04750	ex	EC1	LLM fine-tuning dataset protocol, no run record
+W04754	ex	EC1	no abstract, astrophysics benchmark workflow
+W04755	ex	EC1	brain MRI model evaluation
+W04756	ex	EC3	RAG citation assistant for drone regulation
+W04757	ex	EC1	exposure shapelet library
+W04760	ex	EC5	wind projection review
+W04762	unsure		GenAI assistant architecture with audit layer and provenance, record unclear
+W04765	ex	EC5	no abstract, scoping review of fMRI pipelines
+W04769	ex	EC1	no abstract, costume design knowledge graph workflow
+W04771	ex	EC1	robot capability envelopes, not a run record
+W04775	ex	EC1	no abstract, circuit simulation exploration workflow
+W04776	ex	EC1	no abstract, urban mapping data quality
+W04777	ex	EC1	no abstract, Scopus collaboration mapping workflow
+W04779	ex	EC1	WHO training ecosystem preregistration
+W04781	ex	EC5	no abstract, survey of generative model vulnerabilities
+W04782	ex	EC5	no abstract, LLM watermarking survey
+W04786	ex	EC1	synthetic retail transaction dataset
+W04787	ex	EC4	XAI attribution benchmark for recommenders
+W04788	ex	EC5	evidence mapping of secure data architectures
+W04789	ex	EC5	review of MLOps platform capabilities
+W04797	unsure		AI-CDSS framework defining telemetry for auditability, side contribution
+W04805	ex	EC1	SEM-EDS lunar mineral screening method
+W04807	ex	EC1	token documentation verification note
+W04811	ex	EC1	no abstract, glass surface monitoring platform
+W04815	ex	EC1	zero-knowledge proof of IDS prediction
+W04824	ex	EC1	solar flare analysis results record
+W04827	ex	EC1	kinase motif atlas
+W04828	ex	EC1	kinase motif atlas
+W04833	ex	EC1	quantum factoring algorithm
+W04835	ex	EC1	social care AI legal contestability
+W04842	ex	EC1	spinal cord donor cohort
+W04844	ex	EC2	no abstract, versioned machine-actionable science concept
+W04845	ex	EC1	IPU CFD training performance
+W04846	ex	EC1	lunar height estimation model
+W04849	ex	EC1	no abstract, insurance underwriting framework
+W04851	ex	EC1	clinical AI bandit governance simulation
+W04852	unsure		agentic AI identity framework with traceable agent identities
+W04854	ex	EC1	thyroid ultrasound reproducibility package
+W04858	ex	EC1	surrogate-assisted optimisation
+W04860	ex	EC1	WRF source and map resources
+W04862	ex	EC1	knowledge storage measurement study
+W04863	ex	EC1	PINN deuteron physics
+W04864	ex	EC4	wavefront sensing astronomy
+W04865	ex	EC1	plant trait to PFT mapping
+W04866	ex	EC1	simulation workbook supplement
+W04867	ex	EC1	mathematical physics conjecture
+W04870	ex	EC1	legal analysis of AI evidence admissibility
+W04873	ex	EC1	no abstract, company strategy profile
+W04880	ex	EC1	smart contract auditing dissertation, not run records
+W04881	ex	EC5	AI climate resilience review Morocco
+W04882	ex	EC1	library catalog correction ML framework
+W04884	ex	EC2	insect checklist dataset
+W04887	ex	EC2	no abstract, imaging data model replication
+W04888	ex	EC5	adversarial ML overview chapter
+W04889	ex	EC1	perceptual hashing adversarial evaluation
+W04892	ex	EC1	encryption policy reproducibility package
+W04893	ex	EC1	person detection test set
+W04896	ex	EC4	iGEM odor sensing data
+W04899	ex	EC2	agricultural dataset standardization
+W04900	ex	EC4	synthetic mobile money security events
+W04901	ex	EC1	no abstract, AI education and regulation essay
+W04917	ex	EC1	suicide mortality epidemiology pipeline
+W04919	ex	EC1	authority record link provenance, not a run
+W04924	ex	EC1	Horizon Europe funding analysis
+W04927	ex	EC1	no abstract, regulatory document analysis
+W04929	ex	EC1	no abstract, publishing answerability essay
+W04930	ex	EC1	AI economics essay
+W04935	ex	EC1	latent geometry hallucination theory
+W04936	ex	EC1	no abstract, CI/CD optimization with AI
+W04937	ex	EC1	employee performance prediction package
+W04939	ex	EC5	materials discovery AI review
+W04940	ex	EC1	astrophysics AI design space taxonomy
+W04945	ex	EC1	no abstract, LLM hallucination trust
+W04946	ex	EC6	biocuration workshop report
+W04948	ex	EC5	no abstract, healthcare AI systematic review
+W04950	ex	EC1	no abstract, position title on AI science infrastructure
+W04951	ex	EC1	no abstract, AI education position title
+W04954	ex	EC1	no abstract, publishing AI policy
+W04958	unsure		machine-readable contract for AI safety records and task trajectories
+W04965	ex	EC1	AI bias essay Global South
+W04967	ex	EC1	no abstract, academic analytics data warehouse
+W04971	ex	EC1	no abstract, composite materials optimization
+W04972	ex	EC5	AI financial journalism literature review
+W04978	unsure		AI-assisted workflows with traceable evidence packages, record unclear
+W04979	ex	EC1	corporate strategy book
+W04981	ex	EC1	DevSecOps security gates in CI pipelines
+W04982	ex	EC5	review of RCA for fiber networks, network telemetry
+W04985	ex	EC5	agricultural advisory AI narrative review
+W04986	ex	EC1	coin archaeometry
+W04990	ex	EC4	art provenance decision support
+W04991	ex	EC4	IIoT network SIEM intrusion detection
+W04996	ex	EC1	no abstract, infrastructure risk intelligence
+W05001	ex	EC1	heritage virtual museum platform
+W05013	ex	EC1	construction inspection book metadata
+W05014	ex	EC2	survey data element mapping artifacts
+W05017	unsure		robot identity and verifiable decision records, scope unclear
+W05018	ex	EC1	no abstract, blockchain healthcare trust architecture
+W05020	ex	EC5	sepsis prediction laboratory review
+W05023	unsure		multi-agent data curation system proposal, provenance unclear
+W05027	unsure		agent research workbench with inspectable reproducible sessions, software release
+W05029	ex	EC1	airdrop scam taxonomy and tool audit
+W05031	unsure		enterprise AI OS with lifecycle traceability and audit, architecture paper
+W05034	ex	EC6	Japanese-language report on model distillation IP
+W05036	ex	EC1	museum digital twin
+W05040	ex	EC1	Arabic OCR correction tool
+W05042	ex	EC1	legal essay on algorithmic bias accountability
+W05043	ex	EC1	political discourse dataset with collection provenance
+W05051	ex	EC2	no abstract, satellite mission FAIR alignment
+W05052	ex	EC1	virus motif bioinformatics
+W05053	ex	EC1	LiDAR archaeology plugin
+W05054	ex	EC1	microbiome forecasting reproducibility archive
+W05055	ex	EC1	physical laws cartography archive
+W05056	ex	EC2	river network database
+W05059	unsure		agentic workflow run artifacts bundle, record role unclear
+W05063	ex	EC1	no abstract, sign language corpus
+W05065	ex	EC1	educational content audit rubric
+W05070	ex	EC4	rock grain segmentation, sedimentary provenance
+W05074	ex	EC4	no abstract, particle tracking
+W05075	ex	EC1	no abstract, enterprise AI trustworthiness evaluation
+W05082	ex	EC5	XAI review for critical IT
+W05083	ex	EC1	shoreline extraction Transformer
+W05085	ex	EC1	lung histopathology classifier
+W05086	ex	EC1	flood vulnerability evidence fusion
+W05087	ex	EC1	hydrate temperature prediction model
+W05088	ex	EC1	number theory bound
+W05089	ex	EC1	statistics effect size paper
+W05090	ex	EC1	no abstract, engineering education digital twin
+W05094	ex	EC1	no abstract, vineyard mapping robotics
+W05095	ex	EC1	materials semantic technologies overview
+W05097	unsure		no abstract, MLOps framework for tracking and deploying models
+W05098	ex	EC4	precipitation isotope moisture provenance
+W05099	ex	EC1	no abstract, knowledge graph constraint model
+W05100	ex	EC1	exosome labeling chemistry
+W05101	in		MLOps architecture with run-level traceability
+W05104	ex	EC4	no abstract, manufacturing ontology root cause
+W05108	ex	EC1	whale acoustic evidence engine
+W05109	ex	EC1	operator algebra of agent memory theory
+W05117	ex	EC1	spatial transcriptomics analysis code
+W05128	ex	EC1	segmentation model benchmark package
+W05129	ex	EC1	reservoir time series analysis package
+W05132	ex	EC4	plastics chemistry dissertation
+W05133	ex	EC1	soil metals data package
+W05134	ex	EC3	secure RAG authorization design
+W05137	ex	EC2	ancient tree dataset from gazetteers
+W05139	ex	EC4	defensive patent publication hardware
+W05141	ex	EC2	plant trait dataset
+W05142	ex	EC1	agentic stability governance principle, no record model
+W05144	ex	EC1	weather model inference package
+W05146	ex	EC1	mite counting annotation evaluation
+W05147	ex	EC2	precipitation raster dataset
+W05148	ex	EC1	research data infrastructure gap analysis report
+W05149	unsure		log anomaly detection experiment reproduction framework, scope unclear
+W05152	ex	EC1	company strategy case study
+W05156	ex	EC1	program repair replication package
+W05157	ex	EC1	physics framework supplement
+W05159	ex	EC1	manuscript history humanities
+W05160	ex	EC4	pottery analysis and attribution
+W05169	ex	EC1	local LLM coding reliability evaluation
+W05170	ex	EC1	formal logic physics corpus
+W05171	ex	EC1	identity physics tutorial
+W05172	ex	EC1	identity physics pattern catalog
+W05173	ex	EC1	identity physics corpus reference
+W05174	ex	EC1	identity physics pattern catalog
+W05180	unsure		reproducible workflow platform for climate AI, provenance unclear
+W05183	ex	EC1	coin archaeometry
+W05185	unsure		no abstract, governable artifact evolution in AI production systems
+W05193	ex	EC1	no abstract, Ozone and Argo storage architecture
+W05195	ex	EC1	COVID X-ray classification study
+W05196	ex	EC1	crop classification data fitness
+W05197	ex	EC1	edge security orchestration SaaS
+W05198	ex	EC1	DAS seismic catalogue ML workflow
+W05201	ex	EC1	arterial mechanics archive
+W05203	ex	EC1	LLM code assumption mining, not run record
+W05204	ex	EC1	privacy frequency estimation artifact
+W05205	ex	EC2	model artifact hash verification
+W05207	ex	EC1	stroke CT diagnostic bot
+W05209	ex	EC1	rural accounting blockchain framework, not a run record
+W05211	ex	EC5	ICU decision support systematic review
+W05214	ex	EC5	drug solubility AI review
+W05217	ex	EC5	toxicogenomics AI review
+W05218	ex	EC5	reproductive medicine AI review
+W05219	ex	EC5	pharma AI review
+W05222	ex	EC1	no abstract, green finance AI framework
+W05223	ex	EC5	no abstract, gait AI systematic review
+W05226	ex	EC6	clinical editorial on ablation patient selection
+W05228	ex	EC5	breast imaging AI systematic review
+W05230	ex	EC1	AI cybersecurity book introduction
+W05235	ex	EC1	fictional adversarial perception dissertation
+W05239	ex	EC1	spectral super-resolution benchmark
+W05246	ex	EC1	security asset management chapter
+W05253	ex	EC2	chemical space dataset
+W05256	ex	EC1	no abstract, information security outlook
+W05261	ex	EC2	atomic reference density dataset
+W05263	ex	EC1	EEG analysis dataset
+W05264	unsure		no abstract, runtime integrity attestation for autonomous systems
+W05268	ex	EC1	visual analytics workflow language, not run record
+W05272	ex	EC1	no abstract, pipeline pressure surrogate models
+W05274	unsure		no abstract, auditable AI-assisted scientific discovery
+W05276	unsure		AI governance standards on traceability and reviewability, record model unclear
+W05277	unsure		no abstract, auditable data pipeline for bibliometrics
+W05280	unsure		credit model XAI with self-generated verifiable evidence, record unclear
+W05282	ex	EC5	no abstract, systematic review of phishing pipelines
+W05287	ex	EC1	no abstract, auditing policy evidence claims
+W05290	ex	EC5	no abstract, systematic survey of LLM CRM auditing
+W05291	unsure		no abstract, audit trails for ML in finance with cryptographic framework
+W05294	ex	EC2	energy dataset
+W05300	ex	EC1	local-first cognitive OS architecture, no record contribution
+W05302	ex	EC1	no abstract, authority requalification for AI systems
+W05312	ex	EC1	definition-only validation algorithm
+W05317	ex	EC5	automated biomedical laboratories review
+W05320	unsure		neutron data reduction workflow system tracking run status
+W05323	ex	EC1	multigrid design evolutionary algorithm
+W05325	ex	EC1	hip landmark detection
+W05327	ex	EC1	TAVI regurgitation deep learning
+W05331	ex	EC4	no abstract, chicken activity tracking
+W05332	ex	EC4	bacterial colony tracking segmentation
+W05333	ex	EC2	accessibility evaluation results deposit
+W05336	ex	EC1	repertory grid interface dissertation
+W05338	ex	EC1	type design automation survey study
+W05339	ex	EC5	insurance finance automation review
+W05340	ex	EC1	workflow redesign essay
+W05342	ex	EC1	ketamine neuroscience framework
+W05345	ex	EC1	philosophy commentary on research questions
+W05348	ex	EC1	battery materials autonomous discovery
+W05349	ex	EC1	EV smart city monograph
+W05350	unsure		no abstract, AI-mediated evidence integrity under delayed review

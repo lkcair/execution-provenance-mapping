@@ -1,0 +1,363 @@
+id	decision	criterion	reason
+C17351	ex	EC6	product documentation (grey source)
+C17352	ex	EC6	product documentation (grey source)
+C17353	ex	EC6	product documentation (grey source)
+C17354	ex	EC6	product documentation (grey source)
+C17355	ex	EC6	product documentation (grey source)
+C17356	ex	EC6	product documentation (grey source)
+C17357	ex	EC6	product documentation (grey source)
+C17358	ex	EC6	product documentation (grey source)
+C17359	ex	EC6	product documentation (grey source)
+C17360	ex	EC6	product documentation (grey source)
+C17361	ex	EC6	product documentation (grey source)
+C17362	ex	EC6	product documentation (grey source)
+C17363	ex	EC6	product documentation (grey source)
+C17364	ex	EC6	product documentation (grey source)
+C17366	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17384	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17420	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17421	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17429	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17435	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17436	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17458	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17466	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17481	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17490	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17494	unsure		abstract missing or ambiguous on record contribution; full text
+C17518	unsure		abstract missing or ambiguous on record contribution; full text
+C17531	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17542	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17548	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17561	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17575	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17588	unsure		abstract missing or ambiguous on record contribution; full text
+C17599	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17614	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17623	unsure		abstract missing or ambiguous on record contribution; full text
+C17644	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17648	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17650	ex	EC2	ML/model/data lineage without agent run
+C17658	ex	EC4	other sense of agent/trace/traceability
+C17668	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17669	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17671	unsure		abstract missing or ambiguous on record contribution; full text
+C17673	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17684	unsure		abstract missing or ambiguous on record contribution; full text
+C17692	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17693	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17695	unsure		abstract missing or ambiguous on record contribution; full text
+C17704	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17705	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17721	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17722	unsure		abstract missing or ambiguous on record contribution; full text
+C17726	unsure		abstract missing or ambiguous on record contribution; full text
+C17729	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17752	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17761	unsure		abstract missing or ambiguous on record contribution; full text
+C17762	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17763	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17765	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17772	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17773	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17775	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17779	unsure		abstract missing or ambiguous on record contribution; full text
+C17788	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17790	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17812	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17813	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17819	ex	EC7	code of the same study as C18325
+C17820	ex	EC7	code of the same study as C18325
+C17828	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17832	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17838	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17843	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17851	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17854	unsure		abstract missing or ambiguous on record contribution; full text
+C17861	ex	EC2	ML/model/data lineage without agent run
+C17873	unsure		abstract missing or ambiguous on record contribution; full text
+C17891	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17893	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17903	ex	EC4	other sense of agent/trace/traceability
+C17904	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17912	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17916	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17927	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17930	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17941	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17943	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17947	ex	EC6	product documentation (grey source)
+C17954	ex	EC1	no LLM agent or multi-agent system in scope
+C17965	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17969	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17972	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C17985	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C17994	unsure		abstract missing or ambiguous on record contribution; full text
+C18007	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18027	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18035	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18037	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18066	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18067	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18075	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18092	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18096	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18099	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18109	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18118	unsure		abstract missing or ambiguous on record contribution; full text
+C18131	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18149	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18174	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18187	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18188	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18190	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18194	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18199	ex	EC6	product documentation (grey source)
+C18200	ex	EC6	product documentation (grey source)
+C18205	ex	EC4	other sense of agent/trace/traceability
+C18211	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18215	unsure		abstract missing or ambiguous on record contribution; full text
+C18227	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18228	unsure		abstract missing or ambiguous on record contribution; full text
+C18235	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18236	unsure		abstract missing or ambiguous on record contribution; full text
+C18261	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18268	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18270	unsure		abstract missing or ambiguous on record contribution; full text
+C18274	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18287	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18293	unsure		abstract missing or ambiguous on record contribution; full text
+C18311	unsure		abstract missing or ambiguous on record contribution; full text
+C18315	ex	EC1	no LLM agent or multi-agent system in scope
+C18321	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18322	unsure		abstract missing or ambiguous on record contribution; full text
+C18323	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18325	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18332	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18382	unsure		abstract missing or ambiguous on record contribution; full text
+C18384	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18391	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18394	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18395	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18396	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18403	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18409	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18422	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18425	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18428	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18446	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18447	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18466	unsure		abstract missing or ambiguous on record contribution; full text
+C18480	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18500	unsure		abstract missing or ambiguous on record contribution; full text
+C18506	ex	EC5	survey/review; kept as secondary study
+C18508	ex	EC1	no LLM agent or multi-agent system in scope
+C18517	unsure		abstract missing or ambiguous on record contribution; full text
+C18521	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18522	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18528	unsure		abstract missing or ambiguous on record contribution; full text
+C18543	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18593	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18599	unsure		abstract missing or ambiguous on record contribution; full text
+C18609	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18611	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18644	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18648	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18655	unsure		abstract missing or ambiguous on record contribution; full text
+C18658	unsure		abstract missing or ambiguous on record contribution; full text
+C18676	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18681	ex	EC1	no LLM agent or multi-agent system in scope
+C18707	unsure		abstract missing or ambiguous on record contribution; full text
+C18727	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18745	ex	EC2	ML/model/data lineage without agent run
+C18752	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18757	unsure		abstract missing or ambiguous on record contribution; full text
+C18781	ex	EC6	thesis proposal, workshop front matter or withdrawn
+C18791	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18793	ex	EC6	thesis proposal, workshop front matter or withdrawn
+C18799	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18825	unsure		abstract missing or ambiguous on record contribution; full text
+C18827	unsure		abstract missing or ambiguous on record contribution; full text
+C18836	unsure		abstract missing or ambiguous on record contribution; full text
+C18840	ex	EC5	survey/review; kept as secondary study
+C18849	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18850	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18860	ex	EC4	other sense of agent/trace/traceability
+C18861	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18868	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18872	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18884	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18885	unsure		abstract missing or ambiguous on record contribution; full text
+C18887	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18888	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18898	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18907	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18913	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18924	unsure		abstract missing or ambiguous on record contribution; full text
+C18931	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18935	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18948	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18949	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18951	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18952	unsure		abstract missing or ambiguous on record contribution; full text
+C18961	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18968	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18969	ex	EC4	other sense of agent/trace/traceability
+C18970	unsure		abstract missing or ambiguous on record contribution; full text
+C18971	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C18986	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C18998	unsure		abstract missing or ambiguous on record contribution; full text
+C18999	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19001	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19003	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19004	unsure		abstract missing or ambiguous on record contribution; full text
+C19006	ex	EC6	product documentation (grey source)
+C19008	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19012	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19013	unsure		abstract missing or ambiguous on record contribution; full text
+C19014	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19017	unsure		abstract missing or ambiguous on record contribution; full text
+C19021	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19023	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19024	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19025	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19026	unsure		abstract missing or ambiguous on record contribution; full text
+C19027	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19035	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19037	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19040	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19041	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19042	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19046	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19047	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19050	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19051	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19057	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19060	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19061	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19062	unsure		abstract missing or ambiguous on record contribution; full text
+C19063	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19064	ex	EC4	other sense of agent/trace/traceability
+C19065	unsure		abstract missing or ambiguous on record contribution; full text
+C19069	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19073	unsure		abstract missing or ambiguous on record contribution; full text
+C19077	unsure		abstract missing or ambiguous on record contribution; full text
+C19080	unsure		abstract missing or ambiguous on record contribution; full text
+C19083	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19084	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19085	unsure		abstract missing or ambiguous on record contribution; full text
+C19086	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19087	ex	EC6	product documentation (grey source)
+C19088	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19089	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19090	ex	EC1	no LLM agent or multi-agent system in scope
+C19104	ex	EC4	other sense of agent/trace/traceability
+C19107	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19110	ex	EC1	no LLM agent or multi-agent system in scope
+C19113	ex	EC2	ML/model/data lineage without agent run
+C19126	ex	EC4	other sense of agent/trace/traceability
+C19127	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19128	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19129	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19130	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19131	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19133	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19135	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19136	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19137	unsure		abstract missing or ambiguous on record contribution; full text
+C19141	unsure		abstract missing or ambiguous on record contribution; full text
+C19143	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19166	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19167	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19168	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19171	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19181	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19183	unsure		abstract missing or ambiguous on record contribution; full text
+C19188	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19205	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19210	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19218	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19238	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19247	ex	EC4	other sense of agent/trace/traceability
+C19262	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19281	unsure		abstract missing or ambiguous on record contribution; full text
+C19294	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19296	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19299	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19308	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19311	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19319	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19325	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19333	unsure		abstract missing or ambiguous on record contribution; full text
+C19334	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19339	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19346	unsure		abstract missing or ambiguous on record contribution; full text
+C19348	unsure		abstract missing or ambiguous on record contribution; full text
+C19351	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19357	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19360	ex	EC1	no LLM agent or multi-agent system in scope
+C19361	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19367	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19368	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19371	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19384	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19385	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19392	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19415	unsure		abstract missing or ambiguous on record contribution; full text
+C19417	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19418	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19420	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19425	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19449	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19455	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19459	unsure		abstract missing or ambiguous on record contribution; full text
+C19473	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19474	unsure		abstract missing or ambiguous on record contribution; full text
+C19475	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19476	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19477	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19480	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19483	unsure		abstract missing or ambiguous on record contribution; full text
+C19496	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19498	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19516	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19519	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19521	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19522	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19523	unsure		abstract missing or ambiguous on record contribution; full text
+C19524	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19526	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19528	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19530	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19533	unsure		abstract missing or ambiguous on record contribution; full text
+C19539	unsure		abstract missing or ambiguous on record contribution; full text
+C19540	unsure		abstract missing or ambiguous on record contribution; full text
+C19541	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19546	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19554	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19593	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19603	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19607	unsure		abstract missing or ambiguous on record contribution; full text
+C19609	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19613	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19620	unsure		abstract missing or ambiguous on record contribution; full text
+C19621	unsure		abstract missing or ambiguous on record contribution; full text
+C19623	unsure		abstract missing or ambiguous on record contribution; full text
+C19626	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19630	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19647	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19651	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19653	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19654	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19659	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19661	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19666	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19674	ex	EC6	thesis proposal, workshop front matter or withdrawn
+C19678	unsure		abstract missing or ambiguous on record contribution; full text
+C19679	ex	EC1	no LLM agent or multi-agent system in scope
+C19685	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19698	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19703	in		meets IC1-IC4 on title/abstract: agent run record, trace or provenance use
+C19725	ex	EC1	no LLM agent or multi-agent system in scope
+C19734	ex	EC3	agent study uses traces/logs only as input or other topic; no record contribution
+C19735	ex	EC1	no LLM agent or multi-agent system in scope

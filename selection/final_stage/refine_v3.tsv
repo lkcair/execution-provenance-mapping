@@ -1,0 +1,1325 @@
+id	decision	criterion	reason
+C00126	in		execution record is the main object of the contribution
+C00161	in		execution record is the main object of the contribution
+C00394	ex	EC9	accountable FL protocol, hashed update log is one part
+C00422	in		execution record is the main object of the contribution
+C00613	in		execution record is the main object of the contribution
+C00627	in		execution record is the main object of the contribution
+C00887	in		execution record is the main object of the contribution
+C01277	in		execution record is the main object of the contribution
+C01590	in		execution record is the main object of the contribution
+C01595	in		execution record is the main object of the contribution
+C01636	in		execution record is the main object of the contribution
+C01662	in		execution record is the main object of the contribution
+C01688	in		execution record is the main object of the contribution
+C01706	in		execution record is the main object of the contribution
+C01707	in		execution record is the main object of the contribution
+C01709	ex	EC9	modular fact-checking framework, PROV-O is one part
+C01726	in		execution record is the main object of the contribution
+C01924	in		execution record is the main object of the contribution
+C01946	in		execution record is the main object of the contribution
+C02217	ex	EC9	lab orchestration platform, action log is one part
+C02244	in		execution record is the main object of the contribution
+C02490	in		execution record is the main object of the contribution
+C02622	in		execution record is the main object of the contribution
+C02700	in		execution record is the main object of the contribution
+C03002	ex	EC9	ML platform, provenance one design element
+C03009	in		execution record is the main object of the contribution
+C03100	in		execution record is the main object of the contribution
+C03334	in		execution record is the main object of the contribution
+C03481	in		execution record is the main object of the contribution
+C03863	in		execution record is the main object of the contribution
+C03933	in		execution record is the main object of the contribution
+C03946	in		execution record is the main object of the contribution
+C04005	in		execution record is the main object of the contribution
+C05154	in		execution record is the main object of the contribution
+C05155	in		execution record is the main object of the contribution
+C05159	in		execution record is the main object of the contribution
+C05160	in		execution record is the main object of the contribution
+C05197	in		execution record is the main object of the contribution
+C05320	in		execution record is the main object of the contribution
+C05404	in		execution record is the main object of the contribution
+C05549	ex	EC9	LLM workflow library, fingerprints one feature
+C05580	in		execution record is the main object of the contribution
+C05585	in		execution record is the main object of the contribution
+C05690	ex	EC8	root-cause diagnosis over interaction traces
+C05747	ex	EC9	ML cloud platform, provenance graph one part
+C05784	ex	EC8	visual analysis of agent behavior from events
+C05788	in		execution record is the main object of the contribution
+C05831	in		execution record is the main object of the contribution
+C05897	ex	EC9	autonomous research platform, traceability one feature
+C05898	in		execution record is the main object of the contribution
+C05933	in		execution record is the main object of the contribution
+C06041	ex	EC9	conversational assistants for development, traceability one aspect
+C06305	in		execution record is the main object of the contribution
+C06415	in		execution record is the main object of the contribution
+C06422	in		execution record is the main object of the contribution
+C06748	in		execution record is the main object of the contribution
+C06842	in		execution record is the main object of the contribution
+C06869	in		execution record is the main object of the contribution
+C06922	in		execution record is the main object of the contribution
+C06926	in		execution record is the main object of the contribution
+C07079	in		execution record is the main object of the contribution
+C07085	in		execution record is the main object of the contribution
+C07121	ex	EC8	failure diagnosis from training logs
+C07298	in		execution record is the main object of the contribution
+C07344	in		execution record is the main object of the contribution
+C07345	in		execution record is the main object of the contribution
+C07346	in		execution record is the main object of the contribution
+C07355	in		execution record is the main object of the contribution
+C07387	in		execution record is the main object of the contribution
+C07471	in		execution record is the main object of the contribution
+C07537	ex	EC8	explanations generated from agent logs
+C07569	ex	EC8	poisoning detection and mitigation
+C07622	ex	EC8	failure attribution over logs
+C07641	ex	EC8	accountability intervention over traced responsibility
+C07675	ex	EC8	intrusion detection over agent event graph
+C07698	ex	EC8	prompt-injection defence over runtime trace
+C07701	ex	EC8	runtime verification over traced events
+C07763	ex	EC8	process mining of agent logs
+C07798	ex	EC8	failure attribution
+C07807	ex	EC8	security defence for computer-use agents
+C07809	in		execution record is the main object of the contribution
+C07842	ex	EC9	autonomous experiment architecture, provenance one component
+C07908	ex	EC9	federated ML platform, provenance one feature
+C07909	in		execution record is the main object of the contribution
+C07915	ex	EC9	multi-agent scientific runtime, trace one feature
+C07932	ex	EC8	temporal-logic monitoring of traces
+C07934	ex	EC9	drug-design agent platform, lineage one feature
+C08034	ex	EC8	privacy-policy compliance checking of runs
+C08040	ex	EC8	collusion detection
+C08042	ex	EC9	enterprise agentic RAG architecture, audit one feature
+C08046	ex	EC9	routing early-stopping certificates, ledger one part
+C08047	ex	EC9	self-improving agents, audit one part
+C08049	ex	EC8	audit of medical MAS consensus behaviour
+C08088	ex	EC8	failure attribution
+C08143	in		execution record is the main object of the contribution
+C08170	ex	EC9	agent identity binding, trace one input to proofs
+C08180	ex	EC9	A2A security architecture, ledger one layer
+C08247	in		execution record is the main object of the contribution
+C08339	ex	EC9	compliance architecture for finance, audit trail one part
+C08364	in		execution record is the main object of the contribution
+C08417	ex	EC9	materials-design agent, provenance one feature
+C08468	in		execution record is the main object of the contribution
+C08485	ex	EC8	prompt-injection defence by design
+C08528	ex	EC8	failure root-cause dataset over logs
+C08557	in		execution record is the main object of the contribution
+C08575	ex	EC8	debugging by intervention
+C08725	ex	EC9	SecOps framework, audit store one part
+C08868	in		execution record is the main object of the contribution
+C08869	in		execution record is the main object of the contribution
+C08989	ex	EC8	failure tracing over action graphs
+C09050	ex	EC9	human approval protocol, ledger one part
+C09067	in		execution record is the main object of the contribution
+C09094	ex	EC8	incident analysis framework
+C09128	in		execution record is the main object of the contribution
+C09160	ex	EC8	interactive debugger
+C09190	ex	EC8	position on auditing billed operations
+C09304	in		execution record is the main object of the contribution
+C09340	ex	EC9	LLM cloud auditors, ledger one part
+C09382	in		execution record is the main object of the contribution
+C09409	in		execution record is the main object of the contribution
+C09479	ex	EC9	runtime governance framework, telemetry schema one part
+C09487	ex	EC8	red-teaming comparison
+C09493	ex	EC8	tool-poisoning detection
+C09635	in		execution record is the main object of the contribution
+C09782	ex	EC9	access control framework
+C09832	in		execution record is the main object of the contribution
+C09843	in		execution record is the main object of the contribution
+C09845	in		execution record is the main object of the contribution
+C09846	in		execution record is the main object of the contribution
+C09949	ex	EC9	testing protocol for LLM apps
+C10011	ex	EC9	agent protocol for secure information flow
+C10096	ex	EC8	anomaly detection over execution graph
+C10113	in		execution record is the main object of the contribution
+C10161	ex	EC8	failure attribution
+C10175	in		execution record is the main object of the contribution
+C10193	ex	EC9	agent cognitive architecture
+C10238	in		execution record is the main object of the contribution
+C10254	in		execution record is the main object of the contribution
+C10255	ex	EC8	attack detection trained on traces
+C10296	in		execution record is the main object of the contribution
+C10340	ex	EC9	qualitative-analysis framework, provenance one part
+C10395	ex	EC9	finance compliance architecture
+C10420	ex	EC9	HIPAA agent framework, audit ledger one mechanism
+C10466	in		execution record is the main object of the contribution
+C10467	in		execution record is the main object of the contribution
+C10469	ex	EC8	anomaly detection over tool-call traces
+C10493	ex	EC8	error-localization benchmark
+C10529	ex	EC9	trustworthy orchestration criteria
+C10593	in		execution record is the main object of the contribution
+C10598	in		execution record is the main object of the contribution
+C10642	ex	EC8	error attribution
+C10645	ex	EC8	failure taxonomy and debugging
+C10646	ex	EC8	failure attribution benchmark
+C10657	ex	EC8	failure taxonomy over traces
+C10676	in		execution record is the main object of the contribution
+C10681	in		execution record is the main object of the contribution
+C10750	in		execution record is the main object of the contribution
+C10802	ex	EC8	failure localization
+C10924	in		execution record is the main object of the contribution
+C11037	ex	EC8	trace-based benchmark of agent systems
+C11087	in		execution record is the main object of the contribution
+C11099	in		execution record is the main object of the contribution
+C11159	in		execution record is the main object of the contribution
+C11162	ex	EC9	BIM representation, journal one part
+C11213	ex	EC9	runtime governance reference architecture
+C11233	ex	EC9	grid control-room agent, audit trail one part
+C11235	ex	EC9	governance kernel, receipts one part
+C11237	in		execution record is the main object of the contribution
+C11269	ex	EC8	failure attribution
+C11278	in		execution record is the main object of the contribution
+C11313	ex	EC9	policy algebra, audit schema one part
+C11330	in		execution record is the main object of the contribution
+C11338	ex	EC9	evaluation of model autonomy under a provenance discipline
+C11356	ex	EC9	runtime guardrails
+C11379	in		execution record is the main object of the contribution
+C11410	in		execution record is the main object of the contribution
+C11413	ex	EC9	malware-detection protocol, audit log one part
+C11415	ex	EC8	TEE-verified provenance as capability gate
+C11425	ex	EC9	knowledge-production framework position
+C11442	in		execution record is the main object of the contribution
+C11471	in		execution record is the main object of the contribution
+C11472	in		execution record is the main object of the contribution
+C11477	ex	EC9	orchestration system, audit records one part
+C11516	ex	EC8	failure attribution
+C11537	ex	EC8	security detection and response
+C11552	ex	EC8	error generation and attribution
+C11556	ex	EC9	pre-execution firewall, audit layer secondary
+C11562	in		execution record is the main object of the contribution
+C11576	ex	EC8	provenance gate as runtime defence
+C11583	in		execution record is the main object of the contribution
+C11585	in		execution record is the main object of the contribution
+C11587	in		execution record is the main object of the contribution
+C11590	ex	EC9	agent payment control layer, credentials one part
+C11593	ex	EC9	admission control protocol, ledger one part
+C11595	ex	EC9	runtime verification of outputs, records one part
+C11596	ex	EC8	error dataset for post-training
+C11599	in		execution record is the main object of the contribution
+C11605	ex	EC9	agent library OS, evidence plane one part
+C11606	in		execution record is the main object of the contribution
+C11614	in		execution record is the main object of the contribution
+C11620	in		execution record is the main object of the contribution
+C11622	in		execution record is the main object of the contribution
+C11631	ex	EC8	protocol-risk benchmark
+C11639	in		execution record is the main object of the contribution
+C11641	ex	EC9	simulation campaign agent
+C11648	ex	EC8	provenance graph used to bound agent behaviour as defence
+C11653	in		execution record is the main object of the contribution
+C11654	ex	EC9	governed agent runtime
+C11658	ex	EC8	trust evaluation over traces
+C11663	ex	EC8	failure reproduction workbench
+C11668	ex	EC8	debugging and failure attribution toolkit
+C11674	ex	EC8	injection-localization benchmark
+C11675	ex	EC8	step-level evaluation over DAGs
+C11678	ex	EC8	failure detection and fixes
+C11682	ex	EC8	online failure prediction
+C11683	in		execution record is the main object of the contribution
+C11684	ex	EC8	trace-to-graph analysis and robustness testing
+C11688	ex	EC8	GUI for steering agents
+C11690	in		execution record is the main object of the contribution
+C11725	ex	EC8	provenance binding as injection defence
+C11792	ex	EC9	governance reference architecture
+C11809	ex	EC9	digital-twin framework, ledger one part
+C11831	ex	EC8	auditable benchmark environment
+C11832	in		execution record is the main object of the contribution
+C11852	in		execution record is the main object of the contribution
+C11879	in		execution record is the main object of the contribution
+C11881	in		execution record is the main object of the contribution
+C11882	in		execution record is the main object of the contribution
+C11888	in		execution record is the main object of the contribution
+C11917	ex	EC9	TEE auditing, transcript chain one part
+C11926	ex	EC8	red-team trajectory benchmark
+C11951	in		execution record is the main object of the contribution
+C11953	ex	EC8	compliance verification over traces
+C11967	in		execution record is the main object of the contribution
+C11972	ex	EC8	cost profiling over trajectories
+C11973	ex	EC8	privacy evaluation over trajectories
+C11985	in		execution record is the main object of the contribution
+C11996	ex	EC8	failure diagnosis benchmark
+C12010	in		execution record is the main object of the contribution
+C12014	ex	EC8	action graphs for red teaming
+C12022	ex	EC8	failure attribution over trajectories
+C12024	in		execution record is the main object of the contribution
+C12025	ex	EC8	interactive debugger
+C12029	ex	EC8	fault-detection benchmark
+C12030	in		execution record is the main object of the contribution
+C12031	in		execution record is the main object of the contribution
+C12032	ex	EC8	root-cause analysis
+C12035	in		execution record is the main object of the contribution
+C12036	ex	EC8	security diagnosis over events
+C12038	ex	EC9	training lifecycle library, event log one part
+C12043	ex	EC9	agentic lifecycle framework, tracing one part
+C12044	ex	EC8	trajectories as training data
+C12051	ex	EC9	governance reference model
+C12067	in		execution record is the main object of the contribution
+C12137	in		execution record is the main object of the contribution
+C12257	ex	EC9	identity and delegation protocol, chain one part
+C12281	ex	EC8	provenance-authorization defence
+C12305	ex	EC9	phenotyping agent framework, provenance one part
+C12308	ex	EC9	emotion reasoning pipeline
+C12318	ex	EC9	data-safeguarding environment, disclosure log one part
+C12327	ex	EC9	cybersecurity analytics framework, run tracker one part
+C12334	ex	EC9	medical imaging agent framework, provenance one part
+C12336	ex	EC9	agent loop for econometrics, log one part
+C12353	in		execution record is the main object of the contribution
+C12355	ex	EC8	benchmarking suite
+C12387	ex	EC9	cybersecurity agent runtime, audit log one part
+C12408	ex	EC8	trace annotation workbench
+C12412	ex	EC8	traffic dataset for behaviour auditing
+C12419	ex	EC9	consent model for agent protocols
+C12471	ex	EC9	design and code generation framework
+C12472	in		execution record is the main object of the contribution
+C12484	ex	EC9	debate architecture, ledger one part
+C12485	ex	EC8	prompt-injection defence
+C12504	in		execution record is the main object of the contribution
+C12528	ex	EC8	failure attribution
+C12598	ex	EC8	study of accountability layers relaying reports
+C12601	in		execution record is the main object of the contribution
+C12602	in		execution record is the main object of the contribution
+C12605	in		execution record is the main object of the contribution
+C12608	in		execution record is the main object of the contribution
+C12610	in		execution record is the main object of the contribution
+C12612	ex	EC9	bridge digital-twin agents, decision store one part
+C12622	ex	EC9	code generation with responsibility records
+C12625	ex	EC9	action settlement in agent environments
+C12626	ex	EC8	action attribution for auditing
+C12627	ex	EC8	harness safety audit over trajectories
+C12628	ex	EC8	symbolic audit layer over decisions
+C12639	in		execution record is the main object of the contribution
+C12641	in		execution record is the main object of the contribution
+C12644	ex	EC8	post-hoc audit of a research project
+C12651	ex	EC8	tool-trace source localization
+C12652	ex	EC8	trace corpus for leaderboard ranking analysis
+C12672	ex	EC9	agentic finance architecture, evidence bundle one part
+C12691	ex	EC8	failure prediction from traces
+C12704	in		execution record is the main object of the contribution
+C12706	ex	EC8	structural testing over traces
+C12709	ex	EC9	thematic analysis pipeline, provenance one part
+C12731	ex	EC9	science agent ecosystem, artifact lineage one part
+C12792	ex	EC8	measurement protocol for auto-tuning
+C12825	in		execution record is the main object of the contribution
+C12826	ex	EC9	pre-action authorization, audit records one part
+C12834	ex	EC9	behavioural governance framework, receipts one part
+C12840	ex	EC9	agent benchmark and control platform
+C12871	ex	EC8	reward-integrity instrumentation for benchmarks
+C12878	in		execution record is the main object of the contribution
+C12922	ex	EC8	failure attribution
+C12935	in		execution record is the main object of the contribution
+C12937	ex	EC8	fairness diagnosis over trajectories
+C12944	in		execution record is the main object of the contribution
+C13006	ex	EC9	bioinformatics multi-agent framework, provenance one part
+C13021	in		execution record is the main object of the contribution
+C13024	ex	EC8	failure attribution
+C13070	ex	EC8	runtime audit-point placement
+C13082	ex	EC8	handoff repair over provenance graph
+C13106	ex	EC9	neuroimaging agent harness, run bundles one part
+C13116	in		execution record is the main object of the contribution
+C13139	ex	EC9	governance framework, ledger one part
+C13140	in		execution record is the main object of the contribution
+C13144	ex	EC9	MLOps architecture, lineage one part
+C13173	ex	EC9	network automation agents, evidence one part
+C13183	ex	EC8	process mining for failure prediction
+C13185	ex	EC8	failure attribution
+C13213	in		execution record is the main object of the contribution
+C13236	ex	EC8	audit benchmark over record states
+C13239	ex	EC8	counterfactual failure attribution
+C13241	in		execution record is the main object of the contribution
+C13242	ex	EC8	debugging of MAS
+C13251	in		execution record is the main object of the contribution
+C13254	ex	EC8	failure attribution and repair
+C13265	ex	EC8	trace benchmark for LLM infrastructure
+C13270	in		execution record is the main object of the contribution
+C13287	in		execution record is the main object of the contribution
+C13296	ex	EC8	trace-driven simulation for characterization
+C13299	ex	EC8	vulnerability effect characterization
+C13323	in		execution record is the main object of the contribution
+C13355	ex	EC8	evaluation suite
+C13369	in		execution record is the main object of the contribution
+C13381	in		execution record is the main object of the contribution
+C13405	in		execution record is the main object of the contribution
+C13414	ex	EC8	failure attribution
+C13427	in		execution record is the main object of the contribution
+C13432	ex	EC9	replication agent, run records one part
+C13443	in		execution record is the main object of the contribution
+C13445	in		execution record is the main object of the contribution
+C13520	in		execution record is the main object of the contribution
+C13523	in		execution record is the main object of the contribution
+C13541	ex	EC9	escalation framework, compliance logging one part
+C13544	ex	EC9	vision of research systems as DBMS
+C13563	in		execution record is the main object of the contribution
+C13587	ex	EC8	containment benchmark
+C13591	in		execution record is the main object of the contribution
+C13618	in		execution record is the main object of the contribution
+C13624	in		execution record is the main object of the contribution
+C13625	ex	EC8	security-context contracts as defence
+C13626	ex	EC9	assurance engine for auditors
+C13627	ex	EC9	evaluation and monitoring framework
+C13628	in		execution record is the main object of the contribution
+C13633	ex	EC8	conformance auditing over traces
+C13645	in		execution record is the main object of the contribution
+C13661	ex	EC8	telemetry analysis of an agent fleet
+C13669	ex	EC9	transactional runtime, lineage one part
+C13674	ex	EC8	forensic reconstruction from logs
+C13675	in		execution record is the main object of the contribution
+C13699	ex	EC8	counterfactual trace auditing of skills
+C13733	in		execution record is the main object of the contribution
+C13734	ex	EC9	runtime enforcement gateway, audit records one part
+C13741	ex	EC8	attack detection
+C13745	in		execution record is the main object of the contribution
+C13747	in		execution record is the main object of the contribution
+C13776	in		execution record is the main object of the contribution
+C13781	in		execution record is the main object of the contribution
+C13799	ex	EC8	memory diagnostics
+C13801	ex	EC8	failure localization and repair
+C13823	in		execution record is the main object of the contribution
+C13830	in		execution record is the main object of the contribution
+C13840	ex	EC8	failure attribution
+C13864	ex	EC9	governance model for decision rights
+C13900	ex	EC8	audit of a research agent system
+C13905	ex	EC8	failure attribution
+C13932	in		execution record is the main object of the contribution
+C13937	in		execution record is the main object of the contribution
+C14002	ex	EC8	failure attribution
+C14009	ex	EC8	silent-failure detection over traces
+C14014	ex	EC8	credit assignment over a provenance DAG
+C14018	in		execution record is the main object of the contribution
+C14032	ex	EC8	prompt-injection detection
+C14049	ex	EC8	diagnosis and repair of workflows
+C14062	ex	EC9	collaboration with decision paths
+C14076	ex	EC8	interactive diagnosis of MAS
+C14116	in		execution record is the main object of the contribution
+C14124	in		execution record is the main object of the contribution
+C14162	ex	EC9	research workspace, trace one part
+C14213	ex	EC8	wasted-computation diagnosis
+C14243	ex	EC9	constitutional governance, audit trail one pillar
+C14245	ex	EC8	multi-error attribution
+C14263	ex	EC8	auditing adversarial behaviour from traces
+C14264	ex	EC8	failure management
+C14268	in		execution record is the main object of the contribution
+C14275	ex	EC9	evaluation semantics layer
+C14276	ex	EC9	scientific agent runtime, execution graph one part
+C14286	ex	EC9	contextual state continuity defence
+C14290	ex	EC9	self-auditing local agent prototype
+C14354	ex	EC9	clinical agent case study
+C14359	ex	EC9	defence decision workflow framework
+C14365	in		execution record is the main object of the contribution
+C14382	ex	EC9	workflow system, provenance a design consequence
+C14405	ex	EC8	entropy metrics of behaviour
+C14437	ex	EC8	failure attribution
+C14438	ex	EC9	security-audit architecture for code
+C14445	ex	EC9	agent programming language, event records one part
+C14512	ex	EC9	production case study of agent reliability
+C14517	in		execution record is the main object of the contribution
+C14561	ex	EC8	failure localization
+C14578	ex	EC9	execution-time authorization
+C14583	in		execution record is the main object of the contribution
+C14612	ex	EC8	explanations from traces
+C14614	ex	EC9	tool execution mediation
+C14641	ex	EC9	program repair with stage records
+C14654	ex	EC9	auditable runtime for data analysis
+C14657	ex	EC8	telemetry signatures for failure detection
+C14658	ex	EC8	failure process analysis of trajectories
+C14668	ex	EC8	failure tracing
+C14671	ex	EC8	failure taxonomies from traces
+C14673	ex	EC9	execution control plane, decision records one part
+C14680	ex	EC9	authorization framework
+C14759	in		execution record is the main object of the contribution
+C14762	ex	EC8	evaluation framework over traces
+C14769	ex	EC8	formal auditing of event logs
+C14771	ex	EC8	runtime verification over trajectories
+C14781	in		execution record is the main object of the contribution
+C14787	in		execution record is the main object of the contribution
+C14788	in		execution record is the main object of the contribution
+C14794	in		execution record is the main object of the contribution
+C14800	in		execution record is the main object of the contribution
+C14801	in		execution record is the main object of the contribution
+C14802	ex	EC9	authorization of engineering transitions
+C14821	ex	EC8	trace diagnosis
+C14838	ex	EC9	pentest harness assurance
+C14883	ex	EC8	harness flaw diagnosis
+C14887	ex	EC9	memory rollback repair
+C14892	ex	EC8	failure attribution
+C14893	in		execution record is the main object of the contribution
+C14944	in		execution record is the main object of the contribution
+C14953	ex	EC9	cyber agent coordination protocol
+C14962	ex	EC9	computational biology workstation
+C14965	ex	EC9	harness engineering for enterprise agents
+C14971	in		execution record is the main object of the contribution
+C14984	ex	EC9	context management standardization
+C14988	ex	EC9	post-task workflows for users
+C14995	in		execution record is the main object of the contribution
+C15009	ex	EC8	error cascade modeling and mitigation
+C15027	ex	EC8	recovery framework with failure attribution
+C15029	in		execution record is the main object of the contribution
+C15063	ex	EC9	communication protocol
+C15083	in		execution record is the main object of the contribution
+C15132	ex	EC8	information flow tracking for security
+C15141	ex	EC9	parallel coding-agent research framework
+C15172	in		execution record is the main object of the contribution
+C15175	ex	EC9	federated learning governance
+C15179	ex	EC9	agentic analytics architecture, provenance one part
+C15181	in		execution record is the main object of the contribution
+C15190	ex	EC9	institutional decision substrate, ledger one part
+C15194	ex	EC9	governance model with attestations
+C15208	ex	EC9	policy enforcement architecture
+C15212	in		execution record is the main object of the contribution
+C15228	in		execution record is the main object of the contribution
+C15229	in		execution record is the main object of the contribution
+C15239	in		execution record is the main object of the contribution
+C15256	ex	EC8	trajectory analysis viewer
+C15297	ex	EC9	runtime monitoring and incident response framework
+C15316	ex	EC9	action gating protocol
+C15317	in		execution record is the main object of the contribution
+C15318	ex	EC8	verification of web agent outputs
+C15344	ex	EC9	FL integrity, transcript one part
+C15347	in		execution record is the main object of the contribution
+C15348	in		execution record is the main object of the contribution
+C15349	ex	EC9	smart-home orchestration
+C15397	ex	EC9	agent insurance, records one part
+C15398	ex	EC8	failure diagnosis over traces
+C15406	ex	EC8	trace dataset of search behaviour
+C15413	in		execution record is the main object of the contribution
+C15434	ex	EC8	behaviour taxonomy over trajectories
+C15456	ex	EC9	agent kernel permissions, audit events one part
+C15461	ex	EC9	escalation control plane, ledger one part
+C15469	in		execution record is the main object of the contribution
+C15513	ex	EC9	governance of halts, proof block one part
+C15542	ex	EC9	IDE toolkit for AI features
+C15545	in		execution record is the main object of the contribution
+C15568	ex	EC9	tradable agent memory
+C15576	ex	EC8	corpus-level trace diagnostics
+C15628	in		execution record is the main object of the contribution
+C15643	ex	EC9	interoperability protocol
+C15655	ex	EC8	intrusion detection over observations
+C15688	in		execution record is the main object of the contribution
+C15707	ex	EC9	policy-regulated MAS framework
+C15720	ex	EC9	control plane, receipts one part
+C15739	ex	EC8	failure diagnosis
+C15744	ex	EC9	feature engineering agents
+C15773	ex	EC8	trace debugging
+C15791	ex	EC9	trust layer, provenance one primitive
+C15835	ex	EC9	governance architecture, audit trail one part
+C15877	in		execution record is the main object of the contribution
+C15879	ex	EC9	multimodal reasoning with evidence ledger
+C15928	ex	EC8	trajectory evaluation
+C15931	in		execution record is the main object of the contribution
+C15932	in		execution record is the main object of the contribution
+C15948	in		execution record is the main object of the contribution
+C16044	ex	EC8	observability benchmark of persistent agents
+C16051	ex	EC8	failure localization
+C16053	ex	EC8	failure location benchmark
+C16055	in		execution record is the main object of the contribution
+C16056	in		execution record is the main object of the contribution
+C16061	ex	EC9	self-evolution governance layer
+C16062	ex	EC8	trajectory attribution benchmark
+C16070	ex	EC8	root-cause benchmark
+C16089	ex	EC8	anomaly detection benchmark
+C16120	ex	EC8	evaluation suite
+C16137	in		execution record is the main object of the contribution
+C16146	in		execution record is the main object of the contribution
+C16151	ex	EC9	mandate enforcement proxy, audit trail one part
+C16157	in		execution record is the main object of the contribution
+C16182	ex	EC8	implicit failure analysis
+C16184	ex	EC8	failure attribution
+C16257	ex	EC8	memory poisoning audit
+C16269	ex	EC8	lineage as memory defence
+C16289	in		execution record is the main object of the contribution
+C16290	ex	EC8	memory provenance firewall
+C16298	in		execution record is the main object of the contribution
+C16306	ex	EC8	memory error attribution
+C16322	ex	EC9	omics agent, bundles one part
+C16365	ex	EC8	runtime assurance of swarms
+C16403	ex	EC8	insider threat detection benchmark
+C16435	in		execution record is the main object of the contribution
+C16451	in		execution record is the main object of the contribution
+C16467	ex	EC9	recoverability governance
+C16509	ex	EC8	diagnosis and steering
+C16512	ex	EC9	memory mutation protocol
+C16539	ex	EC9	crystallography workflow agent
+C16569	in		execution record is the main object of the contribution
+C16574	in		execution record is the main object of the contribution
+C16594	in		execution record is the main object of the contribution
+C16599	in		execution record is the main object of the contribution
+C16604	ex	EC8	number provenance benchmark of answers
+C16610	ex	EC9	grading platform, provenance one part
+C16613	in		execution record is the main object of the contribution
+C16614	in		execution record is the main object of the contribution
+C16618	in		execution record is the main object of the contribution
+C16619	in		execution record is the main object of the contribution
+C16620	in		execution record is the main object of the contribution
+C16624	ex	EC8	diagnosis specification study
+C16630	in		execution record is the main object of the contribution
+C16670	in		execution record is the main object of the contribution
+C16683	ex	EC8	runtime verification
+C16724	ex	EC9	production ML system case study
+C16731	ex	EC9	biomedical agent
+C16735	ex	EC9	scientific agent, ledger one part
+C16738	ex	EC9	runtime security layer, audit plane one part
+C16744	in		execution record is the main object of the contribution
+C16747	ex	EC9	tool-access governance protocol
+C16748	in		execution record is the main object of the contribution
+C16793	ex	EC9	governance kernel
+C16817	ex	EC8	origin attribution of unsafe behaviour
+C16830	in		execution record is the main object of the contribution
+C16831	ex	EC8	user studies on trace interfaces
+C16842	ex	EC9	MAS framework, observability one part
+C16860	ex	EC8	capability enforcement defence
+C16880	in		execution record is the main object of the contribution
+C16896	ex	EC9	collaboration architecture
+C16909	in		execution record is the main object of the contribution
+C16914	ex	EC8	MAS comparison toolkit
+C16938	ex	EC9	persona-execution architecture pattern
+C17011	ex	EC8	failure detection and attribution
+C17027	in		execution record is the main object of the contribution
+C17055	in		execution record is the main object of the contribution
+C17075	in		execution record is the main object of the contribution
+C17090	ex	EC8	failure-warning monitors
+C17190	in		execution record is the main object of the contribution
+C17191	in		execution record is the main object of the contribution
+C17195	in		execution record is the main object of the contribution
+C17204	in		execution record is the main object of the contribution
+C17205	ex	EC8	propagation-aware security defence
+C17207	ex	EC9	proof-gated authorization, ledger one part
+C17210	ex	EC9	authenticated prompts as security primitive
+C17212	ex	EC9	workflow repository protection
+C17226	ex	EC9	auditable agent architecture by construction
+C17235	in		execution record is the main object of the contribution
+C17237	ex	EC9	agent reputation from payments
+C17238	in		execution record is the main object of the contribution
+C17246	ex	EC9	memory gating and output supervision
+C17247	in		execution record is the main object of the contribution
+C17256	in		execution record is the main object of the contribution
+C17268	ex	EC9	self-driving lab harness
+C17304	in		execution record is the main object of the contribution
+C17311	ex	EC8	fault attribution
+C17315	ex	EC9	boundary enforcement, ledger one part
+C17316	in		execution record is the main object of the contribution
+C17318	ex	EC9	human oversight protocol, audit trail one part
+C17368	ex	EC9	desktop agent governance
+C17371	ex	EC8	failure detection and repair
+C17384	in		execution record is the main object of the contribution
+C17389	ex	EC8	failure attribution
+C17415	ex	EC9	trace redaction for skill protection
+C17429	ex	EC8	error attribution
+C17466	in		execution record is the main object of the contribution
+C17494	ex	EC8	failure debugging
+C17529	in		execution record is the main object of the contribution
+C17532	in		execution record is the main object of the contribution
+C17554	ex	EC8	runtime diagnosis from metrics
+C17557	ex	EC9	supply-chain security framework, attestations one part
+C17561	in		execution record is the main object of the contribution
+C17575	ex	EC8	failure attribution benchmark
+C17588	ex	EC8	memory poisoning detection coverage
+C17630	in		execution record is the main object of the contribution
+C17650	in		execution record is the main object of the contribution
+C17666	in		execution record is the main object of the contribution
+C17668	ex	EC8	root-cause attribution
+C17672	ex	EC9	robot control framework, audit log one part
+C17688	ex	EC8	runtime compliance verification
+C17693	ex	EC9	runtime governance, provenance one part
+C17706	in		execution record is the main object of the contribution
+C17720	ex	EC9	constraint maintenance position
+C17722	ex	EC9	runtime monitoring and policy enforcement
+C17745	ex	EC9	marketing automation framework
+C17771	in		execution record is the main object of the contribution
+C17805	ex	EC9	research agent with evidence chains
+C17807	ex	EC9	scientific workbench, evidence DAG one part
+C17822	ex	EC9	data curation framework, provenance one part
+C17828	ex	EC8	failure auditing benchmark
+C17893	ex	EC8	failure attribution benchmark
+C17934	in		execution record is the main object of the contribution
+C17948	ex	EC8	contribution attribution
+C17969	in		execution record is the main object of the contribution
+C17971	ex	EC9	automated lab self-play
+C17972	in		execution record is the main object of the contribution
+C17982	ex	EC9	SEO ontology
+C18007	in		execution record is the main object of the contribution
+C18149	in		execution record is the main object of the contribution
+C18174	in		execution record is the main object of the contribution
+C18175	ex	EC9	control-plane architecture, evidence one part
+C18179	ex	EC9	governance OS, ledger one part
+C18188	ex	EC9	text-to-SQL MAS
+C18215	ex	EC9	persistent agent runtime
+C18232	ex	EC8	triage and repair of RCA agents
+C18261	ex	EC8	failure attribution
+C18270	in		execution record is the main object of the contribution
+C18292	ex	EC8	security exposure measurement
+C18293	ex	EC9	structural-engineering agents and benchmark
+C18346	ex	EC8	dataset of coding sessions
+C18360	in		execution record is the main object of the contribution
+C18381	ex	EC9	visual analytics for video authoring
+C18395	in		execution record is the main object of the contribution
+C18396	in		execution record is the main object of the contribution
+C18398	in		execution record is the main object of the contribution
+C18403	ex	EC8	dialogue investigation
+C18425	in		execution record is the main object of the contribution
+C18440	ex	EC9	agentic commerce infrastructure
+C18443	ex	EC8	trace-based testing harness
+C18490	in		execution record is the main object of the contribution
+C18533	ex	EC9	state-transition verification
+C18535	ex	EC8	compliance gap study
+C18542	ex	EC9	governance platform proposal
+C18586	ex	EC9	evaluation protocol
+C18612	ex	EC9	self-evolving credit pipeline
+C18614	in		execution record is the main object of the contribution
+C18624	in		execution record is the main object of the contribution
+C18643	ex	EC9	reference architecture for delegated action
+C18644	in		execution record is the main object of the contribution
+C18646	in		execution record is the main object of the contribution
+C18653	ex	EC9	coordination protocol, ledger one part
+C18654	ex	EC8	failure diagnosis benchmark
+C18655	ex	EC9	marketing context graph
+C18659	ex	EC8	misattribution of memory poisoning
+C18696	in		execution record is the main object of the contribution
+C18707	ex	EC9	delegation contracts in routing
+C18726	ex	EC9	semantic OS proposal
+C18732	ex	EC8	ghost-agent detection
+C18750	in		execution record is the main object of the contribution
+C18772	ex	EC8	action attribution
+C18827	ex	EC8	token attribution in conversations
+C18885	in		execution record is the main object of the contribution
+C18892	in		execution record is the main object of the contribution
+C18894	in		execution record is the main object of the contribution
+C18909	in		execution record is the main object of the contribution
+C18924	in		execution record is the main object of the contribution
+C18977	in		execution record is the main object of the contribution
+C18986	in		execution record is the main object of the contribution
+C18987	ex	EC8	error diagnosis
+C18998	ex	EC9	toxicology agent workflows
+C18999	ex	EC9	enterprise policy enforcement report
+C19001	in		execution record is the main object of the contribution
+C19004	in		execution record is the main object of the contribution
+C19013	ex	EC8	contamination analysis
+C19018	ex	EC8	rule mining from traces
+C19026	ex	EC8	trajectory watermarking
+C19031	in		execution record is the main object of the contribution
+C19045	ex	EC8	trajectory attribution for context engineering
+C19051	in		execution record is the main object of the contribution
+C19055	in		execution record is the main object of the contribution
+C19056	ex	EC9	forecasting MAS, trace one part
+C19058	in		execution record is the main object of the contribution
+C19060	ex	EC9	inline risk enforcement
+C19062	ex	EC9	code generation with snippet versioning
+C19067	in		execution record is the main object of the contribution
+C19068	in		execution record is the main object of the contribution
+C19070	in		execution record is the main object of the contribution
+C19071	in		execution record is the main object of the contribution
+C19078	ex	EC8	safety failure benchmark
+C19080	in		execution record is the main object of the contribution
+C19086	ex	EC8	trace analysis and reporting
+C19088	ex	EC8	failure attribution
+C19128	ex	EC8	critical failure identification
+C19136	in		execution record is the main object of the contribution
+C19137	ex	EC8	trajectory watermarking
+C19141	ex	EC8	evaluation observability tool
+C19166	ex	EC8	failure attribution
+C19167	ex	EC8	harness benchmark
+C19183	ex	EC8	provenance erasure safety study
+C19194	ex	EC9	decentralized verification framework
+C19225	ex	EC9	neuro-oncology decision support
+C19238	in		execution record is the main object of the contribution
+C19264	in		execution record is the main object of the contribution
+C19315	ex	EC9	neurosymbolic orchestration
+C19333	in		execution record is the main object of the contribution
+C19337	ex	EC9	delegation revocation
+C19342	in		execution record is the main object of the contribution
+C19346	ex	EC9	delegated authority architecture
+C19348	in		execution record is the main object of the contribution
+C19350	ex	EC9	judicial decision support
+C19361	ex	EC8	failure attribution
+C19363	in		execution record is the main object of the contribution
+C19391	ex	EC8	runtime enforcement over traces
+C19407	ex	EC8	failure analysis of a prover
+C19415	ex	EC9	A2A transport for alpha discovery
+C19424	ex	EC8	SIEM detection over telemetry
+C19441	ex	EC8	sandbox and security benchmark
+C19449	in		execution record is the main object of the contribution
+C19459	in		execution record is the main object of the contribution
+C19469	ex	EC8	process evaluation measurement
+C19474	ex	EC8	detector auditing
+C19480	ex	EC8	fault detection benchmark
+C19481	in		execution record is the main object of the contribution
+C19483	in		execution record is the main object of the contribution
+C19523	ex	EC8	provenance used for memory retrieval
+C19534	in		execution record is the main object of the contribution
+C19536	ex	EC8	failure attribution benchmark
+C19539	ex	EC9	policy companion paper
+C19540	in		execution record is the main object of the contribution
+C19547	ex	EC9	termination certificates
+C19554	ex	EC8	attribution without logs
+C19592	ex	EC8	failure origin localization
+C19593	ex	EC8	error localization
+C19607	in		execution record is the main object of the contribution
+C19608	ex	EC8	audit protocol independence
+C19609	in		execution record is the main object of the contribution
+C19616	ex	EC9	runtime governance framework
+C19619	ex	EC8	error localization in deep research agents
+C19621	in		execution record is the main object of the contribution
+C19623	ex	EC8	tracing agents to owners
+C19627	ex	EC8	auditing success claims
+C19630	ex	EC8	failure attribution benchmark
+C19666	ex	EC8	failure detection in traces
+C19678	in		execution record is the main object of the contribution
+C19679	in		execution record is the main object of the contribution
+C19688	ex	EC9	reference architecture for long-lived agents
+C19698	in		execution record is the main object of the contribution
+C19703	ex	EC8	explanations of failures from traces
+C19708	in		execution record is the main object of the contribution
+C19716	ex	EC8	behavioural sequence analysis
+C19723	ex	EC9	research agent architecture
+N0001	ex	EC9	skill reference architecture
+N0008	in		execution record is the main object of the contribution
+N0011	ex	EC8	cycle detection
+N0053	ex	EC8	execution consistency auditing
+N0059	ex	EC8	failure diagnosis
+N0061	ex	EC8	failure localization
+N0069	ex	EC8	extreme-event attribution
+N0073	ex	EC8	failure attribution
+N0075	in		execution record is the main object of the contribution
+N0079	ex	EC9	robotics loop, ledger one part
+N0089	ex	EC9	memory protection layer
+N0090	ex	EC9	agent harness, log one part
+N0097	ex	EC9	authorization-paired evaluation
+N0099	ex	EC9	separation of duties architecture
+N0109	ex	EC8	ledger as defence against forged reasoning
+N0116	ex	EC9	reverse-engineering attack defence
+N0145	ex	EC8	fault attribution
+N0149	ex	EC8	visual diagnosis
+N0152	ex	EC8	explainability tool for failures
+N0156	ex	EC8	error recognition
+N0163	in		execution record is the main object of the contribution
+N0166	in		execution record is the main object of the contribution
+N0187	ex	EC8	failure detection baselines
+N0197	in		execution record is the main object of the contribution
+N0202	ex	EC8	error attribution
+N0241	ex	EC8	intent-execution measurement
+N0250	ex	EC8	diagnosis and intervention
+N0256	ex	EC8	hallucination attribution benchmark
+N0286	ex	EC8	failure diagnosis
+N0329	ex	EC8	energy accounting
+N0330	in		execution record is the main object of the contribution
+N0333	ex	EC8	process defect benchmark
+N0393	ex	EC9	defence agents library
+N0422	ex	EC8	trajectory visual interface
+N0465	in		execution record is the main object of the contribution
+N0466	in		execution record is the main object of the contribution
+N0487	ex	EC9	agentic model development
+N0494	ex	EC8	evaluation harness
+N0516	in		execution record is the main object of the contribution
+N0524	in		execution record is the main object of the contribution
+N0544	ex	EC9	clinical MLOps framework, audit layer one part
+N0566	ex	EC8	search strategy analysis
+N0579	ex	EC8	authorization consistency checking
+N0593	ex	EC8	visual analytics of runs
+N0620	ex	EC8	epistemic process benchmark
+N0626	ex	EC9	execution edit checking
+N0641	in		execution record is the main object of the contribution
+N0648	ex	EC9	data preparation ontology without run records
+N0650	ex	EC9	XAI service architecture
+N0652	in		execution record is the main object of the contribution
+N0658	in		execution record is the main object of the contribution
+N0659	in		execution record is the main object of the contribution
+N0661	in		execution record is the main object of the contribution
+N0662	in		execution record is the main object of the contribution
+N0665	in		execution record is the main object of the contribution
+N0666	ex	EC8	data distribution debugging
+N0671	in		execution record is the main object of the contribution
+N0693	in		execution record is the main object of the contribution
+N0694	in		execution record is the main object of the contribution
+N0695	ex	EC9	governance control plane
+N0698	in		execution record is the main object of the contribution
+N0708	ex	EC8	field study of failures
+N0711	ex	EC9	no-code MAS tool
+N0717	ex	EC9	gateway hardening, audit log one part
+N0799	in		execution record is the main object of the contribution
+N0804	in		execution record is the main object of the contribution
+N0807	in		execution record is the main object of the contribution
+N0810	in		execution record is the main object of the contribution
+N0811	in		execution record is the main object of the contribution
+N0814	in		execution record is the main object of the contribution
+N0815	in		execution record is the main object of the contribution
+N0816	ex	EC9	verifiable fine-tuning proofs
+N0817	in		execution record is the main object of the contribution
+N0824	in		execution record is the main object of the contribution
+N0827	in		execution record is the main object of the contribution
+N0831	in		execution record is the main object of the contribution
+N0838	ex	EC9	market surveillance pipeline
+N0839	in		execution record is the main object of the contribution
+N0841	in		execution record is the main object of the contribution
+N0853	ex	EC8	cycle detection
+N0860	ex	EC8	trace-based error diagnosis
+N0896	ex	EC8	serving benchmark from traces
+N0899	ex	EC8	explainability comparison
+N0906	in		execution record is the main object of the contribution
+N0923	in		execution record is the main object of the contribution
+N0924	in		execution record is the main object of the contribution
+N0925	in		execution record is the main object of the contribution
+N0926	in		execution record is the main object of the contribution
+N0943	in		execution record is the main object of the contribution
+N0952	ex	EC9	bioinformatics agent harness, run record one part
+N0965	in		execution record is the main object of the contribution
+N0967	in		execution record is the main object of the contribution
+N0973	in		execution record is the main object of the contribution
+N0978	ex	EC9	team compliance specification
+N0979	ex	EC9	governance harness position
+P0001	ex	EC8	auditing computer-use agent evaluation
+P0004	ex	EC8	re-verification of fix claims
+P0023	in		execution record is the main object of the contribution
+P0066	ex	EC9	auditability requirements, no run record
+P0068	in		execution record is the main object of the contribution
+P0069	in		execution record is the main object of the contribution
+P0070	ex	EC8	audit of merge-gate records
+P0072	ex	EC9	source records gating Android agents
+P0075	in		execution record is the main object of the contribution
+P0077	in		execution record is the main object of the contribution
+P0078	ex	EC9	control room for agent societies
+S0001	ex	EC8	failure diagnosis
+S0002	in		execution record is the main object of the contribution
+S0005	ex	EC8	trajectory sampling and triage
+S0009	ex	EC8	failure localization
+S0010	ex	EC8	cascade attack detection
+S0024	ex	EC8	monitoring interface
+S0025	ex	EC8	trajectory visualization
+S0034	in		execution record is the main object of the contribution
+S0047	ex	EC8	trajectory diagnosis toolkit
+S0057	ex	EC8	unsupervised misbehaviour monitoring
+S0070	in		execution record is the main object of the contribution
+S0071	ex	EC8	failure attribution benchmark audit
+S0083	ex	EC8	sense-making of trajectories
+S0085	ex	EC8	timeline visualization
+S0087	ex	EC8	safety violation search
+S0091	ex	EC9	checkpoint-restore defence
+S0095	ex	EC9	living lab testing methodology
+S0096	ex	EC9	runtime assurance layer
+S0108	ex	EC9	access receipts at API edge
+S0113	in		execution record is the main object of the contribution
+S0114	in		execution record is the main object of the contribution
+S0119	in		execution record is the main object of the contribution
+S0124	ex	EC9	regulatory sandbox, execution graph one part
+S0127	ex	EC8	assurance logic over trajectories
+S0128	ex	EC8	anomaly detection
+S0131	in		execution record is the main object of the contribution
+S0132	ex	EC9	mandatory access control framework
+S0134	in		execution record is the main object of the contribution
+S0136	in		execution record is the main object of the contribution
+S0140	ex	EC8	integrity violation detection
+S0147	ex	EC8	trajectory diagnostics
+S0151	in		execution record is the main object of the contribution
+S0154	ex	EC8	failure analysis
+S0168	in		execution record is the main object of the contribution
+S0180	ex	EC9	authority semantics for stateful agents
+S0183	ex	EC9	authorization-to-effect protocol
+S0205	ex	EC9	parallel coding coordination probe
+S0219	in		execution record is the main object of the contribution
+S0226	in		execution record is the main object of the contribution
+S0227	in		execution record is the main object of the contribution
+S0228	ex	EC9	research assistant, notebook one part
+S0230	ex	EC9	research writing discipline
+S0233	ex	EC9	research agent collaboration infrastructure
+S0234	in		execution record is the main object of the contribution
+S0243	ex	EC9	code generation with responsibility records
+S0250	ex	EC8	failure location benchmark
+S0257	ex	EC8	error generation dataset
+S0263	ex	EC8	root-cause benchmark
+S0266	ex	EC9	improvement loop demo
+S0275	ex	EC8	coordination measurement
+S0280	ex	EC8	failure taxonomy
+S0286	ex	EC9	multi-agent coding framework
+S0287	ex	EC9	evidence graphs for code delivery
+S0292	ex	EC9	organizational design framework
+S0304	ex	EC9	agent-native filesystem
+S0307	ex	EC8	log analysis guideline
+S0320	ex	EC9	study contracts for research agents
+S0321	in		execution record is the main object of the contribution
+S0323	in		execution record is the main object of the contribution
+S0326	ex	EC8	information-flow control defence
+S0344	in		execution record is the main object of the contribution
+S0345	ex	EC8	anomaly dataset
+S0346	ex	EC9	behavioural governance receipts
+S0349	ex	EC8	failure attribution dataset
+S0350	ex	EC8	loss attribution
+S0354	ex	EC8	risk assessment from logs
+S0357	ex	EC9	learned artifact supervision
+S0376	ex	EC9	evidence-gated lifecycle control
+S0377	ex	EC9	oversight framework for coding
+S0381	ex	EC9	settlement protocol
+S0386	ex	EC9	runtime action security spec
+S0394	ex	EC9	reliability architecture
+S0402	ex	EC9	runtime governance architecture
+S0404	ex	EC8	failure auditing of search agents
+S0407	ex	EC9	formal effect model without capture
+S0411	in		execution record is the main object of the contribution
+S0416	ex	EC8	failure attribution theory
+S0428	in		execution record is the main object of the contribution
+S0437	ex	EC8	attack trace library
+S0446	in		execution record is the main object of the contribution
+S0452	in		execution record is the main object of the contribution
+S0458	in		execution record is the main object of the contribution
+S0460	ex	EC9	deep learning framework, saved state one feature
+S0465	in		execution record is the main object of the contribution
+S0469	in		execution record is the main object of the contribution
+S0473	in		execution record is the main object of the contribution
+S0476	in		execution record is the main object of the contribution
+S0482	in		execution record is the main object of the contribution
+S0483	in		execution record is the main object of the contribution
+S0485	in		execution record is the main object of the contribution
+S0486	in		execution record is the main object of the contribution
+S0487	ex	EC9	autonomous research system
+S0488	ex	EC9	research control plane, claim ledger one part
+S0493	in		execution record is the main object of the contribution
+S0495	in		execution record is the main object of the contribution
+S0498	ex	EC9	simulation workflows, provenance one feature
+S0502	ex	EC9	orchestration platform case study
+S0509	ex	EC8	evaluation finality
+S0511	ex	EC9	knowledge graph store for agent writes
+S0517	ex	EC9	zero-trust architecture
+S0519	ex	EC9	memory mutation protocol
+S0520	ex	EC9	diagnostic justification engine
+S0521	ex	EC9	UAV control agent
+S0522	ex	EC9	quantum experiment framework
+S0534	in		execution record is the main object of the contribution
+S0548	in		execution record is the main object of the contribution
+S0556	in		execution record is the main object of the contribution
+S0561	ex	EC9	intrusion detection framework, log secondary
+S0571	in		execution record is the main object of the contribution
+S0572	in		execution record is the main object of the contribution
+S0574	in		execution record is the main object of the contribution
+S0597	ex	EC9	neuroimaging agentic workbench
+S0601	ex	EC9	benchmarking workflow, metadata one part
+S0602	in		execution record is the main object of the contribution
+S0612	ex	EC8	inference logging for deployment debugging
+S0625	ex	EC8	data debugger
+S0628	ex	EC9	proof-of-learning
+S0629	ex	EC9	proof-of-learning watermarks
+S0632	in		execution record is the main object of the contribution
+S0643	in		execution record is the main object of the contribution
+S0645	ex	EC9	experiment tracking case study
+S0649	ex	EC9	assurance evidence reuse
+S0652	in		execution record is the main object of the contribution
+S0654	in		execution record is the main object of the contribution
+S0661	in		execution record is the main object of the contribution
+S0662	in		execution record is the main object of the contribution
+S0671	ex	EC8	trajectory graphs for diagnosis
+S0684	ex	EC9	property attestation cards
+S0687	ex	EC9	confidential computing framework
+S0688	ex	EC9	property attestation of generative models
+S0690	ex	EC9	discovery framework, cost ledger one part
+S0695	in		execution record is the main object of the contribution
+S0699	in		execution record is the main object of the contribution
+S0713	ex	EC8	behavioural fingerprinting
+S0715	in		execution record is the main object of the contribution
+S0718	in		execution record is the main object of the contribution
+S0723	ex	EC8	pitfalls of AI scientist systems
+S0727	in		execution record is the main object of the contribution
+S0728	in		execution record is the main object of the contribution
+S0730	in		execution record is the main object of the contribution
+S0734	in		execution record is the main object of the contribution
+S0735	ex	EC9	verification of nondeterministic workflows
+S0747	in		execution record is the main object of the contribution
+S0750	in		execution record is the main object of the contribution
+S0754	in		execution record is the main object of the contribution
+S0763	in		execution record is the main object of the contribution
+S0766	ex	EC9	runtime governance methodology
+W00021	in		execution record is the main object of the contribution
+W00047	ex	EC9	seismic imaging workflow, provenance one part
+W00062	ex	EC9	FEA simulation workflow, provenance one benefit
+W00097	ex	EC8	root-cause debugging of pipelines
+W00098	in		execution record is the main object of the contribution
+W00112	ex	EC8	performance trace analysis
+W00142	in		execution record is the main object of the contribution
+W00187	ex	EC9	scientific project toolkit
+W00222	in		execution record is the main object of the contribution
+W00268	in		execution record is the main object of the contribution
+W00321	in		execution record is the main object of the contribution
+W00323	in		execution record is the main object of the contribution
+W00328	ex	EC9	fraud detection pipeline
+W00405	in		execution record is the main object of the contribution
+W00407	ex	EC8	reproducibility analysis of notebooks
+W00428	ex	EC9	IoHT federated learning framework
+W00432	in		execution record is the main object of the contribution
+W00469	in		execution record is the main object of the contribution
+W00533	in		execution record is the main object of the contribution
+W00592	in		execution record is the main object of the contribution
+W00594	ex	EC9	simulation framework, provenance one part
+W00600	in		execution record is the main object of the contribution
+W00614	in		execution record is the main object of the contribution
+W00641	in		execution record is the main object of the contribution
+W00747	in		execution record is the main object of the contribution
+W00750	in		execution record is the main object of the contribution
+W00762	in		execution record is the main object of the contribution
+W00814	in		execution record is the main object of the contribution
+W00873	in		execution record is the main object of the contribution
+W00901	in		execution record is the main object of the contribution
+W00926	in		execution record is the main object of the contribution
+W00938	in		execution record is the main object of the contribution
+W00973	in		execution record is the main object of the contribution
+W00998	in		execution record is the main object of the contribution
+W01007	in		execution record is the main object of the contribution
+W01008	in		execution record is the main object of the contribution
+W01149	in		execution record is the main object of the contribution
+W01153	in		execution record is the main object of the contribution
+W01181	in		execution record is the main object of the contribution
+W01184	in		execution record is the main object of the contribution
+W01298	in		execution record is the main object of the contribution
+W01491	in		execution record is the main object of the contribution
+W01525	in		execution record is the main object of the contribution
+W01535	in		execution record is the main object of the contribution
+W01628	in		execution record is the main object of the contribution
+W01835	ex	EC9	neuroscience platform, provenance one feature
+W01991	in		execution record is the main object of the contribution
+W02011	in		execution record is the main object of the contribution
+W02012	in		execution record is the main object of the contribution
+W02017	in		execution record is the main object of the contribution
+W02099	in		execution record is the main object of the contribution
+W02103	in		execution record is the main object of the contribution
+W02122	in		execution record is the main object of the contribution
+W02138	in		execution record is the main object of the contribution
+W02151	in		execution record is the main object of the contribution
+W02247	in		execution record is the main object of the contribution
+W02315	ex	EC9	health data workflow, provenance tool secondary
+W02360	in		execution record is the main object of the contribution
+W02401	in		execution record is the main object of the contribution
+W02467	in		execution record is the main object of the contribution
+W02531	ex	EC9	billing pipeline, lineage one part
+W02574	in		execution record is the main object of the contribution
+W02594	in		execution record is the main object of the contribution
+W02636	in		execution record is the main object of the contribution
+W02646	ex	EC9	compression comparison tool
+W02647	in		execution record is the main object of the contribution
+W02664	ex	EC9	urban visual analytics framework, provenance one part
+W02672	in		execution record is the main object of the contribution
+W02739	in		execution record is the main object of the contribution
+W02749	in		execution record is the main object of the contribution
+W02751	in		execution record is the main object of the contribution
+W02798	in		execution record is the main object of the contribution
+W02881	in		execution record is the main object of the contribution
+W02913	in		execution record is the main object of the contribution
+W03018	in		execution record is the main object of the contribution
+W03048	in		execution record is the main object of the contribution
+W03203	in		execution record is the main object of the contribution
+W03369	in		execution record is the main object of the contribution
+W03401	in		execution record is the main object of the contribution
+W03460	in		execution record is the main object of the contribution
+W03477	in		execution record is the main object of the contribution
+W03490	in		execution record is the main object of the contribution
+W03516	in		execution record is the main object of the contribution
+W03761	ex	EC9	documentation passport, static records
+W03773	in		execution record is the main object of the contribution
+W03791	ex	EC9	clinical decision support framework
+W03805	in		execution record is the main object of the contribution
+W03808	in		execution record is the main object of the contribution
+W03811	ex	EC9	credit-scoring governance framework
+W03842	in		execution record is the main object of the contribution
+W03856	ex	EC8	explanations composed with provenance
+W03859	in		execution record is the main object of the contribution
+W03897	ex	EC9	ML framework, provenance one feature
+W03926	in		execution record is the main object of the contribution
+W03927	in		execution record is the main object of the contribution
+W03939	in		execution record is the main object of the contribution
+W03963	ex	EC9	pipeline modernization
+W03992	in		execution record is the main object of the contribution
+W04017	in		execution record is the main object of the contribution
+W04050	in		execution record is the main object of the contribution
+W04152	ex	EC9	policy-governed RAG
+W04167	in		execution record is the main object of the contribution
+W04229	ex	EC9	reproducible HPC deployment case study
+W04264	ex	EC9	bioinformatics pipelines
+W04291	in		execution record is the main object of the contribution
+W04351	ex	EC9	data fusion labeler
+W04382	ex	EC9	quantum experiment tracking toolchain
+W04390	ex	EC9	certification framework
+W04400	in		execution record is the main object of the contribution
+W04418	in		execution record is the main object of the contribution
+W04565	ex	EC9	inspection traceability on blockchain
+W04596	in		execution record is the main object of the contribution
+W04607	in		execution record is the main object of the contribution
+W04628	ex	EC9	data lakehouse
+W04654	in		execution record is the main object of the contribution
+W04692	ex	EC9	reproducible AI pipeline architecture
+W04715	ex	EC9	digital-twin execution framework
+W04746	ex	EC9	statistics data-engineering framework
+W04764	ex	EC9	scientific kernel for agents
+W04836	ex	EC9	declarative control architecture
+W04906	in		execution record is the main object of the contribution
+W05006	ex	EC9	hospital agent operating system
+W05009	ex	EC9	capability lifecycle lab
+W05028	ex	EC9	enterprise data reference architecture
+W05106	in		execution record is the main object of the contribution
+W05184	in		execution record is the main object of the contribution
+W05188	ex	EC9	benchmarking practices perspective
+W05192	ex	EC9	healthcare analytics architecture
+W05249	ex	EC9	peer-review trust architecture
+W05271	ex	EC9	policy-as-code assurance framework
+W05280	ex	EC9	credit risk framework
+W05316	in		execution record is the main object of the contribution
+W05359	ex	EC9	on-chain protocol evidence architecture
+W05392	ex	EC9	behavioural version control for agent memory
+W05399	in		execution record is the main object of the contribution
+W05429	in		execution record is the main object of the contribution
+W05533	ex	EC9	legal position on evidence review
+W05607	ex	EC9	quantum CI workflow
+W05614	ex	EC9	variant calling framework, run audit one part
+W05694	ex	EC9	billing integrity pattern
+W05830	ex	EC8	audit of an evidence package
+W05947	ex	EC9	data curation library
+W05949	ex	EC9	deterministic LLM execution
+W05968	ex	EC9	VRE workflow deliverable
+W06106	in		execution record is the main object of the contribution
+W06238	ex	EC9	spectral analysis tool
+W06284	ex	EC9	building permit audit trail
+W06439	in		execution record is the main object of the contribution
+W06514	ex	EC9	compliance checking framework
+W06546	ex	EC9	cryptanalysis evidence
+W06582	ex	EC9	CRM generative AI workflows
+W06656	ex	EC9	HEP workflow compiler, provenance one part
+W06778	in		execution record is the main object of the contribution
+W06807	ex	EC9	historical table pipeline
+W06907	ex	EC9	runtime governance middleware
+W06942	in		execution record is the main object of the contribution
+W07017	ex	EC9	data-integration governance architecture
+W07020	ex	EC9	AML triage decision support
+W07072	in		execution record is the main object of the contribution
+W07101	in		execution record is the main object of the contribution
+W07203	ex	EC9	hydrology research agent
+W07229	ex	EC9	user simulation dashboard
+W07276	in		execution record is the main object of the contribution
+W07312	in		execution record is the main object of the contribution
+W07435	ex	EC9	qualitative research pipeline experience
+W07492	ex	EC9	literature curation framework
+W07539	in		execution record is the main object of the contribution
+W07601	ex	EC9	quantum optimization workflow
+W07656	ex	EC9	meaning management architecture
+W07668	in		execution record is the main object of the contribution
+W07675	ex	EC9	metabolomics knowledge graph
+W07727	ex	EC9	fusion control MLOps
+W07767	ex	EC9	generative heritage workflow
+W07778	in		execution record is the main object of the contribution
+W07920	in		execution record is the main object of the contribution
+W07923	in		execution record is the main object of the contribution
+W07957	in		execution record is the main object of the contribution
+W08041	ex	EC9	content-addressed workflow engine
+W08310	in		execution record is the main object of the contribution
+W08331	in		execution record is the main object of the contribution
+W08334	ex	EC9	antenna DL framework, provenance layer one part
+W08363	ex	EC9	purpose-bound pipelines
+W08385	ex	EC9	quantum workflow assistant
+W08418	ex	EC9	counterfactual XAI with provenance
+W08482	ex	EC9	simulation toolkit
+W08515	ex	EC9	integrity gates for self-modifying ML
+W08537	in		execution record is the main object of the contribution
+W08793	in		execution record is the main object of the contribution
+W08822	ex	EC9	LCA governance framework
+W08895	ex	EC9	three-agent security architecture
+W08907	ex	EC9	circuit simulation framework
+W08917	ex	EC8	reproducibility measurement of LLM APIs
+W08948	ex	EC9	GWAS workflow
+W09001	ex	EC9	agent boundary assurance spec
+W09035	in		execution record is the main object of the contribution
+W09038	ex	EC9	RAG governance
+W09077	in		execution record is the main object of the contribution
+W09079	ex	EC9	data acquisition framework
+W09320	ex	EC9	genomics systems-layer concept
+W09343	ex	EC9	archival transformation framework
+W09440	ex	EC9	data-quality workflow concept
+W09619	in		execution record is the main object of the contribution
+W09628	in		execution record is the main object of the contribution
+W09629	ex	EC9	additive manufacturing architecture
+W09655	in		execution record is the main object of the contribution
+W09656	in		execution record is the main object of the contribution
+W09702	ex	EC9	automotive trusted AI chapter
+W09826	ex	EC9	learning analytics on blockchain
+W09838	in		execution record is the main object of the contribution
+W09881	ex	EC9	execution layer for sovereign web
+W09903	ex	EC9	adjudication case report
+W09954	in		execution record is the main object of the contribution
+W09995	in		execution record is the main object of the contribution
+W09996	in		execution record is the main object of the contribution
+W10004	in		execution record is the main object of the contribution
+W10009	ex	EC9	epistemic governance kernel
+W10081	in		execution record is the main object of the contribution
+W10201	in		execution record is the main object of the contribution
+W10230	in		execution record is the main object of the contribution
+W10781	in		execution record is the main object of the contribution
+W10931	in		execution record is the main object of the contribution
+W11001	in		execution record is the main object of the contribution
+W11027	in		execution record is the main object of the contribution
+W11475	in		execution record is the main object of the contribution
+W11566	in		execution record is the main object of the contribution
+W11641	in		execution record is the main object of the contribution
+W12595	ex	EC9	DFT feedback loop for GPU test
+W12715	ex	EC9	unlearning with training trace
+W12748	in		execution record is the main object of the contribution
+W12758	ex	EC9	gait evidence selection architecture
+W12790	ex	EC9	clinical RAG framework
+W12795	in		execution record is the main object of the contribution
+W12818	ex	EC9	attestation gate for LLM pipelines
+W12819	in		execution record is the main object of the contribution
+W12860	in		execution record is the main object of the contribution
+W12968	in		execution record is the main object of the contribution
+W12980	ex	EC9	tax compliance lakehouse
+W12986	ex	EC9	synthetic speech research objects
+W13056	in		execution record is the main object of the contribution
+W13261	in		execution record is the main object of the contribution
+W13268	in		execution record is the main object of the contribution
+W13804	in		execution record is the main object of the contribution
+W13838	ex	EC9	finance compliance architecture
+W13890	ex	EC9	constitutional runtime
+W13909	in		execution record is the main object of the contribution
+W13933	ex	EC9	benchmarking platform concept
+W13942	ex	EC8	case report on receipts vs claims
+W13952	ex	EC9	chemistry translation pipeline
+W13983	ex	EC9	clinical governance layer
+W14046	ex	EC9	DSL compiler for agent execution
+W14050	in		execution record is the main object of the contribution
+W14169	ex	EC9	CFD reproducibility protocol
+W14309	ex	EC8	case audit of research repository
+W14315	ex	EC9	deterministic execution semantics
+W14339	in		execution record is the main object of the contribution
+W14381	ex	EC9	negative testing of governance evidence
+W14388	in		execution record is the main object of the contribution
+W14439	ex	EC9	lifecycle specification
+W14519	ex	EC9	capability operating layer
+W14777	ex	EC9	recursive agent runtime model
+W14808	ex	EC9	model substitution admission control
+W14817	ex	EC9	enterprise control plane
+W14887	ex	EC9	evidence-as-code concept
+W14936	ex	EC9	execution governance spec
+W14943	ex	EC9	authorization spec, provenance one part
+W15017	in		execution record is the main object of the contribution
+W15043	ex	EC9	persona runtime experience report
+W15064	ex	EC9	causal admissibility benchmark
+W15105	ex	EC9	measurement laboratory record
+W15140	ex	EC9	temporal architecture position
+W15268	ex	EC9	governance twin architecture
+W15348	in		execution record is the main object of the contribution
+W15351	ex	EC8	provenance graph as pentest defence
+W15420	ex	EC9	local-model agent framework report
+W15476	ex	EC9	model attestation framework
+W15491	ex	EC9	vendor white paper
+W15561	ex	EC9	shared-context agent architecture
+W15594	ex	EC8	kernel trace dataset of resource limits
+W15598	ex	EC9	governance architecture
+W15617	in		execution record is the main object of the contribution
+W15761	ex	EC9	protocol-governed systems model
+W15765	ex	EC9	provenance algebra for deterministic pipelines
+W15775	in		execution record is the main object of the contribution
+W16057	ex	EC9	action layer for LLM OS
+W16135	ex	EC9	image processing evidence pipeline
+W16140	ex	EC9	authorization security properties
+W16236	ex	EC9	spike-train analysis tool
+W16344	ex	EC9	agent graph runtime model
+W16354	ex	EC9	authorization boundary position
+W16356	ex	EC9	council protocol
+W16368	ex	EC9	fusion V&V paper
+W16407	ex	EC9	governability position
+W16409	ex	EC9	grounding gate
+W16540	ex	EC9	cyber response technical note
+W16555	ex	EC9	manifesto
+W16562	ex	EC9	taint propagation spec
+W16570	ex	EC9	retrieval troubleshooting
+W16595	ex	EC9	adaptation harness
+W16644	ex	EC9	execution integrity protocol draft
+W16646	ex	EC9	governance standard
+W16695	in		execution record is the main object of the contribution
+W16745	ex	EC9	economic protocol draft
